@@ -39,7 +39,8 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 
 ## 4. Xuất bản
 - **GitHub Pages (đang dùng):** đẩy lên `main` là tự dựng và xuất bản.
-- **Việc anh Dũng cần làm:** ở trang quản lý DNS của phateco.vn, thêm bản ghi `CNAME`, tên `api570`, giá trị `nguyenducdungvn.github.io`. Sau khi DNS chạy (vài phút đến vài giờ), vào GitHub → Settings → Pages của kho, bật "Enforce HTTPS".
+- **Việc anh Dũng cần làm:** ở trang quản lý DNS của phateco.vn, thêm bản ghi `CNAME`, tên `api570`, giá trị `nguyenducdungvn.github.io`. Sau đó vào GitHub → Settings → Pages, ô **Custom domain** điền `api570.phateco.vn`, bấm Save (với cách xuất bản bằng Actions, file CNAME không tự áp dụng). Khi DNS chạy (vài phút đến vài giờ), bật "Enforce HTTPS".
+- Trong lúc chờ tên miền, trang chạy tại https://nguyenducdungvn.github.io/API570/ (mọi đường dẫn đã là tương đối nên chạy được ở cả hai nơi).
 - **Cloudflare Pages (tuỳ chọn, nếu muốn chuyển):** đăng nhập Cloudflare bằng nddzungx@gmail.com → Workers & Pages → Create → Pages → Connect to Git → chọn kho API570 → Build command `npm run build`, Output `dist` → Deploy. Sau đó thêm tên miền tuỳ chỉnh `api570.phateco.vn` và đổi CNAME sang địa chỉ `*.pages.dev` Cloudflare cấp. Cloudflare tự kéo mã từ GitHub nên không cần tải lên từ máy.
 
 ## 5. Việc tiếp theo (Đợt 2)
