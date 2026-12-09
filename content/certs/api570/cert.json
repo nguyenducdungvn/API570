@@ -13,11 +13,11 @@
     "API RP 577 (bản 2025 có trong kho)",
     "API RP 578, 4th Ed. (2023)",
     "ASME B31.3-2024",
-    "ASME B16.5 (bản 2025 có trong kho)",
+    "ASME B16.5-2020 (đối chiếu thêm bản 2025)",
     "ASME BPVC Section V và IX (bản 2025 có trong kho)",
     "ASME PCC-2 (2022)"
   ],
-  "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, B16.5 2020, RP 577 2020. Website dùng các bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
+  "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, RP 577 2020. Website dùng B16.5 đúng bản 2020; các code khác dùng bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
   "chapters": [
     {
       "id": "M0",
@@ -48,8 +48,8 @@
       "title_vi": "Sửa chữa, cải tạo, rerating, ống chôn ngầm, hồ sơ",
       "title_en": "Repairs, alterations, rerating, buried piping, records",
       "bok": "IV · V",
-      "docs": "API 570 §8–9",
-      "status": "planned"
+      "docs": "API 570 §7.9–7.14, §8–9",
+      "status": "reviewed"
     },
     {
       "id": "M4",

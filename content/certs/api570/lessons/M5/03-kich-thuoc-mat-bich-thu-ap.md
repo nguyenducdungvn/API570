@@ -5,7 +5,7 @@ title_en: Dimensions, facings, bolting and pressure testing
 bok: I · V (B16.5)
 status: reviewed
 updated: 2026-12-09
-refs: ASME B16.5-2025 §2.6, §2.7, §6.4.1–6.4.6, §6.5, §6.6, §8.1–8.2.5, Table 3C, Table 7C, Table 8C, Table 10C, Table 11C | API 570 BOK 2027 (B16.5: dimensions, test; minimum/maximum system hydrostatic test pressure)
+refs: ASME B16.5-2020 (bản dùng cho kỳ thi) và 2025, §2.6, §2.7, §6.4.1–6.4.6, §6.5, §6.6, §8.1–8.2.5, Table 3C, Table 7C, Table 8C, Table 10C, Table 11C | API 570 BOK 2027 (B16.5: dimensions, test; minimum/maximum system hydrostatic test pressure)
 objectives_vi: Tra chiều dày tối thiểu, đường kính ngoài, vòng bu lông, số và cỡ bu lông | Biết chiều cao mặt gờ và việc nó không nằm trong chiều dày tối thiểu | Biết độ nhám bề mặt làm kín và khuyết tật cho phép | Tính áp suất thử thuỷ lực hệ thống và thử vỏ phụ kiện
 objectives_en: Look up minimum thickness, outside diameter, bolt circle, number and size of bolts | Know raised face height is in addition to minimum thickness | Know facing finish and permissible imperfections | Calculate system hydrostatic and fitting shell test pressures
 terms: chiều dày tối thiểu của mặt bích = minimum flange thickness (tf) | mặt gờ = raised face | mặt phẳng = flat face | đường kính vòng bu lông = bolt circle diameter | lỗ bu lông = bolt hole | gu-giông kèm đai ốc = stud bolt with nuts | bề mặt rãnh xoắn = serrated spiral finish | rãnh đồng tâm = serrated concentric finish | thử vỏ = shell pressure test | thử thuỷ lực hệ thống = system hydrostatic test
@@ -42,7 +42,7 @@ Ví dụ: mặt bích Class 150 NPS 4 có mặt gờ, đo cả gờ được 0,9
 
 - **Mặt bích** không bắt buộc nhà sản xuất thử. Chúng được thử cùng **thử áp hệ thống**.
 - **Phụ kiện có mặt bích** (co, tê…): mỗi chiếc phải **thử vỏ** ở **1,5 lần định mức ở 100 °F**, **làm tròn lên** bội số **25 psi** gần nhất. Nước thử không nóng quá **125 °F**. Thời gian: NPS ≤ 2: **1 phút**; NPS 2½–8: **2 phút**; NPS ≥ 10: **3 phút**. Không được thấy rò qua thành.
-- **Thử thuỷ lực hệ thống**: mặt bích được thử tới mức theo bản tiêu chuẩn (bản 2025: tới **1,6 lần** định mức ở 100 °F; bản 2020 dùng cho kỳ thi: 1,5 lần, làm tròn lên 25 psi, xem khung "Cần kiểm chứng").
+- **Thử thuỷ lực hệ thống** (bản **2020**, dùng cho kỳ thi): mối nối và phụ kiện có mặt bích được thử ở **1,5 lần định mức ở 100 °F**, **làm tròn lên** bội số **25 psi**; cao hơn là trách nhiệm người dùng. Bản 2025 nâng lên tới **1,6 lần**.
 
 Ví dụ: A105 Class 300, định mức 100 °F là 740 psig. 1,5 × 740 = 1.110 → làm tròn lên **1.125 psig**.
 
@@ -95,17 +95,17 @@ Chiều dày ở trên là cho mặt bích có mặt gờ 0,06 in thông thườ
 
 ## Thử áp (§2.6, §8)
 
-- §8.1 (bản 2025): **mặt bích** không bắt buộc nhà sản xuất thử áp; chúng được thử trong **thử áp hệ thống** khi code yêu cầu.
+- §8.1: **mặt bích không bắt buộc thử áp** (bản 2020). Bản 2025 nói thêm: mặt bích được thử cùng **thử áp hệ thống** khi code yêu cầu.
 - §8.2: **mỗi phụ kiện có mặt bích** phải thử vỏ:
   - §8.2.2 áp suất **không nhỏ hơn 1,5 lần định mức ở 38 °C (100 °F)**, **làm tròn lên** bội số **1 bar (25 psi)** kế tiếp;
   - §8.2.3 lưu chất: nước (có thể có chất ức chế ăn mòn) hoặc dầu hoả, hoặc lưu chất có độ nhớt không lớn hơn nước; nhiệt độ ≤ **50 °C (125 °F)**;
   - §8.2.4 thời gian: NPS ≤ 2: **60 s**; 2½ ≤ NPS ≤ 8: **120 s**; NPS ≥ 10: **180 s**;
   - §8.2.5 **không** được thấy rò qua thành chịu áp.
-- §2.6 (bản 2025): mối nối và phụ kiện có mặt bích được **thử thuỷ lực hệ thống** tới **1,6 lần định mức ở 38 °C (100 °F)**; cao hơn là trách nhiệm người dùng.
+- §2.6 (bản **2020**): mối nối và phụ kiện có mặt bích được **thử thuỷ lực hệ thống** ở **1,5 lần định mức ở 38 °C (100 °F), làm tròn lên bội số 1 bar (25 psi)**; thử cao hơn là trách nhiệm người dùng, xét yêu cầu code áp dụng. Bản 2025 đổi thành tới **1,6 lần**.
 
 **Ví dụ (nhóm 1.1):** Class 150: 1,5 × 285 = 427,5 → **450 psig**. Class 300: 1,5 × 740 = 1.110 → **1.125 psig**. Class 600: 1,5 × 1.480 = 2.220 → **2.225 psig**. Giới hạn thử hệ thống bản 2025 cho Class 300: 1,6 × 740 = **1.184 psig**.
 
-<div class="verify"><b>Cần kiểm chứng:</b> kỳ thi 2027 dùng B16.5 bản <b>2020</b>. Bản 2025 đã sửa §2.6 và §8.1 (mục ghi 21-1849). Theo cách trình bày quen thuộc của bản 2020, áp suất thử thuỷ lực hệ thống <b>không vượt 1,5 lần định mức ở 100 °F, làm tròn lên bội số 25 psi</b>, và mặt bích cũng được thử vỏ như phụ kiện. Chưa có bản 2020 trong thư mục để đối chiếu nguyên văn.</div>
+<div class="tip"><b>Đã đối chiếu bản 2020:</b> §2.6, §8.1, §8.2, §6.4, §6.5 và các bảng kích thước 7C, 8C, 10C, 11C khớp với nội dung trên. Khác biệt duy nhất với bản 2025 là mức thử hệ thống (2020: 1,5 lần làm tròn lên 25 psi; 2025: tới 1,6 lần). Khi thi, dùng mức 1,5 lần.</div>
 
 <div class="tip"><b>Tóm tắt:</b> mặt gờ 0,06 in (Class 150/300) hoặc 0,25 in (Class ≥ 400), cộng thêm ngoài t<sub>f</sub>. Lỗ bu lông bội số 4. Mặt gờ 125–250 μin, ring joint 63 μin. Thử vỏ phụ kiện 1,5 × định mức 100 °F làm tròn lên 25 psi, 1/2/3 phút theo cỡ.</div>
 :::
@@ -135,13 +135,13 @@ Chiều dày ở trên là cho mặt bích có mặt gờ 0,06 in thông thườ
 
 ## Pressure testing (§2.6, §8)
 
-- §8.1 (2025): **flanges** are not required to be pressure tested by the manufacturer; they are tested in the system test when required.
+- §8.1: **flanges are not required to be pressure tested** (2020); 2025 adds that they are tested in the system test when required.
 - §8.2: each **flanged fitting** gets a shell test at **not less than 1.5 times the 100 °F rating, rounded up to the next 25 psi**; water (may contain inhibitor), kerosene or a fluid no more viscous than water, at ≤ **125 °F**; duration NPS ≤ 2: **60 s**, NPS 2½–8: **120 s**, NPS ≥ 10: **180 s**; **no visible leakage** through the wall.
-- §2.6 (2025): system hydrostatic test up to **1.6 times the 100 °F rating**; higher is the user's responsibility.
+- §2.6 (**2020**, exam edition): system hydrostatic test at **1.5 times the 100 °F rating rounded up to the next 25 psi**; higher is the user's responsibility. The 2025 edition allows up to **1.6 times**.
 
 **Examples (Group 1.1):** Class 150: 1.5 × 285 = 427.5 → **450 psig**; Class 300: 1.5 × 740 = 1,110 → **1,125 psig**; Class 600: 1.5 × 1,480 = 2,220 → **2,225 psig**.
 
-<div class="verify"><b>Check:</b> the 2027 exam uses B16.5-<b>2020</b>. The 2025 edition revised §2.6 and §8.1 (record 21-1849). As commonly cited from the 2020 edition, the system hydrostatic test is <b>not to exceed 1.5 times the 100 °F rating, rounded up to the next 25 psi</b>. The 2020 text was not available in the project folder for verbatim confirmation.</div>
+<div class="tip"><b>Checked against B16.5-2020:</b> §2.6, §8, §6.4, §6.5 and Tables 7C, 8C, 10C, 11C match. The only difference from 2025 is the system test level (2020: 1.5 × rounded up to 25 psi; 2025: up to 1.6 ×). Use 1.5 × for the exam.</div>
 
 <div class="tip"><b>Summary:</b> raised face 0.06 in. (Classes 150/300) or 0.25 in. (≥ 400), added to t<sub>f</sub>. Bolt holes in multiples of 4. Serrated finish 125–250 μin., ring joint 63 μin. Shell test 1.5 × 100 °F rating rounded up to 25 psi; 1 / 2 / 3 min by size.</div>
 :::

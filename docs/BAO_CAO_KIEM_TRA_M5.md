@@ -21,3 +21,12 @@
 **Lệch phiên bản quan trọng:** kỳ thi 2027 dùng B16.5 **2020**; thư mục chỉ có bản **2025**. Bản 2025 sửa §2.6 (thử hệ thống tới **1,6 lần** định mức 100 °F) và §8.1 (mặt bích không bắt buộc nhà sản xuất thử), và sửa định mức một số nhóm (mục ghi 23-2509). Bài ghi cả hai và đánh dấu "cần kiểm chứng": theo bản 2020 thường được trích, thử hệ thống không vượt **1,5 lần định mức 100 °F làm tròn lên 25 psi**. Nên có bản B16.5-2020 để đối chiếu nguyên văn.
 
 **Kết luận:** M5 đạt, chuyển `reviewed`, chờ anh Dũng duyệt.
+
+## Bổ sung 09/12 (tối): đối chiếu B16.5-2020
+
+Anh Dũng đã bỏ bản **B16.5-2020** vào thư mục, em đã chuyển sang Markdown và đối chiếu:
+- §1.1, §2.1–2.5, §4, §5.1, §6.4–6.6, §8, Table 1.1-1, Tables 7C, 8C, 10C, 11C, 3C: **khớp** nội dung bài.
+- Table 2-1.1C và 2-2.2C: **giống hệt** bản 2025.
+- Table 2-1.2C ở 600 °F: bản 2020 là 140/605/805/1.210/1.815/3.025/5.040 psig (2025: 615/825/1.235/1.850/3.085/5.145); bản 2020 có thêm hàng 800 °F trở lên. Đã sửa máy tính b165-calc theo bản 2020.
+- §2.4 bản 2020: hàng đầu bảng "−20 tới 100 °F", dưới −20 °F không lớn hơn định mức ở −20 °F. Đã sửa bài M5.2.
+- §2.6 bản 2020: thử thuỷ lực hệ thống **1,5 lần định mức 100 °F, làm tròn lên bội số 25 psi** (2025: tới 1,6 lần). §8.1 bản 2020: mặt bích không bắt buộc thử áp. Đã sửa bài M5.3, bỏ hết hộp "cần kiểm chứng" của M5.

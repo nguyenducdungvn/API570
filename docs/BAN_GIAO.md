@@ -26,7 +26,11 @@
 | M2.5 | Phân cấp đường ống Class 1–4 | IV | Đã kiểm tra |
 | M2.6 | Ống mới, đổi dịch vụ, ống thay thế | I.A | Đã kiểm tra |
 | M2.7 | MAWP của ống đã ăn mòn | I.C | Đã kiểm tra |
-| M3 | Sửa chữa, cải tạo, rerating, ống chôn ngầm, hồ sơ | IV · V | Kế hoạch |
+| **M3** | **Sửa chữa, cải tạo, rerating, hồ sơ, ống chôn ngầm** | **IV · V** | **Đã kiểm tra (4/4 bài, 60 câu)** |
+| M3.1 | Sửa chữa và cải tạo (§8.1) | IV · V | Đã kiểm tra |
+| M3.2 | Hàn sửa, hot tap, PWHT và phương án thay, thử áp sau sửa (§8.2) | II · IV | Đã kiểm tra |
+| M3.3 | Rerating, hồ sơ, khuyến nghị, hoãn kiểm tra (§7.9–7.14, §8.3) | IV · V | Đã kiểm tra |
+| M3.4 | Ống chôn ngầm (§9, Table 4) | IV · V | Đã kiểm tra |
 | **M4** | **ASME B31.3** | **I · II · III** | **Đã kiểm tra (7/7 bài, 96 câu)** |
 | M4.1 | Hệ số E<sub>j</sub>, E<sub>c</sub> (§302.3.3–302.3.4) | I | Đã kiểm tra |
 | M4.2 | Chiều dày ống thẳng, tấm bịt cố định (§304.1, §304.5.3) | I | Đã kiểm tra |
@@ -59,7 +63,7 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 
 ## 5. Việc tiếp theo
 
-**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3): xong M4.1–M4.3 (46 câu, máy tính B31.3 ở trang Tính toán). Sau đó xong M4.4–M4.7 (tổng M4: 7 bài, 96 câu, xem `BAO_CAO_KIEM_TRA_M4.md`, còn 4 hộp "cần kiểm chứng" cần soát với PDF). Xong M5 (B16.5: 3 bài, 52 câu, máy tính định mức mặt bích; xem `BAO_CAO_KIEM_TRA_M5.md`; lưu ý thư mục chỉ có B16.5-2025, kỳ thi dùng 2020, khác ở §2.6 thử hệ thống 1,6× và một số định mức). Tiếp theo: M3 (API 570 §8–9). Lưu ý: pneumatic test bản 2024 có giới hạn trên 1,33P; BOK gọi bảng E là A-1A/A-1B, bản 2024 là A-2/A-3.
+**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3): xong M4.1–M4.3 (46 câu, máy tính B31.3 ở trang Tính toán). Sau đó xong M4.4–M4.7 (tổng M4: 7 bài, 96 câu, xem `BAO_CAO_KIEM_TRA_M4.md`, còn 4 hộp "cần kiểm chứng" cần soát với PDF). Xong M5 (B16.5: 3 bài, 52 câu, máy tính định mức mặt bích; xem `BAO_CAO_KIEM_TRA_M5.md`; lưu ý thư mục chỉ có B16.5-2025, kỳ thi dùng 2020, khác ở §2.6 thử hệ thống 1,6× và một số định mức). Xong M3 (API 570 §7.9–7.14, §8, §9: 4 bài, 60 câu, xem `BAO_CAO_KIEM_TRA_M3.md`). Đã có B16.5-2020 trong thư mục: M5 đã đối chiếu và sửa theo bản 2020. Tiếp theo: M6 (ASME IX), M7 (RP 577), M8 (ASME V), M9–M12, M0. Lưu ý: pneumatic test bản 2024 có giới hạn trên 1,33P; BOK gọi bảng E là A-1A/A-1B, bản 2024 là A-2/A-3.
 
 1. Anh Dũng duyệt M2 (nội dung, giọng văn bản dân dã, giao diện) → chốt mẫu.
 2. Làm M1 và M4 (nền tảng API 570 + B31.3), rồi M5–M12 theo kế hoạch, mỗi chương qua vòng 3 vai.

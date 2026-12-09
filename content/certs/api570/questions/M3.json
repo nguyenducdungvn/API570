@@ -1,0 +1,1742 @@
+[
+ {
+  "id": "M3-Q001",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "auth",
+  "diff": 1,
+  "stem": "Before an alteration may be authorized by the inspector, there must be prior consultation with and approval by:",
+  "stem_vi": "Trước khi inspector uỷ quyền một cải tạo, phải tham vấn và được chấp thuận bởi:",
+  "options": [
+   "the piping engineer",
+   "the repair organization's welding engineer",
+   "the jurisdiction",
+   "the owner-operator's operations manager"
+  ],
+  "options_vi": [
+   "kỹ sư đường ống",
+   "kỹ sư hàn của tổ chức sửa chữa",
+   "cơ quan quản lý nhà nước",
+   "quản lý vận hành của chủ sở hữu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.1.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q002",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "auth",
+  "diff": 1,
+  "stem": "Repair work on a piping system shall be authorized by the inspector:",
+  "stem_vi": "Công việc sửa chữa hệ ống được inspector uỷ quyền:",
+  "options": [
+   "at the first hold point",
+   "prior to its commencement",
+   "only if the repair involves welding",
+   "after completion, before start-up"
+  ],
+  "options_vi": [
+   "tại điểm dừng đầu tiên",
+   "trước khi bắt đầu",
+   "chỉ khi sửa chữa có hàn",
+   "sau khi xong, trước khi khởi động"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.1.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q003",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "auth",
+  "diff": 1,
+  "stem": "Approval of on-stream welding requires the approval of:",
+  "stem_vi": "Hàn khi ống đang vận hành cần sự phê duyệt của:",
+  "options": [
+   "the welder's supervisor",
+   "the piping engineer only",
+   "the owner-operator",
+   "the authorized inspection agency"
+  ],
+  "options_vi": [
+   "tổ trưởng thợ hàn",
+   "chỉ kỹ sư đường ống",
+   "chủ sở hữu–vận hành",
+   "cơ quan kiểm tra được uỷ quyền"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.1.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q004",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "auth",
+  "diff": 2,
+  "stem": "The inspector may give prior general authorization for:",
+  "stem_vi": "Inspector có thể uỷ quyền chung từ trước cho:",
+  "options": [
+   "all alterations within a single process unit",
+   "reratings that do not exceed 10 % of MAWP",
+   "any repair by a certified welder",
+   "limited or routine repairs, if satisfied with the repair organization"
+  ],
+  "options_vi": [
+   "mọi cải tạo trong một cụm công nghệ",
+   "rerating không vượt 10 % MAWP",
+   "mọi sửa chữa do thợ hàn có chứng chỉ",
+   "sửa chữa giới hạn hoặc thường xuyên, nếu tin năng lực tổ chức sửa chữa"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.1.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q005",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "auth",
+  "diff": 1,
+  "stem": "Welding repair of cracks that occurred in service should not be attempted without prior consultation with the piping engineer in order to:",
+  "stem_vi": "Không nên hàn sửa vết nứt phát sinh khi vận hành khi chưa tham vấn kỹ sư đường ống, nhằm:",
+  "options": [
+   "identify and correct the cause of cracking",
+   "schedule the next leak test of the whole circuit",
+   "obtain jurisdictional approval",
+   "select the cheapest welding process"
+  ],
+  "options_vi": [
+   "xác định và khắc phục nguyên nhân nứt",
+   "lên lịch thử kín kế tiếp cho toàn mạch ống",
+   "xin phép cơ quan quản lý",
+   "chọn quá trình hàn rẻ nhất"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.1.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q006",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 2,
+  "stem": "A fillet-welded patch over localized pitting is permitted as a temporary repair only if an FFS analysis is acceptable and the pipe SMYS is not more than:",
+  "stem_vi": "Miếng vá hàn góc lên vùng rỗ cục bộ được làm sửa tạm chỉ khi FFS chấp nhận và SMYS của ống không quá:",
+  "options": [
+   "30,000 psi",
+   "40,000 psi",
+   "52,000 psi",
+   "60,000 psi"
+  ],
+  "options_vi": [
+   "30,000 psi",
+   "40,000 psi",
+   "52,000 psi",
+   "60,000 psi"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.1.4.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q007",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 1,
+  "stem": "Installing a new fillet-welded patch on top of an existing fillet-welded patch is:",
+  "stem_vi": "Đặt miếng vá hàn góc mới chồng lên miếng vá hàn góc cũ:",
+  "options": [
+   "permitted for Class 3 piping only",
+   "permitted if the old patch is ground flush",
+   "not permitted",
+   "permitted with piping engineer approval"
+  ],
+  "options_vi": [
+   "chỉ được với ống Class 3",
+   "được nếu mài phẳng miếng cũ",
+   "không được phép",
+   "được nếu kỹ sư đường ống duyệt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.1.4.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q008",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 2,
+  "stem": "Two fillet-welded patches are to be installed adjacent to each other on pipe with inside radius R = 4 in.; minimum required patch thickness t = 0.25 in. The minimum toe-to-toe distance d = 4√(Rt) is:",
+  "stem_vi": "Hai miếng vá hàn góc đặt cạnh nhau trên ống có bán kính trong R = 4 in; chiều dày yêu cầu của miếng vá t = 0,25 in. Khoảng cách tối thiểu giữa chân hai mối hàn d = 4√(Rt) là:",
+  "options": [
+   "16.0 in.",
+   "2.0 in.",
+   "1.0 in.",
+   "4.0 in."
+  ],
+  "options_vi": [
+   "16.0 in.",
+   "2.0 in.",
+   "1.0 in.",
+   "4.0 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "4 × √(4 × 0,25) = 4 × 1 = 4 in.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q009",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 2,
+  "stem": "A full encirclement welded split sleeve should not be used to repair longitudinal cracks unless:",
+  "stem_vi": "Không nên dùng ống bọc tách đôi hàn toàn vòng để sửa vết nứt dọc trừ khi:",
+  "options": [
+   "the piping engineer determines the cracks will not propagate from under the sleeve",
+   "the sleeve is at least twice the pipe wall thickness",
+   "the crack is shorter than the pipe diameter",
+   "the system is Class 3 and the crack tips are confirmed by dye penetrant"
+  ],
+  "options_vi": [
+   "kỹ sư đường ống xác định nứt không lan ra từ dưới ống bọc",
+   "ống bọc dày ít nhất gấp đôi thành ống",
+   "vết nứt ngắn hơn đường kính ống",
+   "ống Class 3 và đầu vết nứt đã xác định bằng thẩm thấu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.1.4.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q010",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 1,
+  "stem": "Any leak in a Class 1 service, before an on-stream welded enclosure is installed, shall first be reviewed by:",
+  "stem_vi": "Mọi điểm rò ở dịch vụ Class 1, trước khi hàn hộp bao khi đang vận hành, phải được xem xét trước bởi:",
+  "options": [
+   "the operations shift supervisor",
+   "a piping engineer",
+   "an NDE Level III",
+   "the repair organization"
+  ],
+  "options_vi": [
+   "trưởng ca vận hành",
+   "kỹ sư đường ống",
+   "chuyên gia NDE bậc III",
+   "tổ chức sửa chữa"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.1.4.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q011",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "temp",
+  "diff": 1,
+  "stem": "Temporary repairs should be replaced with permanent repairs:",
+  "stem_vi": "Sửa tạm nên được thay bằng sửa vĩnh viễn:",
+  "options": [
+   "at the next scheduled thickness inspection",
+   "within 12 months of installation",
+   "at the next available maintenance opportunity",
+   "only when they begin to leak or show visible corrosion"
+  ],
+  "options_vi": [
+   "ở lần đo chiều dày kế tiếp",
+   "trong vòng 12 tháng",
+   "ở cơ hội bảo dưỡng kế tiếp",
+   "chỉ khi chúng bắt đầu rò hoặc có ăn mòn nhìn thấy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.1.4.1. Để lâu hơn cần kỹ sư đường ống duyệt và ghi hồ sơ.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q012",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "perm",
+  "diff": 1,
+  "stem": "Insert (flush) patches in Class 1 and Class 2 piping require which examination of the welds?",
+  "stem_vi": "Miếng vá chèn trên ống Class 1 và Class 2 yêu cầu kiểm tra mối hàn thế nào?",
+  "options": [
+   "MT or PT of the root pass only",
+   "visual examination only",
+   "10 % spot RT",
+   "100 % RT or UT"
+  ],
+  "options_vi": [
+   "MT hoặc PT lớp lót",
+   "chỉ kiểm tra bằng mắt",
+   "RT điểm 10 %",
+   "RT hoặc UT 100 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.1.4.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q013",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "perm",
+  "diff": 1,
+  "stem": "Insert patches may be any shape but shall have rounded corners with a minimum radius of:",
+  "stem_vi": "Miếng vá chèn có thể bất kỳ hình dạng nhưng góc bo tròn bán kính tối thiểu:",
+  "options": [
+   "1 in. (25 mm)",
+   "2 in. (50 mm)",
+   "1/2 in. (13 mm)",
+   "3 in. (75 mm)"
+  ],
+  "options_vi": [
+   "1 in. (25 mm)",
+   "2 in. (50 mm)",
+   "1/2 in. (13 mm)",
+   "3 in. (75 mm)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.1.4.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.4.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q014",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "nonweld",
+  "diff": 2,
+  "stem": "Injection fittings on valves used to seal valve stem fugitive (LDAR) emissions are:",
+  "stem_vi": "Đầu bơm trên van để làm kín ty van chống phát thải (LDAR) là:",
+  "options": [
+   "alterations requiring engineer approval",
+   "not considered temporary repairs",
+   "permanent repairs requiring RT",
+   "temporary repairs to be removed at turnaround"
+  ],
+  "options_vi": [
+   "cải tạo cần kỹ sư duyệt",
+   "không coi là sửa tạm",
+   "sửa vĩnh viễn cần RT",
+   "sửa tạm phải tháo khi dừng máy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.1.5.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.5",
+  "verify": false
+ },
+ {
+  "id": "M3-Q015",
+  "lesson": "M3.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "nonweld",
+  "diff": 2,
+  "stem": "The design of a nonwelded enclosure (e.g. bolted clamp) shall include control of axial thrust loads when:",
+  "stem_vi": "Thiết kế bao không hàn (ví dụ kẹp bu lông) phải kiểm soát lực đẩy dọc trục khi:",
+  "options": [
+   "the clamp is installed on Class 3 piping",
+   "a leak sealing compound will be pumped",
+   "the enclosed component is or may become insufficient to control pressure thrust",
+   "the line operates above 200 °F or in cyclic service with vibration"
+  ],
+  "options_vi": [
+   "kẹp lắp trên ống Class 3",
+   "sẽ bơm chất làm kín",
+   "chi tiết bị bao không (hoặc có thể không) đủ chịu lực đẩy do áp",
+   "ống vận hành trên 200 °F hoặc chịu chu kỳ có rung"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.1.5.",
+  "ref": "API 570 (2024 + Add. 1) §8.1.5",
+  "verify": false
+ },
+ {
+  "id": "M3-Q016",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "hot",
+  "diff": 1,
+  "stem": "Welding on in-service piping components shall be done in accordance with:",
+  "stem_vi": "Hàn trên chi tiết ống đang vận hành phải theo:",
+  "options": [
+   "API 579-1",
+   "API 2009",
+   "API 2207",
+   "API 2201"
+  ],
+  "options_vi": [
+   "API 579-1",
+   "API 2009",
+   "API 2207",
+   "API 2201"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q017",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "hot",
+  "diff": 1,
+  "stem": "For hot tapping, the inspector shall use, as a minimum, the:",
+  "stem_vi": "Khi hot tap, inspector dùng tối thiểu:",
+  "options": [
+   "\"Suggested Hot Tap Checklist\" in API 2201",
+   "the hot tap WPS and PQR forms in API 577",
+   "PCC-2 Article 5.1 checklist",
+   "hot tap section of ASME B31.3"
+  ],
+  "options_vi": [
+   "\"Suggested Hot Tap Checklist\" của API 2201",
+   "mẫu WPS và PQR hot tap trong API 577",
+   "danh mục của PCC-2 Art. 5.1",
+   "mục hot tap của ASME B31.3"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.1.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q018",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "For local PWHT in lieu of 360° banding, the PWHT temperature shall be maintained for a distance from the weld of not less than:",
+  "stem_vi": "Với PWHT cục bộ thay cho vành 360°, nhiệt độ PWHT phải được giữ trong khoảng cách tính từ mối hàn không nhỏ hơn:",
+  "options": [
+   "four times the base metal thickness",
+   "two times the base metal thickness",
+   "the greater of 2 in. or 6t",
+   "one pipe diameter"
+  ],
+  "options_vi": [
+   "4 lần chiều dày kim loại gốc",
+   "2 lần chiều dày kim loại gốc",
+   "số lớn hơn giữa 2 in và 6t",
+   "một đường kính ống"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.2.3.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.3.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q019",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 1,
+  "stem": "Local PWHT temperature shall be monitored by a minimum of:",
+  "stem_vi": "Nhiệt độ PWHT cục bộ được theo dõi bằng tối thiểu:",
+  "options": [
+   "three thermocouples",
+   "four thermocouples",
+   "two thermocouples",
+   "one thermocouple"
+  ],
+  "options_vi": [
+   "three thermocouples",
+   "four thermocouples",
+   "two thermocouples",
+   "one thermocouple"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.2.3.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.3.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q020",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 1,
+  "stem": "During local PWHT repairs, the preheat maintained while welding is at least:",
+  "stem_vi": "Khi sửa có PWHT cục bộ, gia nhiệt duy trì trong lúc hàn ít nhất:",
+  "options": [
+   "500 °F (260 °C)",
+   "200 °F (95 °C)",
+   "400 °F (200 °C)",
+   "300 °F (150 °C)"
+  ],
+  "options_vi": [
+   "500 °F (260 °C)",
+   "200 °F (95 °C)",
+   "400 °F (200 °C)",
+   "300 °F (150 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.3.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.3.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q021",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "The preheating method used in lieu of PWHT (no notch toughness testing) is limited to:",
+  "stem_vi": "Phương pháp gia nhiệt thay PWHT (không thử dai) giới hạn cho:",
+  "options": [
+   "P-No. 1 Gr. 1, 2, 3 and P-No. 3 Gr. 1, 2 (excluding Mn-Mo)",
+   "P-Nos. 1 through 5A",
+   "P-No. 1 Gr. 1 only",
+   "P-Nos. 1, 3 and 4, all groups, with any welding process"
+  ],
+  "options_vi": [
+   "P-No. 1 nhóm 1, 2, 3 và P-No. 3 nhóm 1, 2 (trừ Mn-Mo)",
+   "P-No. 1 tới 5A",
+   "chỉ P-No. 1 nhóm 1",
+   "P-No. 1, 3 và 4, mọi nhóm, mọi quá trình hàn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.4.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q022",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "In the preheating method used in lieu of PWHT, the minimum preheat and maximum interpass temperatures are:",
+  "stem_vi": "Trong phương pháp gia nhiệt thay PWHT, nhiệt độ gia nhiệt tối thiểu và giữa lớp tối đa là:",
+  "options": [
+   "200 °F and 500 °F",
+   "300 °F and 600 °F",
+   "250 °F and 600 °F",
+   "350 °F and 550 °F"
+  ],
+  "options_vi": [
+   "200 °F and 500 °F",
+   "300 °F and 600 °F",
+   "250 °F and 600 °F",
+   "350 °F and 550 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.2.4.2.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q023",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 3,
+  "stem": "In the preheating method in lieu of PWHT for a 1.5 in. thick full-penetration weld, the preheat shall be maintained on each side of the groove for at least:",
+  "stem_vi": "Phương pháp gia nhiệt thay PWHT, mối hàn ngấu hết chiều dày 1,5 in, gia nhiệt phải duy trì mỗi bên rãnh ít nhất:",
+  "options": [
+   "3 in.",
+   "4 in.",
+   "6 in.",
+   "2.25 in."
+  ],
+  "options_vi": [
+   "3 in.",
+   "4 in.",
+   "6 in.",
+   "2.25 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Lớn hơn giữa 4 in và 4 × 1,5 = 6 in.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q024",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "The controlled-deposition welding method in lieu of PWHT is limited to:",
+  "stem_vi": "Phương pháp đắp có kiểm soát thay PWHT giới hạn cho:",
+  "options": [
+   "P-No. 1 Groups 1 and 2",
+   "P-Nos. 1, 3, 4 and 5A",
+   "P-Nos. 1 and 3 only",
+   "P-Nos. 1, 3 and 4"
+  ],
+  "options_vi": [
+   "P-No. 1 nhóm 1 và 2",
+   "P-No. 1, 3, 4 và 5A",
+   "chỉ P-No. 1 và 3",
+   "P-No. 1, 3 và 4"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.4.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q025",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "For the controlled-deposition method, filler metals shall have a diffusible-hydrogen designator of:",
+  "stem_vi": "Với phương pháp đắp có kiểm soát, que và dây hàn có ký hiệu hydro khuếch tán:",
+  "options": [
+   "H8 or lower",
+   "H10 or lower",
+   "H16 or lower",
+   "H4 only"
+  ],
+  "options_vi": [
+   "H8 or lower",
+   "H10 or lower",
+   "H16 or lower",
+   "H4 only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.4.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q026",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "After SMAW controlled-deposition welding, the weldment is held at 500 ± 50 °F for a minimum of:",
+  "stem_vi": "Sau khi hàn SMAW đắp có kiểm soát, mối hàn được giữ ở 500 ± 50 °F tối thiểu:",
+  "options": [
+   "30 minutes",
+   "2 hours",
+   "4 hours",
+   "1 hour"
+  ],
+  "options_vi": [
+   "30 minutes",
+   "2 hours",
+   "4 hours",
+   "1 hour"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.2.4.3. Bỏ được khi dùng que H4.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q027",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "alt",
+  "diff": 2,
+  "stem": "Which statement about the two alternatives to PWHT in API 570 is correct?",
+  "stem_vi": "Phát biểu nào đúng về hai phương án thay PWHT trong API 570?",
+  "options": [
+   "Neither method may be used without full radiography of the repair",
+   "The preheat method requires notch toughness testing; controlled deposition does not",
+   "Controlled deposition requires notch toughness testing when impact tests are required; the preheat method does not",
+   "Both methods require notch toughness testing of the weld and HAZ"
+  ],
+  "options_vi": [
+   "Không phương pháp nào được dùng nếu không chụp phim toàn bộ",
+   "Phương pháp gia nhiệt cần thử dai; đắp có kiểm soát thì không",
+   "Đắp có kiểm soát cần thử dai khi code yêu cầu thử va đập; phương pháp gia nhiệt thì không",
+   "Cả hai phương pháp đều cần thử dai mối hàn và HAZ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.2.4.2, §8.2.4.3.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.4",
+  "verify": false
+ },
+ {
+  "id": "M3-Q028",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 1,
+  "stem": "After welding repairs, pressure tests are normally required after:",
+  "stem_vi": "Sau hàn sửa chữa, thường phải thử áp sau:",
+  "options": [
+   "temporary repairs only",
+   "every weld repair of any size",
+   "repairs on Class 3 piping only",
+   "alterations and major repairs"
+  ],
+  "options_vi": [
+   "chỉ sửa tạm",
+   "mọi mối hàn sửa bất kể lớn nhỏ",
+   "chỉ sửa chữa ống Class 3",
+   "cải tạo và sửa chữa lớn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.8.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.8",
+  "verify": false
+ },
+ {
+  "id": "M3-Q029",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 1,
+  "stem": "Substituting NDE for a pressure test after an alteration may be done only after consultation with:",
+  "stem_vi": "Thay thử áp bằng NDE sau cải tạo chỉ được làm sau khi tham vấn:",
+  "options": [
+   "the inspector and the piping engineer",
+   "the operations manager only",
+   "the NDE examiner and welder",
+   "the owner-operator and the jurisdiction"
+  ],
+  "options_vi": [
+   "inspector và kỹ sư đường ống",
+   "chỉ quản lý vận hành",
+   "người làm NDE và thợ hàn",
+   "chủ sở hữu và cơ quan quản lý"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.8.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.8",
+  "verify": false
+ },
+ {
+  "id": "M3-Q030",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "For an untested final closure weld, slip-on flanges may be used for design cases up to:",
+  "stem_vi": "Với mối hàn khép kín không thử áp, mặt bích trượt được dùng cho điều kiện thiết kế tới:",
+  "options": [
+   "Class 150 and 650 °F",
+   "Class 150 and 500 °F",
+   "Class 300 and 750 °F",
+   "Class 300 and 500 °F"
+  ],
+  "options_vi": [
+   "Class 150 and 650 °F",
+   "Class 150 and 500 °F",
+   "Class 300 and 750 °F",
+   "Class 300 and 500 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.2.8.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.8",
+  "verify": false
+ },
+ {
+  "id": "M3-Q031",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "For an untested final closure weld, socket-welded fittings are acceptable for sizes:",
+  "stem_vi": "Với mối hàn khép kín không thử áp, phụ kiện hàn lồng được dùng cho cỡ:",
+  "options": [
+   "NPS 2 or less, up to 750 °F, no gap",
+   "NPS 1 1/2 or less, any temperature",
+   "NPS 2 or less, up to 500 °F, with a 1/16 in. gap",
+   "NPS 3 or less, up to 650 °F, with a 1/8 in. gap"
+  ],
+  "options_vi": [
+   "NPS 2 trở xuống, tới 750 °F, không khe",
+   "NPS 1½ trở xuống, mọi nhiệt độ",
+   "NPS 2 trở xuống, tới 500 °F, khe 1/16 in",
+   "NPS 3 trở xuống, tới 650 °F, khe 1/8 in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.2.8.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.8",
+  "verify": false
+ },
+ {
+  "id": "M3-Q032",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 1,
+  "stem": "A final closure butt weld that is not pressure tested shall be examined by:",
+  "stem_vi": "Mối hàn giáp mối khép kín không thử áp phải được kiểm tra bằng:",
+  "options": [
+   "MT or PT only",
+   "a 4-hour pneumatic test at 25 psig",
+   "10 % spot RT plus visual examination of the root",
+   "100 % RT or angle beam UT, plus MT or PT"
+  ],
+  "options_vi": [
+   "chỉ MT hoặc PT",
+   "thử khí nén 25 psig trong 4 giờ",
+   "RT điểm 10 % cộng kiểm tra bằng mắt lớp lót",
+   "RT 100 % hoặc UT góc, cộng MT hoặc PT"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.8.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.8",
+  "verify": false
+ },
+ {
+  "id": "M3-Q033",
+  "lesson": "M3.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "API 570 warns that brittle fracture has occurred in materials exempted from toughness testing to −20 °F, such as:",
+  "stem_vi": "API 570 cảnh báo đã có nứt giòn ở vật liệu được miễn thử dai tới −20 °F, ví dụ:",
+  "options": [
+   "A105, A106 and A234 WPB",
+   "A333 Gr. 6 and A350 LF2",
+   "A335 P11 and A335 P22",
+   "A312 TP304 and A182 F316"
+  ],
+  "options_vi": [
+   "A105, A106 và A234 WPB",
+   "A333 Gr. 6 và A350 LF2",
+   "A335 P11 và A335 P22",
+   "A312 TP304 và A182 F316"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.6.",
+  "ref": "API 570 (2024 + Add. 1) §8.2.6",
+  "verify": false
+ },
+ {
+  "id": "M3-Q034",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rerate",
+  "diff": 1,
+  "stem": "Rerating calculations shall be performed by:",
+  "stem_vi": "Tính toán rerating do ai thực hiện?",
+  "options": [
+   "the original piping fabricator",
+   "the piping engineer or the inspector",
+   "the owner-operator's process engineer",
+   "an independent third party only"
+  ],
+  "options_vi": [
+   "nhà chế tạo ống ban đầu",
+   "kỹ sư đường ống hoặc inspector",
+   "kỹ sư công nghệ của chủ sở hữu",
+   "chỉ bên thứ ba độc lập"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.3(a).",
+  "ref": "API 570 (2024 + Add. 1) §8.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q035",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rerate",
+  "diff": 2,
+  "stem": "A rerated piping system need NOT be leak tested if:",
+  "stem_vi": "Hệ ống rerating KHÔNG cần thử kín nếu:",
+  "options": [
+   "the MAWP increase is less than 10 %",
+   "the piping is Class 3",
+   "the rerate is a temperature increase that does not affect allowable tensile stress",
+   "the last thickness survey was within 5 years"
+  ],
+  "options_vi": [
+   "MAWP tăng dưới 10 %",
+   "ống thuộc Class 3",
+   "rerating là tăng nhiệt độ không ảnh hưởng ứng suất kéo cho phép",
+   "lần đo chiều dày gần nhất trong 5 năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.3(d).",
+  "ref": "API 570 (2024 + Add. 1) §8.3(d)",
+  "verify": false
+ },
+ {
+  "id": "M3-Q036",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rerate",
+  "diff": 1,
+  "stem": "When rerating to a lower minimum operating temperature, the decrease must be justified by:",
+  "stem_vi": "Khi rerating hạ nhiệt độ vận hành tối thiểu, việc hạ phải được chứng minh bằng:",
+  "options": [
+   "a hydrostatic test at 1.5 times the new MAWP",
+   "a stress analysis of the supports",
+   "hardness test results of the welds",
+   "impact test results, if required by the applicable code"
+  ],
+  "options_vi": [
+   "thử thuỷ lực ở 1,5 lần MAWP mới",
+   "phân tích ứng suất giá đỡ",
+   "kết quả thử độ cứng mối hàn",
+   "kết quả thử va đập, nếu code yêu cầu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.3(i).",
+  "ref": "API 570 (2024 + Add. 1) §8.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q037",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rerate",
+  "diff": 2,
+  "stem": "Which is NOT a listed rerating requirement in API 570?",
+  "stem_vi": "Điều nào KHÔNG thuộc yêu cầu rerating của API 570?",
+  "options": [
+   "Approval by the jurisdiction for every rerate",
+   "All components adequate for the new pressure and temperature",
+   "Piping flexibility adequate for temperature changes",
+   "PRDs present, properly set and of adequate capacity"
+  ],
+  "options_vi": [
+   "Cơ quan quản lý phê duyệt mọi lần rerating",
+   "Mọi chi tiết đủ cho áp suất và nhiệt độ mới",
+   "Độ mềm dẻo đủ cho thay đổi nhiệt độ",
+   "Có PRD, đặt đúng và đủ công suất"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.3 (a)–(i).",
+  "ref": "API 570 (2024 + Add. 1) §8.3",
+  "verify": false
+ },
+ {
+  "id": "M3-Q038",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "records",
+  "diff": 1,
+  "stem": "Inspection reports shall document all of the following EXCEPT:",
+  "stem_vi": "Báo cáo kiểm tra phải ghi các nội dung sau, NGOẠI TRỪ:",
+  "options": [
+   "the results of the inspection",
+   "the cost of the inspection",
+   "the name or initials of the person who performed it",
+   "the date of the next scheduled inspection"
+  ],
+  "options_vi": [
+   "kết quả kiểm tra",
+   "chi phí kiểm tra",
+   "tên hoặc chữ ký tắt người kiểm tra",
+   "ngày kiểm tra kế tiếp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§7.9.2(b).",
+  "ref": "API 570 (2024 + Add. 1) §7.9.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q039",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "records",
+  "diff": 2,
+  "stem": "Documented inspection results should be posted into the IDMS within:",
+  "stem_vi": "Kết quả kiểm tra nên được đưa vào IDMS trong vòng:",
+  "options": [
+   "60 days",
+   "6 months",
+   "90 days",
+   "30 days"
+  ],
+  "options_vi": [
+   "60 days",
+   "6 months",
+   "90 days",
+   "30 days"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§7.9.7.",
+  "ref": "API 570 (2024 + Add. 1) §7.9.7",
+  "verify": false
+ },
+ {
+  "id": "M3-Q040",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "records",
+  "diff": 1,
+  "stem": "The primary purpose of inspection isometrics is to:",
+  "stem_vi": "Mục đích chính của bản vẽ ISO kiểm tra là:",
+  "options": [
+   "show the cathodic protection layout",
+   "record stress analysis results",
+   "provide scaled fabrication dimensions",
+   "identify the locations of CMLs and recommended maintenance"
+  ],
+  "options_vi": [
+   "thể hiện bố trí bảo vệ catốt",
+   "ghi kết quả phân tích ứng suất",
+   "cung cấp kích thước chế tạo đúng tỉ lệ",
+   "xác định vị trí CML và chỗ cần bảo dưỡng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§7.9.6. ISO không cần đúng tỉ lệ.",
+  "ref": "API 570 (2024 + Add. 1) §7.9.6",
+  "verify": false
+ },
+ {
+  "id": "M3-Q041",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "records",
+  "diff": 1,
+  "stem": "Inspection repair recommendations may be changed or deleted after review by:",
+  "stem_vi": "Khuyến nghị sửa chữa có thể được sửa hoặc xoá sau khi xem xét bởi:",
+  "options": [
+   "the inspector or inspection supervisor",
+   "the repair organization",
+   "the operations manager acting alone",
+   "the maintenance planner"
+  ],
+  "options_vi": [
+   "inspector hoặc trưởng bộ phận kiểm tra",
+   "tổ chức sửa chữa",
+   "riêng quản lý vận hành",
+   "người lập kế hoạch bảo dưỡng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§7.10.2: ghi lý do, ngày, tên người xem xét.",
+  "ref": "API 570 (2024 + Add. 1) §7.10.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q042",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "defer",
+  "diff": 1,
+  "stem": "A simplified deferral may extend the current interval or due date by no more than:",
+  "stem_vi": "Hoãn đơn giản được kéo dài chu kỳ hoặc hạn hiện tại không quá:",
+  "options": [
+   "10 % or 6 months, whichever is greater",
+   "10 % or 6 months, whichever is less",
+   "25 % or 12 months, whichever is less",
+   "one half of the remaining life"
+  ],
+  "options_vi": [
+   "10 % hoặc 6 tháng, lấy số lớn hơn",
+   "10 % hoặc 6 tháng, lấy số nhỏ hơn",
+   "25 % hoặc 12 tháng, lấy số nhỏ hơn",
+   "một nửa tuổi thọ còn lại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§7.13.2.",
+  "ref": "API 570 (2024 + Add. 1) §7.13.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q043",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "defer",
+  "diff": 2,
+  "stem": "A thickness inspection has a 3-year interval and has never been deferred. The maximum simplified deferral is about:",
+  "stem_vi": "Đo chiều dày có chu kỳ 3 năm, chưa từng hoãn. Hoãn đơn giản tối đa khoảng:",
+  "options": [
+   "3 months",
+   "6 months",
+   "3.6 months",
+   "4.5 months"
+  ],
+  "options_vi": [
+   "3 months",
+   "6 months",
+   "3.6 months",
+   "4.5 months"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10 % × 36 tháng = 3,6 tháng < 6 tháng.",
+  "ref": "API 570 (2024 + Add. 1) §7.13.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q044",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "defer",
+  "diff": 1,
+  "stem": "A simplified deferral is NOT permitted when:",
+  "stem_vi": "KHÔNG được hoãn đơn giản khi:",
+  "options": [
+   "the inspector consents to the deferral",
+   "the operating history supports a one-time deferral",
+   "records are updated before the due date",
+   "the due date has already been deferred once"
+  ],
+  "options_vi": [
+   "inspector đồng ý hoãn",
+   "lịch sử vận hành ủng hộ hoãn một lần",
+   "hồ sơ được cập nhật trước hạn",
+   "hạn đó đã từng được hoãn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§7.13.2.",
+  "ref": "API 570 (2024 + Add. 1) §7.13.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q045",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "defer",
+  "diff": 1,
+  "stem": "Piping operated beyond its inspection due date without a valid deferral is:",
+  "stem_vi": "Ống vận hành quá hạn kiểm tra mà không có hoãn hợp lệ thì:",
+  "options": [
+   "not permitted by API 570",
+   "permitted if the operations manager agrees",
+   "permitted for Class 3 piping",
+   "permitted for up to 6 months"
+  ],
+  "options_vi": [
+   "không được API 570 cho phép",
+   "được nếu quản lý vận hành đồng ý",
+   "được với ống Class 3",
+   "được phép tới 6 tháng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§7.13.1.",
+  "ref": "API 570 (2024 + Add. 1) §7.13.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q046",
+  "lesson": "M3.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "records",
+  "diff": 2,
+  "stem": "API 570 refers to which document for investigating piping failures and near-misses?",
+  "stem_vi": "API 570 dẫn chiếu tài liệu nào để điều tra hư hỏng và sự cố suýt xảy ra của ống?",
+  "options": [
+   "API 584",
+   "API 585",
+   "API 579-1",
+   "API 580"
+  ],
+  "options_vi": [
+   "API 584",
+   "API 585",
+   "API 579-1",
+   "API 580"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§7.12.",
+  "ref": "API 570 (2024 + Add. 1) §7.12",
+  "verify": false
+ },
+ {
+  "id": "M3-Q047",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "Above-grade visual surveillance of each buried piping path should be performed at approximately:",
+  "stem_vi": "Khảo sát bằng mắt mặt đất trên tuyến ống chôn nên làm khoảng:",
+  "options": [
+   "annual intervals",
+   "3-year intervals",
+   "6-month intervals",
+   "monthly intervals"
+  ],
+  "options_vi": [
+   "hằng năm",
+   "3 năm một lần",
+   "6 tháng một lần",
+   "hằng tháng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.2.1.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.1",
+  "verify": false
+ },
+ {
+  "id": "M3-Q048",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "For poorly coated buried pipe with inconsistent CP potentials, pipe-to-soil potential surveys may be conducted at intervals of:",
+  "stem_vi": "Ống chôn bọc kém, điện thế CP không đều, khảo sát điện thế ống–đất có thể làm với chu kỳ:",
+  "options": [
+   "1 to 2 years",
+   "6 months",
+   "5 to 10 years",
+   "3 to 5 years"
+  ],
+  "options_vi": [
+   "1 to 2 years",
+   "6 months",
+   "5 to 10 years",
+   "3 to 5 years"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.2.2.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q049",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "Soil corrosivity evaluation should be performed for buried piping without CP in lengths greater than:",
+  "stem_vi": "Nên đánh giá độ ăn mòn của đất với ống chôn không có CP dài hơn:",
+  "options": [
+   "100 ft (30 m)",
+   "50 ft (15 m)",
+   "1,000 ft (300 m)",
+   "300 ft (90 m)"
+  ],
+  "options_vi": [
+   "100 ft (30 m)",
+   "50 ft (15 m)",
+   "1,000 ft (300 m)",
+   "300 ft (90 m)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.2.4.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.4",
+  "verify": false
+ },
+ {
+  "id": "M3-Q050",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "Per Table 4, the inspection interval for buried piping without effective CP in soil of 1,500 ohm-cm is:",
+  "stem_vi": "Theo Table 4, chu kỳ kiểm tra ống chôn không CP hiệu quả trong đất 1.500 ohm-cm là:",
+  "options": [
+   "2.5 years",
+   "5 years",
+   "10 years",
+   "15 years"
+  ],
+  "options_vi": [
+   "2.5 years",
+   "5 years",
+   "10 years",
+   "15 years"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Dưới 2.000 ohm-cm → 5 năm.",
+  "ref": "API 570 (2024 + Add. 1) Table 4",
+  "verify": false
+ },
+ {
+  "id": "M3-Q051",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "Buried piping WITHOUT effective CP in soil of 5,000 ohm-cm is leak tested as an alternative to inspection. The leak test interval is:",
+  "stem_vi": "Ống chôn KHÔNG có CP hiệu quả, đất 5.000 ohm-cm, thử kín thay cho kiểm tra. Chu kỳ thử kín là:",
+  "options": [
+   "2.5 years",
+   "10 years",
+   "5 years",
+   "7.5 years"
+  ],
+  "options_vi": [
+   "2.5 years",
+   "10 years",
+   "5 years",
+   "7.5 years"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "2.000–10.000 → 10 năm; không CP → một nửa = 5 năm.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.6, Table 4",
+  "verify": false
+ },
+ {
+  "id": "M3-Q052",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "Buried piping WITH effective CP in soil of 12,000 ohm-cm is leak tested as an alternative. The interval is:",
+  "stem_vi": "Ống chôn CÓ CP hiệu quả, đất 12.000 ohm-cm, thử kín thay thế. Chu kỳ là:",
+  "options": [
+   "10 years",
+   "7.5 years",
+   "5 years",
+   "15 years"
+  ],
+  "options_vi": [
+   "10 years",
+   "7.5 years",
+   "5 years",
+   "15 years"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "> 10.000 → 15 năm, có CP → giữ nguyên.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.6, Table 4",
+  "verify": false
+ },
+ {
+  "id": "M3-Q053",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "The alternative leak test of buried piping is performed with liquid at a pressure of at least:",
+  "stem_vi": "Thử kín thay thế cho ống chôn bằng chất lỏng ở áp suất ít nhất:",
+  "options": [
+   "10 % greater than the maximum operating pressure",
+   "25 % greater than the normal operating pressure",
+   "the MAWP",
+   "1.5 times the design pressure"
+  ],
+  "options_vi": [
+   "lớn hơn 10 % áp suất vận hành tối đa",
+   "lớn hơn 25 % áp suất vận hành bình thường",
+   "bằng MAWP",
+   "1,5 lần áp suất thiết kế"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.2.6.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.6",
+  "verify": false
+ },
+ {
+  "id": "M3-Q054",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "The buried piping leak test should be held for 8 hours; the pressure is noted and the line repressurized if necessary after:",
+  "stem_vi": "Thử kín ống chôn giữ 8 giờ; áp suất được ghi và bơm lại nếu cần sau:",
+  "options": [
+   "6 hours",
+   "4 hours",
+   "1 hour",
+   "2 hours"
+  ],
+  "options_vi": [
+   "6 hours",
+   "4 hours",
+   "1 hour",
+   "2 hours"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.2.6.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.6",
+  "verify": false
+ },
+ {
+  "id": "M3-Q055",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "During the remainder of the buried piping leak test, the piping should be inspected if the pressure decreases more than:",
+  "stem_vi": "Trong thời gian còn lại của thử kín ống chôn, cần kiểm tra ống nếu áp giảm hơn:",
+  "options": [
+   "2 %",
+   "1 %",
+   "5 %",
+   "10 %"
+  ],
+  "options_vi": [
+   "2 %",
+   "1 %",
+   "5 %",
+   "10 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.2.6.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.6",
+  "verify": false
+ },
+ {
+  "id": "M3-Q056",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "Buried piping inspected periodically by excavation shall be inspected in lengths of:",
+  "stem_vi": "Ống chôn kiểm tra định kỳ bằng đào phải kiểm tra từng đoạn dài:",
+  "options": [
+   "10 ft to 12 ft (3 m to 3.7 m)",
+   "20 ft (6 m) minimum",
+   "3 ft to 4 ft (1.0 m to 1.2 m)",
+   "6 ft to 8 ft (2.0 m to 2.5 m)"
+  ],
+  "options_vi": [
+   "10 ft to 12 ft (3 m to 3.7 m)",
+   "20 ft (6 m) minimum",
+   "3 ft to 4 ft (1.0 m to 1.2 m)",
+   "6 ft to 8 ft (2.0 m to 2.5 m)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.2.5.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.5",
+  "verify": false
+ },
+ {
+  "id": "M3-Q057",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "If the average wall thickness of excavated buried piping is at or below the minimum required thickness, it shall be:",
+  "stem_vi": "Nếu chiều dày trung bình của ống chôn đào lên bằng hoặc dưới chiều dày yêu cầu tối thiểu thì phải:",
+  "options": [
+   "repaired or replaced",
+   "rerated to a lower MAWP without review",
+   "leak tested at half interval",
+   "recoated and reburied"
+  ],
+  "options_vi": [
+   "sửa hoặc thay",
+   "giảm MAWP mà không cần xem xét",
+   "thử kín với nửa chu kỳ",
+   "bọc lại và lấp lại"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.2.5.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.5",
+  "verify": false
+ },
+ {
+  "id": "M3-Q058",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "For buried piping inside a casing, the inspector should verify all EXCEPT:",
+  "stem_vi": "Với ống chôn nằm trong ống lồng, inspector cần xác nhận các điều sau, NGOẠI TRỪ:",
+  "options": [
+   "the casing ends are sealed if not self-draining",
+   "the casing is electrically bonded to the carrier pipe",
+   "both casing ends extend beyond the soil surface",
+   "the carrier pipe is properly coated and wrapped"
+  ],
+  "options_vi": [
+   "đầu ống lồng được bịt nếu không tự thoát nước",
+   "ống lồng được nối điện với ống chịu áp",
+   "hai đầu ống lồng nhô trên mặt đất",
+   "ống chịu áp được bọc và quấn đúng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.2.5: không có tiếp xúc kim loại hay điện phân.",
+  "ref": "API 570 (2024 + Add. 1) §9.2.5",
+  "verify": false
+ },
+ {
+  "id": "M3-Q059",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "Bolted clamps used on buried piping:",
+  "stem_vi": "Kẹp bu lông dùng trên ống chôn:",
+  "options": [
+   "are preferred over welded repairs",
+   "need no records if the line is under cathodic protection",
+   "are considered temporary; location and date shall be logged",
+   "are permanent if coated"
+  ],
+  "options_vi": [
+   "được ưu tiên hơn sửa bằng hàn",
+   "không cần hồ sơ nếu ống có bảo vệ catốt",
+   "coi là tạm; phải ghi vị trí và ngày lắp",
+   "là vĩnh viễn nếu được bọc"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.3.2.",
+  "ref": "API 570 (2024 + Add. 1) §9.3.2",
+  "verify": false
+ },
+ {
+  "id": "M3-Q060",
+  "lesson": "M3.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "buried",
+  "diff": 1,
+  "stem": "Coating repairs on buried piping may be tested with:",
+  "stem_vi": "Lớp bọc sửa trên ống chôn có thể được thử bằng:",
+  "options": [
+   "a calibrated ultrasonic thickness gauge",
+   "a soil resistivity meter",
+   "a magnetic particle yoke",
+   "a high-voltage holiday detector"
+  ],
+  "options_vi": [
+   "máy đo chiều dày siêu âm đã hiệu chuẩn",
+   "máy đo điện trở suất đất",
+   "gông từ tính",
+   "máy dò lỗ hổng điện áp cao"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.3.1.",
+  "ref": "API 570 (2024 + Add. 1) §9.3.1",
+  "verify": false
+ }
+]

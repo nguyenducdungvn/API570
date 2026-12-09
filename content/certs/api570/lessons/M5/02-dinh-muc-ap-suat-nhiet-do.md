@@ -5,7 +5,7 @@ title_en: Flange pressure–temperature ratings
 bok: I (B16.5)
 status: reviewed
 updated: 2026-12-09
-refs: ASME B16.5-2025 §2.1–2.5, Table 1.1-1, Table 2-1.1C, Table 2-1.2C, Table 2-2.2C | API 570 BOK 2027 (B16.5 calculations: working pressure, maximum temperature, most cost-effective flange)
+refs: ASME B16.5-2020 (bản dùng cho kỳ thi) và 2025, §2.1–2.5, Table 1.1-1, Table 2-1.1C, Table 2-1.2C, Table 2-2.2C | API 570 BOK 2027 (B16.5 calculations: working pressure, maximum temperature, most cost-effective flange)
 objectives_vi: Tra áp suất làm việc tối đa của mặt bích theo vật liệu, class và nhiệt độ | Nội suy theo nhiệt độ (không nội suy giữa các class) | Tìm nhiệt độ tối đa ứng với một áp suất | Chọn class kinh tế nhất | Áp dụng quy tắc mối nối hỗn hợp và nhiệt độ dưới 100 °F
 objectives_en: Look up maximum working pressure by material, class and temperature | Interpolate on temperature (never between classes) | Find the maximum temperature for a given pressure | Select the most cost-effective class | Apply mixed-joint and below-100 °F rules
 terms: định mức áp suất–nhiệt độ = pressure–temperature rating | áp suất làm việc cho phép tối đa = maximum allowable working pressure | nội suy tuyến tính = linear interpolation | mối nối mặt bích hỗn hợp = mixed flanged joint | nhiệt độ định mức = rating temperature | dão = creep | rò rỉ mối nối = joint leakage | graphit hoá = graphitization
@@ -45,7 +45,7 @@ terms: định mức áp suất–nhiệt độ = pressure–temperature rating 
 
 ## Ba quy tắc phụ
 
-- Nhiệt độ **dưới 100 °F**: định mức **không được lớn hơn** định mức ở 100 °F.
+- Hàng đầu bảng (bản 2020) là **−20 tới 100 °F**: cùng một định mức. **Lạnh hơn −20 °F**: định mức **không được lớn hơn** định mức ở −20 °F (bản 2025 viết: dưới 100 °F không lớn hơn định mức 100 °F, kết quả như nhau).
 - **Mối nối hỗn hợp** (hai mặt bích khác định mức): định mức mối nối là **số nhỏ hơn** của hai mặt bích ở cùng nhiệt độ. Ví dụ A105 Class 300 nối với mặt bích inox 316 Class 300 ở 400 °F: 635 và 515 → **515 psig**.
 - Nhiệt độ định mức là nhiệt độ của **thân chịu áp** chi tiết.
 
@@ -62,7 +62,7 @@ terms: định mức áp suất–nhiệt độ = pressure–temperature rating 
 - §2.2: mối nối mặt bích gồm mặt bích, gioăng, bu lông, được lắp bởi người lắp; cần kiểm soát cả bốn yếu tố để kín. Kỹ thuật siết có kiểm soát xem ASME PCC-1.
 - §2.3.1: định mức áp dụng cho mối nối có bu lông theo §5.3 và gioăng theo §5.4, lắp đúng thực hành tốt. Ngoài giới hạn đó, người dùng chịu trách nhiệm.
 - §2.3.2: **mối nối hỗn hợp**: định mức là **giá trị thấp hơn** trong hai định mức ở nhiệt độ đó.
-- §2.4: nhiệt độ định mức là nhiệt độ của **vỏ chịu áp** của chi tiết. Dưới **38 °C (100 °F)**, định mức không lớn hơn định mức ở 38 °C.
+- §2.4: nhiệt độ định mức là nhiệt độ của **vỏ chịu áp** của chi tiết; thông thường bằng nhiệt độ lưu chất. Bản **2020**: ở nhiệt độ **dưới −29 °C (−20 °F)**, định mức không lớn hơn định mức ở −29 °C (hàng đầu bảng là −20 tới 100 °F). Bản 2025 đổi cách viết: dưới 38 °C (100 °F) định mức không lớn hơn định mức ở 38 °C.
 - §2.5.2: ở vùng **dão**, tải bu lông giảm do mặt bích, bu lông, gioăng giãn ứng suất; gradient nhiệt cũng làm giảm tải bu lông. Trên **200 °C (400 °F) với Class 150** và trên **400 °C (750 °F) với các class khác**, mối nối có thể rò nếu không tránh tải ngoài lớn và gradient nhiệt lớn.
 - §2.5.3: một số thép cacbon giảm độ dẻo ở nhiệt độ thấp; code có thể có yêu cầu riêng (xem Phụ lục G), người dùng phải báo cho nhà sản xuất trước khi mua.
 
@@ -72,7 +72,7 @@ terms: định mức áp suất–nhiệt độ = pressure–temperature rating 
 
 | °F | 150 | 300 | 400 | 600 | 900 | 1500 | 2500 |
 |---|---|---|---|---|---|---|---|
-| Min. tới 100 | 285 | 740 | 985 | 1.480 | 2.220 | 3.705 | 6.170 |
+| −20 tới 100 | 285 | 740 | 985 | 1.480 | 2.220 | 3.705 | 6.170 |
 | 200 | 260 | 680 | 905 | 1.360 | 2.035 | 3.395 | 5.655 |
 | 300 | 230 | 655 | 870 | 1.310 | 1.965 | 3.270 | 5.450 |
 | 400 | 200 | 635 | 845 | 1.265 | 1.900 | 3.170 | 5.280 |
@@ -100,11 +100,11 @@ Ghi chú của bảng: dùng lâu trên **800 °F** được phép nhưng không
 3. Class kinh tế nhất cho WCB, 600 psig, 650 °F: Class 300 (550) không đủ → **Class 400** (730).
 4. Mối nối hỗn hợp A105 và F316, cùng Class 300, ở 400 °F: min(635; 515) = **515 psig**.
 
-<div class="verify"><b>Cần kiểm chứng:</b> kỳ thi 2027 dùng B16.5 bản <b>2020</b>; bản 2025 đã sửa định mức một số nhóm (mục ghi 23-2509). Giá trị nhóm 1.1 ở trên trùng với các giá trị quen thuộc của bản 2020; các nhóm khác nên đối chiếu bản 2020 trước khi thi.</div>
+<div class="tip"><b>Đã đối chiếu bản 2020 (bản dùng cho kỳ thi 2027):</b> nhóm 1.1 và 2.2 giống hệt bản 2025. Nhóm 1.2 ở <b>600 °F</b> bản 2020 là 140 / 605 / 805 / 1.210 / 1.815 / 3.025 / 5.040 psig (bản 2025: 615 / 825 / 1.235 / 1.850 / 3.085 / 5.145); bản 2020 còn có giá trị nhóm 1.2 trên 750 °F (800 °F: 80 / 410 / 550 / 825…). Khi thi, dùng bảng bản 2020.</div>
 
 <div class="sim" data-sim="b165-calc"></div>
 
-<div class="tip"><b>Tóm tắt:</b> vật liệu → nhóm (Table 1.1-1) → bảng 2-x.xC → class → nhiệt độ. Nội suy theo nhiệt độ, không theo class. Dưới 100 °F dùng giá trị 100 °F. Mối nối hỗn hợp: giá trị nhỏ hơn. Class 150 có nguy cơ rò trên 400 °F, class khác trên 750 °F.</div>
+<div class="tip"><b>Tóm tắt:</b> vật liệu → nhóm (Table 1.1-1) → bảng 2-x.xC → class → nhiệt độ. Nội suy theo nhiệt độ, không theo class. Lạnh hơn −20 °F dùng giá trị −20 °F. Mối nối hỗn hợp: giá trị nhỏ hơn. Class 150 có nguy cơ rò trên 400 °F, class khác trên 750 °F.</div>
 :::
 ::: en
 ## Rules (§2)
@@ -113,7 +113,7 @@ Ghi chú của bảng: dùng lâu trên **800 °F** được phép nhưng không
 - §2.2: a flanged joint is flanges + gasket + bolting, assembled by the assembler; see ASME PCC-1 for controlled bolting.
 - §2.3.1: ratings apply to joints with bolting per §5.3 and gaskets per §5.4 made up by good practice.
 - §2.3.2: **mixed flanged joint**: the joint rating is the **lower** of the two flange ratings at that temperature.
-- §2.4: rating temperature is that of the **pressure-containing shell**; below **100 °F** the rating shall not exceed the 100 °F rating.
+- §2.4: rating temperature is that of the **pressure-containing shell**, generally that of the contained fluid. 2020 edition: below **−20 °F** the rating shall not exceed the −20 °F rating (first table row is −20 to 100 °F); the 2025 edition words it as below 100 °F, same result.
 - §2.5.2: in the creep range, bolt loads relax; above **400 °F for Class 150** and **750 °F for other classes**, joints may leak unless severe external loads and thermal gradients are avoided.
 - §2.5.3: some carbon steels lose ductility at low temperature; see Appendix G and communicate requirements before purchase.
 
@@ -126,9 +126,9 @@ Ghi chú của bảng: dùng lâu trên **800 °F** được phép nhưng không
 3. Most cost-effective class, WCB, 600 psig at 650 °F: Class 300 (550) is short → **Class 400** (730).
 4. Mixed joint A105 and F316, both Class 300, at 400 °F: min(635, 515) = **515 psig**.
 
-<div class="verify"><b>Check:</b> the 2027 exam uses B16.5-<b>2020</b>; the 2025 edition revised ratings of some groups (record 23-2509). Group 1.1 values above match the familiar 2020 values; confirm other groups against the 2020 edition.</div>
+<div class="tip"><b>Checked against B16.5-2020 (exam edition):</b> Groups 1.1 and 2.2 are identical to 2025. Group 1.2 at <b>600 °F</b> in 2020 is 140 / 605 / 805 / 1,210 / 1,815 / 3,025 / 5,040 psig (2025: 615 / 825 / 1,235 / 1,850 / 3,085 / 5,145). Use the 2020 tables for the exam.</div>
 
 <div class="sim" data-sim="b165-calc"></div>
 
-<div class="tip"><b>Summary:</b> material → group → Table 2-x.xC → class → temperature. Interpolate on temperature only. Below 100 °F use the 100 °F value. Mixed joint: the lower rating.</div>
+<div class="tip"><b>Summary:</b> material → group → Table 2-x.xC → class → temperature. Interpolate on temperature only. Below −20 °F use the −20 °F value. Mixed joint: the lower rating.</div>
 :::

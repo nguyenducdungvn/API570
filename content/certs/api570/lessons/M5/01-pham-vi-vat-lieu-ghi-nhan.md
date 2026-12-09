@@ -5,7 +5,7 @@ title_en: B16.5 scope, materials and marking
 bok: I · V (B16.5)
 status: reviewed
 updated: 2026-12-09
-refs: ASME B16.5-2025 §1.1, §1.3, §1.4, §1.7, §1.9, §2.9, §4.1–4.2.9, §5.1, §5.3, Table 1.1-1 | API 570 BOK 2027 (ASME B16.5: Scope, Materials, Markings)
+refs: ASME B16.5-2020 (bản dùng cho kỳ thi) và 2025, §1.1, §1.3, §1.4, §1.7, §1.9, §2.9, §4.1–4.2.9, §5.1, §5.3, Table 1.1-1 | API 570 BOK 2027 (ASME B16.5: Scope, Materials, Markings)
 objectives_vi: Nêu phạm vi B16.5 (class, cỡ NPS, loại sản phẩm) | Tra nhóm vật liệu trong Table 1.1-1 | Biết các nội dung bắt buộc ghi trên mặt bích | Biết các hạn chế về vật liệu tấm và chế tạo một khối
 objectives_en: State B16.5 scope (classes, NPS range, products) | Find the material group in Table 1.1-1 | Know required flange markings | Know the plate-material and one-piece restrictions
 terms: mặt bích = flange | phụ kiện có mặt bích = flanged fitting | cấp áp suất = pressure rating class | nhóm vật liệu = material group | mặt bích cổ hàn = welding neck flange | mặt bích trượt = slip-on flange | mặt bích mù = blind flange | mặt bích ren = threaded flange | mặt bích hàn lồng = socket welding flange | mặt bích lỏng = lapped (lap joint) flange | số mẻ nấu = melt (heat) number | rãnh vòng đệm = ring joint groove
