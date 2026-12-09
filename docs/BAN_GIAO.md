@@ -13,7 +13,11 @@
 | Chương | Nội dung | BOK | Trạng thái |
 |---|---|---|---|
 | M0 | Định hướng kỳ thi API ICP và cách học | Chung | Kế hoạch |
-| M1 | API 570: phạm vi, định nghĩa, tổ chức, kế hoạch kiểm tra, RBI | IV · V | Kế hoạch |
+| **M1** | **API 570: phạm vi, định nghĩa, tổ chức, kế hoạch kiểm tra, RBI** | **IV** | **Đã kiểm tra, chờ duyệt** |
+| M1.1 | Phạm vi áp dụng (§1) | IV | Đã kiểm tra |
+| M1.2 | Thuật ngữ cốt lõi (§3) | IV | Đã kiểm tra |
+| M1.3 | Tổ chức, trách nhiệm, chứng chỉ inspector (§4, Annex A) | IV | Đã kiểm tra |
+| M1.4 | Kế hoạch kiểm tra và RBI (§5.1–5.3) | IV | Đã kiểm tra |
 | **M2** | **Tốc độ ăn mòn, tuổi thọ còn lại, chu kỳ, MAWP** | **I · Tính toán** | **Đã kiểm tra, chờ duyệt** |
 | M2.1 | Dữ liệu chiều dày (t_initial, t_previous, t_actual, t_required) | I.A | Đã kiểm tra |
 | M2.2 | Tốc độ ăn mòn LT/ST, thống kê | I.A (a/b) | Đã kiểm tra |
@@ -43,7 +47,10 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 - Trong lúc chờ tên miền, trang chạy tại https://nguyenducdungvn.github.io/API570/ (mọi đường dẫn đã là tương đối nên chạy được ở cả hai nơi).
 - **Cloudflare Pages (tuỳ chọn, nếu muốn chuyển):** đăng nhập Cloudflare bằng nddzungx@gmail.com → Workers & Pages → Create → Pages → Connect to Git → chọn kho API570 → Build command `npm run build`, Output `dist` → Deploy. Sau đó thêm tên miền tuỳ chỉnh `api570.phateco.vn` và đổi CNAME sang địa chỉ `*.pages.dev` Cloudflare cấp. Cloudflare tự kéo mã từ GitHub nên không cần tải lên từ máy.
 
-## 5. Việc tiếp theo (Đợt 2)
+## 5. Việc tiếp theo
+
+**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3).
+
 1. Anh Dũng duyệt M2 (nội dung, giọng văn bản dân dã, giao diện) → chốt mẫu.
 2. Làm M1 và M4 (nền tảng API 570 + B31.3), rồi M5–M12 theo kế hoạch, mỗi chương qua vòng 3 vai.
 3. M13: đề thi thử đầy đủ (170 câu, tỉ lệ open/closed book như đề thật).

@@ -1,0 +1,1452 @@
+[
+ {
+  "id": "M1-Q001",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "API 570 covers inspection, rating, repair and alteration of:",
+  "stem_vi": "API 570 áp dụng cho kiểm tra, định mức, sửa chữa và cải tạo:",
+  "options": [
+   "metallic piping systems and their associated PRDs that have been placed in service",
+   "new metallic and nonmetallic piping systems and their associated PRDs during shop fabrication and field erection",
+   "all piping, tubing and exchanger tubes in a refinery, whether or not in service",
+   "metallic piping only, excluding the pressure-relieving devices installed on it"
+  ],
+  "options_vi": [
+   "đường ống kim loại và PRD đi kèm đã đưa vào vận hành",
+   "đường ống kim loại và phi kim mới cùng PRD đi kèm trong quá trình chế tạo tại xưởng và lắp dựng",
+   "mọi ống, ống nhỏ và ống trao đổi nhiệt trong nhà máy lọc dầu, kể cả chưa vận hành",
+   "chỉ đường ống kim loại, không gồm thiết bị giảm áp lắp trên ống"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Phạm vi: đường ống <b>kim loại đã đưa vào vận hành</b> và <b>PRD</b> đi kèm. Ống trao đổi nhiệt bị loại trừ; chế tạo mới không thuộc API 570.",
+  "ref": "API 570 (2024+Add.1) §1.1.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q002",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Which of the following is excluded from the scope of API 570?",
+  "stem_vi": "Thiết bị nào sau đây nằm ngoài phạm vi API 570?",
+  "options": [
+   "Catalyst lines between reactor and regenerator",
+   "Exchanger tubes and control valves",
+   "Flare system piping in a refinery process unit",
+   "Sour water piping from the overhead accumulator"
+  ],
+  "options_vi": [
+   "Ống xúc tác giữa lò phản ứng và lò tái sinh",
+   "Ống trao đổi nhiệt và van điều khiển",
+   "Ống hệ thống đuốc trong phân xưởng lọc dầu",
+   "Ống nước chua từ bình chứa đỉnh tháp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "API 570 không bao gồm thiết bị chuyên dụng: ống đo/ống tín hiệu, ống trao đổi nhiệt, van điều khiển. Flare, xúc tác, nước chua là dịch vụ bắt buộc.",
+  "ref": "API 570 (2024+Add.1) §1.1.1, §1.2.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q003",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Piping that has been mothballed (preserved for potential future use) is:",
+  "stem_vi": "Đường ống được bảo quản chờ dùng lại (mothballed) thì:",
+  "options": [
+   "covered only if it was originally built to ASME B31.3",
+   "no longer covered by API 570 until it is returned to service",
+   "still covered by API 570",
+   "treated the same as piping that is abandoned in place"
+  ],
+  "options_vi": [
+   "chỉ thuộc API 570 nếu ban đầu chế tạo theo ASME B31.3",
+   "không còn thuộc API 570 cho tới khi vận hành lại",
+   "vẫn thuộc phạm vi API 570",
+   "được xử lý giống đường ống bỏ lại tại chỗ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Ống tạm ngừng hoặc mothballed vẫn thuộc API 570. Chỉ ống đã ngừng hẳn và bỏ lại tại chỗ (abandoned-in-place) mới ra khỏi phạm vi.",
+  "ref": "API 570 (2024+Add.1) §1.1.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q004",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "When the requirements of API 570 are more stringent than the jurisdictional regulatory requirements:",
+  "stem_vi": "Khi yêu cầu của API 570 khắt khe hơn quy định của cơ quan có thẩm quyền:",
+  "options": [
+   "the jurisdictional requirements always govern",
+   "the owner-operator chooses whichever is more economical",
+   "the original construction code governs",
+   "the requirements of API 570 govern"
+  ],
+  "options_vi": [
+   "luôn theo quy định của cơ quan có thẩm quyền",
+   "owner-operator chọn bên nào kinh tế hơn",
+   "theo code chế tạo ban đầu",
+   "theo yêu cầu của API 570"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 không được dùng trái luật, nhưng nếu API 570 khắt khe hơn thì API 570 chi phối.",
+  "ref": "API 570 (2024+Add.1) §1.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q005",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Gaseous nitrogen piping is a mandatory API 570 service when its pressure exceeds:",
+  "stem_vi": "Ống khí nitơ là dịch vụ bắt buộc theo API 570 khi áp suất vượt quá:",
+  "options": [
+   "150 psig",
+   "50 psig",
+   "300 psig",
+   "15 psig"
+  ],
+  "options_vi": [
+   "150 psig",
+   "50 psig",
+   "300 psig",
+   "15 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Khí He, H₂, O₂, N₂ ở áp suất <b>trên 150 psig</b> thuộc nhóm bắt buộc.",
+  "ref": "API 570 (2024+Add.1) §1.2.1(f)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q006",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Which service is OPTIONAL when applying API 570?",
+  "stem_vi": "Dịch vụ nào là TUỲ CHỌN khi áp dụng API 570?",
+  "options": [
+   "Hydrogen piping in a hydrotreater",
+   "Steam and boiler feed water",
+   "Liquid oxygen (cryogenic) piping",
+   "Hazardous waste stream piping"
+  ],
+  "options_vi": [
+   "Ống hydro trong phân xưởng xử lý bằng hydro",
+   "Hơi nước và nước cấp lò hơi",
+   "Ống oxy lỏng (cryo)",
+   "Ống dòng chất thải nguy hại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Nước (kể cả chữa cháy), hơi, nước ngưng, nước cấp lò hơi, Category D là tuỳ chọn. Hydro, cryo, chất thải nguy hại là bắt buộc.",
+  "ref": "API 570 (2024+Add.1) §1.2.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q007",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Category D fluid services as defined in ASME B31.3 are, with respect to API 570:",
+  "stem_vi": "Lưu chất Category D theo ASME B31.3, đối với API 570, là:",
+  "options": [
+   "prohibited from using API 570",
+   "mandatory, as Class 3 piping",
+   "optional",
+   "mandatory only if above 150 psig"
+  ],
+  "options_vi": [
+   "không được phép áp dụng API 570",
+   "bắt buộc, xếp Class 3",
+   "tuỳ chọn",
+   "bắt buộc nếu trên 150 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Category D nằm trong danh sách tuỳ chọn §1.2.2(b).",
+  "ref": "API 570 (2024+Add.1) §1.2.2(b)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q008",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Source inspection of newly fabricated piping at a supplier's shop is addressed by:",
+  "stem_vi": "Việc kiểm tra tại xưởng nhà cung cấp đối với ống mới chế tạo được hướng dẫn trong:",
+  "options": [
+   "API 580",
+   "API 570",
+   "API 574",
+   "API 588"
+  ],
+  "options_vi": [
+   "API 580",
+   "API 570",
+   "API 574",
+   "API 588"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 không bao gồm source inspection; xem API 588.",
+  "ref": "API 570 (2024+Add.1) §1.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q009",
+  "lesson": "M1.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Fitness-For-Service assessment procedures referenced by API 570 are given in:",
+  "stem_vi": "Quy trình đánh giá Fitness-For-Service mà API 570 viện dẫn nằm trong:",
+  "options": [
+   "API 579-1/ASME FFS-1",
+   "API 580",
+   "API 581",
+   "ASME PCC-2"
+  ],
+  "options_vi": [
+   "API 579-1/ASME FFS-1",
+   "API 580",
+   "API 581",
+   "ASME PCC-2"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "FFS: API 579-1/ASME FFS-1. RBI: API 580 (yếu tố tối thiểu) và API 581 (phương pháp).",
+  "ref": "API 570 (2024+Add.1) §1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q010",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A physical change in a component that has design implications affecting the pressure-containing capability of a piping system beyond the scope of existing data reports is a(n):",
+  "stem_vi": "Thay đổi vật lý có ảnh hưởng thiết kế tới khả năng chịu áp, vượt phạm vi hồ sơ hiện có, gọi là:",
+  "options": [
+   "renewal",
+   "alteration",
+   "rerating",
+   "repair"
+  ],
+  "options_vi": [
+   "thay mới (renewal)",
+   "cải tạo (alteration)",
+   "định mức lại (rerating)",
+   "sửa chữa (repair)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Đây là định nghĩa alteration. Rerating là đổi nhiệt độ/áp suất thiết kế hoặc MAWP.",
+  "ref": "API 570 (2024+Add.1) §3.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q011",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "Which of the following is NOT considered an alteration?",
+  "stem_vi": "Việc nào sau đây KHÔNG được coi là cải tạo?",
+  "options": [
+   "Changing a line's routing so that design loads on it change",
+   "A major repair that raises the MAWP of the circuit",
+   "An in-kind replacement of a section of pipe",
+   "Adding a new NPS 8 branch that requires reinforcement"
+  ],
+  "options_vi": [
+   "Đổi hướng tuyến ống làm thay đổi tải thiết kế",
+   "Sửa chữa lớn làm tăng MAWP của mạch",
+   "Thay một đoạn ống cùng loại",
+   "Thêm nhánh NPS 8 mới cần gia cường"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Thay thế tương đương, thay cùng loại và thêm nhánh nhỏ không cần gia cường đều không phải alteration.",
+  "ref": "API 570 (2024+Add.1) §3.1.3, §3.1.58",
+  "verify": false
+ },
+ {
+  "id": "M1-Q012",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A major repair that results in a change to the MAWP shall be:",
+  "stem_vi": "Sửa chữa lớn làm thay đổi MAWP thì phải:",
+  "options": [
+   "documented as a temporary repair until the next inspection",
+   "treated as routine maintenance not requiring the inspector",
+   "approved by the examiner who performed the NDE on the repaired area before return to service",
+   "considered an alteration, with rerating requirements satisfied"
+  ],
+  "options_vi": [
+   "ghi là sửa chữa tạm tới kỳ kiểm tra sau",
+   "coi như bảo trì thường xuyên, không cần inspector",
+   "được examiner đã làm NDE vùng sửa chữa phê duyệt trước khi vận hành lại",
+   "coi là cải tạo và đáp ứng yêu cầu định mức lại"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Nếu sửa chữa đổi nhiệt độ thiết kế, MAT hoặc MAWP thì thành alteration và phải làm rerating.",
+  "ref": "API 570 (2024+Add.1) §3.1.58",
+  "verify": false
+ },
+ {
+  "id": "M1-Q013",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A change in the design temperature, design pressure, or MAWP of a piping system is called:",
+  "stem_vi": "Thay đổi nhiệt độ thiết kế, áp suất thiết kế hoặc MAWP của hệ thống ống gọi là:",
+  "options": [
+   "rerating",
+   "renewal",
+   "repair",
+   "alteration"
+  ],
+  "options_vi": [
+   "định mức lại (rerating)",
+   "thay mới (renewal)",
+   "sửa chữa (repair)",
+   "cải tạo (alteration)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Rerating có thể tăng, giảm hoặc kết hợp. Hạ định mức là cách tạo thêm dư ăn mòn.",
+  "ref": "API 570 (2024+Add.1) §3.1.94",
+  "verify": false
+ },
+ {
+  "id": "M1-Q014",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A discontinuity that by nature or accumulated effect renders a part unable to meet minimum acceptance standards is a(n):",
+  "stem_vi": "Bất liên tục mà bản chất hoặc tác động cộng dồn làm chi tiết không đạt tiêu chí chấp nhận gọi là:",
+  "options": [
+   "imperfection",
+   "defect",
+   "flaw",
+   "indication"
+  ],
+  "options_vi": [
+   "bất liên tục (imperfection)",
+   "khiếm khuyết bị loại (defect)",
+   "khuyết tật (flaw)",
+   "chỉ thị (indication)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Defect mang nghĩa <b>bị loại</b>. Indication, flaw, imperfection chưa chắc vượt tiêu chí.",
+  "ref": "API 570 (2024+Add.1) §3.1.23",
+  "verify": false
+ },
+ {
+  "id": "M1-Q015",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A response from the application of NDE that may be nonrelevant, a flaw or a defect upon further analysis is a(n):",
+  "stem_vi": "Phản hồi từ NDE mà sau phân tích có thể là không liên quan, là flaw hoặc defect gọi là:",
+  "options": [
+   "non-conformance",
+   "defect",
+   "indication",
+   "hold point"
+  ],
+  "options_vi": [
+   "điểm không phù hợp (non-conformance)",
+   "defect",
+   "chỉ thị (indication)",
+   "điểm dừng (hold point)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Indication là tín hiệu ban đầu, chưa kết luận.",
+  "ref": "API 570 (2024+Add.1) §3.1.41",
+  "verify": false
+ },
+ {
+  "id": "M1-Q016",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "Locations where water, steam, chemicals or process additives are introduced into a process stream at relatively low rates compared with the parent stream are:",
+  "stem_vi": "Vị trí đưa nước, hơi, hoá chất, phụ gia vào dòng công nghệ với lưu lượng tương đối nhỏ so với dòng chính là:",
+  "options": [
+   "deadlegs",
+   "mixing points",
+   "contact points",
+   "injection points"
+  ],
+  "options_vi": [
+   "nhánh cụt (deadleg)",
+   "điểm trộn (mixing point)",
+   "điểm tiếp xúc (contact point)",
+   "điểm phun (injection point)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Định nghĩa injection point. Chỗ hai dòng công nghệ gặp nhau là mixing point.",
+  "ref": "API 570 (2024+Add.1) §3.1.43",
+  "verify": false
+ },
+ {
+  "id": "M1-Q017",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A location where two process streams join is defined in API 570 as a(n):",
+  "stem_vi": "Vị trí hai dòng công nghệ nhập nhau được API 570 định nghĩa là:",
+  "options": [
+   "mixing point",
+   "deadleg",
+   "injection point",
+   "examination point"
+  ],
+  "options_vi": [
+   "điểm trộn",
+   "nhánh cụt",
+   "điểm phun",
+   "điểm đo"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Injection point không gồm chỗ hai dòng công nghệ nhập nhau (xem ghi chú 3.1.43); đó là mixing point (3.1.65).",
+  "ref": "API 570 (2024+Add.1) §3.1.43, §3.1.65",
+  "verify": false
+ },
+ {
+  "id": "M1-Q018",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "Components of a piping system that normally have little or no significant flow are:",
+  "stem_vi": "Bộ phận của hệ thống ống bình thường có ít hoặc không có dòng chảy đáng kể là:",
+  "options": [
+   "idle piping",
+   "deadlegs",
+   "secondary process piping",
+   "auxiliary piping"
+  ],
+  "options_vi": [
+   "ống tạm ngừng",
+   "nhánh cụt (deadleg)",
+   "ống công nghệ phụ",
+   "ống phụ trợ máy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Đây là định nghĩa deadleg.",
+  "ref": "API 570 (2024+Add.1) §3.1.21",
+  "verify": false
+ },
+ {
+  "id": "M1-Q019",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 2,
+  "stem": "Per API 570, the soil-to-air interface zone generally extends from:",
+  "stem_vi": "Theo API 570, vùng tiếp giáp đất–không khí (SAI) thường kéo dài từ:",
+  "options": [
+   "6 in. (150 mm) below to 12 in. (305 mm) above the soil surface",
+   "the soil surface to 6 in. (150 mm) above it only",
+   "at least 12 in. (305 mm) below to 6 in. (150 mm) above the soil surface",
+   "at least 24 in. (610 mm) below to 12 in. (305 mm) above the soil surface"
+  ],
+  "options_vi": [
+   "6 in (150 mm) dưới tới 12 in (305 mm) trên mặt đất",
+   "chỉ từ mặt đất lên 6 in (150 mm)",
+   "ít nhất 12 in (305 mm) dưới tới 6 in (150 mm) trên mặt đất",
+   "ít nhất 24 in (610 mm) dưới tới 12 in (305 mm) trên mặt đất"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "12 in dưới, 6 in trên. Ống chạy song song và tiếp xúc mặt đất cũng tính.",
+  "ref": "API 570 (2024+Add.1) §3.1.99",
+  "verify": false
+ },
+ {
+  "id": "M1-Q020",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "Small-bore piping (SBP) is defined as pipe or pipe components:",
+  "stem_vi": "Ống nhỏ (SBP) được định nghĩa là ống hoặc bộ phận ống:",
+  "options": [
+   "less than or equal to NPS 3",
+   "less than NPS 2",
+   "less than or equal to NPS 1½",
+   "less than or equal to NPS 2"
+  ],
+  "options_vi": [
+   "nhỏ hơn hoặc bằng NPS 3",
+   "nhỏ hơn NPS 2",
+   "nhỏ hơn hoặc bằng NPS 1½",
+   "nhỏ hơn hoặc bằng NPS 2"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SBP ≤ NPS 2 (bao gồm cả NPS 2).",
+  "ref": "API 570 (2024+Add.1) §3.1.98",
+  "verify": false
+ },
+ {
+  "id": "M1-Q021",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "Process piping downstream of a block valve that can be valved off without significantly affecting process unit operability is:",
+  "stem_vi": "Ống công nghệ sau van chặn, khoá được mà không ảnh hưởng đáng kể tới vận hành phân xưởng là:",
+  "options": [
+   "secondary process piping",
+   "off-site piping",
+   "utility piping",
+   "primary process piping"
+  ],
+  "options_vi": [
+   "ống công nghệ phụ (secondary)",
+   "ống ngoài phân xưởng (off-site)",
+   "ống phụ trợ tiện ích (utility)",
+   "ống công nghệ chính (primary)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Secondary process piping, thường là SBP. Primary là loại không khoá được hoặc khoá lại ảnh hưởng đáng kể.",
+  "ref": "API 570 (2024+Add.1) §3.1.97",
+  "verify": false
+ },
+ {
+  "id": "M1-Q022",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 2,
+  "stem": "The term \"test point\" is no longer used in API 570 for locations within a CML because:",
+  "stem_vi": "API 570 không còn dùng thuật ngữ \"test point\" cho vị trí trong CML vì:",
+  "options": [
+   "CMLs now contain only one examination point, so a separate name for points inside a CML is no longer needed",
+   "\"test\" in the code refers to mechanical or physical tests such as pressure tests",
+   "the term was replaced by \"thickness monitoring location\"",
+   "test points apply only to buried piping"
+  ],
+  "options_vi": [
+   "CML giờ chỉ có một điểm đo nên không cần tên riêng cho điểm bên trong CML",
+   "\"test\" trong code chỉ thử cơ học hoặc vật lý như thử áp",
+   "thuật ngữ đã được thay bằng \"thickness monitoring location\"",
+   "test point chỉ áp dụng cho ống chôn ngầm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Dùng examination/recording/measurement point. \"Test\" trong API 570 là thử áp hoặc thử cơ tính.",
+  "ref": "API 570 (2024+Add.1) §3.1.28, §3.1.103",
+  "verify": false
+ },
+ {
+  "id": "M1-Q023",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A thickness greater than the required thickness that provides early warning for managing future service life is the:",
+  "stem_vi": "Chiều dày lớn hơn chiều dày yêu cầu, dùng để cảnh báo sớm và quản lý tuổi thọ là:",
+  "options": [
+   "structural minimum thickness",
+   "pressure design thickness",
+   "minimum alert thickness",
+   "corrosion allowance"
+  ],
+  "options_vi": [
+   "chiều dày kết cấu tối thiểu",
+   "chiều dày thiết kế chịu áp",
+   "chiều dày cảnh báo tối thiểu",
+   "dư ăn mòn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Minimum alert thickness (flag thickness) &gt; t<sub>required</sub>, là mốc cảnh báo.",
+  "ref": "API 570 (2024+Add.1) §3.1.62",
+  "verify": false
+ },
+ {
+  "id": "M1-Q024",
+  "lesson": "M1.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "definitions",
+  "diff": 1,
+  "stem": "A point in the repair or alteration process beyond which work may not proceed until the required inspection or NDE has been performed is a:",
+  "stem_vi": "Điểm trong quá trình sửa chữa/cải tạo mà công việc không được tiếp tục tới khi đã kiểm tra hoặc NDE là:",
+  "options": [
+   "authorization",
+   "deferral",
+   "due date",
+   "hold point"
+  ],
+  "options_vi": [
+   "sự cho phép (authorization)",
+   "hoãn (deferral)",
+   "ngày đến hạn",
+   "điểm dừng (hold point)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Định nghĩa hold point.",
+  "ref": "API 570 (2024+Add.1) §3.1.38",
+  "verify": false
+ },
+ {
+  "id": "M1-Q025",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "Who is responsible for the activities relating to the rating, repair and alteration of piping systems?",
+  "stem_vi": "Ai chịu trách nhiệm về định mức, sửa chữa và cải tạo hệ thống ống?",
+  "options": [
+   "The owner-operator",
+   "The jurisdiction",
+   "The authorized piping inspector",
+   "The repair organization"
+  ],
+  "options_vi": [
+   "Owner-operator",
+   "Cơ quan có thẩm quyền",
+   "Inspector được ủy quyền",
+   "Tổ chức sửa chữa"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Owner-operator chịu trách nhiệm chung về chương trình và về rating, repair, alteration.",
+  "ref": "API 570 (2024+Add.1) §4.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q026",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 2,
+  "stem": "Which of the following is NOT one of the authorized inspection agencies defined in API 570?",
+  "stem_vi": "Đơn vị nào sau đây KHÔNG thuộc các cơ quan kiểm tra được ủy quyền theo API 570?",
+  "options": [
+   "The inspection organization of an insurance company licensed to insure piping",
+   "The inspection department of a piping manufacturer for piping intended for sale",
+   "The inspection organization of the jurisdiction where the piping is used",
+   "An owner-operator's inspection organization for its own equipment"
+  ],
+  "options_vi": [
+   "Tổ chức kiểm tra của công ty bảo hiểm được phép bảo hiểm đường ống",
+   "Bộ phận kiểm tra của nhà sản xuất ống đối với ống để bán",
+   "Tổ chức kiểm tra của cơ quan có thẩm quyền nơi đặt ống",
+   "Tổ chức kiểm tra của owner-operator cho thiết bị của mình"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Tổ chức của owner-operator chỉ được kiểm tra thiết bị của mình, không phải ống để bán hoặc bán lại.",
+  "ref": "API 570 (2024+Add.1) §3.1.6",
+  "verify": false
+ },
+ {
+  "id": "M1-Q027",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "All examination results performed by NDE personnel shall be evaluated and accepted by the:",
+  "stem_vi": "Mọi kết quả kiểm tra do nhân sự NDE thực hiện phải được đánh giá và chấp nhận bởi:",
+  "options": [
+   "operations supervisor",
+   "piping engineer",
+   "authorized piping inspector",
+   "examiner's Level III"
+  ],
+  "options_vi": [
+   "trưởng ca vận hành",
+   "kỹ sư đường ống",
+   "inspector đường ống được ủy quyền",
+   "Level III của examiner"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Nhân sự NDE không cần là inspector, nhưng mọi kết quả phải được inspector đánh giá và chấp nhận.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q028",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "An examiner performing NDE under API 570:",
+  "stem_vi": "Examiner thực hiện NDE theo API 570:",
+  "options": [
+   "shall be an employee of the owner-operator and hold an API 570 certificate issued under Annex A",
+   "shall be an API 570 certified inspector",
+   "shall evaluate results per API 570 without further review",
+   "need not be certified per Annex A or be an employee of the owner-operator"
+  ],
+  "options_vi": [
+   "phải là nhân viên owner-operator và có chứng chỉ API 570 theo Annex A",
+   "phải là inspector có chứng chỉ API 570",
+   "tự đánh giá kết quả theo API 570 không cần xem xét thêm",
+   "không cần chứng nhận theo Annex A và không cần là nhân viên owner-operator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Examiner cần chứng chỉ NDE phù hợp (SNT-TC-1A, CP-189, CWI, QUTE…) nhưng không cần chứng chỉ API 570.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q029",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "Who maintains certification records of the examiners?",
+  "stem_vi": "Ai lưu giữ hồ sơ chứng chỉ của examiner?",
+  "options": [
+   "The examiner's employer, with the records available to the inspector",
+   "API, as part of the individual certification program database",
+   "The jurisdiction",
+   "The authorized piping inspector, who files them with each inspection report"
+  ],
+  "options_vi": [
+   "Đơn vị sử dụng examiner, sẵn sàng cho inspector xem",
+   "API, trong cơ sở dữ liệu chứng chỉ cá nhân",
+   "Cơ quan có thẩm quyền",
+   "Inspector, lưu kèm mỗi báo cáo kiểm tra"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Chủ sử dụng examiner giữ hồ sơ, gồm ngày và kết quả đánh giá năng lực.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q030",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 2,
+  "stem": "The owner-operator's QA system shall include a process to increase confidence that inspectors:",
+  "stem_vi": "Hệ thống QA của owner-operator phải có quy trình bảo đảm inspector:",
+  "options": [
+   "have a vision test every 3 years at recertification",
+   "have an annual vision test and can read J-1 letters on a Jaeger near-vision chart",
+   "have a vision test every 3 years and can read J-2 letters on a Jaeger chart at a distance of 12 in.",
+   "pass a color-contrast test before each RT interpretation"
+  ],
+  "options_vi": [
+   "kiểm tra thị lực mỗi 3 năm khi tái chứng nhận",
+   "được kiểm tra thị lực hằng năm và đọc được chữ J-1 trên bảng Jaeger",
+   "kiểm tra thị lực mỗi 3 năm và đọc được chữ J-2 trên bảng Jaeger ở 12 in",
+   "đạt bài thử phân biệt màu trước mỗi lần đọc phim"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Yêu cầu §4.3.1.1(s): thị lực hằng năm, J-1 Jaeger.",
+  "ref": "API 570 (2024+Add.1) §4.3.1.1(s)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q031",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "Who shall be involved in the approval process for changes that may affect piping integrity under the MOC process?",
+  "stem_vi": "Trong quy trình MOC, ai phải tham gia phê duyệt các thay đổi có thể ảnh hưởng toàn vẹn ống?",
+  "options": [
+   "The jurisdiction",
+   "The repair organization",
+   "The inspection group",
+   "Only the operations manager"
+  ],
+  "options_vi": [
+   "Cơ quan có thẩm quyền",
+   "Tổ chức sửa chữa",
+   "Nhóm kiểm tra",
+   "Chỉ trưởng phòng vận hành"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "MOC phải có chuyên môn vật liệu/ăn mòn và nhóm kiểm tra phải tham gia phê duyệt.",
+  "ref": "API 570 (2024+Add.1) §4.3.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q032",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "A National Board VR-stamp holder is qualified as a repair organization for:",
+  "stem_vi": "Đơn vị có dấu VR của National Board là tổ chức sửa chữa cho:",
+  "options": [
+   "repair of buried piping",
+   "repair and alteration of pressure vessels",
+   "visual and NDE inspection of in-service piping",
+   "repair and servicing of relief valves"
+  ],
+  "options_vi": [
+   "sửa chữa ống chôn ngầm",
+   "sửa chữa và cải tạo bình áp lực",
+   "kiểm tra trực quan và NDE đường ống đang vận hành",
+   "sửa chữa và bảo dưỡng van an toàn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "R-stamp: sửa bình áp lực. VR-stamp: sửa chữa và bảo dưỡng van an toàn.",
+  "ref": "API 570 (2024+Add.1) §4.3.2(d)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q033",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 1,
+  "stem": "Who is responsible to the owner-operator for design, engineering review, rating, analysis or evaluation of piping systems and PRDs?",
+  "stem_vi": "Ai chịu trách nhiệm trước owner-operator về thiết kế, xem xét kỹ thuật, định mức, phân tích, đánh giá đường ống và PRD?",
+  "options": [
+   "The piping engineer",
+   "The corrosion specialist",
+   "The inspection supervisor",
+   "The examiner"
+  ],
+  "options_vi": [
+   "Kỹ sư đường ống",
+   "Chuyên gia ăn mòn",
+   "Trưởng kiểm tra",
+   "Examiner"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Đó là vai trò của piping engineer.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q034",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "organization",
+  "diff": 2,
+  "stem": "The authorized piping inspector is responsible for all of the following EXCEPT:",
+  "stem_vi": "Inspector chịu trách nhiệm cho tất cả các việc sau, TRỪ:",
+  "options": [
+   "notifying the owner-operator in a timely manner of non-conformances",
+   "approving the design calculations for a rerating on behalf of the piping engineer",
+   "extending the inspection scope where justified by findings",
+   "being directly involved in inspection activities, usually in the field"
+  ],
+  "options_vi": [
+   "báo kịp thời cho owner-operator khi có điểm không phù hợp",
+   "thay kỹ sư đường ống phê duyệt tính toán thiết kế cho việc định mức lại",
+   "mở rộng phạm vi kiểm tra khi kết quả cho thấy cần",
+   "trực tiếp tham gia kiểm tra, thường tại hiện trường"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Bốn trách nhiệm của inspector ở §4.3.3.2 (a)–(d). Tính toán thiết kế là việc của kỹ sư.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q035",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "certification",
+  "diff": 1,
+  "stem": "API 570 inspector certification shall be renewed (recertified) every:",
+  "stem_vi": "Chứng chỉ inspector API 570 phải tái chứng nhận sau mỗi:",
+  "options": [
+   "5 years",
+   "1 year",
+   "3 years",
+   "6 years"
+  ],
+  "options_vi": [
+   "5 năm",
+   "1 năm",
+   "3 năm",
+   "6 năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Tái chứng nhận mỗi 3 năm. Mỗi 6 năm có thêm yêu cầu chứng minh hiểu biết về thay đổi tài liệu.",
+  "ref": "API 570 (2024+Add.1) Annex A.3.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q036",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "certification",
+  "diff": 1,
+  "stem": "\"Actively engaged as an authorized piping inspector\" requires, over the most recent 3-year period, a minimum of:",
+  "stem_vi": "\"Đang hành nghề inspector\" yêu cầu, trong 3 năm gần nhất, tối thiểu:",
+  "options": [
+   "50 % of time spent personally performing field inspections of API 570 piping systems",
+   "1,000 hours of field inspection",
+   "10 % of time spent performing, supervising or providing engineering support to inspection activities",
+   "20 % of time spent in inspection, supervision or engineering support of inspection"
+  ],
+  "options_vi": [
+   "50 % thời gian tự mình kiểm tra hiện trường đường ống API 570",
+   "1.000 giờ kiểm tra hiện trường",
+   "10 % thời gian làm, giám sát hoặc hỗ trợ kỹ thuật cho kiểm tra",
+   "20 % thời gian làm, giám sát hoặc hỗ trợ kỹ thuật cho kiểm tra"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Tối thiểu 20 %. Không đạt thì phải thi lại.",
+  "ref": "API 570 (2024+Add.1) Annex A.3.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q037",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "certification",
+  "diff": 2,
+  "stem": "A candidate with only a high school diploma needs how many years of piping experience (1 year of it in inspection) to sit the API 570 exam?",
+  "stem_vi": "Ứng viên chỉ tốt nghiệp phổ thông cần bao nhiêu năm kinh nghiệm đường ống (trong đó 1 năm kiểm tra) để dự thi API 570?",
+  "options": [
+   "3 years",
+   "1 year",
+   "5 years",
+   "2 years"
+  ],
+  "options_vi": [
+   "3 năm",
+   "1 năm",
+   "5 năm",
+   "2 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Cử nhân: 1 năm; cao đẳng 2 năm: 2 năm; phổ thông: 3 năm; không bằng cấp: 5 năm.",
+  "ref": "API 570 (2024+Add.1) Annex A.2(c)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q038",
+  "lesson": "M1.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "certification",
+  "diff": 2,
+  "stem": "The CPD requirement for API 570 recertification (for certificates expiring on or after 1 January 2025) is:",
+  "stem_vi": "Yêu cầu CPD khi tái chứng nhận API 570 (chứng chỉ hết hạn từ 01/01/2025) là:",
+  "options": [
+   "No CPD hours are required",
+   "24 CPD hours per 3-year period",
+   "40 CPD hours per 3-year period",
+   "12 CPD hours per year"
+  ],
+  "options_vi": [
+   "Không yêu cầu giờ CPD",
+   "24 giờ CPD cho mỗi chu kỳ 3 năm",
+   "40 giờ CPD cho mỗi chu kỳ 3 năm",
+   "12 giờ CPD mỗi năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex A.3.3: đủ 24 CPD.",
+  "ref": "API 570 (2024+Add.1) Annex A.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q039",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "Piping circuits are often defined at which drawing level?",
+  "stem_vi": "Mạch ống thường được xác định ở mức bản vẽ nào?",
+  "options": [
+   "Isometric drawing only",
+   "Process flow diagram (PFD) of the whole unit",
+   "Process and instrumentation diagram (P&ID)",
+   "Plot plan"
+  ],
+  "options_vi": [
+   "Chỉ bản vẽ isometric",
+   "Sơ đồ công nghệ (PFD) của cả phân xưởng",
+   "Sơ đồ P&ID",
+   "Mặt bằng tổng thể"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Hệ thống thường ở mức PFD; mạch ở mức P&ID.",
+  "ref": "API 570 (2024+Add.1) §5.1.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q040",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "The inspection plan shall be developed by:",
+  "stem_vi": "Kế hoạch kiểm tra phải do ai lập?",
+  "options": [
+   "the operations superintendent",
+   "the jurisdiction",
+   "the NDE examiner",
+   "the inspector and/or engineer"
+  ],
+  "options_vi": [
+   "trưởng vận hành",
+   "cơ quan có thẩm quyền",
+   "examiner NDE",
+   "inspector và/hoặc kỹ sư"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Kế hoạch do inspector và/hoặc kỹ sư lập, phải tham vấn chuyên gia ăn mòn.",
+  "ref": "API 570 (2024+Add.1) §5.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q041",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "When developing the inspection plan, a corrosion specialist shall be consulted to:",
+  "stem_vi": "Khi lập kế hoạch kiểm tra, phải tham vấn chuyên gia ăn mòn để:",
+  "options": [
+   "identify susceptibilities to credible damage mechanisms and potential locations",
+   "perform the thickness measurements and evaluate the results against the required thickness",
+   "approve the final inspection intervals and sign off the plan on behalf of the inspector",
+   "certify the NDE examiners"
+  ],
+  "options_vi": [
+   "xác định mức nhạy cảm với cơ chế hư hỏng khả dĩ và vị trí có thể xảy ra",
+   "đo chiều dày và đánh giá kết quả so với chiều dày yêu cầu",
+   "phê duyệt chu kỳ kiểm tra cuối cùng và ký kế hoạch thay inspector",
+   "cấp chứng chỉ cho examiner NDE"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Chuyên gia ăn mòn giúp nhận diện cơ chế hư hỏng và vị trí (ăn mòn cục bộ, nứt, CUF, luyện kim, trên 750 °F, dưới nhiệt độ chuyển dẻo–giòn).",
+  "ref": "API 570 (2024+Add.1) §5.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q042",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 2,
+  "stem": "Per API 570, piping systems operating above which temperature are an example requiring corrosion specialist input to the inspection plan?",
+  "stem_vi": "Theo API 570, ống vận hành trên nhiệt độ nào là ví dụ cần chuyên gia ăn mòn góp ý cho kế hoạch kiểm tra?",
+  "options": [
+   "550 °F (290 °C)",
+   "750 °F (400 °C)",
+   "1000 °F (540 °C)",
+   "400 °F (205 °C)"
+  ],
+  "options_vi": [
+   "550 °F (290 °C)",
+   "750 °F (400 °C)",
+   "1000 °F (540 °C)",
+   "400 °F (205 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Ví dụ (e) trong §5.1.2: nhiệt độ cao trên 750 °F (400 °C).",
+  "ref": "API 570 (2024+Add.1) §5.1.2(e)",
+  "verify": false
+ },
+ {
+  "id": "M1-Q043",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "Which of the following is NOT listed by API 570 as a factor to consider when scheduling examinations in the inspection plan?",
+  "stem_vi": "Yếu tố nào sau đây KHÔNG có trong danh sách API 570 cần xét khi lên lịch kiểm tra?",
+  "options": [
+   "MOC records that may impact inspection plans",
+   "Recent operating history, including IOW exceedances",
+   "The remaining budget for the year",
+   "Capability of the NDE method to identify the damage"
+  ],
+  "options_vi": [
+   "Hồ sơ MOC có thể ảnh hưởng kế hoạch",
+   "Lịch sử vận hành gần đây, kể cả vượt IOW",
+   "Ngân sách còn lại của năm",
+   "Khả năng của phương pháp NDE phát hiện hư hỏng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Chín yếu tố §5.1.2 (a)–(i) đều là kỹ thuật; ngân sách không có trong danh sách.",
+  "ref": "API 570 (2024+Add.1) §5.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q044",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "The inspection plan:",
+  "stem_vi": "Kế hoạch kiểm tra:",
+  "options": [
+   "is not required for PRDs",
+   "is required only for Class 1 and Class 2 piping",
+   "shall always be a single controlled document approved by the jurisdiction before the next inspection",
+   "may or may not exist in a single document, but its contents should be readily accessible"
+  ],
+  "options_vi": [
+   "không bắt buộc cho PRD",
+   "chỉ bắt buộc cho Class 1 và Class 2",
+   "luôn phải là một tài liệu kiểm soát duy nhất, được cơ quan có thẩm quyền duyệt trước kỳ kiểm tra",
+   "có thể không nằm trong một tài liệu, nhưng nội dung phải tra cứu dễ dàng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Kế hoạch bắt buộc cho mọi mạch và PRD; có thể nằm rải rác nhưng phải dễ truy cập trong hệ thống dữ liệu.",
+  "ref": "API 570 (2024+Add.1) §5.1.2, §5.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q045",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "rbi",
+  "diff": 1,
+  "stem": "When an owner-operator chooses to conduct an RBI assessment, it shall include the minimum program requirements established by:",
+  "stem_vi": "Khi owner-operator chọn đánh giá RBI, đánh giá phải bao gồm các yêu cầu tối thiểu theo:",
+  "options": [
+   "API 580",
+   "API 581",
+   "API 574",
+   "API 579-1/ASME FFS-1"
+  ],
+  "options_vi": [
+   "API 580",
+   "API 581",
+   "API 574",
+   "API 579-1/ASME FFS-1"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "API 580: yêu cầu tối thiểu. API 581: phương pháp bán định lượng.",
+  "ref": "API 570 (2024+Add.1) §5.2.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q046",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "rbi",
+  "diff": 1,
+  "stem": "An RBI assessment determines risk by combining:",
+  "stem_vi": "Đánh giá RBI xác định rủi ro bằng cách kết hợp:",
+  "options": [
+   "the corrosion rate and the remaining life of each CML in the circuit",
+   "the probability and the consequence of failure",
+   "the design pressure and the MAWP",
+   "the piping class and the Table 1 interval"
+  ],
+  "options_vi": [
+   "tốc độ ăn mòn và tuổi thọ còn lại của từng CML trong mạch",
+   "xác suất và hậu quả hư hỏng",
+   "áp suất thiết kế và MAWP",
+   "cấp đường ống và chu kỳ Table 1"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Rủi ro = xác suất × hậu quả.",
+  "ref": "API 570 (2024+Add.1) §5.2.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q047",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "rbi",
+  "diff": 2,
+  "stem": "The effectiveness of past inspections is an important input to assessing the:",
+  "stem_vi": "Hiệu quả của các lần kiểm tra trước là đầu vào quan trọng để đánh giá:",
+  "options": [
+   "MAWP",
+   "consequence of failure",
+   "probability of failure",
+   "piping service class"
+  ],
+  "options_vi": [
+   "MAWP",
+   "hậu quả hư hỏng",
+   "xác suất hư hỏng",
+   "cấp dịch vụ đường ống"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Xác suất: cơ chế hư hỏng, tình trạng hiện tại, hiệu quả kiểm tra trước. Hậu quả: môi chất, thương tích, môi trường, thời gian dừng.",
+  "ref": "API 570 (2024+Add.1) §5.2.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q048",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "rbi",
+  "diff": 1,
+  "stem": "An RBI assessment used to set inspection intervals shall be reviewed, updated as necessary and approved by the engineer and inspector at intervals not to exceed:",
+  "stem_vi": "Đánh giá RBI dùng để đặt chu kỳ phải được kỹ sư và inspector rà soát, cập nhật và phê duyệt với chu kỳ không quá:",
+  "options": [
+   "15 years",
+   "5 years",
+   "3 years",
+   "10 years"
+  ],
+  "options_vi": [
+   "15 năm",
+   "5 năm",
+   "3 năm",
+   "10 năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Tối đa 10 năm, ngoài ra cập nhật sau mỗi lần kiểm tra và khi có thay đổi/phát hiện bất ngờ.",
+  "ref": "API 570 (2024+Add.1) §5.2.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q049",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "rbi",
+  "diff": 1,
+  "stem": "When RBI is used to set inspection intervals, the RBI assessment shall be updated:",
+  "stem_vi": "Khi RBI dùng để đặt chu kỳ, đánh giá RBI phải được cập nhật:",
+  "options": [
+   "after each equipment inspection",
+   "every 3 years with the inspector's recertification",
+   "only at the 10-year review",
+   "only when a leak occurs"
+  ],
+  "options_vi": [
+   "sau mỗi lần kiểm tra thiết bị",
+   "mỗi 3 năm cùng lúc tái chứng nhận inspector",
+   "chỉ ở lần rà soát 10 năm",
+   "chỉ khi có rò rỉ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Cập nhật sau mỗi lần kiểm tra, khi thay đổi đáng kể, khi có hỏng/phát hiện bất ngờ; và duyệt lại ≤ 10 năm.",
+  "ref": "API 570 (2024+Add.1) §5.2.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q050",
+  "lesson": "M1.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "plans",
+  "diff": 1,
+  "stem": "Before performing any required inspection, inspectors shall:",
+  "stem_vi": "Trước khi thực hiện kiểm tra, inspector phải:",
+  "options": [
+   "perform a hydrostatic test of the circuit to confirm it is safe to approach",
+   "familiarize themselves with the prior history of the piping system",
+   "re-establish all CMLs from the original construction isometrics",
+   "obtain approval from the jurisdiction"
+  ],
+  "options_vi": [
+   "thử thuỷ lực mạch ống để xác nhận an toàn khi tiếp cận",
+   "nắm lịch sử trước đây của hệ thống ống",
+   "thiết lập lại toàn bộ CML theo bản vẽ isometric chế tạo ban đầu",
+   "xin phép cơ quan có thẩm quyền"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Records review: kết quả cũ, sửa chữa cũ, kế hoạch hiện tại, kinh nghiệm dịch vụ tương tự, lịch sử vận hành gần đây.",
+  "ref": "API 570 (2024+Add.1) §5.3.2",
+  "verify": false
+ }
+]
