@@ -96,3 +96,4 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px
 .foot-in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:28px;padding-bottom:28px}.foot-in p{margin:0;flex:1 1 320px}
 @media (max-width:640px){body{font-size:16px}.content{font-size:16.5px}.search{order:5;flex-basis:100%}.search input{max-width:none}.top{position:static}.timer{top:8px}}
 .calc-out .warn{color:#b3261e;font-weight:600}
+.calc-out table{margin:4px 0 8px}

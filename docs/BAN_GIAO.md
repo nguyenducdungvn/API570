@@ -35,7 +35,10 @@
 | M4.5 | Gia nhiệt trước, PWHT (§330, §331) | I · III | Đã kiểm tra |
 | M4.6 | Giãn nở nhiệt (Appendix C, Table C-1C) | I | Đã kiểm tra |
 | M4.7 | Phạm vi kiểm tra, lấy mẫu luỹ tiến, tiêu chí chấp nhận (§341) | I · III | Đã kiểm tra |
-| M5 | ASME B16.5 mặt bích | I · V | Kế hoạch |
+| **M5** | **ASME B16.5 mặt bích** | **I · V** | **Đã kiểm tra (3/3 bài, 52 câu)** |
+| M5.1 | Phạm vi, vật liệu, ghi nhãn (§1, §4, §5, Table 1.1-1) | V | Đã kiểm tra |
+| M5.2 | Định mức áp suất–nhiệt độ, class kinh tế, nhiệt độ tối đa (§2, Table 2-1.1C) | I | Đã kiểm tra |
+| M5.3 | Kích thước, mặt làm kín, bu lông, thử áp (§6, §8, Tables 3C, 7C–11C) | I · V | Đã kiểm tra |
 | M6 | ASME IX: WPS/PQR/WPQ | II | Kế hoạch |
 | M7 | API RP 577 | II · V | Kế hoạch |
 | M8 | ASME V | III | Kế hoạch |
@@ -56,7 +59,7 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 
 ## 5. Việc tiếp theo
 
-**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3): xong M4.1–M4.3 (46 câu, máy tính B31.3 ở trang Tính toán). Sau đó xong M4.4–M4.7 (tổng M4: 7 bài, 96 câu, xem `BAO_CAO_KIEM_TRA_M4.md`, còn 4 hộp "cần kiểm chứng" cần soát với PDF). Tiếp theo: M5 (B16.5). Lưu ý: pneumatic test bản 2024 có giới hạn trên 1,33P; BOK gọi bảng E là A-1A/A-1B, bản 2024 là A-2/A-3.
+**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3): xong M4.1–M4.3 (46 câu, máy tính B31.3 ở trang Tính toán). Sau đó xong M4.4–M4.7 (tổng M4: 7 bài, 96 câu, xem `BAO_CAO_KIEM_TRA_M4.md`, còn 4 hộp "cần kiểm chứng" cần soát với PDF). Xong M5 (B16.5: 3 bài, 52 câu, máy tính định mức mặt bích; xem `BAO_CAO_KIEM_TRA_M5.md`; lưu ý thư mục chỉ có B16.5-2025, kỳ thi dùng 2020, khác ở §2.6 thử hệ thống 1,6× và một số định mức). Tiếp theo: M3 (API 570 §8–9). Lưu ý: pneumatic test bản 2024 có giới hạn trên 1,33P; BOK gọi bảng E là A-1A/A-1B, bản 2024 là A-2/A-3.
 
 1. Anh Dũng duyệt M2 (nội dung, giọng văn bản dân dã, giao diện) → chốt mẫu.
 2. Làm M1 và M4 (nền tảng API 570 + B31.3), rồi M5–M12 theo kế hoạch, mỗi chương qua vòng 3 vai.

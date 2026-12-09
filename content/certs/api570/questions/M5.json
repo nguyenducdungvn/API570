@@ -1,0 +1,1510 @@
+[
+ {
+  "id": "M5-Q001",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "ASME B16.5 covers Class 1500 flanges in sizes:",
+  "stem_vi": "ASME B16.5 áp dụng cho mặt bích Class 1500 cỡ:",
+  "options": [
+   "NPS ½ through NPS 24",
+   "NPS ½ through NPS 36",
+   "NPS 2 through NPS 24",
+   "NPS ½ through NPS 12"
+  ],
+  "options_vi": [
+   "NPS ½ through NPS 24",
+   "NPS ½ through NPS 36",
+   "NPS 2 through NPS 24",
+   "NPS ½ through NPS 12"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§1.1(a)(1).",
+  "ref": "ASME B16.5-2025 §1.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q002",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "scope",
+  "diff": 2,
+  "stem": "Class 2500 flanges are covered by ASME B16.5 in sizes:",
+  "stem_vi": "Mặt bích Class 2500 trong ASME B16.5 có cỡ:",
+  "options": [
+   "NPS ½ through NPS 8",
+   "NPS ½ through NPS 12",
+   "NPS 2 through NPS 12",
+   "NPS ½ through NPS 24"
+  ],
+  "options_vi": [
+   "NPS ½ through NPS 8",
+   "NPS ½ through NPS 12",
+   "NPS 2 through NPS 12",
+   "NPS ½ through NPS 24"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§1.1(a)(1): riêng Class 2500 tới NPS 12.",
+  "ref": "ASME B16.5-2025 §1.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q003",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Which is NOT a B16.5 pressure rating class designation?",
+  "stem_vi": "Số nào KHÔNG phải cấp áp suất của B16.5?",
+  "options": [
+   "Class 900",
+   "Class 400",
+   "Class 800",
+   "Class 2500"
+  ],
+  "options_vi": [
+   "Class 900",
+   "Class 400",
+   "Class 800",
+   "Class 2500"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§1.9.1: 150, 300, 400, 600, 900, 1500, 2500.",
+  "ref": "ASME B16.5-2025 §1.9.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q004",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "scope",
+  "diff": 2,
+  "stem": "Per B16.5, plate materials may be used for:",
+  "stem_vi": "Theo B16.5, vật liệu tấm được dùng cho:",
+  "options": [
+   "lap joint flanges and flanged fittings",
+   "slip-on and blind flanges of any class",
+   "welding neck flanges up to Class 300",
+   "blind flanges and reducing flanges without hubs"
+  ],
+  "options_vi": [
+   "mặt bích lỏng và phụ kiện có mặt bích",
+   "mặt bích trượt và mặt bích mù mọi class",
+   "mặt bích cổ hàn tới Class 300",
+   "mặt bích mù và mặt bích giảm không có cổ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.1(a)(1).",
+  "ref": "ASME B16.5-2025 §5.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M5-Q005",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "scope",
+  "diff": 2,
+  "stem": "A flange made by welding two forged pieces together is:",
+  "stem_vi": "Mặt bích làm bằng cách hàn ghép hai mảnh rèn:",
+  "options": [
+   "not permitted; flanges shall be one piece",
+   "permitted for Class 150 and 300 only",
+   "permitted if postweld heat treated",
+   "permitted if the weld is fully radiographed"
+  ],
+  "options_vi": [
+   "không được phép; mặt bích phải một khối",
+   "chỉ được phép cho Class 150 và 300",
+   "được phép nếu xử lý nhiệt sau hàn",
+   "được phép nếu mối hàn chụp phim 100 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.1(a)(2).",
+  "ref": "ASME B16.5-2025 §5.1(a)(2)",
+  "verify": false
+ },
+ {
+  "id": "M5-Q006",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "material",
+  "diff": 1,
+  "stem": "ASTM A105 forged flanges belong to B16.5 material group:",
+  "stem_vi": "Mặt bích rèn ASTM A105 thuộc nhóm vật liệu B16.5:",
+  "options": [
+   "1.2",
+   "1.1",
+   "1.4",
+   "2.1"
+  ],
+  "options_vi": [
+   "1.2",
+   "1.1",
+   "1.4",
+   "2.1"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 1.1-1.",
+  "ref": "ASME B16.5-2025 Table 1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q007",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "material",
+  "diff": 1,
+  "stem": "A351 Gr. CF8M castings and A182 F316 forgings belong to material group:",
+  "stem_vi": "Đúc A351 CF8M và rèn A182 F316 thuộc nhóm vật liệu:",
+  "options": [
+   "2.3",
+   "1.10",
+   "2.2",
+   "2.1"
+  ],
+  "options_vi": [
+   "2.3",
+   "1.10",
+   "2.2",
+   "2.1"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 1.1-1.",
+  "ref": "ASME B16.5-2025 Table 1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q008",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "material",
+  "diff": 2,
+  "stem": "A182 Gr. F22 Cl. 3 (2¼Cr–1Mo) forgings belong to material group:",
+  "stem_vi": "Rèn A182 F22 Cl. 3 (2¼Cr–1Mo) thuộc nhóm vật liệu:",
+  "options": [
+   "1.9",
+   "1.5",
+   "1.13",
+   "1.10"
+  ],
+  "options_vi": [
+   "1.9",
+   "1.5",
+   "1.13",
+   "1.10"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 1.1-1.",
+  "ref": "ASME B16.5-2025 Table 1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q009",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "marking",
+  "diff": 2,
+  "stem": "Which marking is required on cast flanges but not on forged flanges?",
+  "stem_vi": "Nội dung nào bắt buộc ghi trên mặt bích đúc nhưng không bắt buộc trên mặt bích rèn?",
+  "options": [
+   "the melt number or melt identification",
+   "the ASTM specification and grade",
+   "the pressure class designation",
+   "the manufacturer's name or trademark"
+  ],
+  "options_vi": [
+   "the melt number or melt identification",
+   "the ASTM specification and grade",
+   "the pressure class designation",
+   "the manufacturer's name or trademark"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.2.2(a) và (b).",
+  "ref": "ASME B16.5-2025 §4.2.2",
+  "verify": false
+ },
+ {
+  "id": "M5-Q010",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "marking",
+  "diff": 1,
+  "stem": "Ring joint flanges shall be marked on the periphery with:",
+  "stem_vi": "Mặt bích ring joint phải ghi trên vành ngoài:",
+  "options": [
+   "the gasket hardness and groove depth",
+   "the letter R and the ring groove number",
+   "the letters RTJ and the gasket material",
+   "the letter G and the ring size in inches"
+  ],
+  "options_vi": [
+   "độ cứng gioăng và chiều sâu rãnh",
+   "chữ R và số rãnh vòng",
+   "chữ RTJ và vật liệu gioăng",
+   "chữ G và cỡ vòng tính bằng inch"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.2.7.",
+  "ref": "ASME B16.5-2025 §4.2.7",
+  "verify": false
+ },
+ {
+  "id": "M5-Q011",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "marking",
+  "diff": 2,
+  "stem": "Regarding temperature marking on B16.5 flanges:",
+  "stem_vi": "Về ghi nhiệt độ trên mặt bích B16.5:",
+  "options": [
+   "not permitted, to avoid confusion with the class",
+   "required only for Class 900 and higher flanges",
+   "not required; if marked, shown with its corresponding pressure rating",
+   "required; the maximum design temperature must be marked"
+  ],
+  "options_vi": [
+   "không được ghi để tránh nhầm với class",
+   "chỉ bắt buộc với mặt bích Class 900 trở lên",
+   "không bắt buộc; nếu ghi thì kèm áp suất định mức tương ứng",
+   "bắt buộc; phải ghi nhiệt độ thiết kế lớn nhất"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.2.5.",
+  "ref": "ASME B16.5-2025 §4.2.5",
+  "verify": false
+ },
+ {
+  "id": "M5-Q012",
+  "lesson": "M5.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "marking",
+  "diff": 2,
+  "stem": "General flange marking requirements of B16.5 are based on:",
+  "stem_vi": "Yêu cầu ghi nhãn chung của B16.5 dựa theo:",
+  "options": [
+   "ASME B16.34",
+   "MSS SP-44",
+   "API 6A",
+   "MSS SP-25"
+  ],
+  "options_vi": [
+   "ASME B16.34",
+   "MSS SP-44",
+   "API 6A",
+   "MSS SP-25"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.1.",
+  "ref": "ASME B16.5-2025 §4.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q013",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rating",
+  "diff": 1,
+  "stem": "Maximum working pressure of an A105 Class 300 flange at 650 °F (Table 2-1.1C):",
+  "stem_vi": "Áp suất làm việc tối đa của mặt bích A105 Class 300 ở 650 °F (Table 2-1.1C):",
+  "options": [
+   "550 psig",
+   "730 psig",
+   "125 psig",
+   "570 psig"
+  ],
+  "options_vi": [
+   "550 psig",
+   "730 psig",
+   "125 psig",
+   "570 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Nhóm 1.1, cột Class 300, hàng 650 °F.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q014",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rating",
+  "diff": 1,
+  "stem": "Maximum working pressure of an A105 Class 150 flange at 400 °F (Table 2-1.1C):",
+  "stem_vi": "Áp suất làm việc tối đa của mặt bích A105 Class 150 ở 400 °F (Table 2-1.1C):",
+  "options": [
+   "635 psig",
+   "200 psig",
+   "845 psig",
+   "230 psig"
+  ],
+  "options_vi": [
+   "635 psig",
+   "200 psig",
+   "845 psig",
+   "230 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Nhóm 1.1, cột Class 150, hàng 400 °F.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q015",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rating",
+  "diff": 1,
+  "stem": "Maximum working pressure of an A105 Class 600 flange at 700 °F (Table 2-1.1C):",
+  "stem_vi": "Áp suất làm việc tối đa của mặt bích A105 Class 600 ở 700 °F (Table 2-1.1C):",
+  "options": [
+   "530 psig",
+   "1,100 psig",
+   "1,060 psig",
+   "710 psig"
+  ],
+  "options_vi": [
+   "530 psig",
+   "1.100 psig",
+   "1.060 psig",
+   "710 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Nhóm 1.1, cột Class 600, hàng 700 °F.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q016",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rating",
+  "diff": 1,
+  "stem": "Maximum working pressure of an A105 Class 400 flange at 500 °F (Table 2-1.1C):",
+  "stem_vi": "Áp suất làm việc tối đa của mặt bích A105 Class 400 ở 500 °F (Table 2-1.1C):",
+  "options": [
+   "605 psig",
+   "845 psig",
+   "1,205 psig",
+   "805 psig"
+  ],
+  "options_vi": [
+   "605 psig",
+   "845 psig",
+   "1.205 psig",
+   "805 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Nhóm 1.1, cột Class 400, hàng 500 °F.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q017",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "interp",
+  "diff": 2,
+  "stem": "By linear interpolation in Table 2-1.1C, the rating of an A105 Class 300 flange at 450 °F is:",
+  "stem_vi": "Nội suy tuyến tính trong Table 2-1.1C, định mức mặt bích A105 Class 300 ở 450 °F là:",
+  "options": [
+   "620 psig",
+   "635 psig",
+   "605 psig",
+   "612.5 psig"
+  ],
+  "options_vi": [
+   "620 psig",
+   "635 psig",
+   "605 psig",
+   "612,5 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Nội suy giữa 635 và 605.",
+  "ref": "ASME B16.5-2025 §2.1, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q018",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "interp",
+  "diff": 2,
+  "stem": "By linear interpolation in Table 2-1.1C, the rating of an A105 Class 600 flange at 725 °F is:",
+  "stem_vi": "Nội suy tuyến tính trong Table 2-1.1C, định mức mặt bích A105 Class 600 ở 725 °F là:",
+  "options": [
+   "1,060 psig",
+   "1,037.5 psig",
+   "1,026.2 psig",
+   "1,015 psig"
+  ],
+  "options_vi": [
+   "1.060 psig",
+   "1.037,5 psig",
+   "1.026,2 psig",
+   "1.015 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Nội suy giữa 1060 và 1015.",
+  "ref": "ASME B16.5-2025 §2.1, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q019",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "interp",
+  "diff": 2,
+  "stem": "By linear interpolation in Table 2-1.1C, the rating of an A105 Class 150 flange at 350 °F is:",
+  "stem_vi": "Nội suy tuyến tính trong Table 2-1.1C, định mức mặt bích A105 Class 150 ở 350 °F là:",
+  "options": [
+   "230 psig",
+   "207.5 psig",
+   "215 psig",
+   "200 psig"
+  ],
+  "options_vi": [
+   "230 psig",
+   "207,5 psig",
+   "215 psig",
+   "200 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Nội suy giữa 230 và 200.",
+  "ref": "ASME B16.5-2025 §2.1, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q020",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "maxT",
+  "diff": 3,
+  "stem": "An A105 Class 300 flange operates at 600 psig. The maximum temperature by interpolation of Table 2-1.1C is about:",
+  "stem_vi": "Mặt bích A105 Class 300 làm việc ở 600 psig. Nhiệt độ tối đa theo nội suy Table 2-1.1C khoảng:",
+  "options": [
+   "550 °F",
+   "586 °F",
+   "500 °F",
+   "514 °F"
+  ],
+  "options_vi": [
+   "550 °F",
+   "586 °F",
+   "500 °F",
+   "514 °F"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "500 + 100 × (605 − 600)/(605 − 570) ≈ 514 °F.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q021",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "maxT",
+  "diff": 2,
+  "stem": "An A105 Class 150 flange must hold 170 psig. The maximum allowable temperature is:",
+  "stem_vi": "Mặt bích A105 Class 150 phải chịu 170 psig. Nhiệt độ tối đa cho phép là:",
+  "options": [
+   "500 °F",
+   "650 °F",
+   "600 °F",
+   "400 °F"
+  ],
+  "options_vi": [
+   "500 °F",
+   "650 °F",
+   "600 °F",
+   "400 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Class 150: 500 °F → 170 psig.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q022",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "class",
+  "diff": 2,
+  "stem": "Design: 600 psig at 650 °F, A216 WCB. The most economical (lowest) B16.5 class that meets the design is:",
+  "stem_vi": "Thiết kế: 600 psig ở 650 °F, vật liệu A216 WCB. Class B16.5 thấp nhất (kinh tế nhất) đáp ứng là:",
+  "options": [
+   "Class 600",
+   "Class 400",
+   "Class 300",
+   "Class 900"
+  ],
+  "options_vi": [
+   "Class 600",
+   "Class 400",
+   "Class 300",
+   "Class 900"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Class 300: 550 < 600; Class 400: 730 ≥ 600.",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q023",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "class",
+  "diff": 2,
+  "stem": "Design: 250 psig at 300 °F, A105. The most economical B16.5 class is:",
+  "stem_vi": "Thiết kế: 250 psig ở 300 °F, A105. Class B16.5 kinh tế nhất là:",
+  "options": [
+   "Class 400",
+   "Class 150",
+   "Class 300",
+   "Class 600"
+  ],
+  "options_vi": [
+   "Class 400",
+   "Class 150",
+   "Class 300",
+   "Class 600"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Class 150: 230 < 250 → Class 300 (655).",
+  "ref": "ASME B16.5-2025 Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q024",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 1,
+  "stem": "Interpolation between class designations in B16.5 rating tables is:",
+  "stem_vi": "Nội suy giữa các class trong bảng định mức B16.5:",
+  "options": [
+   "permitted if agreed with the user",
+   "permitted only between Class 300 and 600",
+   "permitted, linearly",
+   "not permitted"
+  ],
+  "options_vi": [
+   "được phép nếu người dùng đồng ý",
+   "chỉ được giữa Class 300 và 600",
+   "được phép, tuyến tính",
+   "không được phép"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§2.1.",
+  "ref": "ASME B16.5-2025 §2.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q025",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 2,
+  "stem": "Two Class 300 flanges, one A105 and one F316, are bolted together at 400 °F (ratings 635 and 515 psig). The joint rating is:",
+  "stem_vi": "Hai mặt bích Class 300, một A105 và một F316, bắt với nhau ở 400 °F (định mức 635 và 515 psig). Định mức mối nối là:",
+  "options": [
+   "515 psig",
+   "575 psig",
+   "1,150 psig",
+   "635 psig"
+  ],
+  "options_vi": [
+   "515 psig",
+   "575 psig",
+   "1,150 psig",
+   "635 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§2.3.2: lấy giá trị thấp hơn.",
+  "ref": "ASME B16.5-2025 §2.3.2",
+  "verify": false
+ },
+ {
+  "id": "M5-Q026",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 2,
+  "stem": "For an A105 Class 300 flange at 20 °F, the rating is:",
+  "stem_vi": "Mặt bích A105 Class 300 ở 20 °F có định mức:",
+  "options": [
+   "reduced to the Class 150 value of 285 psig",
+   "no greater than the 100 °F rating (740 psig)",
+   "extrapolated above 740 psig because steel is stronger cold",
+   "zero, since use below 100 °F is not permitted"
+  ],
+  "options_vi": [
+   "giảm về mức Class 150 là 285 psig",
+   "không lớn hơn định mức ở 100 °F (740 psig)",
+   "ngoại suy trên 740 psig vì thép lạnh bền hơn",
+   "bằng 0, vì không được dùng dưới 100 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§2.4.",
+  "ref": "ASME B16.5-2025 §2.4",
+  "verify": false
+ },
+ {
+  "id": "M5-Q027",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 2,
+  "stem": "B16.5 cautions that flanged joints may develop leakage problems above what temperature for Class 150?",
+  "stem_vi": "B16.5 lưu ý mối nối mặt bích Class 150 có thể rò khi trên nhiệt độ nào?",
+  "options": [
+   "800 °F (425 °C)",
+   "650 °F (345 °C)",
+   "400 °F (200 °C)",
+   "750 °F (400 °C)"
+  ],
+  "options_vi": [
+   "800 °F (425 °C)",
+   "650 °F (345 °C)",
+   "400 °F (200 °C)",
+   "750 °F (400 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§2.5.2: 400 °F cho Class 150, 750 °F cho class khác.",
+  "ref": "ASME B16.5-2025 §2.5.2",
+  "verify": false
+ },
+ {
+  "id": "M5-Q028",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 1,
+  "stem": "The rating temperature in B16.5 is the temperature of:",
+  "stem_vi": "Nhiệt độ định mức trong B16.5 là nhiệt độ của:",
+  "options": [
+   "the process fluid at the nearest instrument",
+   "the ambient air around the joint",
+   "the bolting at the flange periphery",
+   "the pressure-containing shell of the component"
+  ],
+  "options_vi": [
+   "lưu chất tại dụng cụ đo gần nhất",
+   "không khí xung quanh mối nối",
+   "bu lông ở vành mặt bích",
+   "vỏ chịu áp của chi tiết"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§2.4.",
+  "ref": "ASME B16.5-2025 §2.4",
+  "verify": false
+ },
+ {
+  "id": "M5-Q029",
+  "lesson": "M5.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "rule",
+  "diff": 2,
+  "stem": "Table 2-1.1C notes that prolonged use of Group 1.1 materials above 800 °F is not recommended because of:",
+  "stem_vi": "Ghi chú Table 2-1.1C: không khuyến nghị dùng lâu vật liệu nhóm 1.1 trên 800 °F vì:",
+  "options": [
+   "graphitization of the carbide phase",
+   "sigma phase embrittlement",
+   "885 °F embrittlement",
+   "hydrogen induced cracking"
+  ],
+  "options_vi": [
+   "graphitization of the carbide phase",
+   "sigma phase embrittlement",
+   "885 °F embrittlement",
+   "hydrogen induced cracking"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Note (1).",
+  "ref": "ASME B16.5-2025 Table 2-1.1C Note (1)",
+  "verify": false
+ },
+ {
+  "id": "M5-Q030",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "face",
+  "diff": 1,
+  "stem": "A Class 300 raised face flange is regularly furnished with a raised face height of:",
+  "stem_vi": "Mặt bích Class 300 mặt gờ thường có chiều cao mặt gờ:",
+  "options": [
+   "0.12 in. (3 mm)",
+   "0.06 in. (1.5 mm)",
+   "0.25 in. (6.4 mm)",
+   "0.03 in. (0.8 mm)"
+  ],
+  "options_vi": [
+   "0.12 in. (3 mm)",
+   "0.06 in. (1.5 mm)",
+   "0.25 in. (6.4 mm)",
+   "0.03 in. (0.8 mm)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.4.1.",
+  "ref": "ASME B16.5-2025 §6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q031",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "face",
+  "diff": 1,
+  "stem": "A Class 600 raised face flange is regularly furnished with a raised face height of:",
+  "stem_vi": "Mặt bích Class 600 mặt gờ thường có chiều cao mặt gờ:",
+  "options": [
+   "0.06 in. (1.5 mm)",
+   "0.12 in. (3 mm)",
+   "0.25 in. (6.4 mm)",
+   "0.50 in. (12.7 mm)"
+  ],
+  "options_vi": [
+   "0.06 in. (1.5 mm)",
+   "0.12 in. (3 mm)",
+   "0.25 in. (6.4 mm)",
+   "0.50 in. (12.7 mm)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.4.1.",
+  "ref": "ASME B16.5-2025 §6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q032",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "face",
+  "diff": 2,
+  "stem": "The raised face height of a B16.5 flange is:",
+  "stem_vi": "Chiều cao mặt gờ của mặt bích B16.5:",
+  "options": [
+   "included within the minimum flange thickness tf",
+   "ignored when the flange is measured",
+   "deducted from tf for Class 400 and higher",
+   "in addition to the minimum flange thickness tf"
+  ],
+  "options_vi": [
+   "nằm trong chiều dày tối thiểu tf",
+   "bỏ qua khi đo mặt bích",
+   "được trừ khỏi tf với Class 400 trở lên",
+   "được cộng thêm ngoài chiều dày tối thiểu tf"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.4.1, §6.4.2.1.",
+  "ref": "ASME B16.5-2025 §6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M5-Q033",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 1,
+  "stem": "Minimum flange thickness tf of a Class 150 NPS 4 flange (Table 8C):",
+  "stem_vi": "Chiều dày tối thiểu tf của mặt bích Class 150 NPS 4 (Table 8C):",
+  "options": [
+   "0.88 in.",
+   "0.94 in.",
+   "0.69 in.",
+   "1.19 in."
+  ],
+  "options_vi": [
+   "0.88 in.",
+   "0.94 in.",
+   "0.69 in.",
+   "1.19 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 8C.",
+  "ref": "ASME B16.5-2025 Table 8C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q034",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 1,
+  "stem": "Minimum flange thickness tf of a Class 300 NPS 6 flange (Table 11C):",
+  "stem_vi": "Chiều dày tối thiểu tf của mặt bích Class 300 NPS 6 (Table 11C):",
+  "options": [
+   "1.44 in.",
+   "1.38 in.",
+   "0.94 in.",
+   "1.56 in."
+  ],
+  "options_vi": [
+   "1.44 in.",
+   "1.38 in.",
+   "0.94 in.",
+   "1.56 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 11C.",
+  "ref": "ASME B16.5-2025 Table 11C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q035",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 3,
+  "stem": "A Class 150 NPS 4 raised face flange measures 0.92 in. including the raised face. Compared with tf, the flange is:",
+  "stem_vi": "Mặt bích Class 150 NPS 4 mặt gờ đo được 0,92 in kể cả mặt gờ. So với tf, mặt bích:",
+  "options": [
+   "acceptable: 0.92 in. ≥ 0.88 in.",
+   "acceptable: 0.92 in. ≥ 0.69 in.",
+   "below minimum: 0.86 in. < 0.88 in.",
+   "below minimum: 0.67 in. < 0.88 in."
+  ],
+  "options_vi": [
+   "đạt: 0,92 in ≥ 0,88 in",
+   "đạt: 0,92 in ≥ 0,69 in",
+   "dưới tối thiểu: 0,86 in < 0,88 in",
+   "dưới tối thiểu: 0,67 in < 0,88 in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Trừ mặt gờ 0,06 in: 0,86 < 0,88.",
+  "ref": "ASME B16.5-2025 §6.4.1, Table 8C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q036",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 2,
+  "stem": "Number and diameter of bolts for a Class 300 NPS 6 flange (Table 10C):",
+  "stem_vi": "Số lượng và cỡ bu lông của mặt bích Class 300 NPS 6 (Table 10C):",
+  "options": [
+   "8 bolts, 3/4 in.",
+   "8 bolts, 7/8 in.",
+   "12 bolts, 7/8 in.",
+   "12 bolts, 3/4 in."
+  ],
+  "options_vi": [
+   "8 bolts, 3/4 in.",
+   "8 bolts, 7/8 in.",
+   "12 bolts, 7/8 in.",
+   "12 bolts, 3/4 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 10C.",
+  "ref": "ASME B16.5-2025 Table 10C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q037",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 2,
+  "stem": "Bolt circle diameter of a Class 150 NPS 8 flange (Table 7C):",
+  "stem_vi": "Đường kính vòng bu lông mặt bích Class 150 NPS 8 (Table 7C):",
+  "options": [
+   "11.75 in.",
+   "13.00 in.",
+   "9.50 in.",
+   "13.50 in."
+  ],
+  "options_vi": [
+   "11.75 in.",
+   "13.00 in.",
+   "9.50 in.",
+   "13.50 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 7C.",
+  "ref": "ASME B16.5-2025 Table 7C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q038",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "dim",
+  "diff": 1,
+  "stem": "Outside diameter of a Class 300 NPS 4 flange:",
+  "stem_vi": "Đường kính ngoài mặt bích Class 300 NPS 4:",
+  "options": [
+   "9.00 in.",
+   "10.00 in.",
+   "10.75 in.",
+   "7.88 in."
+  ],
+  "options_vi": [
+   "9.00 in.",
+   "10.00 in.",
+   "10.75 in.",
+   "7.88 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 10C/11C.",
+  "ref": "ASME B16.5-2025 Table 11C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q039",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "bolt",
+  "diff": 1,
+  "stem": "B16.5 flange bolt holes are:",
+  "stem_vi": "Lỗ bu lông mặt bích B16.5:",
+  "options": [
+   "in multiples of four, on the centerlines",
+   "in multiples of two, on the centerlines",
+   "in multiples of four, straddling the centerlines",
+   "in multiples of three, equally spaced"
+  ],
+  "options_vi": [
+   "là bội số của 4, nằm trên đường tâm",
+   "là bội số của 2, nằm trên đường tâm",
+   "là bội số của 4, các cặp lỗ nằm hai bên đường tâm",
+   "là bội số của 3, cách đều"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.5.",
+  "ref": "ASME B16.5-2025 §6.5",
+  "verify": false
+ },
+ {
+  "id": "M5-Q040",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "finish",
+  "diff": 2,
+  "stem": "The serrated finish for raised face flanges (other facings) shall have average roughness of:",
+  "stem_vi": "Bề mặt rãnh cho mặt gờ (mặt khác) có độ nhám trung bình:",
+  "options": [
+   "63 to 125 μin. Ra",
+   "250 to 500 μin. Ra",
+   "32 to 63 μin. Ra",
+   "125 to 250 μin. Ra"
+  ],
+  "options_vi": [
+   "63 to 125 μin. Ra",
+   "250 to 500 μin. Ra",
+   "32 to 63 μin. Ra",
+   "125 to 250 μin. Ra"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.4.5.3.",
+  "ref": "ASME B16.5-2025 §6.4.5.3",
+  "verify": false
+ },
+ {
+  "id": "M5-Q041",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "finish",
+  "diff": 2,
+  "stem": "Ring joint groove side wall finish shall not exceed:",
+  "stem_vi": "Độ nhám thành rãnh ring joint không vượt:",
+  "options": [
+   "63 μin. (1.6 μm)",
+   "250 μin. (6.3 μm)",
+   "32 μin. (0.8 μm)",
+   "125 μin. (3.2 μm)"
+  ],
+  "options_vi": [
+   "63 μin. (1.6 μm)",
+   "250 μin. (6.3 μm)",
+   "32 μin. (0.8 μm)",
+   "125 μin. (3.2 μm)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§6.4.5.2.",
+  "ref": "ASME B16.5-2025 §6.4.5.2",
+  "verify": false
+ },
+ {
+  "id": "M5-Q042",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "finish",
+  "diff": 2,
+  "stem": "Flange facing finish shall be judged by:",
+  "stem_vi": "Độ nhám bề mặt làm kín mặt bích được đánh giá bằng:",
+  "options": [
+   "liquid penetrant examination of the serrations",
+   "visual comparison with Ra standards (ASME B46.1)",
+   "measuring groove pitch with a feeler gauge",
+   "a stylus profilometer with electronic amplification"
+  ],
+  "options_vi": [
+   "kiểm tra thẩm thấu các rãnh",
+   "so sánh bằng mắt với mẫu Ra (ASME B46.1)",
+   "đo bước rãnh bằng thước lá",
+   "máy đo đầu dò có khuếch đại điện tử"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.4.5.",
+  "ref": "ASME B16.5-2025 §6.4.5",
+  "verify": false
+ },
+ {
+  "id": "M5-Q043",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "finish",
+  "diff": 2,
+  "stem": "Per Table 3C, for an NPS 6 raised face flange, the maximum radial projection of an imperfection deeper than the bottom of the serrations is:",
+  "stem_vi": "Theo Table 3C, mặt bích mặt gờ NPS 6, hình chiếu bán kính tối đa của khuyết tật sâu hơn đáy rãnh là:",
+  "options": [
+   "0.06 in.",
+   "0.25 in.",
+   "0.12 in.",
+   "0.18 in."
+  ],
+  "options_vi": [
+   "0.06 in.",
+   "0.25 in.",
+   "0.12 in.",
+   "0.18 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 3C, NPS 6: 0,25 / 0,12 / 0,12.",
+  "ref": "ASME B16.5-2025 Table 3C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q044",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "finish",
+  "diff": 2,
+  "stem": "Adjacent flange facing imperfections shall be separated by at least:",
+  "stem_vi": "Hai khuyết tật kề nhau trên mặt làm kín phải cách nhau ít nhất:",
+  "options": [
+   "two times the maximum radial projection",
+   "0.25 in. regardless of size",
+   "one bolt hole spacing",
+   "four times the maximum radial projection"
+  ],
+  "options_vi": [
+   "2 lần hình chiếu bán kính lớn nhất",
+   "0,25 in bất kể cỡ",
+   "một khoảng cách lỗ bu lông",
+   "4 lần hình chiếu bán kính lớn nhất"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.4.6.",
+  "ref": "ASME B16.5-2025 §6.4.6",
+  "verify": false
+ },
+ {
+  "id": "M5-Q045",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Shell test pressure for an A216 WCB Class 150 flanged fitting (1.5 × 100 °F rating, rounded up to the next 25 psi):",
+  "stem_vi": "Áp suất thử vỏ phụ kiện có mặt bích A216 WCB Class 150 (1,5 × định mức 100 °F, làm tròn lên bội số 25 psi):",
+  "options": [
+   "450 psig",
+   "456 psig",
+   "427.5 psig",
+   "425 psig"
+  ],
+  "options_vi": [
+   "450 psig",
+   "456 psig",
+   "427,5 psig",
+   "425 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "1,5 × 285 = 427,5 → làm tròn lên 450 psig.",
+  "ref": "ASME B16.5-2025 §8.2.2, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q046",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Shell test pressure for an A216 WCB Class 300 flanged fitting (1.5 × 100 °F rating, rounded up to the next 25 psi):",
+  "stem_vi": "Áp suất thử vỏ phụ kiện có mặt bích A216 WCB Class 300 (1,5 × định mức 100 °F, làm tròn lên bội số 25 psi):",
+  "options": [
+   "1,184 psig",
+   "1,125 psig",
+   "1,100 psig",
+   "1,110 psig"
+  ],
+  "options_vi": [
+   "1.184 psig",
+   "1.125 psig",
+   "1.100 psig",
+   "1.110 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "1,5 × 740 = 1.110 → làm tròn lên 1.125 psig.",
+  "ref": "ASME B16.5-2025 §8.2.2, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q047",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Shell test pressure for an A216 WCB Class 600 flanged fitting (1.5 × 100 °F rating, rounded up to the next 25 psi):",
+  "stem_vi": "Áp suất thử vỏ phụ kiện có mặt bích A216 WCB Class 600 (1,5 × định mức 100 °F, làm tròn lên bội số 25 psi):",
+  "options": [
+   "2,200 psig",
+   "2,368 psig",
+   "2,225 psig",
+   "1,650 psig"
+  ],
+  "options_vi": [
+   "2.200 psig",
+   "2.368 psig",
+   "2.225 psig",
+   "1.650 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "1,5 × 1480 = 2.220 → làm tròn lên 2.225 psig.",
+  "ref": "ASME B16.5-2025 §8.2.2, Table 2-1.1C",
+  "verify": false
+ },
+ {
+  "id": "M5-Q048",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Minimum shell test duration for an NPS 6 flanged fitting:",
+  "stem_vi": "Thời gian thử vỏ tối thiểu cho phụ kiện có mặt bích NPS 6:",
+  "options": [
+   "60 s",
+   "180 s",
+   "300 s",
+   "120 s"
+  ],
+  "options_vi": [
+   "60 s",
+   "180 s",
+   "300 s",
+   "120 s"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.2.4: NPS 2½–8 → 120 s.",
+  "ref": "ASME B16.5-2025 §8.2.4",
+  "verify": false
+ },
+ {
+  "id": "M5-Q049",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Minimum shell test duration for an NPS 12 flanged fitting:",
+  "stem_vi": "Thời gian thử vỏ tối thiểu cho phụ kiện có mặt bích NPS 12:",
+  "options": [
+   "180 s",
+   "60 s",
+   "600 s",
+   "120 s"
+  ],
+  "options_vi": [
+   "180 s",
+   "60 s",
+   "600 s",
+   "120 s"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.4: NPS ≥ 10 → 180 s.",
+  "ref": "ASME B16.5-2025 §8.2.4",
+  "verify": false
+ },
+ {
+  "id": "M5-Q050",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 2,
+  "stem": "The shell test fluid temperature for flanged fittings shall not exceed:",
+  "stem_vi": "Nhiệt độ lưu chất thử vỏ phụ kiện có mặt bích không vượt:",
+  "options": [
+   "70 °F (21 °C)",
+   "125 °F (50 °C)",
+   "100 °F (38 °C)",
+   "150 °F (65 °C)"
+  ],
+  "options_vi": [
+   "70 °F (21 °C)",
+   "125 °F (50 °C)",
+   "100 °F (38 °C)",
+   "150 °F (65 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.2.3.",
+  "ref": "ASME B16.5-2025 §8.2.3",
+  "verify": false
+ },
+ {
+  "id": "M5-Q051",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 1,
+  "stem": "The shell test pressure of a flanged fitting is based on the pressure rating at:",
+  "stem_vi": "Áp suất thử vỏ phụ kiện có mặt bích tính theo định mức ở:",
+  "options": [
+   "the maximum rated temperature",
+   "the design temperature",
+   "100 °F (38 °C)",
+   "the test temperature"
+  ],
+  "options_vi": [
+   "the maximum rated temperature",
+   "the design temperature",
+   "100 °F (38 °C)",
+   "the test temperature"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.2.2.",
+  "ref": "ASME B16.5-2025 §8.2.2",
+  "verify": false
+ },
+ {
+  "id": "M5-Q052",
+  "lesson": "M5.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "test",
+  "diff": 3,
+  "stem": "Welding neck flange ratings assume the hub at the welding end is at least as thick as pipe with a specified minimum yield strength of:",
+  "stem_vi": "Định mức mặt bích cổ hàn giả định cổ ở đầu hàn dày ít nhất bằng ống có giới hạn chảy tối thiểu:",
+  "options": [
+   "52,000 psi (360 MPa)",
+   "35,000 psi (240 MPa)",
+   "30,000 psi (205 MPa)",
+   "40,000 psi (276 MPa)"
+  ],
+  "options_vi": [
+   "52,000 psi (360 MPa)",
+   "35,000 psi (240 MPa)",
+   "30,000 psi (205 MPa)",
+   "40,000 psi (276 MPa)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§2.7.",
+  "ref": "ASME B16.5-2025 §2.7",
+  "verify": false
+ }
+]

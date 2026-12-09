@@ -137,6 +137,61 @@
     f.addEventListener('input', go); go();
   };
 
+  // ---- 3b. Định mức mặt bích ASME B16.5 (Table 2-1.1C, 2-1.2C, 2-2.2C, bản 2025) ----
+  var B165 = {
+    T: [100, 200, 300, 400, 500, 600, 650, 700, 750, 800, 850, 900, 950, 1000],
+    C: [150, 300, 400, 600, 900, 1500, 2500],
+    g: {
+      '1.1': { n: 'Nhóm 1.1: A105, A350 LF2, A216 WCB, A515/516 Gr. 70', v: [
+        [285, 740, 985, 1480, 2220, 3705, 6170], [260, 680, 905, 1360, 2035, 3395, 5655], [230, 655, 870, 1310, 1965, 3270, 5450],
+        [200, 635, 845, 1265, 1900, 3170, 5280], [170, 605, 805, 1205, 1810, 3015, 5025], [140, 570, 755, 1135, 1705, 2840, 4730],
+        [125, 550, 730, 1100, 1650, 2745, 4575], [110, 530, 710, 1060, 1590, 2655, 4425], [95, 505, 675, 1015, 1520, 2535, 4230],
+        [80, 410, 550, 825, 1235, 2055, 3430], [65, 320, 425, 640, 955, 1595, 2655], [50, 230, 305, 460, 690, 1150, 1915],
+        [35, 135, 185, 275, 410, 685, 1145], [20, 85, 115, 170, 255, 430, 715]] },
+      '1.2': { n: 'Nhóm 1.2: A216 WCC, A352 LCC (tới 750 °F)', v: [
+        [290, 750, 1000, 1500, 2250, 3750, 6250], [260, 750, 1000, 1500, 2250, 3750, 6250], [230, 730, 970, 1455, 2185, 3640, 6070],
+        [200, 705, 940, 1405, 2110, 3520, 5865], [170, 665, 885, 1330, 1995, 3325, 5540], [140, 615, 825, 1235, 1850, 3085, 5145],
+        [125, 590, 785, 1175, 1765, 2940, 4905], [110, 555, 740, 1110, 1665, 2775, 4630], [95, 505, 675, 1015, 1520, 2535, 4230]] },
+      '2.2': { n: 'Nhóm 2.2: F316, CF8M, A240 316 (tới 800 °F)', v: [
+        [275, 720, 960, 1440, 2160, 3600, 6000], [235, 620, 825, 1240, 1860, 3095, 5160], [215, 560, 745, 1120, 1680, 2795, 4660],
+        [195, 515, 685, 1025, 1540, 2570, 4280], [170, 480, 635, 955, 1435, 2390, 3980], [140, 450, 600, 900, 1355, 2255, 3760],
+        [125, 440, 590, 885, 1325, 2210, 3680], [110, 435, 580, 870, 1305, 2170, 3620], [95, 425, 570, 855, 1280, 2135, 3560],
+        [80, 420, 565, 845, 1265, 2110, 3520]] }
+    }
+  };
+  function b165rate(g, ci, T) {
+    var v = B165.g[g].v, Ts = B165.T, t = Math.max(T, 100);
+    if (t > Ts[v.length - 1]) return null;
+    for (var i = 0; i < v.length - 1; i++) if (t <= Ts[i + 1]) return v[i][ci] + (v[i + 1][ci] - v[i][ci]) * (t - Ts[i]) / (Ts[i + 1] - Ts[i]);
+    return v[v.length - 1][ci];
+  }
+  SIMS['b165-calc'] = function (el) {
+    var opts = Object.keys(B165.g).map(function (k) { return '<option value="' + k + '">' + B165.g[k].n + '</option>'; }).join('');
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Nhóm vật liệu (Table 1.1-1)</span><select name="g">' + opts + '</select></label>' +
+      field('T', 'Nhiệt độ thiết kế (°F)', '650') + field('P', 'Áp suất thiết kế (psig)', '600') +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function go() {
+      var g = f.g.value, T = num(f, 'T'), P = num(f, 'P'), rows = '', pick = null;
+      B165.C.forEach(function (c, i) {
+        var rt = b165rate(g, i, T), ok = rt !== null && rt >= P;
+        if (ok && pick === null) pick = i;
+        rows += '<tr><td>Class ' + c + '</td><td>' + (rt === null ? 'ngoài bảng' : r(rt, 0) + ' psig') + '</td><td>' + (ok ? '✓' : '') + '</td></tr>';
+      });
+      var html = '<table><thead><tr><th>Class</th><th>Định mức ở ' + T + ' °F (nội suy)</th><th>≥ P</th></tr></thead><tbody>' + rows + '</tbody></table>';
+      if (pick !== null) {
+        var c = B165.C[pick], v = B165.g[g].v, Tmax = null;
+        for (var k = 0; k < v.length; k++) { if (v[k][pick] >= P) Tmax = B165.T[k]; else { if (k > 0) Tmax = B165.T[k - 1] + (B165.T[k] - B165.T[k - 1]) * (v[k - 1][pick] - P) / (v[k - 1][pick] - v[k][pick]); break; } }
+        var r100 = v[0][pick], ht = Math.ceil(1.5 * r100 / 25) * 25;
+        html += '<ol><li>Class nhỏ nhất đủ chịu ' + P + ' psig ở ' + T + ' °F: <b>Class ' + c + '</b></li>' +
+          '<li>Với Class ' + c + ' ở ' + P + ' psig, nhiệt độ cao nhất (nội suy): <b>' + r(Tmax, 0) + ' °F</b></li>' +
+          '<li>Định mức ở 100 °F: ' + r100 + ' psig. 1,5 lần làm tròn lên bội số 25 psi: <b>' + ht + ' psig</b> (mức thử vỏ phụ kiện §8.2.2; cũng là mức thử hệ thống tối đa theo bản 2020, cần kiểm chứng). Bản 2025 §2.6 cho phép thử hệ thống tới 1,6 lần = <b>' + r(1.6 * r100, 0) + ' psig</b>.</li></ol>';
+      } else html += '<p class="warn">Không class nào trong bảng đủ chịu áp suất này ở nhiệt độ này.</p>';
+      out.innerHTML = html + '<p class="small">Số liệu bảng B16.5-2025 (nhóm 1.1 trùng các giá trị quen thuộc của bản 2020; kỳ thi dùng bản 2020, các nhóm khác cần kiểm chứng). Không nội suy giữa các class. Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';
