@@ -1332,5 +1332,1455 @@
   "explain_vi": "§345.2.4(a).",
   "ref": "ASME B31.3-2024 §345.2.4",
   "verify": false
+ },
+ {
+  "id": "M4-Q047",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 1,
+  "stem": "A carbon steel has a letter (A, B, C or D) in the Min. Temp. column of Table A-1. The minimum temperature without impact testing is found from:",
+  "stem_vi": "Thép cacbon có chữ (A, B, C, D) ở cột Min. Temp. của Table A-1. Nhiệt độ tối thiểu không cần thử va đập tra từ:",
+  "options": [
+   "Table 323.3.5-1 using the specified tensile strength",
+   "Table 330.1.1-1 using the P-Number of the material",
+   "Figure 323.2.2-1 (Table 323.2.2-2) using nominal thickness",
+   "Table C-1C using the design minimum temperature"
+  ],
+  "options_vi": [
+   "Table 323.3.5-1 theo độ bền kéo quy định",
+   "Table 330.1.1-1 theo số P-No. của vật liệu",
+   "Figure 323.2.2-1 (Table 323.2.2-2) theo chiều dày danh nghĩa",
+   "Table C-1C theo nhiệt độ thiết kế thấp nhất"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§323.2.2(e): chữ trong cột Min. Temp. → đường cong Figure 323.2.2-1, dạng bảng là Table 323.2.2-2.",
+  "ref": "ASME B31.3-2024 §323.2.2(e)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q048",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Using Table 323.2.2-2, the lowest exemption temperature for a curve B material with nominal thickness 0.750 in. is:",
+  "stem_vi": "Theo Table 323.2.2-2, nhiệt độ miễn thử thấp nhất của vật liệu đường cong B, chiều dày danh nghĩa 0,750 in là:",
+  "options": [
+   "−15 °F",
+   "33 °F",
+   "−20 °F",
+   "15 °F"
+  ],
+  "options_vi": [
+   "−15 °F",
+   "33 °F",
+   "−20 °F",
+   "15 °F"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Tra hàng 0,750 in, cột B.",
+  "ref": "ASME B31.3-2024 Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q049",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Using Table 323.2.2-2, the lowest exemption temperature for a curve C material with nominal thickness 1.000 in. is:",
+  "stem_vi": "Theo Table 323.2.2-2, nhiệt độ miễn thử thấp nhất của vật liệu đường cong C, chiều dày danh nghĩa 1,000 in là:",
+  "options": [
+   "−3 °F",
+   "−15 °F",
+   "33 °F",
+   "−30 °F"
+  ],
+  "options_vi": [
+   "−3 °F",
+   "−15 °F",
+   "33 °F",
+   "−30 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Tra hàng 1,000 in, cột C.",
+  "ref": "ASME B31.3-2024 Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q050",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Using Table 323.2.2-2, the lowest exemption temperature for a curve A material with nominal thickness 0.375 in. is:",
+  "stem_vi": "Theo Table 323.2.2-2, nhiệt độ miễn thử thấp nhất của vật liệu đường cong A, chiều dày danh nghĩa 0,375 in là:",
+  "options": [
+   "32 °F",
+   "18 °F",
+   "−20 °F",
+   "−55 °F"
+  ],
+  "options_vi": [
+   "32 °F",
+   "18 °F",
+   "−20 °F",
+   "−55 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Tra hàng 0,375 in, cột A.",
+  "ref": "ASME B31.3-2024 Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q051",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Using Table 323.2.2-2, the lowest exemption temperature for a curve D material with nominal thickness 2.000 in. is:",
+  "stem_vi": "Theo Table 323.2.2-2, nhiệt độ miễn thử thấp nhất của vật liệu đường cong D, chiều dày danh nghĩa 2,000 in là:",
+  "options": [
+   "26 °F",
+   "11 °F",
+   "−4 °F",
+   "−30 °F"
+  ],
+  "options_vi": [
+   "26 °F",
+   "11 °F",
+   "−4 °F",
+   "−30 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Tra hàng 2,000 in, cột D.",
+  "ref": "ASME B31.3-2024 Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q052",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Curve B pipe, 0.75 in. nominal wall, design minimum temperature 0 °F, stress ratio above 0.3 and no reduction taken. Impact testing of the base metal is:",
+  "stem_vi": "Ống đường cong B, dày danh nghĩa 0,75 in, nhiệt độ thiết kế thấp nhất 0 °F, tỉ số ứng suất trên 0,3, không áp dụng giảm. Thử va đập vật liệu gốc:",
+  "options": [
+   "not required, because curve B materials are always exempt above −20 °F",
+   "not required, because 0 °F is warmer than the −20 °F exemption temperature",
+   "required only for the welds, because the base metal is exempt to −55 °F",
+   "required, because 0 °F is colder than the 15 °F exemption temperature"
+  ],
+  "options_vi": [
+   "không cần, vì vật liệu đường cong B luôn miễn thử trên −20 °F",
+   "không cần, vì 0 °F ấm hơn nhiệt độ miễn thử −20 °F",
+   "chỉ bắt buộc cho mối hàn, vì vật liệu gốc được miễn tới −55 °F",
+   "bắt buộc, vì 0 °F lạnh hơn nhiệt độ miễn thử 15 °F"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 323.2.2-2: B, 0,75 in → 15 °F. 0 °F lạnh hơn → phải thử.",
+  "ref": "ASME B31.3-2024 §323.2.2(e), Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q053",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "For steels, impact testing is not required (including welds) when the stress ratio is 0.3 or less, para. 323.2.2(c) applies, and the design minimum temperature is warmer than or equal to:",
+  "stem_vi": "Với thép, không cần thử va đập (kể cả mối hàn) khi tỉ số ứng suất ≤ 0,3, thoả §323.2.2(c), và nhiệt độ thiết kế thấp nhất ấm hơn hoặc bằng:",
+  "options": [
+   "−155 °F (−104 °C)",
+   "−320 °F (−196 °C)",
+   "−55 °F (−48 °C)",
+   "−20 °F (−29 °C)"
+  ],
+  "options_vi": [
+   "−155 °F (−104 °C)",
+   "−320 °F (−196 °C)",
+   "−55 °F (−48 °C)",
+   "−20 °F (−29 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§323.2.2(g).",
+  "ref": "ASME B31.3-2024 §323.2.2(g)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q054",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "Using the stress-ratio reduction of Figure 323.2.2-2, the minimum temperature of a carbon steel not qualified by impact testing may be reduced to no colder than:",
+  "stem_vi": "Dùng mức giảm theo tỉ số ứng suất ở Figure 323.2.2-2, nhiệt độ tối thiểu của thép cacbon chưa thử va đập được hạ nhưng không lạnh hơn:",
+  "options": [
+   "0 °F (−18 °C)",
+   "−55 °F (−48 °C)",
+   "−155 °F (−104 °C)",
+   "−20 °F (−29 °C)"
+  ],
+  "options_vi": [
+   "0 °F (−18 °C)",
+   "−55 °F (−48 °C)",
+   "−155 °F (−104 °C)",
+   "−20 °F (−29 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§323.2.2(h).",
+  "ref": "ASME B31.3-2024 §323.2.2(h)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q055",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 1,
+  "stem": "For steel materials, welds require impact testing if either base metal requires it, or if the design minimum temperature is colder than:",
+  "stem_vi": "Với thép, mối hàn phải thử va đập nếu một trong hai vật liệu gốc phải thử, hoặc nhiệt độ thiết kế thấp nhất lạnh hơn:",
+  "options": [
+   "32 °F (0 °C)",
+   "−55 °F (−48 °C)",
+   "−20 °F (−29 °C)",
+   "0 °F (−18 °C)"
+  ],
+  "options_vi": [
+   "32 °F (0 °C)",
+   "−55 °F (−48 °C)",
+   "−20 °F (−29 °C)",
+   "0 °F (−18 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§323.2.2(f).",
+  "ref": "ASME B31.3-2024 §323.2.2(f)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q056",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 1,
+  "stem": "Impact tests are not required when the maximum obtainable Charpy specimen has a width along the notch of less than:",
+  "stem_vi": "Không cần thử va đập khi mẫu Charpy lớn nhất lấy được có bề rộng dọc rãnh nhỏ hơn:",
+  "options": [
+   "5 mm (0.197 in.)",
+   "3.3 mm (0.131 in.)",
+   "10 mm (0.394 in.)",
+   "2.5 mm (0.098 in.)"
+  ],
+  "options_vi": [
+   "5 mm (0.197 in.)",
+   "3.3 mm (0.131 in.)",
+   "10 mm (0.394 in.)",
+   "2.5 mm (0.098 in.)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 323.2.2-1, Notes (4), (5).",
+  "ref": "ASME B31.3-2024 Table 323.2.2-1 Notes",
+  "verify": false
+ },
+ {
+  "id": "M4-Q057",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "For carbon steel with SMTS ≤ 65 ksi (fully deoxidized), the minimum average Charpy energy for three standard specimens is:",
+  "stem_vi": "Thép cacbon SMTS ≤ 65 ksi (khử ô xy hoàn toàn), năng lượng Charpy trung bình tối thiểu của 3 mẫu chuẩn là:",
+  "options": [
+   "13 ft-lbf (18 J)",
+   "15 ft-lbf (20 J)",
+   "10 ft-lbf (14 J)",
+   "20 ft-lbf (27 J)"
+  ],
+  "options_vi": [
+   "13 ft-lbf (18 J)",
+   "15 ft-lbf (20 J)",
+   "10 ft-lbf (14 J)",
+   "20 ft-lbf (27 J)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 323.3.5-1 (nhãn cột cần đối chiếu PDF).",
+  "ref": "ASME B31.3-2024 Table 323.3.5-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q058",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 2,
+  "stem": "For steels with SMTS of 95 ksi or more, the Charpy acceptance criterion is a minimum lateral expansion of:",
+  "stem_vi": "Thép có SMTS từ 95 ksi trở lên, tiêu chí Charpy là độ giãn ngang tối thiểu:",
+  "options": [
+   "0.010 in. (0.25 mm)",
+   "0.015 in. (0.38 mm)",
+   "0.030 in. (0.76 mm)",
+   "0.025 in. (0.64 mm)"
+  ],
+  "options_vi": [
+   "0.010 in. (0.25 mm)",
+   "0.015 in. (0.38 mm)",
+   "0.030 in. (0.76 mm)",
+   "0.025 in. (0.64 mm)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 323.3.5-1.",
+  "ref": "ASME B31.3-2024 Table 323.3.5-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q059",
+  "lesson": "M4.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "impact",
+  "diff": 1,
+  "stem": "For impact testing exemption by curve, thicker material of the same curve has a lowest exemption temperature that is:",
+  "stem_vi": "Với miễn thử theo đường cong, vật liệu dày hơn cùng đường cong có nhiệt độ miễn thử thấp nhất:",
+  "options": [
+   "lower (colder), so impact testing is less likely required",
+   "unchanged, since the curve depends only on the material grade",
+   "higher (warmer), so impact testing is more likely required",
+   "lower for curves A and B and higher for curves C and D"
+  ],
+  "options_vi": [
+   "thấp hơn (lạnh hơn), nên ít phải thử va đập hơn",
+   "không đổi, vì đường cong chỉ phụ thuộc mác vật liệu",
+   "cao hơn (ấm hơn), nên dễ phải thử va đập hơn",
+   "thấp hơn với đường A, B và cao hơn với đường C, D"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 323.2.2-2: giá trị tăng dần theo chiều dày ở mọi đường cong.",
+  "ref": "ASME B31.3-2024 Table 323.2.2-2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q060",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "Minimum preheat for P-No. 1 carbon steel, greater nominal thickness 1.25 in., carbon content 0.32 %:",
+  "stem_vi": "Gia nhiệt tối thiểu cho thép cacbon P-No. 1, chiều dày danh nghĩa lớn hơn 1,25 in, hàm lượng C 0,32 %:",
+  "options": [
+   "50 °F (10 °C)",
+   "250 °F (120 °C)",
+   "300 °F (150 °C)",
+   "200 °F (95 °C)"
+  ],
+  "options_vi": [
+   "50 °F (10 °C)",
+   "250 °F (120 °C)",
+   "300 °F (150 °C)",
+   "200 °F (95 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 330.1.1-1: P-No. 1, > 1 in và C > 0,30 % → 200 °F.",
+  "ref": "ASME B31.3-2024 Table 330.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q061",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "Minimum preheat for P-No. 1 carbon steel, greater nominal thickness 0.875 in., carbon content 0.32 %:",
+  "stem_vi": "Gia nhiệt tối thiểu cho thép cacbon P-No. 1, chiều dày danh nghĩa lớn hơn 0,875 in, C 0,32 %:",
+  "options": [
+   "50 °F (10 °C)",
+   "200 °F (95 °C)",
+   "100 °F (38 °C)",
+   "250 °F (120 °C)"
+  ],
+  "options_vi": [
+   "50 °F (10 °C)",
+   "200 °F (95 °C)",
+   "100 °F (38 °C)",
+   "250 °F (120 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Không quá 1 in → 50 °F, bất kể cacbon.",
+  "ref": "ASME B31.3-2024 Table 330.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q062",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "Minimum preheat for a P-No. 5A material with SMTS of 60 ksi:",
+  "stem_vi": "Gia nhiệt tối thiểu cho vật liệu P-No. 5A có SMTS 60 ksi:",
+  "options": [
+   "200 °F (95 °C)",
+   "300 °F (150 °C)",
+   "250 °F (120 °C)",
+   "400 °F (200 °C)"
+  ],
+  "options_vi": [
+   "200 °F (95 °C)",
+   "300 °F (150 °C)",
+   "250 °F (120 °C)",
+   "400 °F (200 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "P-No. 5A/5B: SMTS ≤ 60 ksi → 300 °F; > 60 ksi → 400 °F.",
+  "ref": "ASME B31.3-2024 Table 330.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q063",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "A P-No. 1 pipe (0.5 in., C 0.20 %) is welded to a P-No. 4 fitting. The minimum preheat is:",
+  "stem_vi": "Ống P-No. 1 (0,5 in, C 0,20 %) hàn với phụ kiện P-No. 4. Gia nhiệt tối thiểu là:",
+  "options": [
+   "150 °F (65 °C)",
+   "50 °F (10 °C)",
+   "250 °F (120 °C)",
+   "200 °F (95 °C)"
+  ],
+  "options_vi": [
+   "150 °F (65 °C)",
+   "50 °F (10 °C)",
+   "250 °F (120 °C)",
+   "200 °F (95 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Khác P-No. → dùng mức cao hơn: P-No. 4 là 250 °F.",
+  "ref": "ASME B31.3-2024 §330.1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q064",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The preheat zone shall extend beyond each edge of the weld at least:",
+  "stem_vi": "Vùng gia nhiệt phải kéo dài ra mỗi bên mép mối hàn ít nhất:",
+  "options": [
+   "1 in. or 2 times the greater nominal thickness, whichever is greater",
+   "6 in. or 3 times the thinner nominal thickness, whichever is greater",
+   "3 in. or 1.5 times the greater nominal thickness, whichever is less",
+   "3 in. or 1.5 times the greater nominal thickness, whichever is greater"
+  ],
+  "options_vi": [
+   "1 in hoặc 2 lần chiều dày danh nghĩa lớn hơn, lấy số lớn hơn",
+   "6 in hoặc 3 lần chiều dày danh nghĩa nhỏ hơn, lấy số lớn hơn",
+   "3 in hoặc 1,5 lần chiều dày danh nghĩa lớn hơn, lấy số nhỏ hơn",
+   "3 in hoặc 1,5 lần chiều dày danh nghĩa lớn hơn, lấy số lớn hơn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§330.1.3.",
+  "ref": "ASME B31.3-2024 §330.1.3",
+  "verify": false
+ },
+ {
+  "id": "M4-Q065",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 1,
+  "stem": "The PWHT holding temperature range for P-No. 1 materials is:",
+  "stem_vi": "Khoảng nhiệt độ giữ PWHT cho vật liệu P-No. 1 là:",
+  "options": [
+   "1,100–1,200 °F (595–650 °C)",
+   "1,000–1,100 °F (540–595 °C)",
+   "1,250–1,400 °F (675–760 °C)",
+   "1,200–1,300 °F (650–705 °C)"
+  ],
+  "options_vi": [
+   "1,100–1,200 °F (595–650 °C)",
+   "1,000–1,100 °F (540–595 °C)",
+   "1,250–1,400 °F (675–760 °C)",
+   "1,200–1,300 °F (650–705 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 331.1.1-1.",
+  "ref": "ASME B31.3-2024 Table 331.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q066",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "The PWHT holding temperature range for P-No. 5B materials is:",
+  "stem_vi": "Khoảng nhiệt độ giữ PWHT cho vật liệu P-No. 5B là:",
+  "options": [
+   "1,200–1,300 °F (650–705 °C)",
+   "1,250–1,400 °F (675–760 °C)",
+   "1,400–1,475 °F (760–800 °C)",
+   "1,100–1,200 °F (595–650 °C)"
+  ],
+  "options_vi": [
+   "1,200–1,300 °F (650–705 °C)",
+   "1,250–1,400 °F (675–760 °C)",
+   "1,400–1,475 °F (760–800 °C)",
+   "1,100–1,200 °F (595–650 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 331.1.1-1.",
+  "ref": "ASME B31.3-2024 Table 331.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q067",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 1,
+  "stem": "For P-No. 8 austenitic stainless steel, Table 331.1.1-1 requires PWHT:",
+  "stem_vi": "Với thép không gỉ austenit P-No. 8, Table 331.1.1-1 yêu cầu PWHT:",
+  "options": [
+   "1,900 °F solution anneal over 3/4 in.",
+   "1,400–1,475 °F over 1/2 in. thick",
+   "none (PWHT is not required)",
+   "1,100–1,200 °F for all thicknesses"
+  ],
+  "options_vi": [
+   "ủ hoà tan 1.900 °F khi dày trên 3/4 in",
+   "1.400–1.475 °F khi dày trên 1/2 in",
+   "không yêu cầu",
+   "1.100–1.200 °F cho mọi chiều dày"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 331.1.1-1: P-No. 8 không yêu cầu.",
+  "ref": "ASME B31.3-2024 Table 331.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q068",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 3,
+  "stem": "The minimum PWHT holding time for a P-No. 1 weld with control thickness 3 in. is:",
+  "stem_vi": "Thời gian giữ PWHT tối thiểu cho mối hàn P-No. 1 có chiều dày kiểm soát 3 in là:",
+  "options": [
+   "3 h 15 min",
+   "3 h",
+   "2 h",
+   "2 h 15 min"
+  ],
+  "options_vi": [
+   "3 h 15 min",
+   "3 h",
+   "2 h",
+   "2 h 15 min"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Trên 2 in: 2 h + 15 min cho mỗi inch vượt 2 in → 2 h 15 min.",
+  "ref": "ASME B31.3-2024 Table 331.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q069",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "The minimum PWHT holding time for a P-No. 1 weld with control thickness 0.75 in. is:",
+  "stem_vi": "Thời gian giữ PWHT tối thiểu cho mối hàn P-No. 1 có chiều dày kiểm soát 0,75 in là:",
+  "options": [
+   "45 min",
+   "2 h",
+   "15 min",
+   "1 h"
+  ],
+  "options_vi": [
+   "45 min",
+   "2 h",
+   "15 min",
+   "1 h"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "1 h/in, tối thiểu 15 min → 0,75 h = 45 min.",
+  "ref": "ASME B31.3-2024 Table 331.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q070",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "For PWHT, the control thickness is:",
+  "stem_vi": "Với PWHT, chiều dày kiểm soát là:",
+  "options": [
+   "the greater of the weld thickness and the material thickness",
+   "the lesser of the weld thickness and the material thickness",
+   "the minimum required thickness tm of the thinner component",
+   "the nominal thickness of the thicker component at the joint"
+  ],
+  "options_vi": [
+   "số lớn hơn giữa chiều dày mối hàn và chiều dày vật liệu",
+   "số nhỏ hơn giữa chiều dày mối hàn và chiều dày vật liệu",
+   "chiều dày tối thiểu yêu cầu tm của chi tiết mỏng hơn",
+   "chiều dày danh nghĩa của chi tiết dày hơn tại mối nối"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§331.1.3. Chiều dày chi tiết dày hơn là cách tra gia nhiệt, không phải PWHT.",
+  "ref": "ASME B31.3-2024 §331.1.3",
+  "verify": false
+ },
+ {
+  "id": "M4-Q071",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "A P-No. 1 Gr. 1 weld cannot reach 1,100 °F. Using Table 331.1.2-1 at 1,000 °F (100 °F below minimum), the minimum holding time for 1 in. is:",
+  "stem_vi": "Mối hàn P-No. 1 Gr. 1 không đạt được 1.100 °F. Theo Table 331.1.2-1 ở 1.000 °F (hạ 100 °F), thời gian giữ tối thiểu cho 1 in là:",
+  "options": [
+   "1 h",
+   "10 h",
+   "4 h",
+   "2 h"
+  ],
+  "options_vi": [
+   "1 h",
+   "10 h",
+   "4 h",
+   "2 h"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Hạ 50 °F → 2 h; 100 °F → 4 h; 150 °F → 10 h; 200 °F → 20 h.",
+  "ref": "ASME B31.3-2024 Table 331.1.2-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q072",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 3,
+  "stem": "Alternate PWHT temperatures more than 100 °F below the minimum (Table 331.1.2-1) are permitted only for:",
+  "stem_vi": "Nhiệt độ PWHT thay thế thấp hơn mức tối thiểu quá 100 °F (Table 331.1.2-1) chỉ cho phép với:",
+  "options": [
+   "P-Nos. 4, 5A and 5B",
+   "P-No. 3 and P-No. 4",
+   "P-Nos. 1 and 3, all groups",
+   "P-No. 1, Group Nos. 1 and 2"
+  ],
+  "options_vi": [
+   "P-Nos. 4, 5A and 5B",
+   "P-No. 3 and P-No. 4",
+   "P-Nos. 1 and 3, all groups",
+   "P-No. 1, Group Nos. 1 and 2"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Ghi chú của Table 331.1.2-1.",
+  "ref": "ASME B31.3-2024 Table 331.1.2-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q073",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "Which material has no PWHT exemption in Table 331.1.3-1?",
+  "stem_vi": "Vật liệu nào không có miễn trừ PWHT trong Table 331.1.3-1?",
+  "options": [
+   "P-No. 5B",
+   "P-No. 1",
+   "P-No. 3",
+   "P-No. 4"
+  ],
+  "options_vi": [
+   "P-No. 5B",
+   "P-No. 1",
+   "P-No. 3",
+   "P-No. 4"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "P-No. 5B: không có miễn trừ.",
+  "ref": "ASME B31.3-2024 Table 331.1.3-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q074",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "A P-No. 1 weld, 1.25 in. nominal thickness, made with multilayer passes, is exempt from PWHT if it was preheated to at least:",
+  "stem_vi": "Mối hàn P-No. 1 dày danh nghĩa 1,25 in, hàn nhiều lớp, được miễn PWHT nếu đã gia nhiệt tối thiểu:",
+  "options": [
+   "300 °F (150 °C)",
+   "200 °F (95 °C)",
+   "50 °F (10 °C)",
+   "250 °F (120 °C)"
+  ],
+  "options_vi": [
+   "300 °F (150 °C)",
+   "200 °F (95 °C)",
+   "50 °F (10 °C)",
+   "250 °F (120 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 331.1.3-1, P-No. 1.",
+  "ref": "ASME B31.3-2024 Table 331.1.3-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q075",
+  "lesson": "M4.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pwht",
+  "diff": 3,
+  "stem": "Above 600 °F, the PWHT heating rate for a 2 in. thick component shall not exceed:",
+  "stem_vi": "Trên 600 °F, tốc độ nung PWHT cho chi tiết dày 2 in không vượt:",
+  "options": [
+   "1,200 °F/h",
+   "300 °F/h",
+   "600 °F/h",
+   "400 °F/h"
+  ],
+  "options_vi": [
+   "1,200 °F/h",
+   "300 °F/h",
+   "600 °F/h",
+   "400 °F/h"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "600 ÷ (2/2) = 600 °F/h, và không bao giờ quá 600 °F/h.",
+  "ref": "ASME B31.3-2024 §331.1.4",
+  "verify": false
+ },
+ {
+  "id": "M4-Q076",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "A 250 ft carbon steel line goes from 70 °F to 400 °F. Using Table C-1C, the length change is about:",
+  "stem_vi": "Đường ống thép cacbon dài 250 ft chuyển từ 70 °F lên 400 °F. Theo Table C-1C, độ thay đổi chiều dài khoảng:",
+  "options": [
+   "14.00 in.",
+   "0.58 in.",
+   "9.52 in.",
+   "7.00 in."
+  ],
+  "options_vi": [
+   "14,00 in",
+   "0,58 in",
+   "9,52 in",
+   "7,00 in"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "ΔL = (2.8 − 0) × 250/100 = 7,00 in.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q077",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "A 100 ft carbon steel line goes from 200 °F to 500 °F. Using Table C-1C, the length change is about:",
+  "stem_vi": "Đường ống thép cacbon dài 100 ft chuyển từ 200 °F lên 500 °F. Theo Table C-1C, độ thay đổi chiều dài khoảng:",
+  "options": [
+   "2.70 in.",
+   "3.70 in.",
+   "0.23 in.",
+   "4.70 in."
+  ],
+  "options_vi": [
+   "2,70 in",
+   "3,70 in",
+   "0,23 in",
+   "4,70 in"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "ΔL = (3.7 − 1.0) × 100/100 = 2,70 in.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q078",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "A 150 ft austenitic stainless steel line goes from 70 °F to 300 °F. Using Table C-1C, the length change is about:",
+  "stem_vi": "Đường ống thép không gỉ austenit dài 150 ft chuyển từ 70 °F lên 300 °F. Theo Table C-1C, độ thay đổi chiều dài khoảng:",
+  "options": [
+   "7.50 in.",
+   "3.75 in.",
+   "0.31 in.",
+   "5.10 in."
+  ],
+  "options_vi": [
+   "7,50 in",
+   "3,75 in",
+   "0,31 in",
+   "5,10 in"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "ΔL = (2.5 − 0) × 150/100 = 3,75 in.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q079",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "A 80 ft carbon steel line goes from 300 °F to 600 °F. Using Table C-1C, the length change is about:",
+  "stem_vi": "Đường ống thép cacbon dài 80 ft chuyển từ 300 °F lên 600 °F. Theo Table C-1C, độ thay đổi chiều dài khoảng:",
+  "options": [
+   "3.76 in.",
+   "5.28 in.",
+   "2.24 in.",
+   "0.19 in."
+  ],
+  "options_vi": [
+   "3,76 in",
+   "5,28 in",
+   "2,24 in",
+   "0,19 in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "ΔL = (4.7 − 1.9) × 80/100 = 2,24 in.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q080",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 1,
+  "stem": "Table C-1C values of total linear thermal expansion are referenced to a base temperature of:",
+  "stem_vi": "Giá trị tổng giãn nở tuyến tính trong Table C-1C lấy mốc nhiệt độ:",
+  "options": [
+   "the installation temperature",
+   "100 °F (38 °C)",
+   "32 °F (0 °C)",
+   "70 °F (21 °C)"
+  ],
+  "options_vi": [
+   "the installation temperature",
+   "100 °F (38 °C)",
+   "32 °F (0 °C)",
+   "70 °F (21 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table C-1C: giữa 70 °F và nhiệt độ chỉ định.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q081",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "Compared with carbon steel over the same temperature change, austenitic stainless steel piping expands:",
+  "stem_vi": "So với thép cacbon cùng mức thay đổi nhiệt độ, ống thép không gỉ austenit giãn nở:",
+  "options": [
+   "more, roughly 1.3 to 1.4 times as much",
+   "about the same amount",
+   "less, roughly 0.7 times as much",
+   "more, roughly 2 to 3 times as much"
+  ],
+  "options_vi": [
+   "nhiều hơn, khoảng 1,3 đến 1,4 lần",
+   "gần như bằng nhau",
+   "ít hơn, khoảng 0,7 lần",
+   "nhiều hơn, khoảng 2 đến 3 lần"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Ở 400 °F: 3,8 so với 2,8 in/100 ft ≈ 1,36 lần.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q082",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 2,
+  "stem": "Using Table C-1C (carbon steel: 1.9 in./100 ft at 300 °F, 2.8 in./100 ft at 400 °F), the value at 350 °F by linear interpolation is:",
+  "stem_vi": "Theo Table C-1C (thép cacbon: 1,9 in/100 ft ở 300 °F, 2,8 ở 400 °F), nội suy tuyến tính ở 350 °F được:",
+  "options": [
+   "2.15 in./100 ft",
+   "2.35 in./100 ft",
+   "1.90 in./100 ft",
+   "2.80 in./100 ft"
+  ],
+  "options_vi": [
+   "2.15 in./100 ft",
+   "2.35 in./100 ft",
+   "1.90 in./100 ft",
+   "2.80 in./100 ft"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "1,9 + 0,9 × 50/100 = 2,35.",
+  "ref": "ASME B31.3-2024 Table C-1C",
+  "verify": false
+ },
+ {
+  "id": "M4-Q083",
+  "lesson": "M4.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "expansion",
+  "diff": 1,
+  "stem": "Per §319.1, a piping system shall have sufficient flexibility to prevent thermal expansion from causing all of the following EXCEPT:",
+  "stem_vi": "Theo §319.1, hệ thống ống phải đủ mềm dẻo để giãn nở nhiệt không gây ra các điều sau, NGOẠI TRỪ:",
+  "options": [
+   "leakage at joints such as flanges",
+   "detrimental stresses in connected equipment",
+   "internal corrosion under deposits at low points",
+   "failure of piping or supports from overstress"
+  ],
+  "options_vi": [
+   "rò rỉ ở mối nối như mặt bích",
+   "ứng suất có hại lên thiết bị nối với ống",
+   "ăn mòn bên trong dưới cặn ở điểm thấp",
+   "hư hỏng ống hoặc giá đỡ do quá ứng suất"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Ăn mòn dưới cặn không phải hệ quả của thiếu độ mềm dẻo.",
+  "ref": "ASME B31.3-2024 §319.1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q084",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "For Normal Fluid Service, random RT or UT is required on at least what portion of circumferential butt and miter groove welds?",
+  "stem_vi": "Với lưu chất thường, RT hoặc UT ngẫu nhiên áp dụng cho ít nhất bao nhiêu mối hàn giáp mối vòng và mối vát?",
+  "options": [
+   "5 % of the total project welds",
+   "10 % within each designated lot",
+   "20 % within each designated lot",
+   "5 % within each designated lot"
+  ],
+  "options_vi": [
+   "5 % of the total project welds",
+   "10 % within each designated lot",
+   "20 % within each designated lot",
+   "5 % within each designated lot"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§341.4.1(b)(1).",
+  "ref": "ASME B31.3-2024 §341.4.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q085",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "For Normal Fluid Service, the visual examination of completed welds shall cover:",
+  "stem_vi": "Với lưu chất thường, kiểm tra bằng mắt các mối hàn đã hoàn thành phải bao gồm:",
+  "options": [
+   "100 % of completed welds",
+   "10 % of completed welds",
+   "20 % of completed welds",
+   "5 % of completed welds"
+  ],
+  "options_vi": [
+   "100 % of completed welds",
+   "10 % of completed welds",
+   "20 % of completed welds",
+   "5 % of completed welds"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§341.4.1(a)(3), trừ chi tiết làm theo tiêu chuẩn liệt kê.",
+  "ref": "ASME B31.3-2024 §341.4.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q086",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "Piping in Category D Fluid Service requires, unless the engineering design specifies otherwise:",
+  "stem_vi": "Ống lưu chất Category D, trừ khi thiết kế quy định khác, yêu cầu:",
+  "options": [
+   "5 % random radiography",
+   "visual examination only",
+   "magnetic particle on all welds",
+   "100 % radiography of girth welds"
+  ],
+  "options_vi": [
+   "chụp phim ngẫu nhiên 5 %",
+   "chỉ kiểm tra bằng mắt",
+   "kiểm từ tính mọi mối hàn",
+   "chụp phim 100 % mối hàn vòng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§341.4.2.",
+  "ref": "ASME B31.3-2024 §341.4.2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q087",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "For piping under severe cyclic conditions, circumferential butt welds shall be examined by:",
+  "stem_vi": "Ống làm việc ở điều kiện chu kỳ khắc nghiệt, mối hàn giáp mối vòng phải kiểm tra bằng:",
+  "options": [
+   "20 % random radiography per lot",
+   "5 % random radiography per lot",
+   "100 % radiography (or 100 % UT if specified)",
+   "visual examination only"
+  ],
+  "options_vi": [
+   "chụp phim ngẫu nhiên 20 % mỗi lô",
+   "chụp phim ngẫu nhiên 5 % mỗi lô",
+   "chụp phim 100 % (hoặc UT 100 % nếu được quy định)",
+   "chỉ kiểm tra bằng mắt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§341.4.3(b).",
+  "ref": "ASME B31.3-2024 §341.4.3",
+  "verify": false
+ },
+ {
+  "id": "M4-Q088",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "A random radiograph in a designated lot reveals a defect. The next step under progressive sampling is to examine:",
+  "stem_vi": "Một phim chụp ngẫu nhiên trong lô phát hiện khuyết tật. Bước tiếp theo theo lấy mẫu luỹ tiến là kiểm tra:",
+  "options": [
+   "two additional joints by any welder in the same lot",
+   "all remaining joints in the lot by the same welder",
+   "one additional joint by the same welder in the same lot",
+   "two additional joints by the same welder in the same lot"
+  ],
+  "options_vi": [
+   "thêm 2 mối của bất kỳ thợ nào trong cùng lô",
+   "toàn bộ mối còn lại của cùng thợ trong lô",
+   "thêm 1 mối cùng thợ hàn trong cùng lô",
+   "thêm 2 mối cùng thợ hàn trong cùng lô"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§341.3.4(a).",
+  "ref": "ASME B31.3-2024 §341.3.4",
+  "verify": false
+ },
+ {
+  "id": "M4-Q089",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "In progressive sampling, the second set of additional joints also reveals a defect. The remaining unexamined joints in the lot shall be:",
+  "stem_vi": "Khi lấy mẫu luỹ tiến, đợt mối bổ sung thứ hai vẫn có khuyết tật. Các mối còn lại chưa kiểm trong lô phải:",
+  "options": [
+   "fully examined (repairing defects) or replaced",
+   "leak tested at 1.5 times design pressure",
+   "accepted after repair of the defective joints",
+   "sampled again at two joints per defect"
+  ],
+  "options_vi": [
+   "kiểm tra toàn bộ (sửa mối hỏng) hoặc thay mới",
+   "thử kín ở 1,5 lần áp suất thiết kế",
+   "được chấp nhận sau khi sửa các mối hỏng",
+   "lấy mẫu tiếp 2 mối cho mỗi mối hỏng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§341.3.4(e).",
+  "ref": "ASME B31.3-2024 §341.3.4(e)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q090",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "Acceptance criterion C (Normal Fluid Service girth weld) limits cumulative incomplete fusion and incomplete penetration to:",
+  "stem_vi": "Tiêu chí C (mối hàn vòng, lưu chất thường) giới hạn tổng chiều dài không ngấu và thiếu ngấu:",
+  "options": [
+   "1 in. in any 12 in. or 8 % of weld length, whichever is less",
+   "1.5 in. in any 6 in. or 25 % of weld length, whichever is less",
+   "zero; no incomplete fusion or penetration is permitted at all",
+   "1.5 in. in any 6 in. or 25 % of weld length, whichever is greater"
+  ],
+  "options_vi": [
+   "1 in trong 12 in bất kỳ hoặc 8 % chiều dài, lấy số nhỏ hơn",
+   "1,5 in trong 6 in bất kỳ hoặc 25 % chiều dài, lấy số nhỏ hơn",
+   "bằng 0; không cho phép không ngấu hay thiếu ngấu",
+   "1,5 in trong 6 in bất kỳ hoặc 25 % chiều dài, lấy số lớn hơn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Criterion Value Notes, ký hiệu C.",
+  "ref": "ASME B31.3-2024 Table 341.3.2-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q091",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "Maximum weld reinforcement height (criterion L) for a butt weld with Tw = 3/8 in.:",
+  "stem_vi": "Chiều cao gia cường tối đa (tiêu chí L) cho mối hàn giáp mối có Tw = 3/8 in:",
+  "options": [
+   "5/32 in. (4 mm)",
+   "1/16 in. (1.5 mm)",
+   "1/8 in. (3 mm)",
+   "3/16 in. (5 mm)"
+  ],
+  "options_vi": [
+   "5/32 in. (4 mm)",
+   "1/16 in. (1.5 mm)",
+   "1/8 in. (3 mm)",
+   "3/16 in. (5 mm)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Tw > 1/4 tới 1/2 in → 1/8 in.",
+  "ref": "ASME B31.3-2024 Table 341.3.2-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q092",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "Maximum weld reinforcement height (criterion L) for a butt weld with Tw = 1.25 in.:",
+  "stem_vi": "Chiều cao gia cường tối đa (tiêu chí L) cho mối hàn giáp mối có Tw = 1,25 in:",
+  "options": [
+   "1/8 in. (3 mm)",
+   "1/4 in. (6 mm)",
+   "5/32 in. (4 mm)",
+   "3/16 in. (5 mm)"
+  ],
+  "options_vi": [
+   "1/8 in. (3 mm)",
+   "1/4 in. (6 mm)",
+   "5/32 in. (4 mm)",
+   "3/16 in. (5 mm)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Tw > 1 in → 3/16 in.",
+  "ref": "ASME B31.3-2024 Table 341.3.2-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q093",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "In Table 341.3.2-1, a rounded indication is one whose maximum length is no more than:",
+  "stem_vi": "Trong Table 341.3.2-1, chỉ thị tròn là chỉ thị có chiều dài lớn nhất không quá:",
+  "options": [
+   "3 times its width",
+   "4 times its width",
+   "2 times its width",
+   "1/4 in. regardless of width"
+  ],
+  "options_vi": [
+   "3 times its width",
+   "4 times its width",
+   "2 times its width",
+   "1/4 in. regardless of width"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Criterion Value Notes, Note (2).",
+  "ref": "ASME B31.3-2024 Table 341.3.2-1 Note (2)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q094",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "For P-No. 4 and 5A materials, required examinations of welds are performed:",
+  "stem_vi": "Với vật liệu P-No. 4 và 5A, các kiểm tra mối hàn bắt buộc được thực hiện:",
+  "options": [
+   "before heat treatment, to allow repairs",
+   "after completion of heat treatment",
+   "after the leak test is completed",
+   "both before and after heat treatment"
+  ],
+  "options_vi": [
+   "trước xử lý nhiệt để còn kịp sửa",
+   "sau khi hoàn tất xử lý nhiệt",
+   "sau khi thử kín xong",
+   "cả trước và sau xử lý nhiệt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§341.3.1(a): P-No. 3, 4, 5A, 5B, 5C, 15E.",
+  "ref": "ASME B31.3-2024 §341.3.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q095",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 3,
+  "stem": "When a girth weld examined by RT intersects a longitudinal weld, the longitudinal weld shall also be examined for at least:",
+  "stem_vi": "Khi mối hàn vòng được chụp phim giao với mối hàn dọc, mối dọc cũng phải kiểm ít nhất:",
+  "options": [
+   "3 in. (75 mm) adjacent to the girth weld",
+   "its full length",
+   "1.5 in. (38 mm) adjacent to the girth weld",
+   "6 in. (150 mm) adjacent to the girth weld"
+  ],
+  "options_vi": [
+   "3 in. (75 mm) adjacent to the girth weld",
+   "its full length",
+   "1.5 in. (38 mm) adjacent to the girth weld",
+   "6 in. (150 mm) adjacent to the girth weld"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§341.4.1(b)(1).",
+  "ref": "ASME B31.3-2024 §341.4.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q096",
+  "lesson": "M4.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "If a pneumatic leak test is to be performed, the visual examination of threaded, bolted and mechanical joints shall cover:",
+  "stem_vi": "Nếu sẽ thử kín bằng khí nén, kiểm tra bằng mắt các mối ren, bu lông và cơ khí phải bao gồm:",
+  "options": [
+   "one joint of each type",
+   "10 % selected at random",
+   "5 % selected at random",
+   "all such joints"
+  ],
+  "options_vi": [
+   "one joint of each type",
+   "10 % selected at random",
+   "5 % selected at random",
+   "all such joints"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§341.4.1(a)(4).",
+  "ref": "ASME B31.3-2024 §341.4.1(a)(4)",
+  "verify": false
  }
 ]

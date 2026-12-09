@@ -53,11 +53,11 @@
     },
     {
       "id": "M4",
-      "title_vi": "ASME B31.3: Ej/Ec, chiều dày, blank, thử áp, va đập, nhiệt luyện, giãn nở",
+      "title_vi": "ASME B31.3: Ej/Ec, chiều dày, blank, thử áp, va đập, nhiệt luyện, giãn nở, kiểm tra mối hàn",
       "title_en": "ASME B31.3 calculations and rules",
       "bok": "I · II · III",
       "docs": "ASME B31.3",
-      "status": "draft"
+      "status": "reviewed"
     },
     {
       "id": "M5",

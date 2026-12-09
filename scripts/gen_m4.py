@@ -220,6 +220,238 @@ add('M4.3', 'leak', 'Externally pressured piping shall be leak tested at an inte
     'Ống chịu áp ngoài được thử bằng áp trong 1,5 lần chênh áp ngoài, nhưng không nhỏ hơn:', same('15 psig (105 kPa)'),
     [same('25 psig (170 kPa)'), same('10 psig (70 kPa)'), same('50 psig (345 kPa)')], '§345.2.4(a).', f'{R} §345.2.4', book='closed', diff=2)
 
+# ---------- M4.4 Impact testing ----------
+add('M4.4', 'impact', 'A carbon steel has a letter (A, B, C or D) in the Min. Temp. column of Table A-1. The minimum temperature without impact testing is found from:',
+    'Thép cacbon có chữ (A, B, C, D) ở cột Min. Temp. của Table A-1. Nhiệt độ tối thiểu không cần thử va đập tra từ:',
+    ('Figure 323.2.2-1 (Table 323.2.2-2) using nominal thickness', 'Figure 323.2.2-1 (Table 323.2.2-2) theo chiều dày danh nghĩa'),
+    [('Table 323.3.5-1 using the specified tensile strength', 'Table 323.3.5-1 theo độ bền kéo quy định'),
+     ('Table 330.1.1-1 using the P-Number of the material', 'Table 330.1.1-1 theo số P-No. của vật liệu'),
+     ('Table C-1C using the design minimum temperature', 'Table C-1C theo nhiệt độ thiết kế thấp nhất')],
+    '§323.2.2(e): chữ trong cột Min. Temp. → đường cong Figure 323.2.2-1, dạng bảng là Table 323.2.2-2.', f'{R} §323.2.2(e)', book='open', diff=1)
+for T, curve, val in [('0.750', 'B', '15 °F'), ('1.000', 'C', '−3 °F'), ('0.375', 'A', '18 °F'), ('2.000', 'D', '−4 °F')]:
+    alts = {'15 °F': ['−20 °F', '33 °F', '−15 °F'], '−3 °F': ['33 °F', '−15 °F', '−30 °F'], '18 °F': ['−20 °F', '32 °F', '−55 °F'], '−4 °F': ['26 °F', '−30 °F', '11 °F']}[val]
+    add('M4.4', 'impact', f'Using Table 323.2.2-2, the lowest exemption temperature for a curve {curve} material with nominal thickness {T} in. is:',
+        f'Theo Table 323.2.2-2, nhiệt độ miễn thử thấp nhất của vật liệu đường cong {curve}, chiều dày danh nghĩa {T.replace(".", ",")} in là:',
+        same(val), [same(a) for a in alts], f'Tra hàng {T.replace(".", ",")} in, cột {curve}.', f'{R} Table 323.2.2-2', book='open', diff=2)
+add('M4.4', 'impact', 'Curve B pipe, 0.75 in. nominal wall, design minimum temperature 0 °F, stress ratio above 0.3 and no reduction taken. Impact testing of the base metal is:',
+    'Ống đường cong B, dày danh nghĩa 0,75 in, nhiệt độ thiết kế thấp nhất 0 °F, tỉ số ứng suất trên 0,3, không áp dụng giảm. Thử va đập vật liệu gốc:',
+    ('required, because 0 °F is colder than the 15 °F exemption temperature', 'bắt buộc, vì 0 °F lạnh hơn nhiệt độ miễn thử 15 °F'),
+    [('not required, because 0 °F is warmer than the −20 °F exemption temperature', 'không cần, vì 0 °F ấm hơn nhiệt độ miễn thử −20 °F'),
+     ('not required, because curve B materials are always exempt above −20 °F', 'không cần, vì vật liệu đường cong B luôn miễn thử trên −20 °F'),
+     ('required only for the welds, because the base metal is exempt to −55 °F', 'chỉ bắt buộc cho mối hàn, vì vật liệu gốc được miễn tới −55 °F')],
+    'Table 323.2.2-2: B, 0,75 in → 15 °F. 0 °F lạnh hơn → phải thử.', f'{R} §323.2.2(e), Table 323.2.2-2', book='open', diff=2)
+add('M4.4', 'impact', 'For steels, impact testing is not required (including welds) when the stress ratio is 0.3 or less, para. 323.2.2(c) applies, and the design minimum temperature is warmer than or equal to:',
+    'Với thép, không cần thử va đập (kể cả mối hàn) khi tỉ số ứng suất ≤ 0,3, thoả §323.2.2(c), và nhiệt độ thiết kế thấp nhất ấm hơn hoặc bằng:',
+    same('−155 °F (−104 °C)'), [same('−55 °F (−48 °C)'), same('−20 °F (−29 °C)'), same('−320 °F (−196 °C)')],
+    '§323.2.2(g).', f'{R} §323.2.2(g)', book='closed', diff=2)
+add('M4.4', 'impact', 'Using the stress-ratio reduction of Figure 323.2.2-2, the minimum temperature of a carbon steel not qualified by impact testing may be reduced to no colder than:',
+    'Dùng mức giảm theo tỉ số ứng suất ở Figure 323.2.2-2, nhiệt độ tối thiểu của thép cacbon chưa thử va đập được hạ nhưng không lạnh hơn:',
+    same('−55 °F (−48 °C)'), [same('−20 °F (−29 °C)'), same('−155 °F (−104 °C)'), same('0 °F (−18 °C)')],
+    '§323.2.2(h).', f'{R} §323.2.2(h)', book='closed', diff=2)
+add('M4.4', 'impact', 'For steel materials, welds require impact testing if either base metal requires it, or if the design minimum temperature is colder than:',
+    'Với thép, mối hàn phải thử va đập nếu một trong hai vật liệu gốc phải thử, hoặc nhiệt độ thiết kế thấp nhất lạnh hơn:',
+    same('−20 °F (−29 °C)'), [same('0 °F (−18 °C)'), same('−55 °F (−48 °C)'), same('32 °F (0 °C)')],
+    '§323.2.2(f).', f'{R} §323.2.2(f)', book='closed', diff=1)
+add('M4.4', 'impact', 'Impact tests are not required when the maximum obtainable Charpy specimen has a width along the notch of less than:',
+    'Không cần thử va đập khi mẫu Charpy lớn nhất lấy được có bề rộng dọc rãnh nhỏ hơn:',
+    same('2.5 mm (0.098 in.)'), [same('5 mm (0.197 in.)'), same('3.3 mm (0.131 in.)'), same('10 mm (0.394 in.)')],
+    'Table 323.2.2-1, Notes (4), (5).', f'{R} Table 323.2.2-1 Notes', book='closed', diff=1)
+add('M4.4', 'impact', 'For carbon steel with SMTS ≤ 65 ksi (fully deoxidized), the minimum average Charpy energy for three standard specimens is:',
+    'Thép cacbon SMTS ≤ 65 ksi (khử ô xy hoàn toàn), năng lượng Charpy trung bình tối thiểu của 3 mẫu chuẩn là:',
+    same('13 ft-lbf (18 J)'), [same('10 ft-lbf (14 J)'), same('15 ft-lbf (20 J)'), same('20 ft-lbf (27 J)')],
+    'Table 323.3.5-1 (nhãn cột cần đối chiếu PDF).', f'{R} Table 323.3.5-1', book='open', diff=2)
+add('M4.4', 'impact', 'For steels with SMTS of 95 ksi or more, the Charpy acceptance criterion is a minimum lateral expansion of:',
+    'Thép có SMTS từ 95 ksi trở lên, tiêu chí Charpy là độ giãn ngang tối thiểu:',
+    same('0.015 in. (0.38 mm)'), [same('0.010 in. (0.25 mm)'), same('0.025 in. (0.64 mm)'), same('0.030 in. (0.76 mm)')],
+    'Table 323.3.5-1.', f'{R} Table 323.3.5-1', book='closed', diff=2)
+add('M4.4', 'impact', 'For impact testing exemption by curve, thicker material of the same curve has a lowest exemption temperature that is:',
+    'Với miễn thử theo đường cong, vật liệu dày hơn cùng đường cong có nhiệt độ miễn thử thấp nhất:',
+    ('higher (warmer), so impact testing is more likely required', 'cao hơn (ấm hơn), nên dễ phải thử va đập hơn'),
+    [('lower (colder), so impact testing is less likely required', 'thấp hơn (lạnh hơn), nên ít phải thử va đập hơn'),
+     ('unchanged, since the curve depends only on the material grade', 'không đổi, vì đường cong chỉ phụ thuộc mác vật liệu'),
+     ('lower for curves A and B and higher for curves C and D', 'thấp hơn với đường A, B và cao hơn với đường C, D')],
+    'Table 323.2.2-2: giá trị tăng dần theo chiều dày ở mọi đường cong.', f'{R} Table 323.2.2-2', book='closed', diff=1)
+
+# ---------- M4.5 Preheat / PWHT ----------
+add('M4.5', 'preheat', 'Minimum preheat for P-No. 1 carbon steel, greater nominal thickness 1.25 in., carbon content 0.32 %:',
+    'Gia nhiệt tối thiểu cho thép cacbon P-No. 1, chiều dày danh nghĩa lớn hơn 1,25 in, hàm lượng C 0,32 %:',
+    same('200 °F (95 °C)'), [same('50 °F (10 °C)'), same('250 °F (120 °C)'), same('300 °F (150 °C)')],
+    'Table 330.1.1-1: P-No. 1, > 1 in và C > 0,30 % → 200 °F.', f'{R} Table 330.1.1-1', book='open', diff=2)
+add('M4.5', 'preheat', 'Minimum preheat for P-No. 1 carbon steel, greater nominal thickness 0.875 in., carbon content 0.32 %:',
+    'Gia nhiệt tối thiểu cho thép cacbon P-No. 1, chiều dày danh nghĩa lớn hơn 0,875 in, C 0,32 %:',
+    same('50 °F (10 °C)'), [same('200 °F (95 °C)'), same('100 °F (38 °C)'), same('250 °F (120 °C)')],
+    'Không quá 1 in → 50 °F, bất kể cacbon.', f'{R} Table 330.1.1-1', book='open', diff=2)
+add('M4.5', 'preheat', 'Minimum preheat for a P-No. 5A material with SMTS of 60 ksi:',
+    'Gia nhiệt tối thiểu cho vật liệu P-No. 5A có SMTS 60 ksi:',
+    same('300 °F (150 °C)'), [same('400 °F (200 °C)'), same('250 °F (120 °C)'), same('200 °F (95 °C)')],
+    'P-No. 5A/5B: SMTS ≤ 60 ksi → 300 °F; > 60 ksi → 400 °F.', f'{R} Table 330.1.1-1', book='open', diff=2)
+add('M4.5', 'preheat', 'A P-No. 1 pipe (0.5 in., C 0.20 %) is welded to a P-No. 4 fitting. The minimum preheat is:',
+    'Ống P-No. 1 (0,5 in, C 0,20 %) hàn với phụ kiện P-No. 4. Gia nhiệt tối thiểu là:',
+    same('250 °F (120 °C)'), [same('50 °F (10 °C)'), same('150 °F (65 °C)'), same('200 °F (95 °C)')],
+    'Khác P-No. → dùng mức cao hơn: P-No. 4 là 250 °F.', f'{R} §330.1', book='open', diff=2)
+add('M4.5', 'preheat', 'The preheat zone shall extend beyond each edge of the weld at least:',
+    'Vùng gia nhiệt phải kéo dài ra mỗi bên mép mối hàn ít nhất:',
+    ('3 in. or 1.5 times the greater nominal thickness, whichever is greater', '3 in hoặc 1,5 lần chiều dày danh nghĩa lớn hơn, lấy số lớn hơn'),
+    [('1 in. or 2 times the greater nominal thickness, whichever is greater', '1 in hoặc 2 lần chiều dày danh nghĩa lớn hơn, lấy số lớn hơn'),
+     ('3 in. or 1.5 times the greater nominal thickness, whichever is less', '3 in hoặc 1,5 lần chiều dày danh nghĩa lớn hơn, lấy số nhỏ hơn'),
+     ('6 in. or 3 times the thinner nominal thickness, whichever is greater', '6 in hoặc 3 lần chiều dày danh nghĩa nhỏ hơn, lấy số lớn hơn')],
+    '§330.1.3.', f'{R} §330.1.3', book='closed', diff=2)
+add('M4.5', 'pwht', 'The PWHT holding temperature range for P-No. 1 materials is:',
+    'Khoảng nhiệt độ giữ PWHT cho vật liệu P-No. 1 là:',
+    same('1,100–1,200 °F (595–650 °C)'), [same('1,200–1,300 °F (650–705 °C)'), same('1,250–1,400 °F (675–760 °C)'), same('1,000–1,100 °F (540–595 °C)')],
+    'Table 331.1.1-1.', f'{R} Table 331.1.1-1', book='closed', diff=1)
+add('M4.5', 'pwht', 'The PWHT holding temperature range for P-No. 5B materials is:',
+    'Khoảng nhiệt độ giữ PWHT cho vật liệu P-No. 5B là:',
+    same('1,250–1,400 °F (675–760 °C)'), [same('1,100–1,200 °F (595–650 °C)'), same('1,400–1,475 °F (760–800 °C)'), same('1,200–1,300 °F (650–705 °C)')],
+    'Table 331.1.1-1.', f'{R} Table 331.1.1-1', book='open', diff=2)
+add('M4.5', 'pwht', 'For P-No. 8 austenitic stainless steel, Table 331.1.1-1 requires PWHT:',
+    'Với thép không gỉ austenit P-No. 8, Table 331.1.1-1 yêu cầu PWHT:',
+    ('none (PWHT is not required)', 'không yêu cầu'),
+    [('1,100–1,200 °F for all thicknesses', '1.100–1.200 °F cho mọi chiều dày'), ('1,900 °F solution anneal over 3/4 in.', 'ủ hoà tan 1.900 °F khi dày trên 3/4 in'), ('1,400–1,475 °F over 1/2 in. thick', '1.400–1.475 °F khi dày trên 1/2 in')],
+    'Table 331.1.1-1: P-No. 8 không yêu cầu.', f'{R} Table 331.1.1-1', book='closed', diff=1)
+add('M4.5', 'pwht', 'The minimum PWHT holding time for a P-No. 1 weld with control thickness 3 in. is:',
+    'Thời gian giữ PWHT tối thiểu cho mối hàn P-No. 1 có chiều dày kiểm soát 3 in là:',
+    same('2 h 15 min'), [same('3 h'), same('2 h'), same('3 h 15 min')],
+    'Trên 2 in: 2 h + 15 min cho mỗi inch vượt 2 in → 2 h 15 min.', f'{R} Table 331.1.1-1', book='open', diff=3)
+add('M4.5', 'pwht', 'The minimum PWHT holding time for a P-No. 1 weld with control thickness 0.75 in. is:',
+    'Thời gian giữ PWHT tối thiểu cho mối hàn P-No. 1 có chiều dày kiểm soát 0,75 in là:',
+    same('45 min'), [same('1 h'), same('15 min'), same('2 h')],
+    '1 h/in, tối thiểu 15 min → 0,75 h = 45 min.', f'{R} Table 331.1.1-1', book='open', diff=2)
+add('M4.5', 'pwht', 'For PWHT, the control thickness is:',
+    'Với PWHT, chiều dày kiểm soát là:',
+    ('the lesser of the weld thickness and the material thickness', 'số nhỏ hơn giữa chiều dày mối hàn và chiều dày vật liệu'),
+    [('the greater of the weld thickness and the material thickness', 'số lớn hơn giữa chiều dày mối hàn và chiều dày vật liệu'),
+     ('the nominal thickness of the thicker component at the joint', 'chiều dày danh nghĩa của chi tiết dày hơn tại mối nối'),
+     ('the minimum required thickness tm of the thinner component', 'chiều dày tối thiểu yêu cầu tm của chi tiết mỏng hơn')],
+    '§331.1.3. Chiều dày chi tiết dày hơn là cách tra gia nhiệt, không phải PWHT.', f'{R} §331.1.3', book='closed', diff=2)
+add('M4.5', 'pwht', 'A P-No. 1 Gr. 1 weld cannot reach 1,100 °F. Using Table 331.1.2-1 at 1,000 °F (100 °F below minimum), the minimum holding time for 1 in. is:',
+    'Mối hàn P-No. 1 Gr. 1 không đạt được 1.100 °F. Theo Table 331.1.2-1 ở 1.000 °F (hạ 100 °F), thời gian giữ tối thiểu cho 1 in là:',
+    same('4 h'), [same('2 h'), same('10 h'), same('1 h')],
+    'Hạ 50 °F → 2 h; 100 °F → 4 h; 150 °F → 10 h; 200 °F → 20 h.', f'{R} Table 331.1.2-1', book='open', diff=2)
+add('M4.5', 'pwht', 'Alternate PWHT temperatures more than 100 °F below the minimum (Table 331.1.2-1) are permitted only for:',
+    'Nhiệt độ PWHT thay thế thấp hơn mức tối thiểu quá 100 °F (Table 331.1.2-1) chỉ cho phép với:',
+    same('P-No. 1, Group Nos. 1 and 2'), [same('P-Nos. 1 and 3, all groups'), same('P-No. 3 and P-No. 4'), same('P-Nos. 4, 5A and 5B')],
+    'Ghi chú của Table 331.1.2-1.', f'{R} Table 331.1.2-1', book='closed', diff=3)
+add('M4.5', 'pwht', 'Which material has no PWHT exemption in Table 331.1.3-1?',
+    'Vật liệu nào không có miễn trừ PWHT trong Table 331.1.3-1?',
+    same('P-No. 5B'), [same('P-No. 1'), same('P-No. 3'), same('P-No. 4')],
+    'P-No. 5B: không có miễn trừ.', f'{R} Table 331.1.3-1', book='open', diff=2)
+add('M4.5', 'pwht', 'A P-No. 1 weld, 1.25 in. nominal thickness, made with multilayer passes, is exempt from PWHT if it was preheated to at least:',
+    'Mối hàn P-No. 1 dày danh nghĩa 1,25 in, hàn nhiều lớp, được miễn PWHT nếu đã gia nhiệt tối thiểu:',
+    same('200 °F (95 °C)'), [same('50 °F (10 °C)'), same('300 °F (150 °C)'), same('250 °F (120 °C)')],
+    'Table 331.1.3-1, P-No. 1.', f'{R} Table 331.1.3-1', book='open', diff=2)
+add('M4.5', 'pwht', 'Above 600 °F, the PWHT heating rate for a 2 in. thick component shall not exceed:',
+    'Trên 600 °F, tốc độ nung PWHT cho chi tiết dày 2 in không vượt:',
+    same('600 °F/h'), [same('300 °F/h'), same('400 °F/h'), same('1,200 °F/h')],
+    '600 ÷ (2/2) = 600 °F/h, và không bao giờ quá 600 °F/h.', f'{R} §331.1.4', book='closed', diff=3)
+
+# ---------- M4.6 Thermal expansion ----------
+def exp_q(L, t1, t2, grp, e1, e2):
+    dl = (e2 - e1) * L / 100
+    wrong = [e2 * L / 100 if e1 != 0 else e2 * L / 100 * 1.36, dl / 12, (e2 + e1) * L / 100 if e1 != 0 else dl * 2]
+    ws = []
+    for w in wrong:
+        if abs(w - dl) > 0.05 and all(abs(w - x) > 0.05 for x in ws):
+            ws.append(w)
+    while len(ws) < 3:
+        ws.append(dl * (1.5 + 0.5 * len(ws)))
+    gname = {'1': ('carbon steel', 'thép cacbon'), '3': ('austenitic stainless steel', 'thép không gỉ austenit')}[grp]
+    add('M4.6', 'expansion', f'A {L} ft {gname[0]} line goes from {t1} °F to {t2} °F. Using Table C-1C, the length change is about:',
+        f'Đường ống {gname[1]} dài {L} ft chuyển từ {t1} °F lên {t2} °F. Theo Table C-1C, độ thay đổi chiều dài khoảng:',
+        (f'{dl:.2f} in.', f'{fv(dl, 2)} in'), [(f'{w:.2f} in.', f'{fv(w, 2)} in') for w in ws[:3]],
+        f'ΔL = ({e2} − {e1}) × {L}/100 = {fv(dl, 2)} in.', f'{R} Table C-1C', book='open', diff=2)
+exp_q(250, 70, 400, '1', 0, 2.8)
+exp_q(100, 200, 500, '1', 1.0, 3.7)
+exp_q(150, 70, 300, '3', 0, 2.5)
+exp_q(80, 300, 600, '1', 1.9, 4.7)
+add('M4.6', 'expansion', 'Table C-1C values of total linear thermal expansion are referenced to a base temperature of:',
+    'Giá trị tổng giãn nở tuyến tính trong Table C-1C lấy mốc nhiệt độ:',
+    same('70 °F (21 °C)'), [same('32 °F (0 °C)'), same('100 °F (38 °C)'), same('the installation temperature')],
+    'Table C-1C: giữa 70 °F và nhiệt độ chỉ định.', f'{R} Table C-1C', book='closed', diff=1)
+add('M4.6', 'expansion', 'Compared with carbon steel over the same temperature change, austenitic stainless steel piping expands:',
+    'So với thép cacbon cùng mức thay đổi nhiệt độ, ống thép không gỉ austenit giãn nở:',
+    ('more, roughly 1.3 to 1.4 times as much', 'nhiều hơn, khoảng 1,3 đến 1,4 lần'),
+    [('less, roughly 0.7 times as much', 'ít hơn, khoảng 0,7 lần'), ('about the same amount', 'gần như bằng nhau'), ('more, roughly 2 to 3 times as much', 'nhiều hơn, khoảng 2 đến 3 lần')],
+    'Ở 400 °F: 3,8 so với 2,8 in/100 ft ≈ 1,36 lần.', f'{R} Table C-1C', book='open', diff=2)
+add('M4.6', 'expansion', 'Using Table C-1C (carbon steel: 1.9 in./100 ft at 300 °F, 2.8 in./100 ft at 400 °F), the value at 350 °F by linear interpolation is:',
+    'Theo Table C-1C (thép cacbon: 1,9 in/100 ft ở 300 °F, 2,8 ở 400 °F), nội suy tuyến tính ở 350 °F được:',
+    same('2.35 in./100 ft'), [same('2.80 in./100 ft'), same('2.15 in./100 ft'), same('1.90 in./100 ft')],
+    '1,9 + 0,9 × 50/100 = 2,35.', f'{R} Table C-1C', book='open', diff=2)
+add('M4.6', 'expansion', 'Per §319.1, a piping system shall have sufficient flexibility to prevent thermal expansion from causing all of the following EXCEPT:',
+    'Theo §319.1, hệ thống ống phải đủ mềm dẻo để giãn nở nhiệt không gây ra các điều sau, NGOẠI TRỪ:',
+    ('internal corrosion under deposits at low points', 'ăn mòn bên trong dưới cặn ở điểm thấp'),
+    [('failure of piping or supports from overstress', 'hư hỏng ống hoặc giá đỡ do quá ứng suất'),
+     ('leakage at joints such as flanges', 'rò rỉ ở mối nối như mặt bích'),
+     ('detrimental stresses in connected equipment', 'ứng suất có hại lên thiết bị nối với ống')],
+    'Ăn mòn dưới cặn không phải hệ quả của thiếu độ mềm dẻo.', f'{R} §319.1', book='closed', diff=1)
+
+# ---------- M4.7 Examination ----------
+add('M4.7', 'exam', 'For Normal Fluid Service, random RT or UT is required on at least what portion of circumferential butt and miter groove welds?',
+    'Với lưu chất thường, RT hoặc UT ngẫu nhiên áp dụng cho ít nhất bao nhiêu mối hàn giáp mối vòng và mối vát?',
+    same('5 % within each designated lot'), [same('10 % within each designated lot'), same('5 % of the total project welds'), same('20 % within each designated lot')],
+    '§341.4.1(b)(1).', f'{R} §341.4.1(b)', book='closed', diff=1)
+add('M4.7', 'exam', 'For Normal Fluid Service, the visual examination of completed welds shall cover:',
+    'Với lưu chất thường, kiểm tra bằng mắt các mối hàn đã hoàn thành phải bao gồm:',
+    same('100 % of completed welds'), [same('5 % of completed welds'), same('10 % of completed welds'), same('20 % of completed welds')],
+    '§341.4.1(a)(3), trừ chi tiết làm theo tiêu chuẩn liệt kê.', f'{R} §341.4.1(a)', book='closed', diff=1)
+add('M4.7', 'exam', 'Piping in Category D Fluid Service requires, unless the engineering design specifies otherwise:',
+    'Ống lưu chất Category D, trừ khi thiết kế quy định khác, yêu cầu:',
+    ('visual examination only', 'chỉ kiểm tra bằng mắt'),
+    [('5 % random radiography', 'chụp phim ngẫu nhiên 5 %'), ('100 % radiography of girth welds', 'chụp phim 100 % mối hàn vòng'), ('magnetic particle on all welds', 'kiểm từ tính mọi mối hàn')],
+    '§341.4.2.', f'{R} §341.4.2', book='closed', diff=1)
+add('M4.7', 'exam', 'For piping under severe cyclic conditions, circumferential butt welds shall be examined by:',
+    'Ống làm việc ở điều kiện chu kỳ khắc nghiệt, mối hàn giáp mối vòng phải kiểm tra bằng:',
+    ('100 % radiography (or 100 % UT if specified)', 'chụp phim 100 % (hoặc UT 100 % nếu được quy định)'),
+    [('5 % random radiography per lot', 'chụp phim ngẫu nhiên 5 % mỗi lô'), ('20 % random radiography per lot', 'chụp phim ngẫu nhiên 20 % mỗi lô'), ('visual examination only', 'chỉ kiểm tra bằng mắt')],
+    '§341.4.3(b).', f'{R} §341.4.3', book='closed', diff=1)
+add('M4.7', 'exam', 'A random radiograph in a designated lot reveals a defect. The next step under progressive sampling is to examine:',
+    'Một phim chụp ngẫu nhiên trong lô phát hiện khuyết tật. Bước tiếp theo theo lấy mẫu luỹ tiến là kiểm tra:',
+    ('two additional joints by the same welder in the same lot', 'thêm 2 mối cùng thợ hàn trong cùng lô'),
+    [('one additional joint by the same welder in the same lot', 'thêm 1 mối cùng thợ hàn trong cùng lô'),
+     ('two additional joints by any welder in the same lot', 'thêm 2 mối của bất kỳ thợ nào trong cùng lô'),
+     ('all remaining joints in the lot by the same welder', 'toàn bộ mối còn lại của cùng thợ trong lô')],
+    '§341.3.4(a).', f'{R} §341.3.4', book='closed', diff=1)
+add('M4.7', 'exam', 'In progressive sampling, the second set of additional joints also reveals a defect. The remaining unexamined joints in the lot shall be:',
+    'Khi lấy mẫu luỹ tiến, đợt mối bổ sung thứ hai vẫn có khuyết tật. Các mối còn lại chưa kiểm trong lô phải:',
+    ('fully examined (repairing defects) or replaced', 'kiểm tra toàn bộ (sửa mối hỏng) hoặc thay mới'),
+    [('accepted after repair of the defective joints', 'được chấp nhận sau khi sửa các mối hỏng'),
+     ('sampled again at two joints per defect', 'lấy mẫu tiếp 2 mối cho mỗi mối hỏng'),
+     ('leak tested at 1.5 times design pressure', 'thử kín ở 1,5 lần áp suất thiết kế')],
+    '§341.3.4(e).', f'{R} §341.3.4(e)', book='closed', diff=2)
+add('M4.7', 'exam', 'Acceptance criterion C (Normal Fluid Service girth weld) limits cumulative incomplete fusion and incomplete penetration to:',
+    'Tiêu chí C (mối hàn vòng, lưu chất thường) giới hạn tổng chiều dài không ngấu và thiếu ngấu:',
+    ('1.5 in. in any 6 in. or 25 % of weld length, whichever is less', '1,5 in trong 6 in bất kỳ hoặc 25 % chiều dài, lấy số nhỏ hơn'),
+    [('1.5 in. in any 6 in. or 25 % of weld length, whichever is greater', '1,5 in trong 6 in bất kỳ hoặc 25 % chiều dài, lấy số lớn hơn'),
+     ('1 in. in any 12 in. or 8 % of weld length, whichever is less', '1 in trong 12 in bất kỳ hoặc 8 % chiều dài, lấy số nhỏ hơn'),
+     ('zero; no incomplete fusion or penetration is permitted at all', 'bằng 0; không cho phép không ngấu hay thiếu ngấu')],
+    'Criterion Value Notes, ký hiệu C.', f'{R} Table 341.3.2-1', book='open', diff=2)
+add('M4.7', 'exam', 'Maximum weld reinforcement height (criterion L) for a butt weld with Tw = 3/8 in.:',
+    'Chiều cao gia cường tối đa (tiêu chí L) cho mối hàn giáp mối có Tw = 3/8 in:',
+    same('1/8 in. (3 mm)'), [same('1/16 in. (1.5 mm)'), same('5/32 in. (4 mm)'), same('3/16 in. (5 mm)')],
+    'Tw > 1/4 tới 1/2 in → 1/8 in.', f'{R} Table 341.3.2-1', book='open', diff=2)
+add('M4.7', 'exam', 'Maximum weld reinforcement height (criterion L) for a butt weld with Tw = 1.25 in.:',
+    'Chiều cao gia cường tối đa (tiêu chí L) cho mối hàn giáp mối có Tw = 1,25 in:',
+    same('3/16 in. (5 mm)'), [same('5/32 in. (4 mm)'), same('1/8 in. (3 mm)'), same('1/4 in. (6 mm)')],
+    'Tw > 1 in → 3/16 in.', f'{R} Table 341.3.2-1', book='open', diff=2)
+add('M4.7', 'exam', 'In Table 341.3.2-1, a rounded indication is one whose maximum length is no more than:',
+    'Trong Table 341.3.2-1, chỉ thị tròn là chỉ thị có chiều dài lớn nhất không quá:',
+    same('3 times its width'), [same('2 times its width'), same('4 times its width'), same('1/4 in. regardless of width')],
+    'Criterion Value Notes, Note (2).', f'{R} Table 341.3.2-1 Note (2)', book='closed', diff=2)
+add('M4.7', 'exam', 'For P-No. 4 and 5A materials, required examinations of welds are performed:',
+    'Với vật liệu P-No. 4 và 5A, các kiểm tra mối hàn bắt buộc được thực hiện:',
+    ('after completion of heat treatment', 'sau khi hoàn tất xử lý nhiệt'),
+    [('before heat treatment, to allow repairs', 'trước xử lý nhiệt để còn kịp sửa'), ('after the leak test is completed', 'sau khi thử kín xong'),
+     ('both before and after heat treatment', 'cả trước và sau xử lý nhiệt')],
+    '§341.3.1(a): P-No. 3, 4, 5A, 5B, 5C, 15E.', f'{R} §341.3.1(a)', book='closed', diff=2)
+add('M4.7', 'exam', 'When a girth weld examined by RT intersects a longitudinal weld, the longitudinal weld shall also be examined for at least:',
+    'Khi mối hàn vòng được chụp phim giao với mối hàn dọc, mối dọc cũng phải kiểm ít nhất:',
+    same('1.5 in. (38 mm) adjacent to the girth weld'), [same('6 in. (150 mm) adjacent to the girth weld'), same('3 in. (75 mm) adjacent to the girth weld'), same('its full length')],
+    '§341.4.1(b)(1).', f'{R} §341.4.1(b)', book='closed', diff=3)
+add('M4.7', 'exam', 'If a pneumatic leak test is to be performed, the visual examination of threaded, bolted and mechanical joints shall cover:',
+    'Nếu sẽ thử kín bằng khí nén, kiểm tra bằng mắt các mối ren, bu lông và cơ khí phải bao gồm:',
+    same('all such joints'), [same('5 % selected at random'), same('one joint of each type'), same('10 % selected at random')],
+    '§341.4.1(a)(4).', f'{R} §341.4.1(a)(4)', book='closed', diff=2)
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as fo:
     json.dump(Q, fo, ensure_ascii=False, indent=1)
