@@ -4,7 +4,7 @@
   var A = window.APIT || { get: function (k, d) { return d; }, set: function () {} };
   var cache = {};
   function load(cert) {
-    if (!cache[cert]) cache[cert] = fetch('/data/' + cert + '/questions.json').then(function (r) { return r.json(); });
+    if (!cache[cert]) cache[cert] = fetch((window.APIT_ROOT || '/') + 'data/' + cert + '/questions.json').then(function (r) { return r.json(); });
     return cache[cert];
   }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -83,7 +83,7 @@
     }
   }
 
-  function lessonUrl(q) { return '/' + q.cert + '/' + String(q.chapter).toLowerCase() + '/'; }
+  function lessonUrl(q) { return (window.APIT_ROOT || '/') + q.cert + '/' + String(q.chapter).toLowerCase() + '/'; }
 
   // Kiểm tra nhanh cuối bài
   document.querySelectorAll('[data-quiz]').forEach(function (box) {

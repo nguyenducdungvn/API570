@@ -1,7 +1,7 @@
 // Mạch ống 3D minh hoạ: CML, điểm phun, ống bọc cách nhiệt (CUI), mặt tiếp giáp đất–không khí (SAI), nhánh cụt (dead leg).
 // Số liệu CML là ví dụ học tập do PHATECO đặt ra.
-import * as THREE from '/vendor/three.module.min.js';
-import { OrbitControls } from '/vendor/OrbitControls.js';
+import * as THREE from '../vendor/three.module.min.js';
+import { OrbitControls } from '../vendor/OrbitControls.js';
 
 const CMLS = [
   { id: 'CML-01', pos: [-6, 0, 0], where: 'Đoạn ống thẳng sau bơm', ti: 0.375, tp: 0.352, ta: 0.344, yLT: 12, yST: 4, tr: 0.180, note: 'Ăn mòn đều, chậm.' },

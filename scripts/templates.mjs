@@ -13,6 +13,7 @@ export function layout(site, { title, desc = '', body, cert = 'api570', extraHea
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · ${esc(site.siteName)}</title>
 <meta name="description" content="${esc(desc)}">
+<script>window.APIT_ROOT=new URL("__ROOT__",location.href).pathname</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">

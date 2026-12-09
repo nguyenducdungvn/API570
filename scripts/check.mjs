@@ -39,8 +39,13 @@ else {
     if (!/<meta charset="utf-8">/.test(html)) errs.push(`${rel}: thiếu UTF-8`);
     if (/�|Ã¡|Ä‘|áº/.test(html)) errs.push(`${rel}: lỗi mã hoá tiếng Việt`);
     if (/\{\{|undefined|\[object Object\]/.test(html.replace(/<script[\s\S]*?<\/script>/g, ''))) errs.push(`${rel}: còn chỗ trống hoặc "undefined"`);
-    for (const m of html.matchAll(/href="(\/[^"#?]*)/g)) {
-      const u = m[1];
+    for (const m of html.matchAll(/(?:href|src)="([^"]*)"/g)) {
+      if (/^[a-z]+:/i.test(m[1]) || m[1].startsWith('#')) continue;
+      const raw = m[1].split(/[#?]/)[0];
+      if (!raw || raw.startsWith('//')) continue;
+      if (raw.startsWith('/')) { errs.push(`${rel}: còn đường dẫn tuyệt đối ${raw}`); continue; }
+      const t0 = path.join(DIST, path.dirname(rel), raw);
+      const u = '/' + path.relative(DIST, t0).split(path.sep).join('/') + (raw.endsWith('/') ? '/' : '');
       if (u.startsWith('/pagefind/')) continue;
       const t = path.join(DIST, u.endsWith('/') ? u + 'index.html' : u);
       if (!fs.existsSync(t)) errs.push(`${rel}: link hỏng ${u}`);

@@ -115,7 +115,7 @@
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';
     el.querySelector('button').addEventListener('click', function () {
       var box = el.querySelector('.sim3d'); box.innerHTML = '<span style="color:#dbe6f0">Đang tải…</span>';
-      import('/assets/sim3d.js').then(function (m) { m.mount(box); }).catch(function (e) { box.innerHTML = '<span style="color:#fff">Không tải được 3D: ' + e.message + '</span>'; });
+      import((window.APIT_ROOT || '/') + 'assets/sim3d.js').then(function (m) { m.mount(box); }).catch(function (e) { box.innerHTML = '<span style="color:#fff">Không tải được 3D: ' + e.message + '</span>'; });
     });
   };
 

@@ -13,7 +13,15 @@ const readJSON = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 marked.setOptions({ gfm: true });
 
 // ---------- tiện ích ----------
+// Đổi đường dẫn gốc "/x" thành tương đối "../x" để trang chạy được cả ở tên miền riêng
+// lẫn đường dẫn con (vd. nguyenducdungvn.github.io/API570/).
+function relativize(rel, html) {
+  const depth = rel.split('/').length - 1;
+  const pre = depth ? '../'.repeat(depth) : './';
+  return html.replace(/__ROOT__/g, pre).replace(/(href|src|action)="\/(?!\/)/g, `$1="${pre}`);
+}
 function write(rel, html) {
+  if (rel.endsWith('.html')) html = relativize(rel, html);
   const out = path.join(DIST, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);

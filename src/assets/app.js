@@ -2,6 +2,8 @@
 (function () {
   'use strict';
   var LS = window.localStorage;
+  // Gốc của site (đường dẫn có dấu / cuối), suy ra từ vị trí file app.js.
+  if (!window.APIT_ROOT) window.APIT_ROOT = '/';
   function get(k, d) { try { var v = LS.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function set(k, v) { try { LS.setItem(k, JSON.stringify(v)); } catch (e) {} }
   window.APIT = { get: get, set: set };
@@ -107,7 +109,7 @@
   if ($('#pf')) {
     window.addEventListener('DOMContentLoaded', function () {
       if (!window.PagefindUI) { $('#pf').innerHTML = '<p class="muted">Bộ tìm kiếm chỉ có sau khi dựng site (npm run build).</p>'; return; }
-      var ui = new window.PagefindUI({ element: '#pf', showSubResults: true, translations: { placeholder: 'Tìm trong bài học…', zero_results: 'Không thấy kết quả cho [SEARCH_TERM]' } });
+      var ui = new window.PagefindUI({ element: '#pf', baseUrl: window.APIT_ROOT, showSubResults: true, translations: { placeholder: 'Tìm trong bài học…', zero_results: 'Không thấy kết quả cho [SEARCH_TERM]' } });
       var q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
     });
