@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+# Không bao giờ đưa tiêu chuẩn gốc hay bản chuyển đổi của chúng lên repo
+*.pdf
+_md/
+standards/

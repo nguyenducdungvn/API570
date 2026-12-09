@@ -1,0 +1,1916 @@
+[
+ {
+  "id": "M2-Q001",
+  "lesson": "M2.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "data",
+  "diff": 1,
+  "stem": "In API 570, t<sub>initial</sub> is the thickness at the same location as t<sub>actual</sub> measured:",
+  "stem_vi": "Theo API 570, t<sub>initial</sub> là chiều dày tại cùng vị trí với t<sub>actual</sub>, được đo:",
+  "options": [
+   "at initial installation or at the commencement of a new corrosion rate environment",
+   "by the pipe manufacturer as the nominal wall thickness shown on the mill certificate",
+   "after the last hydrostatic test following a repair or alteration",
+   "at the most recent previous inspection, or at any inspection chosen by the inspector"
+  ],
+  "options_vi": [
+   "khi lắp đặt ban đầu hoặc khi bắt đầu một môi trường ăn mòn mới",
+   "do nhà sản xuất công bố là chiều dày danh nghĩa trên chứng chỉ vật liệu",
+   "sau lần thử thuỷ lực gần nhất sau sửa chữa hoặc cải tạo",
+   "ở lần kiểm tra gần nhất, hoặc ở bất kỳ lần kiểm tra nào inspector chọn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "t<sub>initial</sub> gắn với thời điểm lắp mới <b>hoặc</b> thời điểm bắt đầu môi trường ăn mòn mới (ví dụ đổi môi chất). Lần đo trước là t<sub>previous</sub>; chiều dày danh nghĩa không phải số đo.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q002",
+  "lesson": "M2.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "data",
+  "diff": 2,
+  "stem": "The t<sub>required</sub> used in the API 570 remaining life formula is computed by the design formulas:",
+  "stem_vi": "t<sub>required</sub> dùng trong công thức tuổi thọ còn lại của API 570 được tính theo công thức thiết kế:",
+  "options": [
+   "as 87.5 % of the nominal wall thickness",
+   "before corrosion allowance and manufacturer's tolerance are added",
+   "after manufacturer's tolerance is added but before corrosion allowance",
+   "after corrosion allowance is added"
+  ],
+  "options_vi": [
+   "bằng 87,5 % chiều dày danh nghĩa",
+   "trước khi cộng dư ăn mòn và dung sai chế tạo",
+   "sau khi cộng dung sai chế tạo nhưng trước dư ăn mòn",
+   "sau khi đã cộng dư ăn mòn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Phần dư ăn mòn chính là phần ống được phép \"tiêu\" theo thời gian, nên t<sub>required</sub> trong §7.2 chưa gồm dư ăn mòn và dung sai chế tạo.",
+  "ref": "API 570 (2024+Add.1) §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q003",
+  "lesson": "M2.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "data",
+  "diff": 1,
+  "stem": "Per API 570, the required thickness of a pipe shall be:",
+  "stem_vi": "Theo API 570, chiều dày yêu cầu của ống phải là:",
+  "options": [
+   "the pressure design thickness plus the structural minimum thickness",
+   "the pressure design thickness only",
+   "the greater of the pressure design thickness or the structural minimum thickness",
+   "the lesser of the pressure design thickness or the structural minimum thickness"
+  ],
+  "options_vi": [
+   "tổng chiều dày chịu áp và chiều dày kết cấu",
+   "chỉ chiều dày thiết kế chịu áp",
+   "giá trị lớn hơn giữa chiều dày thiết kế chịu áp và chiều dày tối thiểu kết cấu",
+   "giá trị nhỏ hơn giữa chiều dày chịu áp và chiều dày kết cấu"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "API 570 §7.6: lấy giá trị lớn hơn. Ống nhỏ, áp thấp thường do chiều dày kết cấu khống chế.",
+  "ref": "API 570 (2024+Add.1) §7.6",
+  "verify": false
+ },
+ {
+  "id": "M2-Q004",
+  "lesson": "M2.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "data",
+  "diff": 2,
+  "stem": "For piping in high-risk services, API 570 states the piping engineer should consider:",
+  "stem_vi": "Với đường ống ở dịch vụ rủi ro cao, API 570 nêu kỹ sư đường ống nên cân nhắc:",
+  "options": [
+   "using only the short-term corrosion rate, since it reflects the most recent process conditions",
+   "ignoring the structural minimum thickness and using pressure design thickness only",
+   "extending the Table 1 maximum intervals, since more CMLs are normally installed",
+   "increasing the required thickness to allow for unanticipated loads or undiscovered metal loss"
+  ],
+  "options_vi": [
+   "chỉ dùng tốc độ ngắn hạn vì nó phản ánh điều kiện quá trình gần nhất",
+   "bỏ qua chiều dày kết cấu, chỉ dùng chiều dày chịu áp",
+   "kéo dài chu kỳ tối đa Table 1 vì thường đã lắp nhiều CML hơn",
+   "tăng chiều dày yêu cầu để bù tải trọng chưa lường trước hoặc tổn hao kim loại chưa phát hiện"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 §7.6 khuyến nghị cân nhắc tăng t<sub>required</sub> cho dịch vụ rủi ro cao.",
+  "ref": "API 570 (2024+Add.1) §7.6",
+  "verify": false
+ },
+ {
+  "id": "M2-Q005",
+  "lesson": "M2.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "data",
+  "diff": 1,
+  "stem": "A corrosion rate calculated for a CML is meaningful only when the thickness readings are:",
+  "stem_vi": "Tốc độ ăn mòn tính cho một CML chỉ có ý nghĩa khi các số đo chiều dày:",
+  "options": [
+   "taken at the same location each time",
+   "taken at least 10 years apart",
+   "taken by the same inspector each time",
+   "averaged over the whole piping system"
+  ],
+  "options_vi": [
+   "được lấy tại cùng một vị trí mỗi lần",
+   "cách nhau ít nhất 10 năm",
+   "do cùng một inspector đo mỗi lần",
+   "lấy trung bình cho toàn hệ thống"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Định nghĩa t<sub>initial</sub> và t<sub>previous</sub> đều nói \"tại cùng vị trí với t<sub>actual</sub>\".",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q006",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "The long-term (LT) corrosion rate of an individual CML is calculated from:",
+  "stem_vi": "Tốc độ ăn mòn dài hạn (LT) của một CML được tính từ:",
+  "options": [
+   "(t<sub>initial</sub> − t<sub>required</sub>) / years in service",
+   "(t<sub>initial</sub> − t<sub>actual</sub>) / years between t<sub>initial</sub> and t<sub>actual</sub>",
+   "(t<sub>actual</sub> − t<sub>required</sub>) / corrosion rate",
+   "(t<sub>previous</sub> − t<sub>actual</sub>) / years between t<sub>previous</sub> and t<sub>actual</sub>"
+  ],
+  "options_vi": [
+   "(t<sub>initial</sub> − t<sub>required</sub>) / số năm vận hành",
+   "(t<sub>initial</sub> − t<sub>actual</sub>) / số năm giữa t<sub>initial</sub> và t<sub>actual</sub>",
+   "(t<sub>actual</sub> − t<sub>required</sub>) / tốc độ ăn mòn",
+   "(t<sub>previous</sub> − t<sub>actual</sub>) / số năm giữa t<sub>previous</sub> và t<sub>actual</sub>"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "LT dùng t<sub>initial</sub>; ST dùng t<sub>previous</sub>; phương án (t<sub>actual</sub> − t<sub>required</sub>)/CR là tuổi thọ còn lại.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q007",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "The short-term (ST) corrosion rate uses which two thickness readings?",
+  "stem_vi": "Tốc độ ăn mòn ngắn hạn (ST) dùng hai số đo chiều dày nào?",
+  "options": [
+   "t<sub>actual</sub> and t<sub>required</sub>",
+   "t<sub>initial</sub> and t<sub>actual</sub>",
+   "t<sub>previous</sub> and t<sub>actual</sub>",
+   "t<sub>initial</sub> and t<sub>previous</sub>"
+  ],
+  "options_vi": [
+   "t<sub>actual</sub> và t<sub>required</sub>",
+   "t<sub>initial</sub> và t<sub>actual</sub>",
+   "t<sub>previous</sub> và t<sub>actual</sub>",
+   "t<sub>initial</sub> và t<sub>previous</sub>"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "ST so lần đo hiện tại với một (hoặc nhiều) lần đo trước.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q008",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "Who selects the corrosion rate that best reflects the current process?",
+  "stem_vi": "Ai chọn tốc độ ăn mòn phản ánh tốt nhất quá trình hiện tại?",
+  "options": [
+   "The NDE examiner who took the thickness readings at each CML",
+   "The piping engineer, after approval from the owner-operator management",
+   "The operations supervisor, in consultation with the jurisdiction",
+   "The authorized inspector, in consultation with a corrosion specialist"
+  ],
+  "options_vi": [
+   "Người thực hiện NDE đã đo chiều dày tại từng CML",
+   "Kỹ sư đường ống, sau khi lãnh đạo owner-operator phê duyệt",
+   "Giám sát vận hành, có tham vấn cơ quan quản lý",
+   "Kiểm tra viên được ủy quyền, có tham vấn chuyên gia ăn mòn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 §7.1.2: authorized inspector, tham vấn corrosion specialist.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q009",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "LT and ST corrosion rates should be compared to determine:",
+  "stem_vi": "Tốc độ ăn mòn LT và ST nên được so sánh để xác định:",
+  "options": [
+   "which results in the shortest remaining life",
+   "which results in the longest inspection interval",
+   "whether the piping class must be changed",
+   "the average of the two to be used for all CMLs"
+  ],
+  "options_vi": [
+   "tốc độ nào cho tuổi thọ còn lại ngắn nhất",
+   "tốc độ nào cho chu kỳ kiểm tra dài nhất",
+   "có phải đổi cấp đường ống hay không",
+   "giá trị trung bình dùng cho mọi CML"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Mục đích so sánh là tìm tốc độ cho tuổi thọ còn lại ngắn nhất, như một phần đánh giá dữ liệu.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q010",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "API 570 notes that measurement error bands are particularly important when using:",
+  "stem_vi": "API 570 lưu ý dải sai số đo đặc biệt quan trọng khi dùng:",
+  "options": [
+   "structural minimum thicknesses",
+   "short-term corrosion rates",
+   "long-term corrosion rates",
+   "Table 1 maximum intervals"
+  ],
+  "options_vi": [
+   "chiều dày tối thiểu kết cấu",
+   "tốc độ ăn mòn ngắn hạn",
+   "tốc độ ăn mòn dài hạn",
+   "chu kỳ tối đa Table 1"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Khoảng thời gian ngắn nên sai số vài phần nghìn inch cũng làm tốc độ ST sai lệch lớn.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q011",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "All of the following are listed by API 570 as appropriate responses to accelerated corrosion rates EXCEPT:",
+  "stem_vi": "Tất cả các phương án sau đều được API 570 nêu là phản ứng phù hợp khi tốc độ ăn mòn tăng, NGOẠI TRỪ:",
+  "options": [
+   "obtaining additional UT thickness readings",
+   "using profile RT in lieu of, or to supplement, UT readings",
+   "extending the inspection interval to collect more data",
+   "performing UT scans in suspect areas"
+  ],
+  "options_vi": [
+   "lấy thêm số đo chiều dày UT",
+   "dùng RT biên dạng thay thế hoặc bổ sung UT",
+   "kéo dài chu kỳ kiểm tra để thu thêm dữ liệu",
+   "quét UT tại vùng nghi ngờ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Danh sách (a)–(g) gồm đo thêm UT, RT biên dạng, quét UT, theo dõi thêm, xem lại vận hành, sửa kế hoạch, xử lý không phù hợp. Kéo dài chu kỳ đi ngược tinh thần đó.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q012",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "Statistical analysis employing point thickness measurements is NOT applicable to piping circuits with:",
+  "stem_vi": "Phân tích thống kê dựa trên số đo điểm KHÔNG áp dụng cho mạch ống có:",
+  "options": [
+   "Class 3 service located in off-site tank farm areas",
+   "uniform general corrosion confirmed by previous inspections",
+   "more than 20 CMLs located on straight runs and elbows",
+   "significant localized, unpredictable corrosion mechanisms"
+  ],
+  "options_vi": [
+   "dịch vụ Class 3 ở khu bồn chứa ngoài phân xưởng",
+   "ăn mòn đều đã được xác nhận qua các lần kiểm tra trước",
+   "hơn 20 CML trên đoạn thẳng và co",
+   "cơ chế ăn mòn cục bộ đáng kể, khó dự đoán"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Số đo điểm không \"bắt\" được chỗ mòn cục bộ sâu nhất nên thống kê điểm không phù hợp.",
+  "ref": "API 570 (2024+Add.1) §7.1.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q013",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "If the owner-operator elects to use a statistical analysis method, the approach:",
+  "stem_vi": "Nếu owner-operator chọn phương pháp phân tích thống kê thì cách tiếp cận đó:",
+  "options": [
+   "shall be documented",
+   "replaces the need for any CMLs",
+   "shall be approved by the jurisdiction",
+   "may only be used for Class 4 piping"
+  ],
+  "options_vi": [
+   "phải được ghi thành văn bản",
+   "thay thế hoàn toàn việc lập CML",
+   "phải được cơ quan quản lý phê duyệt",
+   "chỉ được dùng cho ống Class 4"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "API 570 §7.1.3: any statistical approach shall be documented.",
+  "ref": "API 570 (2024+Add.1) §7.1.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q014",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 2,
+  "stem": "When the ST corrosion rate changes from the anticipated or previously identified rate, the inspector should:",
+  "stem_vi": "Khi tốc độ ST thay đổi so với tốc độ dự kiến hoặc đã biết, inspector nên:",
+  "options": [
+   "perform a hydrostatic test at 1.5 times the design pressure",
+   "consult with a corrosion specialist to determine the cause",
+   "immediately remove the piping from service until it is replaced",
+   "discard the ST rate and use only the LT rate for the next interval"
+  ],
+  "options_vi": [
+   "thử thuỷ lực ở 1,5 lần áp suất thiết kế",
+   "tham vấn chuyên gia ăn mòn để tìm nguyên nhân",
+   "ngừng vận hành ống ngay cho tới khi thay thế",
+   "bỏ tốc độ ST, chỉ dùng LT cho chu kỳ tới"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "API 570 §7.1.2 (tham chiếu RP 574 để có hướng dẫn rộng hơn).",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q015",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 1,
+  "stem": "Remaining life (years) per API 570 is calculated as:",
+  "stem_vi": "Tuổi thọ còn lại (năm) theo API 570 được tính bằng:",
+  "options": [
+   "(t<sub>initial</sub> − t<sub>actual</sub>) / corrosion rate",
+   "(t<sub>actual</sub> − t<sub>required</sub>) × corrosion rate",
+   "(t<sub>actual</sub> − t<sub>required</sub>) / corrosion rate",
+   "t<sub>actual</sub> / corrosion rate"
+  ],
+  "options_vi": [
+   "(t<sub>initial</sub> − t<sub>actual</sub>) / tốc độ ăn mòn",
+   "(t<sub>actual</sub> − t<sub>required</sub>) × tốc độ ăn mòn",
+   "(t<sub>actual</sub> − t<sub>required</sub>) / tốc độ ăn mòn",
+   "t<sub>actual</sub> / tốc độ ăn mòn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Phần chiều dày còn dư trên t<sub>required</sub> chia cho tốc độ mất chiều dày mỗi năm.",
+  "ref": "API 570 (2024+Add.1) §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q016",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 2,
+  "stem": "For small-bore, low-pressure piping, the t<sub>required</sub> used for remaining life is most often governed by:",
+  "stem_vi": "Với ống đường kính nhỏ, áp thấp, t<sub>required</sub> dùng tính tuổi thọ thường do yếu tố nào khống chế?",
+  "options": [
+   "the pressure design thickness",
+   "the corrosion allowance",
+   "the mill tolerance",
+   "the structural minimum thickness"
+  ],
+  "options_vi": [
+   "chiều dày thiết kế chịu áp",
+   "dư ăn mòn",
+   "dung sai chế tạo",
+   "chiều dày tối thiểu kết cấu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Áp thấp, đường kính nhỏ cho chiều dày chịu áp rất mỏng; chiều dày kết cấu lớn hơn nên khống chế (API 570 §7.6, RP 574 Section 10).",
+  "ref": "API 570 (2024+Add.1) §7.6; API RP 574 Sec. 10",
+  "verify": false
+ },
+ {
+  "id": "M2-Q017",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum thickness measurement interval for Class 1 is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho đo chiều dày của Class 1 là:",
+  "options": [
+   "5 years",
+   "10 years",
+   "Optional",
+   "3 years"
+  ],
+  "options_vi": [
+   "5 năm",
+   "10 năm",
+   "Tuỳ chọn",
+   "3 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q018",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum thickness measurement interval for Class 2 is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho đo chiều dày của Class 2 là:",
+  "options": [
+   "5 years",
+   "10 years",
+   "Optional",
+   "3 years"
+  ],
+  "options_vi": [
+   "5 năm",
+   "10 năm",
+   "Tuỳ chọn",
+   "3 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q019",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum external visual inspection interval for Class 2 is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho kiểm tra trực quan bên ngoài của Class 2 là:",
+  "options": [
+   "10 years",
+   "By class",
+   "5 years",
+   "3 years"
+  ],
+  "options_vi": [
+   "10 năm",
+   "Theo cấp của ống",
+   "5 năm",
+   "3 năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q020",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum external visual inspection interval for Class 3 is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho kiểm tra trực quan bên ngoài của Class 3 là:",
+  "options": [
+   "3 years",
+   "5 years",
+   "Optional",
+   "10 years"
+  ],
+  "options_vi": [
+   "3 năm",
+   "5 năm",
+   "Tuỳ chọn",
+   "10 năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q021",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum thickness measurement interval for injection points is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho đo chiều dày của điểm phun là:",
+  "options": [
+   "3 years",
+   "By class",
+   "5 years",
+   "10 years"
+  ],
+  "options_vi": [
+   "3 năm",
+   "Theo cấp của ống",
+   "5 năm",
+   "10 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q022",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "Per API 570 Table 1, the recommended maximum external visual inspection interval for soil-to-air interfaces (SAIs) is:",
+  "stem_vi": "Theo API 570 Table 1, chu kỳ tối đa khuyến nghị cho kiểm tra trực quan bên ngoài của mặt tiếp giáp đất–không khí (SAI) là:",
+  "options": [
+   "3 years",
+   "By class",
+   "10 years",
+   "5 years"
+  ],
+  "options_vi": [
+   "3 năm",
+   "Theo cấp của ống",
+   "10 năm",
+   "5 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 1: Class 1 – 5/5; Class 2 – 10/5; Class 3 – 10/10; Class 4 – tuỳ chọn; điểm phun – đo chiều dày 3 năm, trực quan theo cấp; SAI – trực quan theo cấp (đo chiều dày/trực quan bên ngoài).",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q023",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 1,
+  "stem": "For Class 1, 2 and 3 piping, the period between thickness measurements should not exceed:",
+  "stem_vi": "Với ống Class 1, 2 và 3, khoảng thời gian giữa các lần đo chiều dày không nên vượt quá:",
+  "options": [
+   "the full remaining life",
+   "one-half the remaining life or the Table 1 maximum, whichever is greater",
+   "one-half the remaining life or the Table 1 maximum, whichever is less",
+   "one-quarter of the remaining life"
+  ],
+  "options_vi": [
+   "toàn bộ tuổi thọ còn lại",
+   "một nửa tuổi thọ còn lại hoặc Table 1, lấy giá trị lớn hơn",
+   "một nửa tuổi thọ còn lại hoặc chu kỳ tối đa Table 1, lấy giá trị nhỏ hơn",
+   "một phần tư tuổi thọ còn lại"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Quy tắc \"nửa tuổi thọ hoặc Table 1, lấy nhỏ hơn\".",
+  "ref": "API 570 (2024+Add.1) §6.3.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q024",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "Whenever the remaining life is less than 4 years, the thickness measurement interval may be:",
+  "stem_vi": "Khi tuổi thọ còn lại nhỏ hơn 4 năm, chu kỳ đo chiều dày có thể là:",
+  "options": [
+   "one-half the remaining life, up to a maximum of 1 year",
+   "6 months, regardless of class",
+   "the full remaining life, up to a maximum of 4 years",
+   "the full remaining life, up to a maximum of 2 years"
+  ],
+  "options_vi": [
+   "một nửa tuổi thọ còn lại, tối đa 1 năm",
+   "6 tháng, bất kể cấp",
+   "toàn bộ tuổi thọ còn lại, tối đa 4 năm",
+   "toàn bộ tuổi thọ còn lại, tối đa 2 năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Ngoại lệ trong §6.3.3 cho tuổi thọ dưới 4 năm.",
+  "ref": "API 570 (2024+Add.1) §6.3.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q025",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "For piping in noncontinuous service, the thickness measurement interval may be based on years of actual service provided that, when idled, the piping is:",
+  "stem_vi": "Với ống vận hành không liên tục, chu kỳ đo chiều dày có thể tính theo số năm vận hành thực tế với điều kiện khi ngừng, ống được:",
+  "options": [
+   "isolated from process fluids and not exposed to corrosive internal environments",
+   "kept full of process fluid at normal operating pressure and temperature",
+   "reclassified as Class 4 for the period during which it is idle",
+   "drained of process fluid and left open to the atmosphere to dry out"
+  ],
+  "options_vi": [
+   "cách ly khỏi môi chất quá trình và không tiếp xúc môi trường ăn mòn bên trong",
+   "giữ đầy môi chất ở áp suất và nhiệt độ vận hành bình thường",
+   "xếp lại thành Class 4 trong thời gian ngừng",
+   "xả hết môi chất và để hở ra khí quyển cho khô"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Ví dụ: nạp khí trơ hoặc chứa hydrocarbon không ăn mòn. Ống ngừng mà không bảo vệ có thể ăn mòn nhanh hơn.",
+  "ref": "API 570 (2024+Add.1) §6.3.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q026",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "Without RBI, API 570 lists all of the following as criteria for establishing piping inspection intervals EXCEPT:",
+  "stem_vi": "Khi không dùng RBI, API 570 nêu các tiêu chí sau để đặt chu kỳ kiểm tra, NGOẠI TRỪ:",
+  "options": [
+   "corrosion rate and remaining life calculations",
+   "the original purchase cost of the piping",
+   "the piping service classification",
+   "the judgment of the inspector, piping engineer or corrosion specialist"
+  ],
+  "options_vi": [
+   "tính toán tốc độ ăn mòn và tuổi thọ còn lại",
+   "giá mua ban đầu của đường ống",
+   "phân cấp dịch vụ đường ống",
+   "phán đoán của inspector, kỹ sư đường ống hoặc chuyên gia ăn mòn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Ba tiêu chí a) b) c) của §6.3.3. Giá mua không phải tiêu chí.",
+  "ref": "API 570 (2024+Add.1) §6.3.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q027",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "Inspection intervals for injection and mix points can be extended beyond 3 years if:",
+  "stem_vi": "Chu kỳ kiểm tra điểm phun và điểm trộn có thể kéo dài quá 3 năm nếu:",
+  "options": [
+   "the injection rate is less than 10 % of the main process flow rate",
+   "the piping is Class 3 and the injected chemical is a corrosion inhibitor",
+   "they are deemed relatively noncorrosive after review from a corrosion specialist",
+   "the injection quill and the downstream spool are replaced at each turnaround"
+  ],
+  "options_vi": [
+   "lưu lượng phun nhỏ hơn 10 % lưu lượng dòng chính",
+   "ống là Class 3 và hoá chất phun là chất ức chế ăn mòn",
+   "được xác định là tương đối không ăn mòn sau khi chuyên gia ăn mòn xem xét",
+   "thay ống phun và đoạn ống phía sau ở mỗi kỳ dừng máy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Ghi chú (a) của Table 1; cũng có thể xác lập bằng RBI hợp lệ theo API 580.",
+  "ref": "API 570 (2024+Add.1) Table 1 note a",
+  "verify": false
+ },
+ {
+  "id": "M2-Q028",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "The piping inspection interval shall be reviewed, and may be adjusted:",
+  "stem_vi": "Chu kỳ kiểm tra đường ống phải được rà soát và có thể điều chỉnh:",
+  "options": [
+   "every 10 years",
+   "only when the piping class changes",
+   "only after a failure or near-miss",
+   "after each inspection"
+  ],
+  "options_vi": [
+   "mỗi 10 năm",
+   "chỉ khi cấp đường ống thay đổi",
+   "chỉ sau sự cố hoặc suýt sự cố",
+   "sau mỗi lần kiểm tra"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.3.3; ngoài ra nên rà soát khi vận hành ngoài ngưỡng IOW.",
+  "ref": "API 570 (2024+Add.1) §6.3.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q029",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 1,
+  "stem": "Pressurized C3 and C4 streams that can rapidly vaporize on release are classified as:",
+  "stem_vi": "Dòng C3, C4 có áp, bay hơi nhanh khi rò được xếp:",
+  "options": [
+   "Class 1",
+   "Class 2",
+   "Class 3",
+   "Class 4"
+  ],
+  "options_vi": [
+   "Class 1",
+   "Class 2",
+   "Class 3",
+   "Class 4"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q030",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 1,
+  "stem": "Piping over a public throughway is classified as:",
+  "stem_vi": "Ống vắt qua đường công cộng được xếp:",
+  "options": [
+   "Class 4",
+   "Class 1",
+   "Class 3",
+   "Class 2"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 1",
+   "Class 3",
+   "Class 2"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q031",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 1,
+  "stem": "A gaseous stream containing more than 3 wt % hydrogen sulfide is classified as:",
+  "stem_vi": "Dòng khí chứa H₂S trên 3 % khối lượng được xếp:",
+  "options": [
+   "Class 4",
+   "Class 2",
+   "Class 1",
+   "Class 3"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 2",
+   "Class 1",
+   "Class 3"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q032",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "On-site hydrogen, fuel gas and natural gas piping is typically:",
+  "stem_vi": "Ống hydro, khí nhiên liệu, khí tự nhiên trong phân xưởng thường là:",
+  "options": [
+   "Class 4",
+   "Class 3",
+   "Class 1",
+   "Class 2"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 3",
+   "Class 1",
+   "Class 2"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q033",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "Off-site fuel gas piping is typically:",
+  "stem_vi": "Ống khí nhiên liệu ngoài phân xưởng thường là:",
+  "options": [
+   "Class 3",
+   "Class 2",
+   "Class 4",
+   "Class 1"
+  ],
+  "options_vi": [
+   "Class 3",
+   "Class 2",
+   "Class 4",
+   "Class 1"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q034",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "Tank farm piping is typically:",
+  "stem_vi": "Ống khu bồn chứa thường là:",
+  "options": [
+   "Class 4",
+   "Class 3",
+   "Class 1",
+   "Class 2"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 3",
+   "Class 1",
+   "Class 2"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q035",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "On-site gasoline at ambient temperature (below its boiling point but above its flash point) is:",
+  "stem_vi": "Xăng trong phân xưởng ở nhiệt độ môi trường (dưới điểm sôi, trên điểm chớp cháy) là:",
+  "options": [
+   "Class 4",
+   "Class 3",
+   "Class 2",
+   "Class 1"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 3",
+   "Class 2",
+   "Class 1"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q036",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 1,
+  "stem": "On-site gasoline at 550 °F, where autoignition can occur, should be:",
+  "stem_vi": "Xăng trong phân xưởng ở 550 °F, có thể tự bốc cháy, nên là:",
+  "options": [
+   "Class 2",
+   "Class 4",
+   "Class 3",
+   "Class 1"
+  ],
+  "options_vi": [
+   "Class 2",
+   "Class 4",
+   "Class 3",
+   "Class 1"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q037",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 1,
+  "stem": "Essentially nonflammable and nontoxic utility services are generally:",
+  "stem_vi": "Dịch vụ phụ trợ về cơ bản không cháy, không độc thường là:",
+  "options": [
+   "Class 4",
+   "Class 2",
+   "Class 3",
+   "Class 1"
+  ],
+  "options_vi": [
+   "Class 4",
+   "Class 2",
+   "Class 3",
+   "Class 1"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q038",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "Hydrocarbons operating below their flash point (will not significantly vaporize on release) are:",
+  "stem_vi": "Hydrocarbon vận hành dưới điểm chớp cháy (không bay hơi đáng kể khi rò) là:",
+  "options": [
+   "Class 1",
+   "Class 3",
+   "Class 4",
+   "Class 2"
+  ],
+  "options_vi": [
+   "Class 1",
+   "Class 3",
+   "Class 4",
+   "Class 2"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Class 1: nguy cơ khẩn cấp ngay khi rò; Class 2: phần lớn ống trong phân xưởng; Class 3: cháy được nhưng ít bay hơi hoặc ngoài phân xưởng; Class 4: không cháy, không độc.",
+  "ref": "API 570 (2024+Add.1) §6.3.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q039",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "In API 570 Class 1 criteria, fluids that can rapidly vaporize are those with atmospheric boiling temperatures below:",
+  "stem_vi": "Trong tiêu chí Class 1, chất bay hơi nhanh là chất có nhiệt độ sôi ở áp suất khí quyển dưới:",
+  "options": [
+   "the flash point of gasoline",
+   "32 °F (0 °C) only",
+   "50 °F (10 °C), or below the operating temperature",
+   "100 °F (38 °C), or above the operating temperature"
+  ],
+  "options_vi": [
+   "điểm chớp cháy của xăng",
+   "chỉ 32 °F (0 °C)",
+   "50 °F (10 °C), hoặc dưới nhiệt độ vận hành",
+   "100 °F (38 °C), hoặc trên nhiệt độ vận hành"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "API 570 §6.3.4.2 b).",
+  "ref": "API 570 (2024+Add.1) §6.3.4.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q040",
+  "lesson": "M2.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "class",
+  "diff": 2,
+  "stem": "All process piping systems shall be categorized into piping classes EXCEPT piping that:",
+  "stem_vi": "Mọi hệ thống ống công nghệ phải được phân cấp, NGOẠI TRỪ ống:",
+  "options": [
+   "has no CMLs established yet",
+   "is smaller than NPS 2 (DN 50)",
+   "is in noncontinuous service",
+   "has been planned based on RBI"
+  ],
+  "options_vi": [
+   "chưa thiết lập CML",
+   "nhỏ hơn NPS 2 (DN 50)",
+   "vận hành không liên tục",
+   "đã được lập kế hoạch theo RBI"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 §6.3.4.1.",
+  "ref": "API 570 (2024+Add.1) §6.3.4.1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q041",
+  "lesson": "M2.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "new-service",
+  "diff": 2,
+  "stem": "For a new piping circuit where none of the methods for estimating a probable corrosion rate can be applied with confidence, the inspection plan shall include:",
+  "stem_vi": "Với mạch ống mới mà không phương pháp ước tính tốc độ ăn mòn nào áp dụng được một cách tin cậy, kế hoạch kiểm tra phải gồm:",
+  "options": [
+   "on-stream direct measurement of wall loss after 6 months of service",
+   "a hydrostatic leak test of the circuit after 12 months of service",
+   "assuming zero corrosion until the first Table 1 interval is reached",
+   "an internal visual inspection at the first scheduled turnaround"
+  ],
+  "options_vi": [
+   "đo trực tiếp hao hụt thành ống khi đang vận hành sau 6 tháng",
+   "thử kín thuỷ lực mạch ống sau 12 tháng vận hành",
+   "giả định không ăn mòn tới hết chu kỳ đầu tiên của Table 1",
+   "kiểm tra trực quan bên trong ở kỳ dừng máy đầu tiên"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "API 570 §7.3: đo trực tiếp sau 6 tháng để không bỏ sót ăn mòn nhanh bất ngờ.",
+  "ref": "API 570 (2024+Add.1) §7.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q042",
+  "lesson": "M2.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "new-service",
+  "diff": 2,
+  "stem": "For repaired or in-kind replacement piping, the corrosion rate shall be established based on:",
+  "stem_vi": "Với ống sửa chữa hoặc thay thế cùng loại, tốc độ ăn mòn được xác lập theo:",
+  "options": [
+   "zero for the first interval, since the replacement pipe is new material",
+   "the previous worst-case measured rate at the replacement location or the circuit average rate",
+   "the lowest rate measured anywhere in the circuit during the last inspection",
+   "published data for the same material in similar service, without field data"
+  ],
+  "options_vi": [
+   "bằng 0 cho chu kỳ đầu vì đoạn thay là vật liệu mới",
+   "tốc độ đo xấu nhất trước đây tại vị trí thay hoặc tốc độ trung bình của mạch",
+   "tốc độ thấp nhất đo được trong mạch ở lần kiểm tra gần nhất",
+   "chỉ dữ liệu công bố cho cùng vật liệu, dịch vụ tương tự, không dùng số đo hiện trường"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "API 570 §7.4.",
+  "ref": "API 570 (2024+Add.1) §7.4",
+  "verify": false
+ },
+ {
+  "id": "M2-Q043",
+  "lesson": "M2.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "new-service",
+  "diff": 2,
+  "stem": "Which is NOT one of the API 570 methods for determining the probable corrosion rate of a new piping system?",
+  "stem_vi": "Phương án nào KHÔNG phải là cách xác định tốc độ ăn mòn khả dĩ cho hệ thống ống mới theo API 570?",
+  "options": [
+   "An estimate by a corrosion specialist",
+   "Data from piping in the same or similar service",
+   "Assuming the corrosion allowance will be consumed over the design life",
+   "Appropriately placed ultrasonic sensors"
+  ],
+  "options_vi": [
+   "Ước tính của chuyên gia ăn mòn",
+   "Dữ liệu ống trong dịch vụ giống hoặc tương tự",
+   "Giả định dư ăn mòn sẽ bị tiêu hết trong tuổi thọ thiết kế",
+   "Cảm biến siêu âm bố trí phù hợp"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Bốn cách của §7.3: dữ liệu tương tự, cảm biến UT, chuyên gia ăn mòn, dữ liệu công bố.",
+  "ref": "API 570 (2024+Add.1) §7.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q044",
+  "lesson": "M2.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A · IV",
+  "topic": "new-service",
+  "diff": 1,
+  "stem": "If it is later determined that an inaccurate corrosion rate was assumed for a new piping system, the rate used in remaining life calculations:",
+  "stem_vi": "Nếu sau đó phát hiện tốc độ ăn mòn giả định cho hệ thống mới là không chính xác, tốc độ dùng trong tính tuổi thọ còn lại:",
+  "options": [
+   "shall be doubled for the remainder of the service life",
+   "may remain unchanged until the next scheduled turnaround",
+   "shall be replaced by the Table 1 maximum interval",
+   "shall be amended to reflect the actual corrosion rate"
+  ],
+  "options_vi": [
+   "phải nhân đôi cho phần tuổi thọ còn lại",
+   "có thể giữ nguyên tới kỳ dừng máy kế tiếp",
+   "phải thay bằng chu kỳ tối đa của Table 1",
+   "phải được sửa theo tốc độ ăn mòn thực tế"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "API 570 §7.3.",
+  "ref": "API 570 (2024+Add.1) §7.3",
+  "verify": false
+ },
+ {
+  "id": "M2-Q045",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 1,
+  "stem": "When the MAWP of in-service piping is recalculated, the wall thickness used shall be the actual thickness minus:",
+  "stem_vi": "Khi tính lại MAWP của ống đang vận hành, chiều dày dùng tính bằng chiều dày thực tế trừ đi:",
+  "options": [
+   "twice the estimated corrosion loss before the date of the next inspection",
+   "the original corrosion allowance specified on the design drawings",
+   "the 12.5 % mill under-tolerance plus the original corrosion allowance",
+   "the estimated corrosion loss before the date of the next inspection"
+  ],
+  "options_vi": [
+   "hai lần lượng ăn mòn ước tính trước ngày kiểm tra kế tiếp",
+   "dư ăn mòn ban đầu ghi trên bản vẽ thiết kế",
+   "dung sai âm chế tạo 12,5 % cộng dư ăn mòn ban đầu",
+   "một lần lượng ăn mòn ước tính trước ngày kiểm tra kế tiếp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "API 570 §7.5: trừ <b>hai lần</b> lượng ăn mòn dự kiến (khái niệm nửa tuổi thọ ăn mòn, Annex C).",
+  "ref": "API 570 (2024+Add.1) §7.5",
+  "verify": false
+ },
+ {
+  "id": "M2-Q046",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 2,
+  "stem": "For piping of unknown material, MAWP computations may be made assuming:",
+  "stem_vi": "Với ống không rõ vật liệu, tính MAWP có thể giả định:",
+  "options": [
+   "the average allowable stress of all materials listed in the code",
+   "the lowest-grade material and joint efficiency in the applicable code",
+   "the material listed on the original purchase order for the piping",
+   "ASTM A106 Grade B seamless pipe with a joint efficiency of 1.0"
+  ],
+  "options_vi": [
+   "ứng suất cho phép trung bình của mọi vật liệu trong code",
+   "vật liệu cấp thấp nhất và hệ số mối hàn thấp nhất trong code áp dụng",
+   "vật liệu ghi trên đơn đặt hàng ban đầu của đường ống",
+   "ống đúc ASTM A106 Grade B với hệ số mối hàn 1,0"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "API 570 §7.5.",
+  "ref": "API 570 (2024+Add.1) §7.5",
+  "verify": false
+ },
+ {
+  "id": "M2-Q047",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 2,
+  "stem": "The two MAWP examples in API 570 Annex C illustrate the use of the:",
+  "stem_vi": "Hai ví dụ tính MAWP ở API 570 Annex C minh hoạ:",
+  "options": [
+   "fitness-for-service Level 2 assessment",
+   "statistical corrosion rate concept",
+   "corrosion half-life concept",
+   "risk-based inspection concept"
+  ],
+  "options_vi": [
+   "đánh giá FFS cấp 2",
+   "khái niệm tốc độ ăn mòn thống kê",
+   "khái niệm nửa tuổi thọ ăn mòn",
+   "khái niệm kiểm tra dựa trên rủi ro"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Annex C: Two Examples of the Calculation of MAWP Illustrating the Use of the Corrosion Half-life Concept.",
+  "ref": "API 570 (2024+Add.1) Annex C",
+  "verify": false
+ },
+ {
+  "id": "M2-Q048",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "A CML had an initial thickness of 0.322 in. The current reading, 9 years later, is 0.25 in. The long-term corrosion rate is closest to:",
+  "stem_vi": "Một CML có chiều dày ban đầu 0,322 in. Số đo hiện tại sau 9 năm là 0,25 in. Tốc độ ăn mòn dài hạn gần nhất với:",
+  "options": [
+   "0.0278 in./yr",
+   "0.0103 in./yr",
+   "0.004 in./yr",
+   "0.008 in./yr"
+  ],
+  "options_vi": [
+   "0,0278 in/năm",
+   "0,0103 in/năm",
+   "0,004 in/năm",
+   "0,008 in/năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "CR(LT) = (0,322 − 0,25) / 9 = 0,072 / 9 = <b>0,008 in/năm</b>. Nhiễu: chia sai số năm, chia t<sub>actual</sub> cho số năm, chia đôi kết quả.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q049",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "A CML had an initial thickness of 0.5 in. The current reading, 15 years later, is 0.41 in. The long-term corrosion rate is closest to:",
+  "stem_vi": "Một CML có chiều dày ban đầu 0,5 in. Số đo hiện tại sau 15 năm là 0,41 in. Tốc độ ăn mòn dài hạn gần nhất với:",
+  "options": [
+   "0.006 in./yr",
+   "0.0273 in./yr",
+   "0.0069 in./yr",
+   "0.003 in./yr"
+  ],
+  "options_vi": [
+   "0,006 in/năm",
+   "0,0273 in/năm",
+   "0,0069 in/năm",
+   "0,003 in/năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "CR(LT) = (0,5 − 0,41) / 15 = 0,09 / 15 = <b>0,006 in/năm</b>. Nhiễu: chia sai số năm, chia t<sub>actual</sub> cho số năm, chia đôi kết quả.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q050",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "A CML had an initial thickness of 0.28 in. The current reading, 6 years later, is 0.226 in. The long-term corrosion rate is closest to:",
+  "stem_vi": "Một CML có chiều dày ban đầu 0,28 in. Số đo hiện tại sau 6 năm là 0,226 in. Tốc độ ăn mòn dài hạn gần nhất với:",
+  "options": [
+   "0.0377 in./yr",
+   "0.009 in./yr",
+   "0.0045 in./yr",
+   "0.0135 in./yr"
+  ],
+  "options_vi": [
+   "0,0377 in/năm",
+   "0,009 in/năm",
+   "0,0045 in/năm",
+   "0,0135 in/năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "CR(LT) = (0,28 − 0,226) / 6 = 0,054 / 6 = <b>0,009 in/năm</b>. Nhiễu: chia sai số năm, chia t<sub>actual</sub> cho số năm, chia đôi kết quả.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q051",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "The previous reading at a CML was 8.2 mm and the current reading, 5 years later, is 7.45 mm. The short-term corrosion rate is:",
+  "stem_vi": "Số đo trước tại một CML là 8,2 mm, số đo hiện tại sau 5 năm là 7,45 mm. Tốc độ ăn mòn ngắn hạn là:",
+  "options": [
+   "3.75 mm/yr",
+   "0.0059 mm/yr",
+   "0.15 mm/yr",
+   "0.125 mm/yr"
+  ],
+  "options_vi": [
+   "3,75 mm/năm",
+   "0,0059 mm/năm",
+   "0,15 mm/năm",
+   "0,125 mm/năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "CR(ST) = (8,2 − 7,45) / 5 = <b>0,15 mm/năm</b>. Nhiễu: nhân thay vì chia; quy đổi inch không cần thiết; sai số năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q052",
+  "lesson": "M2.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "cr",
+  "diff": 1,
+  "stem": "The previous reading at a CML was 6.1 mm and the current reading, 4 years later, is 5.62 mm. The short-term corrosion rate is:",
+  "stem_vi": "Số đo trước tại một CML là 6,1 mm, số đo hiện tại sau 4 năm là 5,62 mm. Tốc độ ăn mòn ngắn hạn là:",
+  "options": [
+   "0.0047 mm/yr",
+   "0.096 mm/yr",
+   "1.92 mm/yr",
+   "0.12 mm/yr"
+  ],
+  "options_vi": [
+   "0,0047 mm/năm",
+   "0,096 mm/năm",
+   "1,92 mm/năm",
+   "0,12 mm/năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "CR(ST) = (6,1 − 5,62) / 4 = <b>0,12 mm/năm</b>. Nhiễu: nhân thay vì chia; quy đổi inch không cần thiết; sai số năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q053",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 1,
+  "stem": "t<sub>actual</sub> = 0.312 in., t<sub>required</sub> = 0.204 in., and the governing corrosion rate is 0.012 in./yr. The remaining life is:",
+  "stem_vi": "t<sub>actual</sub> = 0,312 in, t<sub>required</sub> = 0,204 in, tốc độ ăn mòn dùng để đánh giá là 0,012 in/năm. Tuổi thọ còn lại là:",
+  "options": [
+   "9 years",
+   "26 years",
+   "4.5 years",
+   "17 years"
+  ],
+  "options_vi": [
+   "9 năm",
+   "26 năm",
+   "4,5 năm",
+   "17 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "RL = (0,312 − 0,204) / 0,012 = <b>9 năm</b>. Nhiễu: lấy ½ RL (đó là giới hạn chu kỳ, không phải RL); quên trừ t<sub>required</sub>; dùng nhầm t<sub>required</sub> làm tử số.",
+  "ref": "API 570 (2024+Add.1) §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q054",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 1,
+  "stem": "t<sub>actual</sub> = 0.25 in., t<sub>required</sub> = 0.15 in., and the governing corrosion rate is 0.008 in./yr. The remaining life is:",
+  "stem_vi": "t<sub>actual</sub> = 0,25 in, t<sub>required</sub> = 0,15 in, tốc độ ăn mòn dùng để đánh giá là 0,008 in/năm. Tuổi thọ còn lại là:",
+  "options": [
+   "18.8 years",
+   "12.5 years",
+   "31.2 years",
+   "6.2 years"
+  ],
+  "options_vi": [
+   "18,8 năm",
+   "12,5 năm",
+   "31,2 năm",
+   "6,2 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "RL = (0,25 − 0,15) / 0,008 = <b>12,5 năm</b>. Nhiễu: lấy ½ RL (đó là giới hạn chu kỳ, không phải RL); quên trừ t<sub>required</sub>; dùng nhầm t<sub>required</sub> làm tử số.",
+  "ref": "API 570 (2024+Add.1) §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q055",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 1,
+  "stem": "t<sub>actual</sub> = 9 mm, t<sub>required</sub> = 5.6 mm, and the governing corrosion rate is 0.25 mm/yr. The remaining life is:",
+  "stem_vi": "t<sub>actual</sub> = 9 mm, t<sub>required</sub> = 5,6 mm, tốc độ ăn mòn dùng để đánh giá là 0,25 mm/năm. Tuổi thọ còn lại là:",
+  "options": [
+   "36 years",
+   "22.4 years",
+   "13.6 years",
+   "6.8 years"
+  ],
+  "options_vi": [
+   "36 năm",
+   "22,4 năm",
+   "13,6 năm",
+   "6,8 năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "RL = (9 − 5,6) / 0,25 = <b>13,6 năm</b>. Nhiễu: lấy ½ RL (đó là giới hạn chu kỳ, không phải RL); quên trừ t<sub>required</sub>; dùng nhầm t<sub>required</sub> làm tử số.",
+  "ref": "API 570 (2024+Add.1) §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q056",
+  "lesson": "M2.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "rl",
+  "diff": 3,
+  "stem": "CML data: t<sub>initial</sub> = 0.432 in. (14 years ago), t<sub>previous</sub> = 0.36 in. (3 years ago), t<sub>actual</sub> = 0.33 in., t<sub>required</sub> = 0.24 in. Comparing LT and ST rates, the shortest remaining life is closest to:",
+  "stem_vi": "Dữ liệu CML: t<sub>initial</sub> = 0,432 in (14 năm trước), t<sub>previous</sub> = 0,36 in (3 năm trước), t<sub>actual</sub> = 0,33 in, t<sub>required</sub> = 0,24 in. So sánh LT và ST, tuổi thọ còn lại ngắn nhất gần nhất với:",
+  "options": [
+   "12.4 years",
+   "10.4 years",
+   "4.5 years",
+   "9 years"
+  ],
+  "options_vi": [
+   "12,4 năm",
+   "10,4 năm",
+   "4,5 năm",
+   "9 năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "CR(LT) = (0,432 − 0,33)/14 = 0,00729 in/năm → RL = 12,4 năm. CR(ST) = (0,36 − 0,33)/3 = 0,01 in/năm → RL = 9 năm. Tuổi thọ ngắn nhất: <b>9 năm</b> (theo ST).",
+  "ref": "API 570 (2024+Add.1) §7.1.2, §7.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q057",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 2 piping circuit has a calculated remaining life of 13 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 2 có tuổi thọ còn lại tính được 13 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "6.5 years",
+   "10 years",
+   "13 years",
+   "5 years"
+  ],
+  "options_vi": [
+   "6,5 năm",
+   "10 năm",
+   "13 năm",
+   "5 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "½ RL = 6,5 năm; Table 1 Class 2 = 10 năm → lấy nhỏ hơn: <b>6,5 năm</b>.",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q058",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 1 piping circuit has a calculated remaining life of 16 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 1 có tuổi thọ còn lại tính được 16 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "16 years",
+   "5 years",
+   "2.5 years",
+   "8 years"
+  ],
+  "options_vi": [
+   "16 năm",
+   "5 năm",
+   "2,5 năm",
+   "8 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "½ RL = 8 năm; Table 1 Class 1 = 5 năm → lấy nhỏ hơn: <b>5 năm</b>.",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q059",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 3 piping circuit has a calculated remaining life of 26 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 3 có tuổi thọ còn lại tính được 26 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "26 years",
+   "5 years",
+   "10 years",
+   "13 years"
+  ],
+  "options_vi": [
+   "26 năm",
+   "5 năm",
+   "10 năm",
+   "13 năm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "½ RL = 13 năm; Table 1 Class 3 = 10 năm → lấy nhỏ hơn: <b>10 năm</b>.",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q060",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 2 piping circuit has a calculated remaining life of 3.5 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 2 có tuổi thọ còn lại tính được 3,5 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "10 years",
+   "1.75 years",
+   "3.5 years",
+   "2 years"
+  ],
+  "options_vi": [
+   "10 năm",
+   "1,75 năm",
+   "3,5 năm",
+   "2 năm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "RL = 3,5 năm &lt; 4 năm → được dùng toàn bộ RL nhưng tối đa 2 năm → <b>2 năm</b>. (½ RL = 1,75 năm cũng là một lựa chọn bảo thủ hơn, nhưng câu hỏi hỏi chu kỳ tối đa được phép.)",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q061",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 1 piping circuit has a calculated remaining life of 2.4 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 1 có tuổi thọ còn lại tính được 2,4 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "2 years",
+   "2.4 years",
+   "5 years",
+   "1.2 years"
+  ],
+  "options_vi": [
+   "2 năm",
+   "2,4 năm",
+   "5 năm",
+   "1,2 năm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "RL = 2,4 năm &lt; 4 năm → được dùng toàn bộ RL nhưng tối đa 2 năm → <b>2 năm</b>. (½ RL = 1,2 năm cũng là một lựa chọn bảo thủ hơn, nhưng câu hỏi hỏi chu kỳ tối đa được phép.)",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q062",
+  "lesson": "M2.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "I.A",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "A Class 3 piping circuit has a calculated remaining life of 7 years (no RBI). The maximum interval for the next thickness measurement is:",
+  "stem_vi": "Mạch ống Class 3 có tuổi thọ còn lại tính được 7 năm (không dùng RBI). Chu kỳ tối đa cho lần đo chiều dày tiếp theo là:",
+  "options": [
+   "10 years",
+   "3.5 years",
+   "7 years",
+   "5 years"
+  ],
+  "options_vi": [
+   "10 năm",
+   "3,5 năm",
+   "7 năm",
+   "5 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "½ RL = 3,5 năm; Table 1 Class 3 = 10 năm → lấy nhỏ hơn: <b>3,5 năm</b>.",
+  "ref": "API 570 (2024+Add.1) §6.3.3, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M2-Q063",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 3,
+  "stem": "Pipe OD = 10.75 in., S = 20,000 psi, E = 1.0. Current thickness 0.34 in., corrosion rate 0.01 in./yr, next inspection in 5 years. Using MAWP = 2SEt/D and the API 570 method for corroded thickness, the MAWP is closest to:",
+  "stem_vi": "Ống OD = 10,75 in, S = 20000 psi, E = 1. Chiều dày hiện tại 0,34 in, tốc độ ăn mòn 0,01 in/năm, kiểm tra kế tiếp sau 5 năm. Dùng MAWP = 2SEt/D và cách tính chiều dày ăn mòn của API 570, MAWP gần nhất với:",
+  "options": [
+   "935 psig",
+   "1,079 psig",
+   "893 psig",
+   "1,265 psig"
+  ],
+  "options_vi": [
+   "935 psig",
+   "1079 psig",
+   "893 psig",
+   "1265 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "t = 0,34 − 2 × 0,01 × 5 = <b>0,24 in</b>; MAWP = 2 × 20000 × 1 × 0,24 / 10,75 ≈ <b>893 psig</b>. Nhiễu: trừ một lần lượng ăn mòn (1079); không trừ ăn mòn (1265); dùng đường kính trong thay cho D (935).",
+  "ref": "API 570 (2024+Add.1) §7.5, Annex C; ASME B31.3 §304.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q064",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 3,
+  "stem": "Pipe OD = 6.625 in., S = 17,100 psi, E = 0.85. Current thickness 0.25 in., corrosion rate 0.006 in./yr, next inspection in 4 years. Using MAWP = 2SEt/D and the API 570 method for corroded thickness, the MAWP is closest to:",
+  "stem_vi": "Ống OD = 6,625 in, S = 17100 psi, E = 0,85. Chiều dày hiện tại 0,25 in, tốc độ ăn mòn 0,006 in/năm, kiểm tra kế tiếp sau 4 năm. Dùng MAWP = 2SEt/D và cách tính chiều dày ăn mòn của API 570, MAWP gần nhất với:",
+  "options": [
+   "992 psig",
+   "1,097 psig",
+   "1,043 psig",
+   "886 psig"
+  ],
+  "options_vi": [
+   "992 psig",
+   "1097 psig",
+   "1043 psig",
+   "886 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "t = 0,25 − 2 × 0,006 × 4 = <b>0,202 in</b>; MAWP = 2 × 17100 × 0,85 × 0,202 / 6,625 ≈ <b>886 psig</b>. Nhiễu: trừ một lần lượng ăn mòn (992); không trừ ăn mòn (1097); bỏ sót E (1043).",
+  "ref": "API 570 (2024+Add.1) §7.5, Annex C; ASME B31.3 §304.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q065",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 3,
+  "stem": "Pipe OD = 12.75 in., S = 20,000 psi, E = 1.0. Current thickness 0.375 in., corrosion rate 0.012 in./yr, next inspection in 6 years. Using MAWP = 2SEt/D and the API 570 method for corroded thickness, the MAWP is closest to:",
+  "stem_vi": "Ống OD = 12,75 in, S = 20000 psi, E = 1. Chiều dày hiện tại 0,375 in, tốc độ ăn mòn 0,012 in/năm, kiểm tra kế tiếp sau 6 năm. Dùng MAWP = 2SEt/D và cách tính chiều dày ăn mòn của API 570, MAWP gần nhất với:",
+  "options": [
+   "725 psig",
+   "752 psig",
+   "951 psig",
+   "1,176 psig"
+  ],
+  "options_vi": [
+   "725 psig",
+   "752 psig",
+   "951 psig",
+   "1176 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "t = 0,375 − 2 × 0,012 × 6 = <b>0,231 in</b>; MAWP = 2 × 20000 × 1 × 0,231 / 12,75 ≈ <b>725 psig</b>. Nhiễu: trừ một lần lượng ăn mòn (951); không trừ ăn mòn (1176); dùng đường kính trong thay cho D (752).",
+  "ref": "API 570 (2024+Add.1) §7.5, Annex C; ASME B31.3 §304.1.2",
+  "verify": false
+ },
+ {
+  "id": "M2-Q066",
+  "lesson": "M2.7",
+  "type": "single",
+  "book": "open",
+  "bok": "I.C",
+  "topic": "mawp",
+  "diff": 3,
+  "stem": "NPS 8 pipe (OD 8.625 in.), S = 20,000 psi, E = 1.0, current thickness 0.3 in., corrosion rate 0.01 in./yr. Using MAWP = 2SEt/D with the API 570 corroded-thickness rule, the longest interval to the next inspection that still allows 1,000 psig is closest to:",
+  "stem_vi": "Ống NPS 8 (OD 8,625 in), S = 20000 psi, E = 1,0, chiều dày hiện tại 0,3 in, tốc độ ăn mòn 0,01 in/năm. Dùng MAWP = 2SEt/D với quy tắc chiều dày ăn mòn của API 570, kỳ kiểm tra dài nhất còn giữ được 1000 psig gần nhất với:",
+  "options": [
+   "2.1 years",
+   "4.2 years",
+   "8.4 years",
+   "2.8 years"
+  ],
+  "options_vi": [
+   "2,1 năm",
+   "4,2 năm",
+   "8,4 năm",
+   "2,8 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "t cần = PD/(2SE) = 1000 × 8,625 / 40000 = 0,2156 in. Điều kiện: 0,3 − 2 × 0,01 × n ≥ 0,2156 → n ≤ (0,3 − 0,2156) / 0,02 = <b>4,2 năm</b>. Nhiễu: quên hệ số 2 (8,4).",
+  "ref": "API 570 (2024+Add.1) §7.5",
+  "verify": false
+ }
+]

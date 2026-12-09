@@ -1,0 +1,17 @@
+{
+  "name": "api-inspector-training",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Website đào tạo API Inspector (PHATECO) — khung dùng chung, bắt đầu với API 570",
+  "scripts": {
+    "build": "node scripts/build.mjs && pagefind --site dist --quiet",
+    "check": "node scripts/check.mjs",
+    "serve": "npx --yes serve dist -l 4321"
+  },
+  "devDependencies": {
+    "marked": "^15.0.0",
+    "pagefind": "^1.3.0",
+    "three": "^0.170.0"
+  }
+}

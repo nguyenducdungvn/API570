@@ -1,0 +1,16 @@
+{
+  "siteName": "PHATECO · Đào tạo API",
+  "siteUrl": "https://api570.phateco.vn",
+  "org": "PHATECO",
+  "orgUrl": "https://phateco.com",
+  "contact": "https://phateco.com",
+  "copyright": "© 2026 PHATECO",
+  "defaultCert": "api570",
+  "certs": [
+    { "id": "api570", "code": "API 570", "name_vi": "Kiểm tra viên đường ống", "name_en": "Piping Inspector", "status": "open" },
+    { "id": "api510", "code": "API 510", "name_vi": "Bình áp lực", "name_en": "Pressure Vessel Inspector", "status": "soon" },
+    { "id": "api653", "code": "API 653", "name_vi": "Bồn chứa", "name_en": "Aboveground Storage Tank Inspector", "status": "soon" },
+    { "id": "api1169", "code": "API 1169", "name_vi": "Thi công đường ống dẫn", "name_en": "Pipeline Construction Inspector", "status": "soon" },
+    { "id": "api936", "code": "API 936", "name_vi": "Vật liệu chịu lửa", "name_en": "Refractory Personnel", "status": "soon" }
+  ]
+}

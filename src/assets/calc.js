@@ -1,0 +1,124 @@
+// Máy tính và mô phỏng 2D cho API 570 (chương M2). Mỗi mô phỏng gắn vào <div class="sim" data-sim="...">.
+// Công thức diễn giải theo API 570 §7.1.2, §7.2, §6.3.3 + Table 1, §7.5 + Annex C; ASME B31.3 §304.1.2 eq. (3a).
+(function () {
+  'use strict';
+  var TABLE1 = { '1': { tm: 5, vx: 5 }, '2': { tm: 10, vx: 5 }, '3': { tm: 10, vx: 10 }, '4': { tm: null, vx: null }, 'inj': { tm: 3, vx: 'theo cấp' } };
+  function r(x, d) { if (!isFinite(x)) return '—'; var p = Math.pow(10, d == null ? 4 : d); return String(Math.round(x * p) / p); }
+  function num(form, n) { return parseFloat(String(form[n].value).replace(',', '.')); }
+  function field(name, label, val, extra) { return '<label><span>' + label + '</span><input name="' + name + '" inputmode="decimal" value="' + val + '"' + (extra || '') + '></label>'; }
+
+  var SIMS = {};
+
+  // ---- 1. Tốc độ ăn mòn – tuổi thọ còn lại – chu kỳ đo chiều dày ----
+  SIMS['cr-calc'] = function (el) {
+    el.innerHTML = '<form class="calc">' +
+      '<label><span>Đơn vị</span><select name="u"><option value="in">inch</option><option value="mm">mm</option></select></label>' +
+      field('ti', 't<sub>initial</sub>', '0.375') + field('yLT', 'Số năm từ t<sub>initial</sub> đến t<sub>actual</sub>', '12') +
+      field('tp', 't<sub>previous</sub>', '0.300') + field('yST', 'Số năm từ t<sub>previous</sub> đến t<sub>actual</sub>', '4') +
+      field('ta', 't<sub>actual</sub>', '0.270') + field('tr', 't<sub>required</sub>', '0.180') +
+      '<label><span>Cấp đường ống (Table 1)</span><select name="cls"><option value="1">Class 1</option><option value="2" selected>Class 2</option><option value="3">Class 3</option><option value="4">Class 4</option><option value="inj">Điểm phun (injection point)</option></select></label>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function go() {
+      var u = f.u.value, ti = num(f, 'ti'), tp = num(f, 'tp'), ta = num(f, 'ta'), tr = num(f, 'tr'), yL = num(f, 'yLT'), yS = num(f, 'yST');
+      var lt = (ti - ta) / yL, st = (tp - ta) / yS;
+      var rlL = (ta - tr) / lt, rlS = (ta - tr) / st;
+      var gov = Math.min(isFinite(rlL) && lt > 0 ? rlL : Infinity, isFinite(rlS) && st > 0 ? rlS : Infinity);
+      var govName = gov === rlS ? 'ST' : 'LT';
+      var cls = f.cls.value, tab = TABLE1[cls];
+      var steps = [];
+      steps.push('CR(LT) = (t<sub>initial</sub> − t<sub>actual</sub>) / năm = (' + ti + ' − ' + ta + ') / ' + yL + ' = <b>' + r(lt, 5) + ' ' + u + '/năm</b>');
+      steps.push('CR(ST) = (t<sub>previous</sub> − t<sub>actual</sub>) / năm = (' + tp + ' − ' + ta + ') / ' + yS + ' = <b>' + r(st, 5) + ' ' + u + '/năm</b>');
+      steps.push('RL(LT) = (t<sub>actual</sub> − t<sub>required</sub>) / CR(LT) = (' + ta + ' − ' + tr + ') / ' + r(lt, 5) + ' = <b>' + r(rlL, 2) + ' năm</b>');
+      steps.push('RL(ST) = (' + ta + ' − ' + tr + ') / ' + r(st, 5) + ' = <b>' + r(rlS, 2) + ' năm</b>');
+      var msg;
+      if (ta <= tr) msg = '<span class="big" style="color:#b42318">t<sub>actual</sub> ≤ t<sub>required</sub>: phải đánh giá ngay (sửa chữa, thay thế, hạ MAWP hoặc đánh giá FFS).</span>';
+      else if (!isFinite(gov)) msg = 'Không có ăn mòn đo được (CR ≤ 0). Dùng chu kỳ tối đa theo Table 1 và phán đoán của inspector.';
+      else {
+        steps.push('Tuổi thọ ngắn nhất (thường dùng để quyết định): RL = <b>' + r(gov, 2) + ' năm</b> (theo ' + govName + '). Inspector cùng chuyên gia ăn mòn chọn tốc độ phản ánh đúng quá trình hiện tại.');
+        if (cls === '4') { msg = 'Class 4: chu kỳ tối đa do owner-operator quyết định (Table 1 ghi "Optional").'; }
+        else {
+          var half = gov / 2, tm = tab.tm, iv = Math.min(half, tm);
+          steps.push('½ RL = ' + r(half, 2) + ' năm; Table 1 (' + (cls === 'inj' ? 'điểm phun' : 'Class ' + cls) + ') tối đa ' + tm + ' năm đo chiều dày → lấy giá trị nhỏ hơn.');
+          var extra = '';
+          if (gov < 4) { extra = '<br>Vì RL &lt; 4 năm, API 570 §6.3.3 cho phép chu kỳ đo chiều dày bằng toàn bộ RL nhưng tối đa 2 năm → <b>' + r(Math.min(gov, 2), 2) + ' năm</b>.'; }
+          msg = '<span class="big">Chu kỳ đo chiều dày tối đa: ' + r(iv, 2) + ' năm</span>' + extra + '<br>Kiểm tra bên ngoài (visual external) tối đa theo Table 1: ' + (typeof tab.vx === 'number' ? tab.vx + ' năm' : tab.vx) + '.';
+        }
+      }
+      out.innerHTML = msg + '<ol>' + steps.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ol>';
+    }
+    f.addEventListener('input', go); go();
+  };
+
+  // ---- 2. Biểu đồ chiều dày theo thời gian ----
+  SIMS['cr-chart'] = function (el) {
+    el.innerHTML = '<form class="calc">' +
+      '<label><span>t<sub>actual</sub> hôm nay (in) </span><input name="ta" type="range" min="0.15" max="0.6" step="0.005" value="0.32"><output name="o1"></output></label>' +
+      '<label><span>Tốc độ ăn mòn (in/năm) </span><input name="cr" type="range" min="0.002" max="0.04" step="0.001" value="0.01"><output name="o2"></output></label>' +
+      '<label><span>t<sub>required</sub> (in) </span><input name="tr" type="range" min="0.05" max="0.3" step="0.005" value="0.18"><output name="o3"></output></label>' +
+      '<label><span>Kỳ kiểm tra tới sau (năm) </span><input name="iv" type="range" min="1" max="10" step="1" value="5"><output name="o4"></output></label>' +
+      '</form><svg viewBox="0 0 640 300" role="img" aria-label="Biểu đồ chiều dày theo thời gian"></svg><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), svg = el.querySelector('svg'), out = el.querySelector('.calc-out');
+    function go() {
+      var ta = +f.ta.value, cr = +f.cr.value, tr = +f.tr.value, iv = +f.iv.value;
+      f.o1.value = ta.toFixed(3); f.o2.value = cr.toFixed(3); f.o3.value = tr.toFixed(3); f.o4.value = iv;
+      var rl = (ta - tr) / cr, H = Math.max(12, Math.ceil(rl + 2));
+      var X = function (y) { return 50 + 570 * y / H; }, Y = function (t) { return 260 - 230 * t / 0.65; };
+      var tNext = ta - cr * iv, tMawp = ta - 2 * cr * iv;
+      var s = '';
+      for (var g = 0; g <= H; g += Math.max(1, Math.round(H / 10))) s += '<line x1="' + X(g) + '" y1="30" x2="' + X(g) + '" y2="260" stroke="#e6ebf0"/><text x="' + X(g) + '" y="278" font-size="11" text-anchor="middle" fill="#4a5c6e">' + g + '</text>';
+      for (var t = 0; t <= 0.6; t += 0.1) s += '<text x="44" y="' + (Y(t) + 4) + '" font-size="11" text-anchor="end" fill="#4a5c6e">' + t.toFixed(1) + '</text>';
+      s += '<line x1="50" y1="' + Y(tr) + '" x2="620" y2="' + Y(tr) + '" stroke="#b42318" stroke-dasharray="6 4"/><text x="616" y="' + (Y(tr) - 6) + '" font-size="12" text-anchor="end" fill="#b42318">t required</text>';
+      var yEnd = Math.min(H, rl + 1.5);
+      s += '<line x1="' + X(0) + '" y1="' + Y(ta) + '" x2="' + X(yEnd) + '" y2="' + Y(ta - cr * yEnd) + '" stroke="#0b5cad" stroke-width="3"/>';
+      s += '<rect x="' + X(0) + '" y="30" width="' + (X(iv) - X(0)) + '" height="230" fill="#e8772e" opacity=".08"/>';
+      s += '<line x1="' + X(iv) + '" y1="30" x2="' + X(iv) + '" y2="260" stroke="#e8772e" stroke-width="2"/><text x="' + (X(iv) + 4) + '" y="44" font-size="12" fill="#b35514">kiểm tra tới</text>';
+      s += '<line x1="' + X(rl / 2) + '" y1="30" x2="' + X(rl / 2) + '" y2="260" stroke="#1f7a4d" stroke-dasharray="3 3"/><text x="' + (X(rl / 2) + 4) + '" y="60" font-size="12" fill="#1f7a4d">½ RL</text>';
+      s += '<circle cx="' + X(0) + '" cy="' + Y(ta) + '" r="5" fill="#0b5cad"/><circle cx="' + X(rl) + '" cy="' + Y(tr) + '" r="5" fill="#b42318"/>';
+      s += '<text x="' + (X(0) + 8) + '" y="' + (Y(ta) - 8) + '" font-size="12" fill="#0b5cad">t actual (hôm nay)</text>';
+      s += '<text x="335" y="296" font-size="12" text-anchor="middle" fill="#4a5c6e">Năm kể từ hôm nay</text>';
+      svg.innerHTML = s;
+      out.innerHTML = 'Tuổi thọ còn lại RL = (' + ta.toFixed(3) + ' − ' + tr.toFixed(3) + ') / ' + cr.toFixed(3) + ' = <b>' + rl.toFixed(1) + ' năm</b>. ½ RL = ' + (rl / 2).toFixed(1) + ' năm. ' +
+        (iv <= rl / 2 ? 'Kỳ kiểm tra ' + iv + ' năm nằm trong ½ RL: <b>đạt quy tắc nửa tuổi thọ</b>.' : 'Kỳ kiểm tra ' + iv + ' năm <b>vượt ½ RL</b>: cần rút ngắn.') +
+        '<br>Chiều dày dự kiến tại kỳ kiểm tra tới: ' + tNext.toFixed(3) + ' in. Chiều dày dùng tính MAWP (t<sub>actual</sub> − 2 × lượng ăn mòn dự kiến) = ' + tMawp.toFixed(3) + ' in' + (tMawp < tr ? ' (<b>dưới t required</b>).' : '.');
+    }
+    f.addEventListener('input', go); go();
+  };
+
+  // ---- 3. MAWP của ống ăn mòn ----
+  SIMS['mawp-calc'] = function (el) {
+    el.innerHTML = '<form class="calc">' +
+      field('D', 'Đường kính ngoài D (in)', '16') + field('S', 'Ứng suất cho phép S (psi)', '20000') + field('E', 'Hệ số mối hàn E', '1.0') +
+      field('W', 'W (B31.3, thường 1.0)', '1.0') + field('Y', 'Hệ số Y (B31.3 Table 304.1.1-1)', '0.4') +
+      field('ta', 't<sub>actual</sub> đo được (in)', '0.32') + field('cr', 'Tốc độ ăn mòn (in/năm)', '0.01') + field('n', 'Năm tới kỳ kiểm tra sau', '5') + field('P', 'Áp suất vận hành/thiết kế cần giữ (psig)', '500') +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function go() {
+      var D = num(f, 'D'), S = num(f, 'S'), E = num(f, 'E'), W = num(f, 'W'), Yc = num(f, 'Y'), ta = num(f, 'ta'), cr = num(f, 'cr'), n = num(f, 'n'), P = num(f, 'P');
+      var loss = cr * n, t = ta - 2 * loss;
+      var pB = 2 * S * E * t / D, p3a = 2 * S * E * W * t / (D - 2 * Yc * t);
+      var nMax = (ta - P * D / (2 * S * E)) / (2 * cr);
+      out.innerHTML = '<ol>' +
+        '<li>Lượng ăn mòn dự kiến tới kỳ sau = ' + cr + ' × ' + n + ' = ' + r(loss, 4) + ' in</li>' +
+        '<li>Chiều dày dùng tính MAWP: t = t<sub>actual</sub> − 2 × ' + r(loss, 4) + ' = ' + ta + ' − ' + r(2 * loss, 4) + ' = <b>' + r(t, 4) + ' in</b> (API 570 §7.5)</li>' +
+        '<li>Công thức đơn giản như ví dụ Annex C: MAWP = 2SEt / D = <b>' + r(pB, 0) + ' psig</b></li>' +
+        '<li>Đầy đủ theo B31.3 eq. (3a) giải ngược: MAWP = 2SEWt / (D − 2Yt) = <b>' + r(p3a, 0) + ' psig</b></li>' +
+        '</ol>' +
+        '<p class="big">' + (pB >= P ? 'MAWP ≥ ' + P + ' psig: đạt cho kỳ ' + n + ' năm.' : 'MAWP < ' + P + ' psig: rút ngắn kỳ kiểm tra, xác nhận áp suất vận hành không vượt MAWP mới, hoặc thay ống trước kỳ đó.') + '</p>' +
+        '<p class="small">Với công thức 2SEt/D, kỳ kiểm tra dài nhất còn giữ được ' + P + ' psig ≈ ' + r(nMax, 1) + ' năm. Đề thi có thể cho dùng một trong hai công thức: hãy đọc kỹ đề.</p>';
+    }
+    f.addEventListener('input', go); go();
+  };
+
+  // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
+  SIMS['circuit-3d'] = function (el) {
+    el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';
+    el.querySelector('button').addEventListener('click', function () {
+      var box = el.querySelector('.sim3d'); box.innerHTML = '<span style="color:#dbe6f0">Đang tải…</span>';
+      import('/assets/sim3d.js').then(function (m) { m.mount(box); }).catch(function (e) { box.innerHTML = '<span style="color:#fff">Không tải được 3D: ' + e.message + '</span>'; });
+    });
+  };
+
+  function boot() { document.querySelectorAll('.sim[data-sim]').forEach(function (el) { var fn = SIMS[el.dataset.sim]; if (fn && !el.dataset.ready) { el.dataset.ready = 1; fn(el); } }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();

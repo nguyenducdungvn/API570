@@ -1,0 +1,135 @@
+{
+  "id": "api570",
+  "code": "API 570",
+  "title_vi": "Kiểm tra viên đường ống API 570",
+  "title_en": "API 570 Authorized Piping Inspector",
+  "intro_vi": "Lộ trình bám Body of Knowledge (BOK) và Publications Effectivity Sheet của API ICP. Học viên tự chọn đợt thi và học theo nhịp riêng.",
+  "bokSource": "API 570 Body of Knowledge, đợt thi 2/2027 và 6/2027",
+  "editionsUsed": [
+    "API 570, 5th Ed. (02/2024) + Addendum 1 (10/2025)",
+    "API RP 571, 3rd Ed. (2020) — Mục 2 và 15 cơ chế",
+    "API RP 574, 5th Ed. (2024) + Addendum 1 (2025)",
+    "API RP 576, 5th Ed. (2024) — Mục 5, 6.1–6.5, 7",
+    "API RP 577 (bản 2025 có trong kho)",
+    "API RP 578, 4th Ed. (2023)",
+    "ASME B31.3-2024",
+    "ASME B16.5 (bản 2025 có trong kho)",
+    "ASME BPVC Section V và IX (bản 2025 có trong kho)",
+    "ASME PCC-2 (2022)"
+  ],
+  "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, B16.5 2020, RP 577 2020. Website dùng các bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
+  "chapters": [
+    {
+      "id": "M0",
+      "title_vi": "Định hướng kỳ thi API ICP và cách học",
+      "title_en": "Exam orientation and study method",
+      "bok": "Chung",
+      "docs": "BOK, Effectivity Sheet",
+      "status": "planned"
+    },
+    {
+      "id": "M1",
+      "title_vi": "API 570: phạm vi, định nghĩa, tổ chức, kế hoạch kiểm tra, RBI",
+      "title_en": "API 570: scope, definitions, organization, inspection planning, RBI",
+      "bok": "IV · V",
+      "docs": "API 570 §1–5",
+      "status": "planned"
+    },
+    {
+      "id": "M2",
+      "title_vi": "Tốc độ ăn mòn, tuổi thọ còn lại, chu kỳ kiểm tra, MAWP",
+      "title_en": "Corrosion rate, remaining life, inspection interval, MAWP",
+      "bok": "I · Tính toán",
+      "docs": "API 570 §6.3, §7.1–7.6, Annex C; B31.3 §304.1",
+      "status": "reviewed"
+    },
+    {
+      "id": "M3",
+      "title_vi": "Sửa chữa, cải tạo, rerating, ống chôn ngầm, hồ sơ",
+      "title_en": "Repairs, alterations, rerating, buried piping, records",
+      "bok": "IV · V",
+      "docs": "API 570 §8–9",
+      "status": "planned"
+    },
+    {
+      "id": "M4",
+      "title_vi": "ASME B31.3: Ej/Ec, chiều dày, blank, thử áp, va đập, nhiệt luyện, giãn nở",
+      "title_en": "ASME B31.3 calculations and rules",
+      "bok": "I · II · III",
+      "docs": "ASME B31.3",
+      "status": "planned"
+    },
+    {
+      "id": "M5",
+      "title_vi": "Mặt bích ASME B16.5",
+      "title_en": "ASME B16.5 flanges",
+      "bok": "I · V",
+      "docs": "ASME B16.5",
+      "status": "planned"
+    },
+    {
+      "id": "M6",
+      "title_vi": "ASME IX: soát WPS / PQR / WPQ",
+      "title_en": "ASME IX: WPS / PQR / WPQ review",
+      "bok": "II",
+      "docs": "ASME IX",
+      "status": "planned"
+    },
+    {
+      "id": "M7",
+      "title_vi": "API RP 577: hàn, kiểm tra hàn, luyện kim",
+      "title_en": "API RP 577: welding and metallurgy",
+      "bok": "II · V",
+      "docs": "API RP 577",
+      "status": "planned"
+    },
+    {
+      "id": "M8",
+      "title_vi": "ASME V: RT, PT, MT, VT, leak test, đo dày UT",
+      "title_en": "ASME V: NDE methods",
+      "bok": "III",
+      "docs": "ASME V",
+      "status": "planned"
+    },
+    {
+      "id": "M9",
+      "title_vi": "API RP 571: 15 cơ chế hư hỏng",
+      "title_en": "API RP 571: damage mechanisms",
+      "bok": "V",
+      "docs": "API RP 571",
+      "status": "planned"
+    },
+    {
+      "id": "M10",
+      "title_vi": "API RP 574: thực hành kiểm tra đường ống",
+      "title_en": "API RP 574: piping inspection practices",
+      "bok": "V",
+      "docs": "API RP 574",
+      "status": "planned"
+    },
+    {
+      "id": "M11",
+      "title_vi": "API RP 576 (van an toàn) và RP 578 (PMI)",
+      "title_en": "API RP 576 and RP 578",
+      "bok": "V",
+      "docs": "API RP 576 · RP 578",
+      "status": "planned"
+    },
+    {
+      "id": "M12",
+      "title_vi": "ASME PCC-2: các phương pháp sửa chữa",
+      "title_en": "ASME PCC-2 repair methods",
+      "bok": "V",
+      "docs": "ASME PCC-2",
+      "status": "planned"
+    },
+    {
+      "id": "M13",
+      "title_vi": "Ôn tổng hợp và thi thử",
+      "title_en": "Final review and mock exams",
+      "bok": "Toàn bộ",
+      "docs": "Closed-book + open-book",
+      "status": "planned"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+# Bàn giao — Website đào tạo API 570 (Đợt 1)
+
+**Ngày:** 09/12/2026 · **Kho:** https://github.com/nguyenducdungvn/API570 · **Tên miền:** https://api570.phateco.vn
+
+## 1. Đã làm trong phiên này
+- Khung trang tĩnh tự viết (Node + marked + Pagefind + Three.js), không phụ thuộc framework, dùng lại được cho 510/653/1169/936.
+- Các trang: trang chủ, trang chứng chỉ (kèm bảng BOK ↔ bài học), trang chương, trang bài (3 bản nội dung, thuật ngữ, kiểm tra nhanh 5 câu, đánh dấu đã học), luyện thi (chọn chương, open/closed book, số câu, ngôn ngữ, bấm giờ, ôn phần yếu), công cụ (3 máy tính + mô hình 3D), tra cứu (tìm toàn văn + từ điển thuật ngữ), hồ sơ (tên/email lưu trên máy, tiến độ, ngày thi tự chọn, xuất/nhập/xoá dữ liệu), giới thiệu và miễn trừ.
+- Chương mẫu **M2** (tốc độ ăn mòn, tuổi thọ còn lại, chu kỳ, phân cấp, ống mới, MAWP): 7 bài, 66 câu hỏi, đã qua vòng kiểm tra (xem `BAO_CAO_KIEM_TRA_M2.md`).
+- Xuất bản tự động lên GitHub Pages qua GitHub Actions; tên miền riêng `api570.phateco.vn`.
+
+## 2. Bảng BOK ↔ bài học ↔ trạng thái
+
+| Chương | Nội dung | BOK | Trạng thái |
+|---|---|---|---|
+| M0 | Định hướng kỳ thi API ICP và cách học | Chung | Kế hoạch |
+| M1 | API 570: phạm vi, định nghĩa, tổ chức, kế hoạch kiểm tra, RBI | IV · V | Kế hoạch |
+| **M2** | **Tốc độ ăn mòn, tuổi thọ còn lại, chu kỳ, MAWP** | **I · Tính toán** | **Đã kiểm tra, chờ duyệt** |
+| M2.1 | Dữ liệu chiều dày (t_initial, t_previous, t_actual, t_required) | I.A | Đã kiểm tra |
+| M2.2 | Tốc độ ăn mòn LT/ST, thống kê | I.A (a/b) | Đã kiểm tra |
+| M2.3 | Tuổi thọ còn lại | I.A (c) | Đã kiểm tra |
+| M2.4 | Chu kỳ kiểm tra (½ RL, Table 1) | I.A · IV | Đã kiểm tra |
+| M2.5 | Phân cấp đường ống Class 1–4 | IV | Đã kiểm tra |
+| M2.6 | Ống mới, đổi dịch vụ, ống thay thế | I.A | Đã kiểm tra |
+| M2.7 | MAWP của ống đã ăn mòn | I.C | Đã kiểm tra |
+| M3 | Sửa chữa, cải tạo, rerating, ống chôn ngầm, hồ sơ | IV · V | Kế hoạch |
+| M4 | ASME B31.3 | I · II · III | Kế hoạch |
+| M5 | ASME B16.5 mặt bích | I · V | Kế hoạch |
+| M6 | ASME IX: WPS/PQR/WPQ | II | Kế hoạch |
+| M7 | API RP 577 | II · V | Kế hoạch |
+| M8 | ASME V | III | Kế hoạch |
+| M9 | API RP 571 | V | Kế hoạch |
+| M10 | API RP 574 | V | Kế hoạch |
+| M11 | API RP 576, RP 578 | V | Kế hoạch |
+| M12 | ASME PCC-2 | V | Kế hoạch |
+| M13 | Ôn tổng hợp và thi thử | Toàn bộ | Kế hoạch |
+
+## 3. Phiên bản tiêu chuẩn đã dùng
+Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn đang có trong thư mục (API 570 kèm Addendum 1 10/2025; ASME V/IX 2025; B16.5 2025; RP 577 2025) thay cho bản Effectivity Sheet 2027 yêu cầu. Mỗi bài ghi phiên bản đã dùng.
+
+## 4. Xuất bản
+- **GitHub Pages (đang dùng):** đẩy lên `main` là tự dựng và xuất bản.
+- **Việc anh Dũng cần làm:** ở trang quản lý DNS của phateco.vn, thêm bản ghi `CNAME`, tên `api570`, giá trị `nguyenducdungvn.github.io`. Sau khi DNS chạy (vài phút đến vài giờ), vào GitHub → Settings → Pages của kho, bật "Enforce HTTPS".
+- **Cloudflare Pages (tuỳ chọn, nếu muốn chuyển):** đăng nhập Cloudflare bằng nddzungx@gmail.com → Workers & Pages → Create → Pages → Connect to Git → chọn kho API570 → Build command `npm run build`, Output `dist` → Deploy. Sau đó thêm tên miền tuỳ chỉnh `api570.phateco.vn` và đổi CNAME sang địa chỉ `*.pages.dev` Cloudflare cấp. Cloudflare tự kéo mã từ GitHub nên không cần tải lên từ máy.
+
+## 5. Việc tiếp theo (Đợt 2)
+1. Anh Dũng duyệt M2 (nội dung, giọng văn bản dân dã, giao diện) → chốt mẫu.
+2. Làm M1 và M4 (nền tảng API 570 + B31.3), rồi M5–M12 theo kế hoạch, mỗi chương qua vòng 3 vai.
+3. M13: đề thi thử đầy đủ (170 câu, tỉ lệ open/closed book như đề thật).
+4. Bổ sung mô phỏng 2D/3D cho từng chương (mặt bích, ảnh RT, mối hàn, van an toàn).
+5. Nếu tìm được bộ MSTS 570: dùng làm tham khảo đối chiếu phạm vi kiến thức (không sao chép).
+
+## 6. Ghi chú kỹ thuật
+- Dựng: `npm ci && npm run build`; kiểm: `npm run check`.
+- Dữ liệu học viên chỉ lưu trên trình duyệt (localStorage: `profile`, `done`, `last`, `examdate`, `qstats`, `pv`). Không có máy chủ, không thu thập dữ liệu.
+- Tài liệu tiêu chuẩn và bản trích chỉ nằm trên máy anh (D:\Cong-viec\02_Dao-tao-API\_md), không bao giờ đưa vào kho.
