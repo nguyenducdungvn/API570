@@ -27,7 +27,11 @@
 | M2.6 | Ống mới, đổi dịch vụ, ống thay thế | I.A | Đã kiểm tra |
 | M2.7 | MAWP của ống đã ăn mòn | I.C | Đã kiểm tra |
 | M3 | Sửa chữa, cải tạo, rerating, ống chôn ngầm, hồ sơ | IV · V | Kế hoạch |
-| M4 | ASME B31.3 | I · II · III | Kế hoạch |
+| **M4** | **ASME B31.3** | **I · II · III** | **Đang làm (3/7 bài)** |
+| M4.1 | Hệ số E<sub>j</sub>, E<sub>c</sub> (§302.3.3–302.3.4) | I | Đã kiểm tra |
+| M4.2 | Chiều dày ống thẳng, tấm bịt cố định (§304.1, §304.5.3) | I | Đã kiểm tra |
+| M4.3 | Thử kín thuỷ lực, khí nén, thay thế (§345) | I · III | Đã kiểm tra |
+| M4.4–M4.7 | Thử va đập; gia nhiệt và PWHT; giãn nở nhiệt; hàn và NDE | I · II · III | Kế hoạch |
 | M5 | ASME B16.5 mặt bích | I · V | Kế hoạch |
 | M6 | ASME IX: WPS/PQR/WPQ | II | Kế hoạch |
 | M7 | API RP 577 | II · V | Kế hoạch |
@@ -49,7 +53,7 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 
 ## 5. Việc tiếp theo
 
-**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3).
+**Cập nhật 09/12 (Đợt 2):** xong M1 (4 bài, 50 câu, xem `BAO_CAO_KIEM_TRA_M1.md`). Đang làm M4 (ASME B31.3): xong M4.1–M4.3 (46 câu, máy tính B31.3 ở trang Tính toán). Lưu ý: pneumatic test bản 2024 có giới hạn trên 1,33P; BOK gọi bảng E là A-1A/A-1B, bản 2024 là A-2/A-3.
 
 1. Anh Dũng duyệt M2 (nội dung, giọng văn bản dân dã, giao diện) → chốt mẫu.
 2. Làm M1 và M4 (nền tảng API 570 + B31.3), rồi M5–M12 theo kế hoạch, mỗi chương qua vòng 3 vai.

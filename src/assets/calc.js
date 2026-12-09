@@ -110,6 +110,33 @@
     f.addEventListener('input', go); go();
   };
 
+  // ---- 3b. ASME B31.3: chiều dày ống, tấm bịt, áp suất thử ----
+  SIMS['b313-calc'] = function (el) {
+    el.innerHTML = '<form class="calc">' +
+      field('P', 'Áp suất thiết kế P (psig)', '600') + field('D', 'Đường kính ngoài D (in)', '8.625') + field('S', 'S ở nhiệt độ thiết kế (psi)', '20000') +
+      field('E', 'E (E<sub>j</sub> hoặc E<sub>c</sub>)', '1.0') + field('W', 'W', '1.0') + field('Y', 'Y (Table 304.1.1-1)', '0.4') +
+      field('c', 'Tổng dư c (ăn mòn + ren/rãnh, in)', '0.0625') + field('tol', 'Dung sai âm chế tạo (%)', '12.5') +
+      field('dg', 'd<sub>g</sub> tấm bịt: ĐK trong gioăng (in)', '8.5') + field('ST', 'S<sub>T</sub> ở nhiệt độ thử (psi)', '20000') +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function go() {
+      var P = num(f, 'P'), D = num(f, 'D'), S = num(f, 'S'), E = num(f, 'E'), W = num(f, 'W'), Yc = num(f, 'Y'), c = num(f, 'c'), tol = num(f, 'tol'), dg = num(f, 'dg'), ST = num(f, 'ST');
+      var t = P * D / (2 * (S * E * W + P * Yc)), tm = t + c, tnom = tm / (1 - tol / 100);
+      var tb = dg * Math.sqrt(3 * P / (16 * S * E * W)), tbm = tb + c;
+      var PT = 1.5 * P * Math.max(1, ST / S);
+      var pn1 = 1.1 * P, pn2 = 1.33 * P;
+      out.innerHTML = '<ol>' +
+        '<li>Chiều dày thiết kế chịu áp, eq. (3a): t = PD / [2(SEW + PY)] = ' + P + ' × ' + D + ' / [2(' + S + ' × ' + E + ' × ' + W + ' + ' + P + ' × ' + Yc + ')] = <b>' + r(t, 4) + ' in</b>' + (t >= D / 6 ? ' <span class="warn">(t ≥ D/6: cần xét đặc biệt)</span>' : '') + '</li>' +
+        '<li>Chiều dày tối thiểu yêu cầu, eq. (2): t<sub>m</sub> = t + c = <b>' + r(tm, 4) + ' in</b></li>' +
+        '<li>Ống mua phải có chiều dày danh nghĩa ≥ t<sub>m</sub> / (1 − ' + tol + ' %) = <b>' + r(tnom, 4) + ' in</b></li>' +
+        '<li>Tấm bịt cố định, eq. (15): t<sub>m</sub> = d<sub>g</sub>√(3P / 16SEW) + c = ' + r(tb, 4) + ' + ' + c + ' = <b>' + r(tbm, 4) + ' in</b></li>' +
+        '<li>Thử thuỷ lực, §345.4.2: P<sub>T</sub> = 1,5 P S<sub>T</sub>/S (S<sub>T</sub>/S lấy tối thiểu 1) = <b>' + r(PT, 0) + ' psig</b></li>' +
+        '<li>Thử khí nén, §345.5.4 (bản 2024): từ 1,1P = <b>' + r(pn1, 0) + '</b> tới tối đa 1,33P = <b>' + r(pn2, 0) + ' psig</b> (và không quá 90 % giới hạn §345.2.1(a)). Van an toàn đặt ≤ 110 % áp suất thử (dưới 100 psi: tới +10 psi).</li>' +
+        '</ol><p class="small">Kiểm tra lại số liệu với bảng A-1, A-2/A-3 và Table 304.1.1-1 của bản B31.3 anh đang dùng. Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

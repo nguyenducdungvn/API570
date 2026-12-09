@@ -1,0 +1,1336 @@
+[
+ {
+  "id": "M4-Q001",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 1,
+  "stem": "The basic longitudinal weld joint quality factor E<sub>j</sub> for electric resistance welded (ERW) pipe is:",
+  "stem_vi": "Hệ số E<sub>j</sub> cơ bản của ống hàn điện trở (ERW) là:",
+  "options": [
+   "0.85",
+   "0.80",
+   "0.60",
+   "1.00"
+  ],
+  "options_vi": [
+   "0.85",
+   "0.80",
+   "0.60",
+   "1.00"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 302.3.4-1: ERW 0,85.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q002",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 2,
+  "stem": "ERW pipe receives 100% radiography of its longitudinal seam beyond the product specification. The E<sub>j</sub> that may be used is:",
+  "stem_vi": "Ống ERW được chụp phim 100 % đường hàn dọc, ngoài yêu cầu của tiêu chuẩn sản phẩm. E<sub>j</sub> được dùng là:",
+  "options": [
+   "0.95, the value used for API 5L double-welded pipe",
+   "0.85, because ERW cannot be increased by additional examination",
+   "1.00, because the seam is fully radiographed",
+   "0.90, the spot-radiography value applies to all welded pipe"
+  ],
+  "options_vi": [
+   "0,95, giá trị dùng cho ống API 5L hàn hai phía",
+   "0,85, vì ERW không được tăng nhờ kiểm tra bổ sung",
+   "1,00, vì đường hàn đã chụp phim toàn bộ",
+   "0,90, giá trị chụp phim xác suất áp dụng cho mọi ống hàn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Ghi chú 1 Table 302.3.4-1: không được tăng E<sub>j</sub> cho loại 1 (hàn lò) và 2 (ERW).",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1 Note (1)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q003",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 1,
+  "stem": "The E<sub>j</sub> of furnace butt welded (continuous weld) pipe is:",
+  "stem_vi": "E<sub>j</sub> của ống hàn giáp mối lò (hàn liên tục) là:",
+  "options": [
+   "0.85",
+   "0.80",
+   "0.60",
+   "0.70"
+  ],
+  "options_vi": [
+   "0.85",
+   "0.80",
+   "0.60",
+   "0.70"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Hàn lò: 0,60, không được tăng.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q004",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 1,
+  "stem": "Electric fusion welded pipe, single butt weld, examined only as required by the listed specification, has E<sub>j</sub> of:",
+  "stem_vi": "Ống hàn nóng chảy điện, giáp mối một phía, chỉ kiểm tra theo tiêu chuẩn vật liệu, có E<sub>j</sub> bằng:",
+  "options": [
+   "0.60",
+   "0.85",
+   "0.90",
+   "0.80"
+  ],
+  "options_vi": [
+   "0.60",
+   "0.85",
+   "0.90",
+   "0.80"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "EFW một phía: 0,80; hai phía: 0,85.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q005",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 1,
+  "stem": "Electric fusion welded pipe, double butt weld, additionally spot radiographed per §341.5.1, may use E<sub>j</sub> of:",
+  "stem_vi": "Ống hàn nóng chảy điện, giáp mối hai phía, chụp phim xác suất bổ sung theo §341.5.1, được dùng E<sub>j</sub>:",
+  "options": [
+   "0.90",
+   "1.00",
+   "0.95",
+   "0.85"
+  ],
+  "options_vi": [
+   "0.90",
+   "1.00",
+   "0.95",
+   "0.85"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Spot RT bổ sung nâng EFW (một hay hai phía) lên 0,90.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q006",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 1,
+  "stem": "Electric fusion welded pipe, single butt weld, additionally 100% radiographed per §344.5.1, may use E<sub>j</sub> of:",
+  "stem_vi": "Ống hàn nóng chảy điện, giáp mối một phía, chụp phim 100 % bổ sung, được dùng E<sub>j</sub>:",
+  "options": [
+   "0.95",
+   "1.00",
+   "0.85",
+   "0.90"
+  ],
+  "options_vi": [
+   "0.95",
+   "1.00",
+   "0.85",
+   "0.90"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "100 % RT bổ sung: 1,00.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q007",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ej",
+  "diff": 2,
+  "stem": "API 5L electric fusion welded, double butt seam pipe examined as required by the specification has E<sub>j</sub> of:",
+  "stem_vi": "Ống API 5L hàn nóng chảy điện hai phía, kiểm tra theo tiêu chuẩn, có E<sub>j</sub>:",
+  "options": [
+   "0.90",
+   "1.00",
+   "0.95",
+   "0.85"
+  ],
+  "options_vi": [
+   "0.90",
+   "1.00",
+   "0.95",
+   "0.85"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Loại 4: API 5L EFW hai phía 0,95; thêm 100 % RT lên 1,00.",
+  "ref": "ASME B31.3-2024 Table 302.3.4-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q008",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ec",
+  "diff": 1,
+  "stem": "The basic casting quality factor E<sub>c</sub> for a static steel casting visually examined per MSS SP-55 is:",
+  "stem_vi": "Hệ số E<sub>c</sub> cơ bản của vật đúc thép tĩnh đã kiểm tra trực quan theo MSS SP-55 là:",
+  "options": [
+   "0.60",
+   "1.00",
+   "0.85",
+   "0.80"
+  ],
+  "options_vi": [
+   "0.60",
+   "1.00",
+   "0.85",
+   "0.80"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Đa số vật đúc: 0,80. Gang xám/gang dẻo: 1,00.",
+  "ref": "ASME B31.3-2024 §302.3.3(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q009",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ec",
+  "diff": 2,
+  "stem": "Gray and malleable iron castings conforming to listed specifications are assigned a basic E<sub>c</sub> of:",
+  "stem_vi": "Vật đúc gang xám và gang dẻo đúng tiêu chuẩn được gán E<sub>c</sub> cơ bản:",
+  "options": [
+   "1.00",
+   "0.80",
+   "0.85",
+   "0.60"
+  ],
+  "options_vi": [
+   "1.00",
+   "0.80",
+   "0.85",
+   "0.60"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Gang xám và gang dẻo: 1,00 vì ứng suất cho phép đã rất dè dặt.",
+  "ref": "ASME B31.3-2024 §302.3.3(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q010",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ec",
+  "diff": 2,
+  "stem": "A steel casting has all surfaces machined and is 100% radiographed. The increased E<sub>c</sub> is:",
+  "stem_vi": "Vật đúc thép được gia công toàn bộ bề mặt và chụp phim 100 %. E<sub>c</sub> tăng lên:",
+  "options": [
+   "0.85",
+   "1.00",
+   "0.95",
+   "0.90"
+  ],
+  "options_vi": [
+   "0.85",
+   "1.00",
+   "0.95",
+   "0.90"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 302.3.3-1: (1) và (3)(a) hoặc (3)(b) → 1,00.",
+  "ref": "ASME B31.3-2024 Table 302.3.3-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q011",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ec",
+  "diff": 2,
+  "stem": "A steel casting is examined by magnetic particle testing only (supplementary examination). The increased E<sub>c</sub> is:",
+  "stem_vi": "Vật đúc thép chỉ kiểm tra bổ sung bằng từ tính (MT). E<sub>c</sub> tăng lên:",
+  "options": [
+   "0.80",
+   "0.95",
+   "0.85",
+   "0.90"
+  ],
+  "options_vi": [
+   "0.80",
+   "0.95",
+   "0.85",
+   "0.90"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "(2)(a) hoặc (2)(b): MT hoặc PT → 0,85.",
+  "ref": "ASME B31.3-2024 Table 302.3.3-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q012",
+  "lesson": "M4.1",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "Ec",
+  "diff": 3,
+  "stem": "A steel casting is examined by both ultrasonic and radiographic examination, with no other supplementary examination. The E<sub>c</sub> is:",
+  "stem_vi": "Vật đúc thép được kiểm tra cả UT và RT, không có kiểm tra bổ sung khác. E<sub>c</sub> là:",
+  "options": [
+   "0.90, the value for combined examinations",
+   "1.00, because two volumetric methods were used",
+   "0.85, because UT is not recognized for castings",
+   "0.95, because combining (3)(a) and (3)(b) gives no higher factor"
+  ],
+  "options_vi": [
+   "0,90, giá trị cho kiểm tra kết hợp",
+   "1,00, vì đã dùng hai phương pháp thể tích",
+   "0,85, vì UT không được công nhận cho vật đúc",
+   "0,95, vì kết hợp (3)(a) và (3)(b) không cho hệ số cao hơn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Kết hợp (3)(a) với (3)(b) không tăng thêm; vẫn 0,95.",
+  "ref": "ASME B31.3-2024 §302.3.3(c)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q013",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "thickness",
+  "diff": 1,
+  "stem": "In ASME B31.3 eq. (3a), D is the:",
+  "stem_vi": "Trong eq. (3a) của B31.3, D là:",
+  "options": [
+   "outside diameter of the pipe",
+   "nominal pipe size",
+   "inside diameter of the pipe",
+   "mean diameter of the pipe"
+  ],
+  "options_vi": [
+   "đường kính ngoài của ống",
+   "cỡ ống danh nghĩa (NPS)",
+   "đường kính trong của ống",
+   "đường kính trung bình của ống"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Eq. (3a) dùng đường kính ngoài D; eq. (3b) dùng d + 2c.",
+  "ref": "ASME B31.3-2024 §304.1.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q014",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness",
+  "diff": 1,
+  "stem": "The coefficient Y for ferritic steel at 900 °F and below (t &lt; D/6) is:",
+  "stem_vi": "Hệ số Y của thép ferit ở 900 °F trở xuống (t &lt; D/6) là:",
+  "options": [
+   "0.5",
+   "0.4",
+   "0.7",
+   "0.0"
+  ],
+  "options_vi": [
+   "0.5",
+   "0.4",
+   "0.7",
+   "0.0"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 304.1.1-1: ferit 0,4 tới 900 °F; 0,5 ở 950 °F; 0,7 từ 1.000 °F.",
+  "ref": "ASME B31.3-2024 Table 304.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q015",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness",
+  "diff": 2,
+  "stem": "The coefficient Y for austenitic stainless steel at 1,100 °F is:",
+  "stem_vi": "Hệ số Y của thép không gỉ austenit ở 1.100 °F là:",
+  "options": [
+   "0.7",
+   "0.6",
+   "0.5",
+   "0.4"
+  ],
+  "options_vi": [
+   "0.7",
+   "0.6",
+   "0.5",
+   "0.4"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Austenit: 0,4 tới 1.050 °F; 0,5 ở 1.100 °F; 0,7 từ 1.150 °F.",
+  "ref": "ASME B31.3-2024 Table 304.1.1-1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q016",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "thickness",
+  "diff": 2,
+  "stem": "In the equation t<sub>m</sub> = t + c, the term c includes:",
+  "stem_vi": "Trong t<sub>m</sub> = t + c, c gồm:",
+  "options": [
+   "the manufacturer's minus tolerance plus corrosion allowance",
+   "structural allowance for wind and seismic loads plus corrosion",
+   "corrosion allowance only, excluding thread and groove depth",
+   "mechanical allowances (thread or groove depth) plus corrosion and erosion allowances"
+  ],
+  "options_vi": [
+   "dung sai âm chế tạo cộng dư ăn mòn",
+   "dư kết cấu cho gió, động đất cộng dư ăn mòn",
+   "chỉ dư ăn mòn, không gồm chiều sâu ren và rãnh",
+   "dư cơ khí (chiều sâu ren/rãnh) cộng dư ăn mòn và xói mòn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "c = dư cơ khí + ăn mòn + xói mòn. Dung sai âm chế tạo xét riêng khi chọn ống.",
+  "ref": "ASME B31.3-2024 §304.1.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q017",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "thickness",
+  "diff": 1,
+  "stem": "Equation (3a) for straight pipe under internal pressure is valid when:",
+  "stem_vi": "Eq. (3a) cho ống thẳng chịu áp trong có hiệu lực khi:",
+  "options": [
+   "t &lt; D/6",
+   "P/SE &gt; 0.385",
+   "t &lt; D/10",
+   "t &lt; D/4"
+  ],
+  "options_vi": [
+   "t &lt; D/6",
+   "P/SE &gt; 0,385",
+   "t &lt; D/10",
+   "t &lt; D/4"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Khi t ≥ D/6 hoặc P/SE &gt; 0,385 phải xem xét đặc biệt.",
+  "ref": "ASME B31.3-2024 §304.1.2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q018",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness-calc",
+  "diff": 2,
+  "stem": "NPS 8 pipe, D = 8.625 in., design pressure 600 psig, S = 20,000 psi, E = 1.0, W = 1.0, Y = 0.4, corrosion allowance 0.0625 in. Using eq. (3a), the minimum required thickness t<sub>m</sub> is closest to:",
+  "stem_vi": "Ống NPS 8, D = 8,625 in, áp suất thiết kế 600 psig, S = 20,000 psi, E = 1,00, W = 1,0, Y = 0,4, dư ăn mòn 0,0625 in. Theo eq. (3a), t<sub>m</sub> gần nhất với:",
+  "options": [
+   "0.318 in.",
+   "0.190 in.",
+   "0.253 in.",
+   "0.128 in."
+  ],
+  "options_vi": [
+   "0,318 in",
+   "0,190 in",
+   "0,253 in",
+   "0,128 in"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "t = PD/[2(SEW + PY)] = 0,1278 in; t<sub>m</sub> = t + c = 0,1903 in. Phương án nhiễu: cộng c hai lần, quên c, hoặc quên số 2 ở mẫu số.",
+  "ref": "ASME B31.3-2024 §304.1.1 eq. (2), §304.1.2 eq. (3a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q019",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness-calc",
+  "diff": 2,
+  "stem": "NPS 6 pipe, D = 6.625 in., design pressure 450 psig, S = 20,000 psi, E = 0.85, W = 1.0, Y = 0.4, corrosion allowance 0.05 in. Using eq. (3a), the minimum required thickness t<sub>m</sub> is closest to:",
+  "stem_vi": "Ống NPS 6, D = 6,625 in, áp suất thiết kế 450 psig, S = 20,000 psi, E = 0,85, W = 1,0, Y = 0,4, dư ăn mòn 0,0500 in. Theo eq. (3a), t<sub>m</sub> gần nhất với:",
+  "options": [
+   "0.087 in.",
+   "0.187 in.",
+   "0.137 in.",
+   "0.224 in."
+  ],
+  "options_vi": [
+   "0,087 in",
+   "0,187 in",
+   "0,137 in",
+   "0,224 in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "t = PD/[2(SEW + PY)] = 0,0868 in; t<sub>m</sub> = t + c = 0,1368 in. Phương án nhiễu: cộng c hai lần, quên c, hoặc quên số 2 ở mẫu số.",
+  "ref": "ASME B31.3-2024 §304.1.1 eq. (2), §304.1.2 eq. (3a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q020",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness-calc",
+  "diff": 2,
+  "stem": "NPS 10 pipe, D = 10.75 in., design pressure 900 psig, S = 17,100 psi, E = 1.0, W = 1.0, Y = 0.4, corrosion allowance 0.0625 in. Using eq. (3a), the minimum required thickness t<sub>m</sub> is closest to:",
+  "stem_vi": "Ống NPS 10, D = 10,750 in, áp suất thiết kế 900 psig, S = 17,100 psi, E = 1,00, W = 1,0, Y = 0,4, dư ăn mòn 0,0625 in. Theo eq. (3a), t<sub>m</sub> gần nhất với:",
+  "options": [
+   "0.617 in.",
+   "0.277 in.",
+   "0.402 in.",
+   "0.340 in."
+  ],
+  "options_vi": [
+   "0,617 in",
+   "0,277 in",
+   "0,402 in",
+   "0,340 in"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "t = PD/[2(SEW + PY)] = 0,2771 in; t<sub>m</sub> = t + c = 0,3396 in. Phương án nhiễu: cộng c hai lần, quên c, hoặc quên số 2 ở mẫu số.",
+  "ref": "ASME B31.3-2024 §304.1.1 eq. (2), §304.1.2 eq. (3a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q021",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness-calc",
+  "diff": 2,
+  "stem": "NPS 12 pipe, D = 12.75 in., design pressure 300 psig, S = 16,000 psi, E = 0.8, W = 1.0, Y = 0.4, corrosion allowance 0.125 in. Using eq. (3a), the minimum required thickness t<sub>m</sub> is closest to:",
+  "stem_vi": "Ống NPS 12, D = 12,750 in, áp suất thiết kế 300 psig, S = 16,000 psi, E = 0,80, W = 1,0, Y = 0,4, dư ăn mòn 0,1250 in. Theo eq. (3a), t<sub>m</sub> gần nhất với:",
+  "options": [
+   "0.273 in.",
+   "0.398 in.",
+   "0.421 in.",
+   "0.148 in."
+  ],
+  "options_vi": [
+   "0,273 in",
+   "0,398 in",
+   "0,421 in",
+   "0,148 in"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "t = PD/[2(SEW + PY)] = 0,1480 in; t<sub>m</sub> = t + c = 0,2730 in. Phương án nhiễu: cộng c hai lần, quên c, hoặc quên số 2 ở mẫu số.",
+  "ref": "ASME B31.3-2024 §304.1.1 eq. (2), §304.1.2 eq. (3a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q022",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "thickness-calc",
+  "diff": 3,
+  "stem": "For P = 500 psig, D = 6.625 in., S = 20,000 psi, E = W = 1.0, Y = 0.4 and c = 0.0625 in., with a 12.5 % mill under-tolerance, the minimum nominal wall thickness to purchase is closest to:",
+  "stem_vi": "Với P = 500 psig, D = 6,625 in, S = 20.000 psi, E = W = 1,0, Y = 0,4, c = 0,0625 in và dung sai âm 12,5 %, chiều dày danh nghĩa tối thiểu cần mua gần nhất với:",
+  "options": [
+   "0.094 in.",
+   "0.165 in.",
+   "0.144 in.",
+   "0.269 in."
+  ],
+  "options_vi": [
+   "0,094 in",
+   "0,165 in",
+   "0,144 in",
+   "0,269 in"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "t = 0,0820; t<sub>m</sub> = 0,1445; danh nghĩa ≥ t<sub>m</sub>/0,875 = 0,1651 in. Cộng 0,125 in là hiểu nhầm 12,5 % thành 0,125 in.",
+  "ref": "ASME B31.3-2024 §304.1.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q023",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "blank-calc",
+  "diff": 2,
+  "stem": "A permanent blank: design pressure 600 psig, gasket inside diameter d<sub>g</sub> = 8.5 in., S = 20,000 psi, E = W = 1.0, c = 0.0625 in. The minimum required blank thickness is closest to:",
+  "stem_vi": "Tấm bịt cố định: áp suất thiết kế 600 psig, đường kính trong gioăng d<sub>g</sub> = 8,50 in, S = 20,000 psi, E = W = 1,0, c = 0,0625 in. Chiều dày tối thiểu yêu cầu gần nhất với:",
+  "options": [
+   "0.110 in.",
+   "0.964 in.",
+   "0.700 in.",
+   "0.637 in."
+  ],
+  "options_vi": [
+   "0,110 in",
+   "0,964 in",
+   "0,700 in",
+   "0,637 in"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "t<sub>m</sub> = d<sub>g</sub>√(3P/16SEW) + c = 0,7000 in.",
+  "ref": "ASME B31.3-2024 §304.5.3 eq. (15)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q024",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "blank-calc",
+  "diff": 2,
+  "stem": "A permanent blank: design pressure 300 psig, gasket inside diameter d<sub>g</sub> = 12.0 in., S = 17,100 psi, E = W = 1.0, c = 0.125 in. The minimum required blank thickness is closest to:",
+  "stem_vi": "Tấm bịt cố định: áp suất thiết kế 300 psig, đường kính trong gioăng d<sub>g</sub> = 12,00 in, S = 17,100 psi, E = W = 1,0, c = 0,1250 in. Chiều dày tối thiểu yêu cầu gần nhất với:",
+  "options": [
+   "0.688 in.",
+   "1.098 in.",
+   "0.164 in.",
+   "0.813 in."
+  ],
+  "options_vi": [
+   "0,688 in",
+   "1,098 in",
+   "0,164 in",
+   "0,813 in"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "t<sub>m</sub> = d<sub>g</sub>√(3P/16SEW) + c = 0,8132 in.",
+  "ref": "ASME B31.3-2024 §304.5.3 eq. (15)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q025",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "blank-calc",
+  "diff": 2,
+  "stem": "A permanent blank: design pressure 740 psig, gasket inside diameter d<sub>g</sub> = 6.25 in., S = 20,000 psi, E = W = 1.0, c = 0.0 in. The minimum required blank thickness is closest to:",
+  "stem_vi": "Tấm bịt cố định: áp suất thiết kế 740 psig, đường kính trong gioăng d<sub>g</sub> = 6,25 in, S = 20,000 psi, E = W = 1,0, c = 0,0000 in. Chiều dày tối thiểu yêu cầu gần nhất với:",
+  "options": [
+   "0.521 in.",
+   "0.043 in.",
+   "0.736 in.",
+   "0.301 in."
+  ],
+  "options_vi": [
+   "0,521 in",
+   "0,043 in",
+   "0,736 in",
+   "0,301 in"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "t<sub>m</sub> = d<sub>g</sub>√(3P/16SEW) + c = 0,5206 in.",
+  "ref": "ASME B31.3-2024 §304.5.3 eq. (15)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q026",
+  "lesson": "M4.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "blank",
+  "diff": 2,
+  "stem": "For a ring joint flange, d<sub>g</sub> in the permanent blank equation is the:",
+  "stem_vi": "Với bích ring-joint, d<sub>g</sub> trong công thức tấm bịt là:",
+  "options": [
+   "gasket outside diameter",
+   "gasket pitch diameter",
+   "flange bolt circle diameter",
+   "gasket inside diameter"
+  ],
+  "options_vi": [
+   "đường kính ngoài của gioăng",
+   "đường kính vòng chia của gioăng",
+   "đường kính vòng bulông",
+   "đường kính trong của gioăng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Mặt nhô/mặt phẳng: đường kính trong gioăng. Ring-joint và gioăng bị giữ hoàn toàn: đường kính vòng chia.",
+  "ref": "ASME B31.3-2024 §304.5.3(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q027",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 1,
+  "stem": "Unless otherwise permitted, the required leak test for a new B31.3 piping system is a:",
+  "stem_vi": "Trừ khi được phép khác, phép thử kín bắt buộc cho hệ thống ống B31.3 mới là:",
+  "options": [
+   "pneumatic leak test",
+   "initial service leak test",
+   "hydrostatic leak test",
+   "sensitive leak test"
+  ],
+  "options_vi": [
+   "thử khí nén",
+   "thử khi khởi động",
+   "thử thuỷ lực",
+   "thử nhạy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§345.1: mặc định thử thuỷ lực theo §345.4.",
+  "ref": "ASME B31.3-2024 §345.1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q028",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 1,
+  "stem": "An initial service leak test may be used in lieu of a hydrostatic test, at the owner's option, only for:",
+  "stem_vi": "Thử khi khởi động có thể thay thử thuỷ lực, theo lựa chọn của chủ đầu tư, chỉ cho:",
+  "options": [
+   "Category M fluid service",
+   "High pressure fluid service",
+   "Normal fluid service",
+   "Category D fluid service"
+  ],
+  "options_vi": [
+   "lưu chất Category M",
+   "lưu chất áp cao",
+   "lưu chất thông thường",
+   "lưu chất Category D"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§345.1(a), §345.7: chỉ Category D.",
+  "ref": "ASME B31.3-2024 §345.7",
+  "verify": false
+ },
+ {
+  "id": "M4-Q029",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 1,
+  "stem": "The leak test pressure shall be maintained before examination for leaks for at least:",
+  "stem_vi": "Áp suất thử phải được giữ trước khi kiểm tra rò ít nhất:",
+  "options": [
+   "10 min",
+   "5 min",
+   "1 h",
+   "30 min"
+  ],
+  "options_vi": [
+   "10 min",
+   "5 min",
+   "1 h",
+   "30 min"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§345.2.2(a): ít nhất 10 phút.",
+  "ref": "ASME B31.3-2024 §345.2.2(a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q030",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 2,
+  "stem": "While examining for leaks during a hydrostatic test, the test pressure may be reduced to not less than:",
+  "stem_vi": "Khi kiểm tra rò trong lúc thử thuỷ lực, áp suất thử được hạ xuống không thấp hơn:",
+  "options": [
+   "two-thirds of the test pressure",
+   "the design pressure",
+   "the set pressure of the relief valve",
+   "the operating pressure"
+  ],
+  "options_vi": [
+   "hai phần ba áp suất thử",
+   "áp suất thiết kế",
+   "áp suất đặt của van an toàn",
+   "áp suất vận hành"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§345.2.2(a).",
+  "ref": "ASME B31.3-2024 §345.2.2(a)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q031",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 2,
+  "stem": "Dial pressure gages used in leak testing shall have a range of not less than ___ nor more than ___ times the test pressure:",
+  "stem_vi": "Đồng hồ kim dùng khi thử kín phải có thang đo không nhỏ hơn ___ và không lớn hơn ___ lần áp suất thử:",
+  "options": [
+   "1½ ; 3",
+   "2 ; 4",
+   "1½ ; 4",
+   "1 ; 2"
+  ],
+  "options_vi": [
+   "1½ ; 3",
+   "2 ; 4",
+   "1½ ; 4",
+   "1 ; 2"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Nên khoảng gấp đôi; không dưới 1,5 và không quá 4 lần.",
+  "ref": "ASME B31.3-2024 §345.2.2(d)(2)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q032",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 1,
+  "stem": "Leak test gages shall have been calibrated within ___ prior to each test (unless the owner approves otherwise):",
+  "stem_vi": "Đồng hồ thử phải được hiệu chuẩn trong vòng ___ trước mỗi lần thử (trừ khi chủ đầu tư cho phép khác):",
+  "options": [
+   "6 months",
+   "24 months",
+   "3 months",
+   "12 months"
+  ],
+  "options_vi": [
+   "6 months",
+   "24 months",
+   "3 months",
+   "12 months"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§345.2.2(d)(5).",
+  "ref": "ASME B31.3-2024 §345.2.2(d)(5)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q033",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 1,
+  "stem": "Leak tests shall be conducted:",
+  "stem_vi": "Thử kín phải được thực hiện:",
+  "options": [
+   "after any heat treatment has been completed",
+   "before the examinations required by para. 341",
+   "after the piping has been insulated",
+   "before PWHT, so that leaks can be repaired without re-heat treatment"
+  ],
+  "options_vi": [
+   "sau khi đã hoàn tất mọi xử lý nhiệt",
+   "trước các kiểm tra theo §341",
+   "sau khi ống đã bọc cách nhiệt",
+   "trước PWHT để sửa rò không phải xử lý nhiệt lại"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§345.2.2(b): sau xử lý nhiệt; §345.1: sau kiểm tra §341; mối nối để trần.",
+  "ref": "ASME B31.3-2024 §345.1, §345.2.2(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q034",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 2,
+  "stem": "If a flammable liquid is used as the hydrostatic test fluid, its flash point shall be at least:",
+  "stem_vi": "Nếu dùng chất lỏng cháy được làm lưu chất thử thuỷ lực, điểm chớp cháy phải ít nhất:",
+  "options": [
+   "140 °F (60 °C)",
+   "120 °F (49 °C)",
+   "100 °F (38 °C)",
+   "200 °F (93 °C)"
+  ],
+  "options_vi": [
+   "140 °F (60 °C)",
+   "120 °F (49 °C)",
+   "100 °F (38 °C)",
+   "200 °F (93 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§345.4.1.",
+  "ref": "ASME B31.3-2024 §345.4.1",
+  "verify": false
+ },
+ {
+  "id": "M4-Q035",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 2,
+  "stem": "A preliminary pneumatic test prior to hydrostatic testing, to locate major leaks, may be made using air at no more than:",
+  "stem_vi": "Thử sơ bộ bằng khí trước khi thử thuỷ lực, để tìm rò lớn, được dùng không khí ở áp suất không quá:",
+  "options": [
+   "10 % of the test pressure",
+   "50 psig (345 kPa)",
+   "25 psig (170 kPa)",
+   "15 psig (105 kPa)"
+  ],
+  "options_vi": [
+   "10 % of the test pressure",
+   "50 psig (345 kPa)",
+   "25 psig (170 kPa)",
+   "15 psig (105 kPa)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§345.2.1(c).",
+  "ref": "ASME B31.3-2024 §345.2.1(c)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q036",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "hydro-calc",
+  "diff": 2,
+  "stem": "Design pressure 600 psig. Allowable stress at design temperature S = 16,500 psi; at test temperature S<sub>T</sub> = 20,000 psi. The minimum hydrostatic test pressure is closest to:",
+  "stem_vi": "Áp suất thiết kế 600 psig. Ứng suất cho phép ở nhiệt độ thiết kế S = 16,500 psi; ở nhiệt độ thử S<sub>T</sub> = 20,000 psi. Áp suất thử thuỷ lực tối thiểu gần nhất với:",
+  "options": [
+   "798 psig",
+   "742 psig",
+   "800 psig",
+   "1,091 psig"
+  ],
+  "options_vi": [
+   "798 psig",
+   "742 psig",
+   "800 psig",
+   "1.091 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "P<sub>T</sub> = 1.5 × P × S<sub>T</sub>/S = 1.5 × 600 × 20000/16500 = 1.091 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q037",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "hydro-calc",
+  "diff": 2,
+  "stem": "Design pressure 400 psig. Allowable stress at design temperature S = 20,000 psi; at test temperature S<sub>T</sub> = 20,000 psi. The minimum hydrostatic test pressure is closest to:",
+  "stem_vi": "Áp suất thiết kế 400 psig. Ứng suất cho phép ở nhiệt độ thiết kế S = 20,000 psi; ở nhiệt độ thử S<sub>T</sub> = 20,000 psi. Áp suất thử thuỷ lực tối thiểu gần nhất với:",
+  "options": [
+   "600 psig",
+   "800 psig",
+   "500 psig",
+   "440 psig"
+  ],
+  "options_vi": [
+   "600 psig",
+   "800 psig",
+   "500 psig",
+   "440 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "P<sub>T</sub> = 1.5 × P × S<sub>T</sub>/S = 1.5 × 400 × 20000/20000 = 600 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q038",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "hydro-calc",
+  "diff": 2,
+  "stem": "Design pressure 285 psig. Allowable stress at design temperature S = 15,800 psi; at test temperature S<sub>T</sub> = 20,000 psi. The minimum hydrostatic test pressure is closest to:",
+  "stem_vi": "Áp suất thiết kế 285 psig. Ứng suất cho phép ở nhiệt độ thiết kế S = 15,800 psi; ở nhiệt độ thử S<sub>T</sub> = 20,000 psi. Áp suất thử thuỷ lực tối thiểu gần nhất với:",
+  "options": [
+   "338 psig",
+   "541 psig",
+   "397 psig",
+   "379 psig"
+  ],
+  "options_vi": [
+   "338 psig",
+   "541 psig",
+   "397 psig",
+   "379 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "P<sub>T</sub> = 1.5 × P × S<sub>T</sub>/S = 1.5 × 285 × 20000/15800 = 541 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q039",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "open",
+  "bok": "I",
+  "topic": "hydro-calc",
+  "diff": 2,
+  "stem": "Design pressure 750 psig. Allowable stress at design temperature S = 17,900 psi; at test temperature S<sub>T</sub> = 20,000 psi. The minimum hydrostatic test pressure is closest to:",
+  "stem_vi": "Áp suất thiết kế 750 psig. Ứng suất cho phép ở nhiệt độ thiết kế S = 17,900 psi; ở nhiệt độ thử S<sub>T</sub> = 20,000 psi. Áp suất thử thuỷ lực tối thiểu gần nhất với:",
+  "options": [
+   "1,007 psig",
+   "998 psig",
+   "1,257 psig",
+   "922 psig"
+  ],
+  "options_vi": [
+   "1.007 psig",
+   "998 psig",
+   "1.257 psig",
+   "922 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "P<sub>T</sub> = 1.5 × P × S<sub>T</sub>/S = 1.5 × 750 × 20000/17900 = 1.257 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q040",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pneu",
+  "diff": 1,
+  "stem": "Per B31.3-2024, the pneumatic leak test pressure shall be not less than ___ times the design pressure:",
+  "stem_vi": "Theo B31.3-2024, áp suất thử khí nén không nhỏ hơn ___ lần áp suất thiết kế:",
+  "options": [
+   "1.33",
+   "1.5",
+   "1.25",
+   "1.1"
+  ],
+  "options_vi": [
+   "1.33",
+   "1.5",
+   "1.25",
+   "1.1"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§345.5.4: ≥ 1,1P và ≤ min(1,33P; 90 % giới hạn §345.2.1(a)).",
+  "ref": "ASME B31.3-2024 §345.5.4",
+  "verify": false
+ },
+ {
+  "id": "M4-Q041",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pneu",
+  "diff": 2,
+  "stem": "Per B31.3-2024, the pneumatic test pressure shall not exceed the lesser of 90 % of the §345.2.1(a) limit and:",
+  "stem_vi": "Theo B31.3-2024, áp suất thử khí nén không vượt giá trị nhỏ hơn giữa 90 % giới hạn §345.2.1(a) và:",
+  "options": [
+   "1.33 times the design pressure",
+   "1.5 times the design pressure",
+   "1.1 times the design pressure",
+   "the hydrostatic test pressure"
+  ],
+  "options_vi": [
+   "1,33 lần áp suất thiết kế",
+   "1,5 lần áp suất thiết kế",
+   "1,1 lần áp suất thiết kế",
+   "áp suất thử thuỷ lực"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Bản 2024 thêm giới hạn trên 1,33P.",
+  "ref": "ASME B31.3-2024 §345.5.4",
+  "verify": false
+ },
+ {
+  "id": "M4-Q042",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pneu",
+  "diff": 1,
+  "stem": "During a pneumatic test the pressure relief device shall be set at no higher than ___ of the test pressure (test pressure ≥ 100 psi):",
+  "stem_vi": "Khi thử khí nén, van an toàn đặt không cao hơn ___ áp suất thử (áp suất thử ≥ 100 psi):",
+  "options": [
+   "120 %",
+   "110 %",
+   "133 %",
+   "105 %"
+  ],
+  "options_vi": [
+   "120 %",
+   "110 %",
+   "133 %",
+   "105 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§345.5.2: 110 %; dưới 100 psi được tới +10 psi.",
+  "ref": "ASME B31.3-2024 §345.5.2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q043",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "pneu",
+  "diff": 2,
+  "stem": "In a pneumatic test, the preliminary check of all joints is made when pressure reaches the lesser of:",
+  "stem_vi": "Khi thử khí nén, kiểm tra sơ bộ mọi mối nối được làm khi áp suất đạt giá trị nhỏ hơn giữa:",
+  "options": [
+   "25 % of the test pressure or 50 psig",
+   "one-third the test pressure or 15 psig",
+   "one-half the test pressure or 25 psig",
+   "the design pressure or 100 psig"
+  ],
+  "options_vi": [
+   "25 % áp suất thử hoặc 50 psig",
+   "một phần ba áp suất thử hoặc 15 psig",
+   "một nửa áp suất thử hoặc 25 psig",
+   "áp suất thiết kế hoặc 100 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§345.5.5. Sau đó tăng từng nấc tới áp suất thử rồi hạ về áp suất thiết kế để kiểm tra.",
+  "ref": "ASME B31.3-2024 §345.5.5",
+  "verify": false
+ },
+ {
+  "id": "M4-Q044",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 3,
+  "stem": "Piping attached to a vessel may be tested with the vessel at the vessel test pressure (when the piping test pressure is higher and isolation is impracticable) provided the owner approves and the vessel test pressure is not less than ___ of the piping test pressure:",
+  "stem_vi": "Ống nối với bình được thử chung ở áp suất thử của bình (khi áp thử ống cao hơn và không tách được) nếu chủ đầu tư đồng ý và áp thử bình không nhỏ hơn ___ áp thử ống:",
+  "options": [
+   "67 %",
+   "85 %",
+   "90 %",
+   "77 %"
+  ],
+  "options_vi": [
+   "67 %",
+   "85 %",
+   "90 %",
+   "77 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§345.4.3(b).",
+  "ref": "ASME B31.3-2024 §345.4.3(b)",
+  "verify": false
+ },
+ {
+  "id": "M4-Q045",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 3,
+  "stem": "For a sensitive leak test using the Bubble Test – Direct Pressure Technique, the test pressure shall be at least the lesser of:",
+  "stem_vi": "Với thử nhạy bằng Bubble Test – Direct Pressure, áp suất thử ít nhất bằng giá trị nhỏ hơn giữa:",
+  "options": [
+   "15 psig (105 kPa) or 25 % of the design pressure",
+   "25 psig (170 kPa) or 50 % of the design pressure",
+   "10 psig (70 kPa) or 10 % of the design pressure",
+   "the design pressure or 100 psig"
+  ],
+  "options_vi": [
+   "15 psig (105 kPa) hoặc 25 % áp suất thiết kế",
+   "25 psig (170 kPa) hoặc 50 % áp suất thiết kế",
+   "10 psig (70 kPa) hoặc 10 % áp suất thiết kế",
+   "áp suất thiết kế hoặc 100 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§345.8.2(a).",
+  "ref": "ASME B31.3-2024 §345.8.2",
+  "verify": false
+ },
+ {
+  "id": "M4-Q046",
+  "lesson": "M4.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "I",
+  "topic": "leak",
+  "diff": 2,
+  "stem": "Externally pressured piping shall be leak tested at an internal gage pressure of 1.5 times the external differential pressure, but not less than:",
+  "stem_vi": "Ống chịu áp ngoài được thử bằng áp trong 1,5 lần chênh áp ngoài, nhưng không nhỏ hơn:",
+  "options": [
+   "25 psig (170 kPa)",
+   "15 psig (105 kPa)",
+   "50 psig (345 kPa)",
+   "10 psig (70 kPa)"
+  ],
+  "options_vi": [
+   "25 psig (170 kPa)",
+   "15 psig (105 kPa)",
+   "50 psig (345 kPa)",
+   "10 psig (70 kPa)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§345.2.4(a).",
+  "ref": "ASME B31.3-2024 §345.2.4",
+  "verify": false
+ }
+]

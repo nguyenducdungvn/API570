@@ -238,6 +238,7 @@ export function toolsPage(site, cert) {
  <section class="card pad"><h2>Tốc độ ăn mòn – tuổi thọ còn lại – chu kỳ đo chiều dày</h2><div class="sim" data-sim="cr-calc"></div></section>
  <section class="card pad"><h2>Biểu đồ chiều dày theo thời gian</h2><div class="sim" data-sim="cr-chart"></div></section>
  <section class="card pad"><h2>MAWP của ống đã ăn mòn tới kỳ kiểm tra sau</h2><div class="sim" data-sim="mawp-calc"></div></section>
+ <section class="card pad"><h2>ASME B31.3: chiều dày ống, tấm bịt, áp suất thử</h2><div class="sim" data-sim="b313-calc"></div></section>
  <section class="card pad"><h2>Mạch ống 3D: CML, điểm phun, vùng cần chú ý</h2><div class="sim" data-sim="circuit-3d"></div></section>
 </div>`;
   return layout(site, { title: 'Tính toán & mô phỏng', body, cert: cert.id, extraHead: `<script src="/assets/calc.js" defer></script>` });
