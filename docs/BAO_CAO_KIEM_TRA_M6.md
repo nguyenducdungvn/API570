@@ -22,3 +22,10 @@
 **Ghi chú cho vai Chủ:** bảng QW-451.1 và QW-353–356 trong bản Markdown bị vỡ cột; em đã đọc lại theo thứ tự ô và đối chiếu ghi chú, kết quả khớp với cách hiểu thông dụng của bảng.
 
 **Kết luận:** M6 đạt, chuyển `reviewed`, chờ anh Dũng duyệt.
+
+## Lần soát 2 (10/12/2026): đối chiếu ASME IX-2023 (bản thi 2027)
+
+- Nguồn: `ASME BPVC 2023 Section IX.pdf.md` (423 trang, trên máy, không đưa vào kho).
+- Đã soát: QW-451.1, QW-452.1(b), QW-452.3, QW-461.9 (kể cả Note 3, ống ≥ 2⅞ in.), QW-153.1, QW-163, danh mục biến QW-253. Đều khớp nội dung bài.
+- Khác biệt bản 2025 (chỉ ghi chú, không dùng cho thi): thêm QW-410.92; viết lại câu chữ QW-163/QW-191.4/QW-351/QW-202.2; P-No. 53→54. QW-409.30 và QW-410.87 đã có từ bản 2023.
+- Hộp "cần kiểm chứng" chuyển thành ghi chú phiên bản; câu hỏi sinh lại với nguồn "ASME IX-2023".

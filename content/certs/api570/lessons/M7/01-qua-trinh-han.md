@@ -5,7 +5,7 @@ title_en: Welding processes and electrode identification
 bok: II (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025 có trong kho; đề 2027 dùng 3rd Ed. 2020), §4.1–4.9, Annex A (A.5 Electrode Identification) | API 570 BOK 2027 (RP 577: toàn bộ tài liệu)
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §4.1–4.9, Annex A (A.6–A.10 Electrode Identification) | API 570 BOK 2027 (RP 577: toàn bộ tài liệu)
 objectives_vi: Mô tả nguyên lý, ưu và nhược điểm của SMAW, GTAW, GMAW, FCAW, SAW, SW, PAW, EGW | Phân biệt bốn dạng chuyển dịch của GMAW và rủi ro không ngấu của GMAW-S | Đọc ký hiệu que SMAW và dây GMAW/GTAW
 objectives_en: Describe the principle, advantages and limitations of SMAW, GTAW, GMAW, FCAW, SAW, SW, PAW and EGW | Distinguish the four GMAW transfer modes and the lack-of-fusion risk of GMAW-S | Read SMAW electrode and GMAW/GTAW wire designations
 terms: hàn hồ quang que bọc = shielded metal arc welding (SMAW) | hàn TIG = gas tungsten arc welding (GTAW) | hàn MIG/MAG = gas metal arc welding (GMAW) | hàn dây lõi thuốc = flux-cored arc welding (FCAW) | hàn hồ quang chìm = submerged arc welding (SAW) | hàn đinh tán = stud arc welding (SW) | hàn plasma = plasma arc welding (PAW) | hàn điện khí = electrogas welding (EGW) | nguồn dòng không đổi = constant-current (CC) | nguồn áp không đổi = constant-voltage (CV) | chuyển dịch ngắn mạch = short-circuiting transfer | chuyển dịch phun = spray transfer | thuốc hàn = flux | điện cực không nóng chảy = nonconsumable electrode
@@ -61,7 +61,7 @@ terms: hàn hồ quang que bọc = shielded metal arc welding (SMAW) | hàn TIG 
 | **Phun (spray)** | Dòng giọt nhỏ, gần như không bắn tóe | Đắp nhanh; khó dùng cho vật dày **dưới ¼ in.** vì dòng cao |
 | **Xung (pulsed)** | Dòng nền thấp + xung vượt ngưỡng phun | Có ưu điểm của phun, hàn **mọi tư thế**, cả tấm mỏng |
 
-Bản 2025 thêm **GMAW-MSC** (ngắn mạch có điều khiển dạng sóng): ít bắn tóe, ngấu tốt, chịu khe hở.
+RP 577 (§4.4.2.2) mô tả thêm **GMAW-MSC** (ngắn mạch có điều khiển dạng sóng): ít bắn tóe, ngấu tốt, chịu khe hở.
 
 <div class="trap"><b>Bẫy:</b> GMAW-S là lý do ASME IX cấm sát hạch thợ GMAW-S bằng RT. Gặp câu "phương pháp nào tốt nhất để tìm không ngấu của GMAW-S?" → <b>UT</b>.</div>
 
@@ -81,7 +81,7 @@ Que **hydro thấp** có chữ số cuối **5, 6 hoặc 8** (E7015, E7016, E701
 
 <div class="tip"><b>Tóm tắt:</b> SMAW rẻ, cơ động, chịu gió; GTAW sạch, chậm, cần tay nghề; GMAW nhanh, sợ gió, GMAW-S dễ không ngấu (dùng UT); FCAW chịu gió, cần lót chân; SAW rất nhanh nhưng chỉ xưởng và tư thế bằng. E7018: 70 ksi, mọi tư thế, hydro thấp.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn là RP 577 bản 2025; đề 2027 dùng 3rd Ed. 2020. Mục GMAW-MSC và một số chi tiết về PAW, EGW có thể là phần mới của bản 2025.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -114,7 +114,7 @@ SMAW EXXYZ: XX = bền kéo tối thiểu (ksi); Y = tư thế (1 mọi tư th�
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn RP 577-2025; đối chiếu với 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -139,5 +139,5 @@ E7018: E = electrode; 70 = 70 ksi minimum tensile; 1 = all positions; 8 = low-hy
 
 <div class="tip"><b>Summary:</b> SMAW portable and wind tolerant; GTAW clean but slow; GMAW-S prone to lack of fusion (UT); SAW shop/flat only.</div>
 
-<div class="verify"><b>To verify:</b> written from RP 577-2025; the exam uses the 2020 edition.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::

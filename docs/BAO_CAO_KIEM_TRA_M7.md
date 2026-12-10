@@ -20,3 +20,11 @@
 **Ghi chú cho vai Chủ:** tham chiếu trong câu hỏi chỉ ghi tới mức 2 (ví dụ §8.8) để giảm rủi ro lệch đánh số giữa 2020 và 2025.
 
 **Kết luận:** M7 đạt, chuyển `reviewed`, chờ anh Dũng duyệt.
+
+## Lần soát 2 (10/12/2026): đối chiếu API RP 577 3rd Ed. 2020 (bản thi 2027)
+
+- Nguồn: `API RP 577 2020.pdf.md` (194 trang, trên máy, không đưa vào kho).
+- Mục lục §1–§12, Annex A/B/C, Tables 1–13 trùng số với bản 2025 ở mọi chỗ bài học và câu hỏi dẫn.
+- Con số đã soát khớp: GMAW-MSC (§4.4.2.2), ACFM tới 900 °F, TECA, PT ≤ 125 °F, VT 100 fc và J-1, Ir-192 0,25–3 in. / Co-60 1,5–7 in., độ đen 1,8/2,0–4,0, Table 7 (IQI 12–30), +6 dB và giảm 6 dB, 80 % khuyết tật đã biết, Table 1 (P-No.), Table 11 (200/225/241 HB), CE < 0,35 / 0,35–0,55 / > 0,55, hot tap 1,3 ft/s và 4,0 ft/s, H4 khi CE > 0,42 %, 36 in., 70 °F, CDW (H8, −60 °F, 500 ± 50 °F trong 2 giờ, C ≤ 0,35 %).
+- Sửa: Annex A nhận dạng que/dây là A.6–A.10 (không phải A.5); bỏ chú thích "bản 2025 thêm GMAW-MSC" vì bản 2020 đã có.
+- 18 hộp "cần kiểm chứng" chuyển thành ghi chú phiên bản; câu hỏi sinh lại với nguồn "API RP 577-2020".

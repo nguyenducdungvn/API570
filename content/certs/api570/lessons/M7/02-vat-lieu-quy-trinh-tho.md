@@ -5,7 +5,7 @@ title_en: Welding materials, procedures and welders per RP 577
 bok: II (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025; đề 2027 dùng 3rd Ed. 2020), §5.1–5.7, §6.1–6.4, §7.1–7.8, Annex B, Annex C | ASME IX (xem chương M6)
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §5.1–5.7, §6.1–6.4, §7.1–7.8, Annex B, Annex C | ASME IX (xem chương M6)
 objectives_vi: Giải thích vì sao có P-No., F-No., A-No. và giới hạn của việc gộp nhóm | Nêu tiêu chí chọn kim loại điền đầy và cách bảo quản que hydro thấp | Áp dụng ba bước soát WPS/PQR và danh mục soát WPQ của RP 577 | Biết hướng xử lý mối hàn do thợ không đủ chuẩn hoặc quy trình sai
 objectives_en: Explain why P-, F- and A-Numbers exist and the limits of grouping | List filler metal selection criteria and low-hydrogen electrode storage | Apply RP 577's three-step WPS/PQR review and WPQ checklist | Know how to address welds made by an unqualified welder or improper procedure
 terms: lò sấy giữ que = holding oven | que hydro thấp = low-hydrogen electrode | que xenlulô = cellulosic electrode | pha loãng = dilution | khả năng tôi cứng = hardenability | nhật ký thợ hàn = welder log / continuity report | quy tắc hai đổi một = two-for-one rule | mối hàn sản phẩm = production weld
@@ -62,7 +62,7 @@ Người kiểm tra xác nhận que/dây phù hợp vật liệu, xét: **thành
 
 <div class="tip"><b>Tóm tắt:</b> P/F/A-No. để giảm số lần đánh giá, không phải để thay thế tuỳ ý. Que hydro thấp (5, 6, 8) cất lò sấy, để riêng que xenlulô. PQR đi kèm WPS, không cần đưa thợ; một PQR nhiều WPS. Soát 3 bước. Thợ: 6 tháng, "hai đổi một", RT ≥ 6 in. (trừ GMAW-S).</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nội dung từ RP 577-2025; đối chiếu số mục và chi tiết Annex B với 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -97,7 +97,7 @@ Người kiểm tra xác nhận que/dây phù hợp vật liệu, xét: **thành
 
 Hình B.1: các bước xử lý mối hàn do thợ không đủ chuẩn (hết hạn, sai quá trình, chiều dày, kỹ thuật, vật liệu). Hình B.2: mối hàn bằng quy trình không phù hợp (ngoài phạm vi biến cốt yếu, và biến cốt yếu bổ sung khi có yêu cầu).
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu với RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -117,5 +117,5 @@ Qualification is limited only by essential variables. Failing a production-weld 
 
 Figures B.1 and B.2 give steps for welds made by an unqualified welder or an improper procedure.
 
-<div class="verify"><b>To verify:</b> against RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::

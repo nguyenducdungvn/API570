@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh ngân hàng câu hỏi chương M7 (API RP 577 (2025)) -> content/certs/api570/questions/M7.json
+"""Sinh ngân hàng câu hỏi chương M7 (API RP 577 3rd Ed. 2020) -> content/certs/api570/questions/M7.json
 Câu PHATECO tự soạn; câu tính toán tính bằng Python. Đáp án đúng xoay vòng A–D.
 Chạy: python3 scripts/gen_m6.py
 """
@@ -8,7 +8,7 @@ import json, os, random
 random.seed(5707)
 OUT = os.path.join(os.path.dirname(__file__), '..', 'content', 'certs', 'api570', 'questions', 'M7.json')
 Q = []
-R = "API RP 577-2025"
+R = "API RP 577-2020"
 
 
 def add(lesson, topic, stem, stem_vi, correct, distract, explain, ref, book='open', diff=1, bok='II'):

@@ -5,7 +5,7 @@ title_en: Welding inspection before, during and after welding
 bok: II (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025; đề 2027 dùng 3rd Ed. 2020), §9.1–9.7, Tables 8–10 | API 570 BOK 2027
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §9.1–9.7, Tables 8–10 | API 570 BOK 2027
 objectives_vi: Liệt kê việc người kiểm tra làm trước, trong và sau khi hàn | Nêu các điểm kiểm tra trước và sau PWHT, khi thử áp và khi soát hồ sơ | Xử lý khuyết tật và hàn sửa | Nắm cách chủ sở hữu tự đánh giá nhân viên NDE và cách ghi báo cáo, thuật ngữ chỉ thị, khuyết tật
 objectives_en: List inspector tasks before, during and after welding | State checks before and after PWHT, during pressure testing and in the documentation audit | Handle defects and repair welds | Know owner-user qualification of NDE examiners, reporting and indication/defect terminology
 terms: điểm dừng kiểm tra = hold point | sơ đồ mối hàn = weld map | khử hydro = hydrogen bake-out | đo ferit = ferrite measurement | can nhiệt = thermocouple | độ rộng vùng gia nhiệt cục bộ = local heating bandwidth | soát hồ sơ = documentation audit | chỉ thị = indication | gián đoạn = discontinuity | khuyết tật được ghi = flaw | khuyết tật phải loại = defect
@@ -68,7 +68,7 @@ Báo cáo ghi: thông tin chung (dự án, ngày, bộ phận, số hiệu mối
 
 <div class="tip"><b>Tóm tắt:</b> trước khi hàn soát giấy tờ, vật liệu, chuẩn bị mép, que hàn; trong khi hàn soát thông số, gia nhiệt, giữa lớp; sau khi hàn soát NDE (sau PWHT cuối), PWHT, thử áp, hồ sơ. Khuyết tật: đánh dấu, loại bỏ, xác nhận bằng PT/MT, hàn sửa. NDE do chủ sở hữu duyệt: 80 %, 3 năm. Mọi defect là flaw, nhưng không phải flaw nào cũng là defect.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn RP 577-2025; đối chiếu số mục và danh mục với 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -90,7 +90,7 @@ Bề ngoài và kích thước; gỡ chi tiết tạm; NDE theo tiêu chí; PMI;
 - Chứng nhận NDE: ASNT SNT-TC-1A, ANSI/ASNT CP-189; chủ sở hữu tự đánh giá: phát hiện ≥ 80 % khuyết tật đã biết; hiệu lực thường 3 năm; chỉ có giá trị với chủ sở hữu đó.
 - Thuật ngữ: imperfection, discontinuity (không nhất thiết là defect), indication, flaw, defect (luôn bị loại).
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu với RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -110,5 +110,5 @@ Visual and dimensional; temporary attachments removed; NDE after final PWHT, eac
 
 Repair: mark, remove, verify removal (usually PT or MT), reweld to a qualified WPS. NDE certification per SNT-TC-1A or CP-189; owner-user qualification requires detecting at least 80 % of known flaws, typically valid three years, owner-specific only. Terminology: imperfection, discontinuity, indication, flaw, defect (always rejectable).
 
-<div class="verify"><b>To verify:</b> against RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::

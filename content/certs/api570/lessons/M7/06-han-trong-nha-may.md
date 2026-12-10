@@ -5,7 +5,7 @@ title_en: Refinery and petrochemical plant welding issues
 bok: II · IV (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025; đề 2027 dùng 3rd Ed. 2020), §11.1–11.5, Table 13, §12, Annex A | API 2201 | WRC Bulletin 412
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §11.1–11.5, Table 13, §12, Annex A | API 2201 | WRC Bulletin 412
 objectives_vi: Nêu hai rủi ro chính khi hàn trên thiết bị đang vận hành và cách kiểm soát (que, lưu lượng, gia nhiệt, mẫu mô phỏng) | Nhận biết chất nguy hiểm khi hot tap (Table 13) | Giải thích vì sao GMAW-S bị hạn chế | Nêu cách làm sạch trước khi hàn trong môi trường xút | Nêu các yêu cầu của hàn đắp có kiểm soát (CDW) thay PWHT
 objectives_en: State the two main risks of in-service welding and their controls (electrodes, flow, preheat, mock-ups) | Recognize hazardous substances for hot tapping (Table 13) | Explain why GMAW-S is restricted | Describe cleaning before welding in caustic service | List controlled deposition welding (CDW) requirements in lieu of PWHT
 terms: khoan nóng = hot tapping | hàn trên thiết bị đang vận hành = in-service welding | thủng do cháy = burn-through | nứt do hydro = hydrogen-assisted cracking (HAC) | lớp đắp đệm = buttering | hàn ram lớp = temper bead welding | hàn đắp có kiểm soát = controlled deposition welding (CDW) | xút = caustic | nhạy dòng chảy = flow rate | điểm sương = dew point | khử hydro sau hàn = post-weld hydrogen bake
@@ -96,7 +96,7 @@ Người kiểm tra phải biết các nguy cơ khi hàn và tuân thủ quy đ�
 
 <div class="tip"><b>Tóm tắt:</b> hot tap: thủng và nứt; que hydro thấp, H4 khi CE > 0,42; lưu lượng 1,3–4,0 ft/s; dưới mặt lỏng 36 in.; thành &lt; ¼ in. làm mẫu mô phỏng. Xút: rửa 6 in. bằng axit axetic 5 %. CDW: P-1/3/4, H8, −60 °F, 4 in. hoặc 4t, SMAW khử hydro 500 °F 2 h.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn RP 577-2025; đối chiếu các con số hot tap, CDW với 3rd Ed. 2020 và API 570 §8.2 (chương M3).</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -124,7 +124,7 @@ P-No. 1, 3, 4; biến cốt yếu bổ sung áp dụng; năng lượng đường
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu với RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -138,5 +138,5 @@ GMAW-S: welders by mechanical testing; 1.1T limits under ½ in.; transfer mode e
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>To verify:</b> against RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::

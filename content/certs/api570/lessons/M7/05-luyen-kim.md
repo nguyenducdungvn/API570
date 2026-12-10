@@ -5,7 +5,7 @@ title_en: Welding metallurgy: properties, preheat, heat treatment, weldability
 bok: II (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025; đề 2027 dùng 3rd Ed. 2020), §10.1–10.9, Table 11, Table 12 | API 570 BOK 2027
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §10.1–10.9, Table 11, Table 12 | API 570 BOK 2027
 objectives_vi: Mô tả ba vùng của mối hàn và ảnh hưởng của tốc độ nguội | Phân biệt tính chất vật lý và cơ học | Nêu mục đích và cách gia nhiệt trước, các loại nhiệt luyện và PWHT | Tính đương lượng cacbon và suy ra yêu cầu gia nhiệt, PWHT | Nhớ giới hạn độ cứng Brinell trong lọc dầu và các vấn đề của inox austenit, hợp kim niken
 objectives_en: Describe the three weld zones and the effect of cooling rate | Distinguish physical and mechanical properties | State the purposes and practice of preheat, heat treatments and PWHT | Calculate carbon equivalent and infer preheat and PWHT needs | Recall refinery Brinell hardness limits and issues with austenitic stainless and nickel alloys
 terms: hạt = grain | biên hạt = grain boundary | thiên tích = segregation | cấu trúc nhánh cây = dendritic structure | ferit = ferrite | peclit = pearlite | bainit = bainite | mactenxit = martensite | độ dẫn nhiệt = thermal conductivity | hệ số giãn nở nhiệt = coefficient of thermal expansion | độ dẻo = ductility | độ dai = toughness | ủ hoàn toàn = full annealing | thường hoá = normalizing | ram = tempering | khả năng tôi = hardenability | đương lượng cacbon = carbon equivalent (CE) | số ferit = ferrite number | nhạy hoá = sensitization
@@ -102,7 +102,7 @@ Thử ràng buộc (Lehigh, Slot, **Tekken**, RRC, hàn tròn), thử có tải 
 
 <div class="tip"><b>Tóm tắt:</b> gia nhiệt để chống nứt hydro (3 lần bề rộng, ≥ 2 in. mỗi bên). Thường hoá nguội ngoài không khí, ủ nguội trong lò. CE &lt; 0,35 không gia nhiệt; 0,35–0,55 gia nhiệt; &gt; 0,55 gia nhiệt + PWHT. Thép cacbon ≤ 200 HB. Inox: ferit chống nứt nóng, nhạy hoá 800–1650 °F, dùng L hoặc 321/347.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn RP 577-2025; đối chiếu Table 11, công thức CE và ngưỡng với 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -129,7 +129,7 @@ Vật lý: nhiệt độ nóng chảy, dẫn nhiệt, dẫn điện, giãn nở 
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu với RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -147,5 +147,5 @@ CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15: below 0.35 no preheat; 0.35–0.
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>To verify:</b> against RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::

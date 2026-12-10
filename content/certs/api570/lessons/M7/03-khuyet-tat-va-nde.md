@@ -5,7 +5,7 @@ title_en: Weld discontinuities and NDE methods
 bok: II · III (RP 577)
 status: reviewed
 updated: 2026-12-10
-refs: API RP 577 (bản 2025; đề 2027 dùng 3rd Ed. 2020), §8.1–8.11, Tables 2–7, Figures 35–46 | ASME V Articles 2, 4, 6, 7, 9, 10 (xem chương M8)
+refs: API RP 577 3rd Ed. 2020 (bản thi 2027; đã đối chiếu bản 2025), §8.1–8.11, Tables 2–7, Figures 35–46 | ASME V Articles 2, 4, 6, 7, 9, 10 (xem chương M8)
 objectives_vi: Gọi tên và định vị các khuyết tật hàn thường gặp | Chọn phương pháp NDE phù hợp cho từng khuyết tật và loại mối nối | Nhớ các con số của VT, PT, MT, RT, UT, đo độ cứng và thử kín theo RP 577 | Nhận dạng khuyết tật trên phim
 objectives_en: Name and locate common weld discontinuities | Select suitable NDE methods by discontinuity and joint type | Recall RP 577 figures for VT, PT, MT, RT, UT, hardness and leak testing | Recognize discontinuities on radiographs
 terms: rỗ khí = porosity | ngậm xỉ = slag inclusion | không ngấu = incomplete fusion | không thấu = incomplete joint penetration | cháy cạnh = undercut | thiếu đầy = underfill | chảy tràn = overlap | tách lớp = lamination | xé lớp = lamellar tear | vật chỉ thị chất lượng ảnh = image quality indicator (IQI) | lỗ cốt yếu = essential hole | độ đen phim = film density | tán xạ ngược = backscatter | đường cong hiệu chỉnh biên độ theo khoảng cách = distance amplitude correction (DAC) | đo theo thời gian bay nhiễu xạ = time of flight diffraction (TOFD) | siêu âm mảng pha = phased array
@@ -63,7 +63,7 @@ A = áp dụng tốt, O = hạn chế, U = thường không dùng được.
 
 - Thấy khuyết tật **hở ra bề mặt** trên mọi vật liệu không xốp, rất hay dùng cho **inox austenit** (không MT được).
 - Nguyên lý: **mao dẫn** kéo chất thấm vào; **mao dẫn ngược** khi phủ chất hiện.
-- Hệ thông thường giới hạn **125 °F (52 °C)** (bản 2025: "standard penetrant systems").
+- Hệ thông thường giới hạn **125 °F (52 °C)**.
 - Hai kỹ thuật: **màu tương phản** (đỏ trên nền trắng) và **huỳnh quang**. Ba hệ: **tẩy bằng dung môi**, **rửa nước**, **tạo nhũ sau**.
 
 ## ET và ACFM
@@ -118,7 +118,7 @@ A = áp dụng tốt, O = hạn chế, U = thường không dùng được.
 
 <div class="tip"><b>Tóm tắt:</b> VT 6–24 in., ≥ 30°, 100 fc, J-1 hằng năm. PT ≤ 125 °F. MT chỉ sắt từ, 2 hướng vuông góc. RT: IQI theo T + nhô (không tính lót), Ir-192 0,25–3 in., Co-60 1,5–7 in., độ đen 1,8/2,0–4,0, chữ B sáng = loại. UT: kiểm tra hệ thống mỗi 4 h, ±25 °F, chồng 10 %, +6 dB, giảm 6 dB để đo dài.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn RP 577-2025. Bảng IQI (Table 7) và một số con số (ACFM 900 °F, TECA, GMAW-MSC) cần đối chiếu với 3rd Ed. 2020.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: cm
@@ -157,7 +157,7 @@ RT: A với rỗ khí, xỉ, không thấu, cháy cạnh; O với không ngấu,
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu với RP 577 3rd Ed. 2020 và ASME V-2023 (chương M8).</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với API RP 577 3rd Ed. 2020 (bản thi 2027); số mục, bảng và con số trong bài khớp bản này.</div>
 :::
 
 ::: en
@@ -178,5 +178,5 @@ Table 2 locates discontinuities (porosity, inclusions, incomplete fusion and pen
 
 <div class="sim" data-sim="rp577-calc"></div>
 
-<div class="verify"><b>To verify:</b> against RP 577 3rd Ed. 2020.</div>
+<div class="tip"><b>Edition:</b> checked against API RP 577 3rd Ed. 2020 (the 2027 exam edition); clause numbers, tables and values match.</div>
 :::
