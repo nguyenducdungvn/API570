@@ -86,11 +86,11 @@
     },
     {
       "id": "M8",
-      "title_vi": "ASME V: RT, PT, MT, VT, leak test, đo dày UT",
+      "title_vi": "ASME V: Article 1, RT, PT, MT, VT, thử kín, đo dày UT",
       "title_en": "ASME V: NDE methods",
       "bok": "III",
       "docs": "ASME V",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "M9",

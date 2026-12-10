@@ -304,6 +304,70 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+  SIMS['asmev-calc'] = function (el) {
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m">' +
+      '<option value="iqi">RT: chọn IQI theo Table T-276</option><option value="ug">RT: độ không nét hình học Ug (T-274)</option>' +
+      '<option value="den">RT: dải độ đen cho phép (T-282)</option><option value="prod">MT: dòng từ hoá kỹ thuật que (T-752)</option>' +
+      '<option value="pt">PT: thời gian ngấm, nhiệt độ (T-652, T-672)</option><option value="gage">Thử kín: dải đồng hồ áp (T-1031)</option>' +
+      '<option value="ut">UT đo dày: hiệu chỉnh nhiệt độ (SE-797)</option></select></label>' +
+      '<div class="g iqi" style="display:contents">' + field('tw', 'Chiều dày thành danh định (in.)', '0.375') + field('rf', 'Phần nhô trong + ngoài (in.)', '0.125') + field('bk', 'Vòng/tấm lót (in.)', '0.125') + '<label><span>Vị trí IQI</span><select name="sd"><option value="s">Phía nguồn</option><option value="f">Phía phim (không đặt được phía nguồn)</option></select></label></div>' +
+      '<div class="g ug" style="display:contents">' + field('F', 'Kích thước nguồn F (in.)', '0.12') + field('D', 'Nguồn tới vật D (in.)', '24') + field('d', 'Mặt phía nguồn tới phim d (in.)', '1.5') + field('tu', 'Chiều dày chọn IQI (in.)', '1.5') + '</div>' +
+      '<div class="g den" style="display:contents"><label><span>Nguồn</span><select name="src"><option value="x">Tia X</option><option value="g">Gamma</option></select></label>' + field('di', 'Độ đen qua IQI', '2.6') + field('da', 'Độ đen đo ở vùng cần đọc', '3.3') + '</div>' +
+      '<div class="g prod" style="display:contents">' + field('tp', 'Chiều dày (in.)', '1') + field('sp', 'Khoảng cách que (in.)', '6') + '</div>' +
+      '<div class="g pt" style="display:contents"><label><span>Dạng vật</span><select name="fm"><option value="5">Mối hàn, HAZ, vật đúc (5 phút)</option><option value="10">Vật cán, rèn, tấm: chồng mép, nứt (10 phút)</option></select></label>' + field('tf', 'Nhiệt độ bề mặt (°F)', '45') + '</div>' +
+      '<div class="g gage" style="display:contents">' + field('pt', 'Áp thử tối đa dự định (psi)', '150') + field('gr', 'Dải đồng hồ định dùng (psi)', '300') + '</div>' +
+      '<div class="g ut" style="display:contents">' + field('rd', 'Số đọc (in.)', '0.412') + field('tc', 'Nhiệt độ khi hiệu chuẩn (°F)', '70') + field('tm', 'Nhiệt độ vật khi đo (°F)', '470') + '</div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    // Table T-276: [giới hạn trên, lỗ nguồn, dây nguồn, lỗ phim, dây phim]
+    var T276 = [[0.25, 12, 5, 10, 4], [0.375, 15, 6, 12, 5], [0.5, 17, 7, 15, 6], [0.75, 20, 8, 17, 7], [1.0, 25, 9, 20, 8], [1.5, 30, 10, 25, 9], [2.0, 35, 11, 30, 10], [2.5, 40, 12, 35, 11], [4.0, 50, 13, 40, 12], [6.0, 60, 14, 50, 13], [8.0, 80, 16, 60, 14], [10.0, 100, 17, 80, 16], [12.0, 120, 18, 100, 17], [16.0, 160, 20, 120, 18], [20.0, 200, 21, 160, 20]];
+    function go() {
+      var m = f.m.value, h = '';
+      el.querySelectorAll('.g').forEach(function (g) { g.style.display = g.classList.contains(m) ? 'contents' : 'none'; });
+      if (m === 'iqi') {
+        var tw = num(f, 'tw'), rf = num(f, 'rf'), T = tw + rf, row = null, fs = f.sd.value === 'f';
+        for (var i = 0; i < T276.length; i++) { if (T <= T276[i][0] + 1e-9) { row = T276[i]; break; } }
+        h = '<ol><li>Chiều dày chọn IQI = thành + phần nhô cả hai mặt = ' + r(tw, 3) + ' + ' + r(rf, 3) + ' = <b>' + r(T, 3) + ' in.</b> (không cộng vòng lót ' + r(num(f, 'bk'), 3) + ' in.)</li>' +
+          (row ? '<li>' + (fs ? 'Phía phim' : 'Phía nguồn') + ': IQI lỗ <b>' + (fs ? row[3] : row[1]) + '</b>, lỗ cốt yếu <b>2T</b> (đường kính ' + r(((fs ? row[3] : row[1]) === 17 ? 0.035 : Math.max(2 * (fs ? row[3] : row[1]) / 1000, 0.020)), 3) + ' in.); hoặc IQI dây, dây cốt yếu <b>số ' + (fs ? row[4] : row[2]) + '</b>.</li>' : '<li class="warn">Ngoài Table T-276 (trên 20 in.).</li>') +
+          (fs ? '<li>Đặt phía phim phải kèm <b>chữ "F" bằng chì</b>.</li>' : '') + '</ol>';
+      } else if (m === 'ug') {
+        var F = num(f, 'F'), D = num(f, 'D'), d = num(f, 'd'), tu = num(f, 'tu'), ug = F * d / D;
+        var lim = tu < 2 ? 0.020 : (tu <= 3 ? 0.030 : (tu <= 4 ? 0.040 : 0.070));
+        h = '<ol><li>Ug = F × d / D = ' + r(F, 3) + ' × ' + r(d, 3) + ' / ' + r(D, 2) + ' = <b>' + r(ug, 4) + ' in.</b></li>' +
+          '<li>Giá trị khuyến nghị tối đa T-274.2 cho chiều dày ' + r(tu, 3) + ' in.: <b>' + lim.toFixed(3) + ' in.</b> → ' + (ug <= lim ? '<b>đạt</b>' : '<b class="warn">vượt</b>: tăng D, giảm d hoặc dùng nguồn nhỏ hơn') + '</li>' +
+          '<li>D nhỏ nhất để đạt: ' + r(F * d / lim, 2) + ' in.</li></ol>';
+      } else if (m === 'den') {
+        var mn = f.src.value === 'x' ? 1.8 : 2.0, di = num(f, 'di'), da = num(f, 'da');
+        var lo = Math.max(Math.round(di * 0.85 * 10) / 10, mn), hi = Math.min(Math.round(di * 1.30 * 10) / 10, 4.0);
+        var okI = di >= mn && di <= 4.0, okA = da >= lo - 1e-9 && da <= hi + 1e-9;
+        h = '<ol><li>Độ đen qua IQI ' + r(di, 2) + ': ' + (okI ? '<b>đạt</b>' : '<b class="warn">không đạt</b>') + ' (tối thiểu ' + mn.toFixed(1) + ', tối đa 4,0).</li>' +
+          '<li>Vùng cần đọc được phép: −15 % đến +30 % → <b>' + lo.toFixed(1) + ' đến ' + hi.toFixed(1) + '</b> (làm tròn 0,1; trong giới hạn ' + mn.toFixed(1) + '–4,0).</li>' +
+          '<li>Đo được ' + r(da, 2) + ' → ' + (okA ? '<b>đạt</b>' : '<b class="warn">ngoài dải</b>: thêm IQI cho vùng ngoại lệ và chụp lại') + '.</li></ol>';
+      } else if (m === 'prod') {
+        var tp = num(f, 'tp'), sp = num(f, 'sp'), a = tp >= 0.75 ? [100, 125] : [90, 110];
+        h = '<ol><li>Chiều dày ' + r(tp, 3) + ' in. ' + (tp >= 0.75 ? '≥ 3/4 in.' : '< 3/4 in.') + ' → ' + a[0] + '–' + a[1] + ' A/in. khoảng cách que (dòng một chiều hoặc chỉnh lưu).</li>' +
+          '<li>Dòng cần: <b>' + r(a[0] * sp, 0) + ' đến ' + r(a[1] * sp, 0) + ' A</b>.</li>' +
+          '<li>Khoảng cách que ' + r(sp, 2) + ' in.: ' + (sp > 8 ? '<b class="warn">vượt 8 in.</b>' : (sp < 3 ? 'dưới 3 in. thường không thực tế (bột dồn quanh que)' : 'trong giới hạn ≤ 8 in')) + '.</li></ol>';
+      } else if (m === 'pt') {
+        var base = parseFloat(f.fm.value), tf = num(f, 'tf'), s;
+        if (tf < 40 || tf > 125) s = '<b class="warn">Ngoài 40–125 °F</b>: phải đánh giá quy trình theo Phụ lục III (khối so sánh A và B).';
+        else s = 'Thời gian ngấm tối thiểu: <b>' + (tf < 50 ? 2 * base : base) + ' phút</b>' + (tf < 50 ? ' (40–50 °F: gấp đôi bảng)' : '') + '; tối đa 2 giờ, không để khô.';
+        h = '<ol><li>' + s + '</li><li>Đọc kết quả cuối: 10 đến 60 phút sau khi chất hiện khô.</li></ol>';
+      } else if (m === 'gage') {
+        var p = num(f, 'pt'), g = num(f, 'gr'), k = g / p;
+        h = '<ol><li>Dải nên dùng: khoảng <b>' + r(2 * p, 0) + ' psi</b> (gấp đôi); cho phép <b>' + r(1.5 * p, 0) + ' đến ' + r(4 * p, 0) + ' psi</b>.</li>' +
+          '<li>Đồng hồ ' + r(g, 0) + ' psi = ' + r(k, 2) + ' lần áp thử → ' + (k >= 1.5 && k <= 4 ? '<b>đạt</b>' : '<b class="warn">không đạt</b>') + '.</li><li>Hiệu chuẩn ít nhất mỗi năm (T-1061).</li></ol>';
+      } else {
+        var rd = num(f, 'rd'), tc = num(f, 'tc'), tm = num(f, 'tm'), c = 0.01 * (tm - tc) / 100;
+        h = '<ol><li>Chênh nhiệt độ ' + r(tm - tc, 0) + ' °F → số đọc cao hơn thực khoảng <b>' + r(100 * c, 2) + ' %</b>.</li>' +
+          '<li>Chiều dày hiệu chỉnh ≈ ' + r(rd, 3) + ' × (1 − ' + r(c, 4) + ') = <b>' + r(rd * (1 - c), 3) + ' in.</b></li>' +
+          (tm > 200 ? '<li>Trên khoảng 200 °F cần đầu dò, chất tiếp âm chuyên dụng; tối đa khoảng 1000 °F.</li>' : '') + '</ol>';
+      }
+      out.innerHTML = h + '<p class="small">Theo ASME V-2025 (đề 2027 dùng bản 2023); Article 10 và SE-797 cần kiểm chứng. Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

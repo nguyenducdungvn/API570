@@ -1,0 +1,4410 @@
+[
+ {
+  "id": "M8-Q001",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 1,
+  "stem": "The requirements of Section V become mandatory:",
+  "stem_vi": "Yêu cầu của Section V trở thành bắt buộc khi:",
+  "options": [
+   "only to the extent referenced by another Code Section or document",
+   "for all pressure equipment built in the United States or registered with the National Board",
+   "whenever the owner-user performs any examination",
+   "six months after the date of issue in every case"
+  ],
+  "options_vi": [
+   "chỉ trong phạm vi được bộ luật hoặc tài liệu khác viện dẫn",
+   "cho mọi thiết bị áp lực chế tạo tại Mỹ hoặc đăng ký với National Board",
+   "khi chủ sở hữu thực hiện bất kỳ phép kiểm tra nào",
+   "trong mọi trường hợp sau 6 tháng kể từ ngày phát hành"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-110: chỉ bắt buộc khi được viện dẫn.",
+  "ref": "ASME V-2025 T-110",
+  "verify": false
+ },
+ {
+  "id": "M8-Q002",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 2,
+  "stem": "A new edition of Section V becomes mandatory, unless modified by the referencing document:",
+  "stem_vi": "Bản mới của Section V trở thành bắt buộc, trừ khi tài liệu viện dẫn quy định khác:",
+  "options": [
+   "on the date of issuance",
+   "6 months after the date of issuance",
+   "3 months after the date of issuance",
+   "12 months after the date of issuance"
+  ],
+  "options_vi": [
+   "on the date of issuance",
+   "6 months after the date of issuance",
+   "3 months after the date of issuance",
+   "12 months after the date of issuance"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-110: bắt buộc sau 6 tháng.",
+  "ref": "ASME V-2025 T-110",
+  "verify": false
+ },
+ {
+  "id": "M8-Q003",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 1,
+  "stem": "When Subsection A and Subsection B of Section V conflict:",
+  "stem_vi": "Khi Subsection A và B của Section V mâu thuẫn:",
+  "options": [
+   "the more conservative rule applies",
+   "the Inspector decides which applies",
+   "Subsection A takes precedence",
+   "Subsection B takes precedence"
+  ],
+  "options_vi": [
+   "áp dụng quy tắc thận trọng hơn",
+   "Inspector quyết định",
+   "Subsection A được ưu tiên",
+   "Subsection B được ưu tiên"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-120.",
+  "ref": "ASME V-2025 T-120",
+  "verify": false
+ },
+ {
+  "id": "M8-Q004",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 1,
+  "stem": "Subsection B standards (e.g., SE-797) are mandatory:",
+  "stem_vi": "Tiêu chuẩn ở Subsection B (ví dụ SE-797) bắt buộc:",
+  "options": [
+   "never; they are information only",
+   "always, in their entirety",
+   "only for vessels built to Section VIII and stamped with the U designator",
+   "only to the extent specified by a reference"
+  ],
+  "options_vi": [
+   "không bao giờ, chỉ để tham khảo",
+   "luôn luôn, toàn bộ",
+   "chỉ cho bình theo Section VIII có dấu U",
+   "chỉ trong phạm vi được viện dẫn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-120.",
+  "ref": "ASME V-2025 T-120",
+  "verify": false
+ },
+ {
+  "id": "M8-Q005",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 2,
+  "stem": "A reference to paragraph T-270 includes:",
+  "stem_vi": "Viện dẫn đoạn T-270 bao gồm:",
+  "options": [
+   "all rules in T-271 through T-277.3",
+   "only T-271, the first subparagraph",
+   "only the text of T-270 itself",
+   "T-270 and the Mandatory Appendices"
+  ],
+  "options_vi": [
+   "mọi quy tắc từ T-271 đến T-277.3",
+   "chỉ T-271",
+   "chỉ chữ của T-270",
+   "T-270 và các phụ lục bắt buộc"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-120: viện dẫn gồm mọi đoạn con.",
+  "ref": "ASME V-2025 T-120",
+  "verify": false
+ },
+ {
+  "id": "M8-Q006",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 1,
+  "stem": "In Section V, the term \"inspection\" applies to functions performed by:",
+  "stem_vi": "Trong Section V, \"inspection\" là việc do ai làm?",
+  "options": [
+   "the welding supervisor of the contractor",
+   "the Inspector",
+   "the NDE examiner employed by the organization",
+   "the Level III who wrote the procedure"
+  ],
+  "options_vi": [
+   "giám sát hàn của nhà thầu",
+   "the Inspector",
+   "nhân viên NDE của tổ chức",
+   "Level III soạn quy trình"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-170: inspection là của Inspector; examination là của nhân viên tổ chức.",
+  "ref": "ASME V-2025 T-170",
+  "verify": false
+ },
+ {
+  "id": "M8-Q007",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "gen",
+  "diff": 1,
+  "stem": "Quality control functions performed by personnel employed by the organization are called:",
+  "stem_vi": "Chức năng kiểm soát chất lượng do nhân viên của tổ chức thực hiện gọi là:",
+  "options": [
+   "inspection",
+   "verification",
+   "examination",
+   "surveillance"
+  ],
+  "options_vi": [
+   "inspection",
+   "verification",
+   "examination",
+   "surveillance"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-170.",
+  "ref": "ASME V-2025 T-170",
+  "verify": false
+ },
+ {
+  "id": "M8-Q008",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "A copy of each NDE procedure shall be readily available to the NDE personnel and:",
+  "stem_vi": "Bản sao mỗi quy trình NDE phải sẵn có cho nhân viên NDE và:",
+  "options": [
+   "to the jurisdiction at all times",
+   "to the owner-user before purchase",
+   "posted at the examination location",
+   "to the Inspector upon request"
+  ],
+  "options_vi": [
+   "cho cơ quan quản lý mọi lúc",
+   "cho chủ sở hữu trước khi mua",
+   "dán tại vị trí kiểm tra",
+   "cho Inspector khi được yêu cầu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-150(a).",
+  "ref": "ASME V-2025 T-150",
+  "verify": false
+ },
+ {
+  "id": "M8-Q009",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "Unless the referencing Code says otherwise, the Inspector shall be satisfied with a procedure by its application on a sample with:",
+  "stem_vi": "Trừ khi bộ luật viện dẫn nói khác, Inspector phải hài lòng với quy trình qua trình diễn trên mẫu có:",
+  "options": [
+   "at least one known discontinuity",
+   "at least three artificial notches",
+   "discontinuities known only to the examiner",
+   "no discontinuities, to verify noise"
+  ],
+  "options_vi": [
+   "ít nhất một bất liên tục đã biết",
+   "ít nhất ba rãnh nhân tạo",
+   "bất liên tục chỉ người kiểm biết",
+   "không bất liên tục, để kiểm nhiễu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-150(a).",
+  "ref": "ASME V-2025 T-150",
+  "verify": false
+ },
+ {
+  "id": "M8-Q010",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "Special procedures developed for unusual configurations shall be:",
+  "stem_vi": "Quy trình riêng cho cấu hình đặc biệt phải:",
+  "options": [
+   "approved by ASME before use",
+   "equivalent or superior to the methods in Section V",
+   "limited to visual examination",
+   "qualified by the material supplier and accepted by the jurisdiction"
+  ],
+  "options_vi": [
+   "được ASME duyệt trước khi dùng",
+   "tương đương hoặc tốt hơn phương pháp của Section V",
+   "giới hạn ở kiểm tra bằng mắt",
+   "được nhà cung cấp vật liệu đánh giá và cơ quan quản lý chấp nhận"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-150(b).",
+  "ref": "ASME V-2025 T-150",
+  "verify": false
+ },
+ {
+  "id": "M8-Q011",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "When procedure qualification is required, the qualification demonstration is supervised by a Level III and witnessed by:",
+  "stem_vi": "Khi phải đánh giá quy trình, việc trình diễn do Level III giám sát và được chứng kiến bởi:",
+  "options": [
+   "the owner-user engineer",
+   "the National Board",
+   "the Inspector",
+   "a second Level III"
+  ],
+  "options_vi": [
+   "kỹ sư của chủ sở hữu",
+   "National Board",
+   "the Inspector",
+   "một Level III khác"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-150(d).",
+  "ref": "ASME V-2025 T-150",
+  "verify": false
+ },
+ {
+  "id": "M8-Q012",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pers",
+  "diff": 2,
+  "stem": "Personnel qualification per Article 1 may be based on SNT-TC-1A, in which case:",
+  "stem_vi": "Khi dùng SNT-TC-1A theo Article 1 thì:",
+  "options": [
+   "only Level III personnel need certification; Level I and II need none",
+   "it remains a recommended practice only",
+   "no written practice is needed",
+   "\"should\" is read as \"shall\" for minimum requirements"
+  ],
+  "options_vi": [
+   "chỉ Level III cần chứng nhận; Level I và II không cần",
+   "vẫn chỉ là khuyến nghị",
+   "không cần thông lệ viết",
+   "chữ \"should\" được đọc là \"shall\""
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-120(e).",
+  "ref": "ASME V-2025 T-120",
+  "verify": false
+ },
+ {
+  "id": "M8-Q013",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pers",
+  "diff": 2,
+  "stem": "If the referencing Code does not specify personnel qualifications, qualification may involve:",
+  "stem_vi": "Nếu bộ luật viện dẫn không quy định trình độ nhân viên, có thể chỉ cần:",
+  "options": [
+   "a demonstration of competence per the organization's procedures",
+   "no qualification of any kind at all",
+   "ASNT Level III certification for every examiner",
+   "an API individual certification for the method"
+  ],
+  "options_vi": [
+   "trình diễn năng lực theo quy trình của tổ chức",
+   "không cần bất kỳ trình độ nào",
+   "mọi người có chứng chỉ ASNT bậc III",
+   "chứng chỉ cá nhân API cho phương pháp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-120(i).",
+  "ref": "ASME V-2025 T-120",
+  "verify": false
+ },
+ {
+  "id": "M8-Q014",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "Which is NOT one of the minimum T-190 examination record items?",
+  "stem_vi": "Mục nào KHÔNG thuộc hồ sơ tối thiểu theo T-190?",
+  "options": [
+   "procedure identification and revision",
+   "cost of the examination",
+   "date of the examination",
+   "results of the examination"
+  ],
+  "options_vi": [
+   "số và phiên bản quy trình",
+   "chi phí kiểm tra",
+   "ngày kiểm tra",
+   "kết quả kiểm tra"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-190(a).",
+  "ref": "ASME V-2025 T-190",
+  "verify": false
+ },
+ {
+  "id": "M8-Q015",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "Acceptance criteria for NDE performed to Section V are found:",
+  "stem_vi": "Tiêu chí chấp nhận NDE làm theo Section V nằm ở:",
+  "options": [
+   "only in Section V Article 1",
+   "in the NDE contractor's written practice approved by the Level III",
+   "in the referencing Code Section, which takes precedence",
+   "in SNT-TC-1A"
+  ],
+  "options_vi": [
+   "chỉ trong Article 1 của Section V",
+   "trong thông lệ viết của nhà thầu NDE được Level III duyệt",
+   "bộ luật viện dẫn, và bộ luật đó được ưu tiên",
+   "trong SNT-TC-1A"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-180.",
+  "ref": "ASME V-2025 T-180",
+  "verify": false
+ },
+ {
+  "id": "M8-Q016",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "Retention time of radiographs and other NDE records is:",
+  "stem_vi": "Thời gian lưu phim và hồ sơ NDE:",
+  "options": [
+   "the full service life of the equipment, in all cases",
+   "5 years in all cases",
+   "until the Inspector signs the report",
+   "as specified by the referencing Code Section"
+  ],
+  "options_vi": [
+   "suốt tuổi thọ thiết bị, mọi trường hợp",
+   "5 năm mọi trường hợp",
+   "đến khi Inspector ký báo cáo",
+   "theo bộ luật viện dẫn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-190.",
+  "ref": "ASME V-2025 T-190",
+  "verify": false
+ },
+ {
+  "id": "M8-Q017",
+  "lesson": "M8.1",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 1,
+  "stem": "Responsibility for ensuring that required equipment calibrations are performed rests with:",
+  "stem_vi": "Trách nhiệm bảo đảm làm đủ các hiệu chuẩn thuộc về:",
+  "options": [
+   "the organization",
+   "the Inspector",
+   "the equipment manufacturer",
+   "the jurisdiction"
+  ],
+  "options_vi": [
+   "the organization",
+   "the Inspector",
+   "nhà sản xuất thiết bị",
+   "cơ quan quản lý"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-160.",
+  "ref": "ASME V-2025 T-160",
+  "verify": false
+ },
+ {
+  "id": "M8-Q018",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "Which item is required in a written RT procedure per T-221.1?",
+  "stem_vi": "Mục nào phải có trong quy trình RT theo T-221.1?",
+  "options": [
+   "name of the radiographer",
+   "source size (F)",
+   "exposure date",
+   "weld acceptance criteria"
+  ],
+  "options_vi": [
+   "tên thợ chụp",
+   "kích thước nguồn (F)",
+   "ngày chụp",
+   "tiêu chí chấp nhận mối hàn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-221.1.",
+  "ref": "ASME V-2025 T-221.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q019",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "The lead symbol \"B\" for backscatter shall be at least:",
+  "stem_vi": "Chữ \"B\" chì kiểm tán xạ ngược có kích thước tối thiểu:",
+  "options": [
+   "3/8 in. high and 1/16 in. thick",
+   "1/4 in. high and 1/32 in. thick",
+   "7/16 in. high and 1/16 in. thick",
+   "1/2 in. high and 1/8 in. thick"
+  ],
+  "options_vi": [
+   "3/8 in. high and 1/16 in. thick",
+   "1/4 in. high and 1/32 in. thick",
+   "7/16 in. high and 1/16 in. thick",
+   "1/2 in. high and 1/8 in. thick"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-223.",
+  "ref": "ASME V-2025 T-223",
+  "verify": false
+ },
+ {
+  "id": "M8-Q020",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "The lead \"B\" is placed:",
+  "stem_vi": "Chữ \"B\" được đặt:",
+  "options": [
+   "on the weld centerline",
+   "on the source side of the part, next to the IQI",
+   "on the IQI",
+   "on the back of each film holder or cassette"
+  ],
+  "options_vi": [
+   "trên tâm mối hàn",
+   "phía nguồn của vật, cạnh IQI",
+   "trên IQI",
+   "sát mặt sau mỗi cassette"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-223.",
+  "ref": "ASME V-2025 T-223",
+  "verify": false
+ },
+ {
+  "id": "M8-Q021",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "A light image of the \"B\" on a darker background of the radiograph means:",
+  "stem_vi": "Hình \"B\" sáng trên nền tối hơn nghĩa là:",
+  "options": [
+   "backscatter protection is insufficient; the radiograph is unacceptable",
+   "backscatter protection is adequate and the film may be read",
+   "the radiograph is acceptable if the IQI is visible",
+   "the film was overexposed and must be redeveloped"
+  ],
+  "options_vi": [
+   "chống tán xạ ngược không đủ; phim bị loại",
+   "chống tán xạ ngược đạt và đọc phim được",
+   "phim đạt nếu thấy IQI",
+   "phim bị dư sáng, phải tráng lại"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-284.",
+  "ref": "ASME V-2025 T-284",
+  "verify": false
+ },
+ {
+  "id": "M8-Q022",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "If the \"B\" image does not appear on the radiograph:",
+  "stem_vi": "Nếu không thấy hình \"B\" trên phim:",
+  "options": [
+   "the radiograph shall be rejected",
+   "it is not cause for rejection if T-223 was met",
+   "a second exposure is always required with a new cassette",
+   "density must be increased by 15 %"
+  ],
+  "options_vi": [
+   "phim phải bị loại",
+   "không phải lý do loại nếu đã làm đúng T-223",
+   "luôn phải chụp lần hai với cassette mới",
+   "phải tăng độ đen 15 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-284.",
+  "ref": "ASME V-2025 T-284",
+  "verify": false
+ },
+ {
+  "id": "M8-Q023",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "Radiograph identification shall include, in addition to the part and weld identification:",
+  "stem_vi": "Nhận dạng trên phim ngoài số chi tiết và mối hàn còn có:",
+  "options": [
+   "the source strength in curies",
+   "the radiographer's name and certification level",
+   "the Manufacturer's symbol or name and the date",
+   "the Inspector's stamp"
+  ],
+  "options_vi": [
+   "hoạt độ nguồn (Ci)",
+   "tên và bậc chứng nhận của thợ chụp",
+   "ký hiệu hoặc tên nhà sản xuất và ngày chụp",
+   "dấu của Inspector"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-224.",
+  "ref": "ASME V-2025 T-224",
+  "verify": false
+ },
+ {
+  "id": "M8-Q024",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 1,
+  "stem": "Densitometers shall be calibrated at least every:",
+  "stem_vi": "Máy đo độ đen phải hiệu chuẩn ít nhất mỗi:",
+  "options": [
+   "6 months",
+   "8 hours of use",
+   "12 months",
+   "3 months"
+  ],
+  "options_vi": [
+   "6 months",
+   "8 hours of use",
+   "12 months",
+   "3 months"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-262.1.",
+  "ref": "ASME V-2025 T-262.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q025",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "A densitometer is acceptable if its readings do not vary from the step tablet by more than:",
+  "stem_vi": "Máy đo độ đen đạt nếu sai lệch với bậc chuẩn không quá:",
+  "options": [
+   "±0.05 density units",
+   "±0.15 density units",
+   "±0.10 density units",
+   "±0.02 density units"
+  ],
+  "options_vi": [
+   "±0.05 density units",
+   "±0.15 density units",
+   "±0.10 density units",
+   "±0.02 density units"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-262.1(d).",
+  "ref": "ASME V-2025 T-262.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q026",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "Step wedge comparison films are acceptable if readings do not vary by more than ±0.1 and are verified:",
+  "stem_vi": "Phim bậc so sánh đạt nếu lệch ≤ ±0,1 và được kiểm:",
+  "options": [
+   "every 3 months",
+   "annually",
+   "every 5 years",
+   "at the start of each shift"
+  ],
+  "options_vi": [
+   "every 3 months",
+   "annually",
+   "every 5 years",
+   "at the start of each shift"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-262.2, T-262.3(b).",
+  "ref": "ASME V-2025 T-262.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q027",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "Periodic densitometer verification checks are performed:",
+  "stem_vi": "Kiểm tra định kỳ máy đo độ đen được làm:",
+  "options": [
+   "once per week, after 40 h of use, or after a battery change",
+   "monthly, with results recorded step by step",
+   "at the start of each shift, after 8 h of continuous use, or after change of apertures",
+   "only when a reading is questioned by the Inspector"
+  ],
+  "options_vi": [
+   "mỗi tuần, sau 40 h dùng, hoặc khi thay pin",
+   "mỗi tháng, ghi từng bậc",
+   "đầu ca, sau 8 h dùng liên tục, hoặc khi đổi khẩu độ",
+   "chỉ khi Inspector nghi ngờ một số đọc"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-262.3(a).",
+  "ref": "ASME V-2025 T-262.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q028",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "tech",
+  "diff": 1,
+  "stem": "Double-wall viewing (DWE/DWV) is permitted for components with nominal OD of:",
+  "stem_vi": "Chụp hai thành, xem hai thành được dùng cho chi tiết có OD danh định:",
+  "options": [
+   "6 in. (150 mm) or less",
+   "2 in. (50 mm) or less",
+   "any diameter if single-wall is impractical",
+   "3½ in. (89 mm) or less"
+  ],
+  "options_vi": [
+   "6 in. (150 mm) or less",
+   "2 in. (50 mm) or less",
+   "any diameter if single-wall is impractical",
+   "3½ in. (89 mm) or less"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-271.2(b).",
+  "ref": "ASME V-2025 T-271.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q029",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "tech",
+  "diff": 1,
+  "stem": "For double-wall exposure, single-wall viewing of a circumferential weld with complete coverage, the minimum number of exposures is:",
+  "stem_vi": "DWE/SWV mối hàn vòng phủ toàn bộ cần tối thiểu:",
+  "options": [
+   "3 exposures 120° apart",
+   "4 exposures 90° apart",
+   "2 exposures 90° apart",
+   "2 exposures 180° apart"
+  ],
+  "options_vi": [
+   "3 exposures 120° apart",
+   "4 exposures 90° apart",
+   "2 exposures 90° apart",
+   "2 exposures 180° apart"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-271.2(a).",
+  "ref": "ASME V-2025 T-271.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q030",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "tech",
+  "diff": 2,
+  "stem": "For DWE/DWV with the beam offset (elliptical image), complete coverage requires at least:",
+  "stem_vi": "DWE/DWV chụp lệch (elip) phủ toàn bộ cần tối thiểu:",
+  "options": [
+   "4 exposures 45° apart",
+   "2 exposures 90° apart",
+   "1 exposure",
+   "3 exposures 120° apart"
+  ],
+  "options_vi": [
+   "4 exposures 45° apart",
+   "2 exposures 90° apart",
+   "1 exposure",
+   "3 exposures 120° apart"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-271.2(b)(1).",
+  "ref": "ASME V-2025 T-271.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q031",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "tech",
+  "diff": 2,
+  "stem": "For DWE/DWV with superimposed images, complete coverage requires at least:",
+  "stem_vi": "DWE/DWV chụp chồng hình phủ toàn bộ cần tối thiểu:",
+  "options": [
+   "2 exposures at 90°",
+   "6 exposures at 60°",
+   "3 exposures at 60° or 120°",
+   "4 exposures at 90° to each other"
+  ],
+  "options_vi": [
+   "2 exposures at 90°",
+   "6 exposures at 60°",
+   "3 exposures at 60° or 120°",
+   "4 exposures at 90° to each other"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-271.2(b)(2).",
+  "ref": "ASME V-2025 T-271.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q032",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "For double-wall viewing, the IQI shall be placed:",
+  "stem_vi": "Với DWV, IQI đặt ở:",
+  "options": [
+   "on both source and film sides",
+   "on a separate block only",
+   "on the film side with an \"F\"",
+   "on the source side only"
+  ],
+  "options_vi": [
+   "cả hai phía",
+   "chỉ trên khối riêng",
+   "phía phim kèm chữ \"F\"",
+   "chỉ phía nguồn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-271.2(b).",
+  "ref": "ASME V-2025 T-271.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q033",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "loc",
+  "diff": 1,
+  "stem": "Location markers shall be placed:",
+  "stem_vi": "Dấu vị trí phải đặt:",
+  "options": [
+   "on the part or weld, not on the film holder",
+   "only on the weld map, not on the part",
+   "on the IQI, beside the essential hole",
+   "on the cassette, not on the part or weld"
+  ],
+  "options_vi": [
+   "trên vật hoặc mối hàn, không trên cassette",
+   "chỉ trên sơ đồ mối hàn",
+   "trên IQI, cạnh lỗ cốt yếu",
+   "trên cassette, không trên vật"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-275.",
+  "ref": "ASME V-2025 T-275",
+  "verify": false
+ },
+ {
+  "id": "M8-Q034",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "loc",
+  "diff": 2,
+  "stem": "For a longitudinal seam in a cylinder (single-wall viewing), location markers go on the:",
+  "stem_vi": "Mối hàn dọc của thân trụ (xem một thành), dấu vị trí đặt:",
+  "options": [
+   "weld map only",
+   "source side",
+   "either side",
+   "film side"
+  ],
+  "options_vi": [
+   "chỉ trên sơ đồ",
+   "source side",
+   "phía nào cũng được",
+   "film side"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-275.1(a)(1).",
+  "ref": "ASME V-2025 T-275.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q035",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "loc",
+  "diff": 3,
+  "stem": "Concave side toward the source and source-to-material distance greater than the inside radius: markers go on the:",
+  "stem_vi": "Mặt lõm hướng nguồn, khoảng cách nguồn–vật lớn hơn bán kính trong: dấu vị trí đặt:",
+  "options": [
+   "centerline of the weld only",
+   "either side",
+   "film side",
+   "source side"
+  ],
+  "options_vi": [
+   "chỉ trên tâm mối hàn",
+   "phía nào cũng được",
+   "film side",
+   "source side"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-275.1(b)(1).",
+  "ref": "ASME V-2025 T-275.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q036",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "loc",
+  "diff": 3,
+  "stem": "Location markers may be placed on either side when the source is:",
+  "stem_vi": "Dấu vị trí đặt phía nào cũng được khi nguồn:",
+  "options": [
+   "more than 24 in. from the part surface",
+   "inside a vessel and offset from the axis",
+   "outside a convex surface at any distance",
+   "at the center of curvature (distance equals inside radius)"
+  ],
+  "options_vi": [
+   "cách mặt vật trên 24 in.",
+   "trong bình và lệch trục",
+   "ngoài mặt lồi ở khoảng cách bất kỳ",
+   "ở tâm cong (khoảng cách bằng bán kính trong)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-275.1(c).",
+  "ref": "ASME V-2025 T-275.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q037",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 1,
+  "stem": "The thickness on which IQI selection is based for a weld with reinforcement is:",
+  "stem_vi": "Chiều dày để chọn IQI cho mối hàn có phần nhô là:",
+  "options": [
+   "nominal single-wall thickness plus estimated reinforcement on both sides",
+   "twice the nominal wall thickness for any technique used",
+   "nominal single-wall thickness plus the backing ring thickness and the crown height",
+   "the measured total thickness including any backing strip"
+  ],
+  "options_vi": [
+   "chiều dày một thành danh định cộng phần nhô ước tính hai mặt",
+   "gấp đôi chiều dày thành cho mọi kỹ thuật",
+   "chiều dày một thành cộng vòng lót và chiều cao mặt mối hàn",
+   "tổng chiều dày đo được kể cả tấm lót"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-276.2(a).",
+  "ref": "ASME V-2025 T-276.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q038",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "IQIs shall be selected from the same alloy group or from one with:",
+  "stem_vi": "IQI chọn cùng nhóm hợp kim hoặc nhóm có:",
+  "options": [
+   "greater radiation absorption than the material",
+   "less radiation absorption than the material",
+   "a higher atomic number than lead",
+   "the same density but a different grade"
+  ],
+  "options_vi": [
+   "hấp thụ bức xạ nhiều hơn vật liệu",
+   "hấp thụ bức xạ ít hơn vật liệu",
+   "số nguyên tử cao hơn chì",
+   "cùng tỉ trọng, khác mác"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-276.1.",
+  "ref": "ASME V-2025 T-276.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q039",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 3,
+  "stem": "For a weld joining dissimilar materials, IQI material selection is based on:",
+  "stem_vi": "Mối hàn khác vật liệu: chọn vật liệu IQI theo:",
+  "options": [
+   "the thinner base metal",
+   "the thicker base metal",
+   "the weld metal",
+   "carbon steel in all cases"
+  ],
+  "options_vi": [
+   "kim loại cơ bản mỏng hơn",
+   "kim loại cơ bản dày hơn",
+   "the weld metal",
+   "thép cacbon mọi trường hợp"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-276.3.",
+  "ref": "ASME V-2025 T-276.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q040",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 1,
+  "stem": "A film-side IQI requires:",
+  "stem_vi": "IQI đặt phía phim phải có:",
+  "options": [
+   "a shim 15 % thicker than the IQI placed under the essential hole",
+   "a lead letter \"B\" under the IQI",
+   "two IQIs instead of one",
+   "a lead letter \"F\" adjacent to or on the IQI"
+  ],
+  "options_vi": [
+   "miếng đệm dày hơn IQI 15 % đặt dưới lỗ cốt yếu",
+   "chữ \"B\" chì dưới IQI",
+   "hai IQI thay vì một",
+   "chữ \"F\" chì cạnh hoặc trên IQI"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-277.1(b).",
+  "ref": "ASME V-2025 T-277.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q041",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Wire IQIs placed on welds shall have the wires oriented:",
+  "stem_vi": "IQI dây đặt trên mối hàn với dây:",
+  "options": [
+   "transverse to the longitudinal axis of the weld",
+   "in the heat-affected zone",
+   "at 45° to the weld axis",
+   "parallel to the weld axis and centered on the weld crown"
+  ],
+  "options_vi": [
+   "vuông góc trục dọc mối hàn",
+   "nằm trong HAZ",
+   "nghiêng 45° với trục",
+   "song song trục mối hàn, nằm giữa mặt mối hàn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-277.1(d).",
+  "ref": "ASME V-2025 T-277.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q042",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "With the source on the axis of a pipe and the complete circumference radiographed in one exposure, the minimum number of IQIs is:",
+  "stem_vi": "Nguồn trên trục ống, chụp toàn chu vi một lần, số IQI tối thiểu:",
+  "options": [
+   "1 per film holder, placed at the top",
+   "3, spaced approximately 120°",
+   "2, spaced 180°",
+   "4, spaced 90°"
+  ],
+  "options_vi": [
+   "1 per film holder, placed at the top",
+   "3, spaced approximately 120°",
+   "2, spaced 180°",
+   "4, spaced 90°"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-277.2(b)(1).",
+  "ref": "ASME V-2025 T-277.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q043",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "A shim under a hole-type IQI is used so that the density in the area of interest is no more than:",
+  "stem_vi": "Miếng đệm dưới IQI lỗ dùng để độ đen vùng cần đọc không nhạt hơn quá:",
+  "options": [
+   "10 % lighter than through the IQI",
+   "15 % darker than through the IQI",
+   "15 % lighter than through the IQI",
+   "30 % lighter than through the IQI"
+  ],
+  "options_vi": [
+   "10 % lighter than through the IQI",
+   "15 % darker than through the IQI",
+   "15 % lighter than through the IQI",
+   "30 % lighter than through the IQI"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-277.3.",
+  "ref": "ASME V-2025 T-277.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q044",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "den",
+  "diff": 1,
+  "stem": "Minimum density through the IQI and area of interest for a single film viewed, gamma source:",
+  "stem_vi": "Độ đen tối thiểu qua IQI và vùng cần đọc, xem một phim, nguồn gamma:",
+  "options": [
+   "2.5",
+   "1.5",
+   "1.8",
+   "2.0"
+  ],
+  "options_vi": [
+   "2.5",
+   "1.5",
+   "1.8",
+   "2.0"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-282.1.",
+  "ref": "ASME V-2025 T-282.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q045",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "den",
+  "diff": 1,
+  "stem": "Minimum density for a single film viewed, X-ray source:",
+  "stem_vi": "Độ đen tối thiểu, xem một phim, tia X:",
+  "options": [
+   "1.8",
+   "2.3",
+   "1.3",
+   "2.0"
+  ],
+  "options_vi": [
+   "1.8",
+   "2.3",
+   "1.3",
+   "2.0"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-282.1.",
+  "ref": "ASME V-2025 T-282.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q046",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "den",
+  "diff": 1,
+  "stem": "The density anywhere in the area of interest shall not vary from the density through the IQI by more than:",
+  "stem_vi": "Độ đen trong vùng cần đọc không lệch so với qua IQI quá:",
+  "options": [
+   "±15 %",
+   "minus 15 % or plus 30 %",
+   "±30 %",
+   "minus 30 % or plus 15 %"
+  ],
+  "options_vi": [
+   "±15 %",
+   "minus 15 % or plus 30 %",
+   "±30 %",
+   "minus 30 % or plus 15 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-282.2.",
+  "ref": "ASME V-2025 T-282.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q047",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "rev",
+  "diff": 2,
+  "stem": "Who is responsible for review, interpretation, evaluation and acceptance of completed radiographs under Article 2?",
+  "stem_vi": "Ai chịu trách nhiệm xem, giải đoán, đánh giá và chấp nhận phim theo Article 2?",
+  "options": [
+   "the Inspector",
+   "the film supplier",
+   "the Manufacturer",
+   "the owner-user only"
+  ],
+  "options_vi": [
+   "the Inspector",
+   "nhà cung cấp phim",
+   "the Manufacturer",
+   "chỉ chủ sở hữu"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-285.",
+  "ref": "ASME V-2025 T-285",
+  "verify": false
+ },
+ {
+  "id": "M8-Q048",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 1,
+  "stem": "The essential hole for the designated hole-type IQI per Table T-276 is:",
+  "stem_vi": "Lỗ cốt yếu của IQI lỗ theo Table T-276 là:",
+  "options": [
+   "4T",
+   "3T",
+   "1T",
+   "2T"
+  ],
+  "options_vi": [
+   "4T",
+   "3T",
+   "1T",
+   "2T"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table T-276.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q049",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 0.375 in., total weld reinforcement 0.125 in., backing ring 0.125 in. Hole-type IQI, source side, per Table T-276:",
+  "stem_vi": "Thành danh định 0.375 in., tổng phần nhô 0.125 in., vòng lót 0,125 in. IQI lỗ, phía nguồn, theo Table T-276:",
+  "options": [
+   "17",
+   "12",
+   "22",
+   "15"
+  ],
+  "options_vi": [
+   "17",
+   "12",
+   "22",
+   "15"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Chiều dày = 0.375 + 0.125 = 0.500 in. (không cộng vòng lót) → IQI 17.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q050",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 0.28 in., total weld reinforcement 0.0 in., backing ring 0.125 in. Hole-type IQI, source side, per Table T-276:",
+  "stem_vi": "Thành danh định 0.28 in., tổng phần nhô 0.0 in., vòng lót 0,125 in. IQI lỗ, phía nguồn, theo Table T-276:",
+  "options": [
+   "20",
+   "15",
+   "10",
+   "12"
+  ],
+  "options_vi": [
+   "20",
+   "15",
+   "10",
+   "12"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Chiều dày = 0.28 + 0.0 = 0.280 in. (không cộng vòng lót) → IQI 15.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q051",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 0.5 in., total weld reinforcement 0.125 in., backing ring 0.125 in. Hole-type IQI, film side, per Table T-276:",
+  "stem_vi": "Thành danh định 0.5 in., tổng phần nhô 0.125 in., vòng lót 0,125 in. IQI lỗ, phía phim, theo Table T-276:",
+  "options": [
+   "20",
+   "22",
+   "17",
+   "12"
+  ],
+  "options_vi": [
+   "20",
+   "22",
+   "17",
+   "12"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Chiều dày = 0.5 + 0.125 = 0.625 in. (không cộng vòng lót) → IQI 17.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q052",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 0.875 in., total weld reinforcement 0.25 in., backing ring 0.125 in. Hole-type IQI, source side, per Table T-276:",
+  "stem_vi": "Thành danh định 0.875 in., tổng phần nhô 0.25 in., vòng lót 0,125 in. IQI lỗ, phía nguồn, theo Table T-276:",
+  "options": [
+   "25",
+   "35",
+   "33",
+   "30"
+  ],
+  "options_vi": [
+   "25",
+   "35",
+   "33",
+   "30"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Chiều dày = 0.875 + 0.25 = 1.125 in. (không cộng vòng lót) → IQI 30.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q053",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 1.5 in., total weld reinforcement 0.25 in., backing ring 0.125 in. Hole-type IQI, film side, per Table T-276:",
+  "stem_vi": "Thành danh định 1.5 in., tổng phần nhô 0.25 in., vòng lót 0,125 in. IQI lỗ, phía phim, theo Table T-276:",
+  "options": [
+   "30",
+   "25",
+   "35",
+   "33"
+  ],
+  "options_vi": [
+   "30",
+   "25",
+   "35",
+   "33"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Chiều dày = 1.5 + 0.25 = 1.750 in. (không cộng vòng lót) → IQI 30.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q054",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Nominal wall 0.237 in., total weld reinforcement 0.06 in., backing ring 0.125 in. Hole-type IQI, source side, per Table T-276:",
+  "stem_vi": "Thành danh định 0.237 in., tổng phần nhô 0.06 in., vòng lót 0,125 in. IQI lỗ, phía nguồn, theo Table T-276:",
+  "options": [
+   "10",
+   "15",
+   "12",
+   "20"
+  ],
+  "options_vi": [
+   "10",
+   "15",
+   "12",
+   "20"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Chiều dày = 0.237 + 0.06 = 0.297 in. (không cộng vòng lót) → IQI 15.",
+  "ref": "ASME V-2025 Table T-276",
+  "verify": false
+ },
+ {
+  "id": "M8-Q055",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ug",
+  "diff": 2,
+  "stem": "F = 0.12 in., D = 24 in., d = 1.5 in., thickness 1.5 in. Is Ug within the T-274.2 recommended maximum?",
+  "stem_vi": "F = 0.12 in., D = 24 in., d = 1.5 in., chiều dày 1.5 in. Ug có trong giới hạn khuyến nghị T-274.2 không?",
+  "options": [
+   "No, Ug = 0.1800 in. > 0.020 in.",
+   "No, Ug = 0.0075 in. > 0.010 in.",
+   "Yes, Ug = 0.0075 in. ≤ 0.020 in.",
+   "Yes, Ug = 1.9200 in. ≤ 0.070 in."
+  ],
+  "options_vi": [
+   "Không, Ug = 0.1800 in. > 0.020 in.",
+   "Không, Ug = 0.0075 in. > 0.010 in.",
+   "Có, Ug = 0.0075 in. ≤ 0.020 in.",
+   "Có, Ug = 1.9200 in. ≤ 0,070 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Ug = Fd/D = 0.0075 in.; giới hạn 0.020 in.",
+  "ref": "ASME V-2025 T-274",
+  "verify": false
+ },
+ {
+  "id": "M8-Q056",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ug",
+  "diff": 2,
+  "stem": "F = 0.2 in., D = 12 in., d = 2.0 in., thickness 1.0 in. Is Ug within the T-274.2 recommended maximum?",
+  "stem_vi": "F = 0.2 in., D = 12 in., d = 2.0 in., chiều dày 1.0 in. Ug có trong giới hạn khuyến nghị T-274.2 không?",
+  "options": [
+   "No, Ug = 0.4000 in. > 0.020 in.",
+   "Yes, Ug = 0.0333 in. ≤ 0.040 in.",
+   "Yes, Ug = 1.2000 in. ≤ 0.070 in.",
+   "No, Ug = 0.0333 in. > 0.020 in."
+  ],
+  "options_vi": [
+   "Không, Ug = 0.4000 in. > 0.020 in.",
+   "Có, Ug = 0.0333 in. ≤ 0.040 in.",
+   "Có, Ug = 1.2000 in. ≤ 0,070 in.",
+   "Không, Ug = 0.0333 in. > 0.020 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Ug = Fd/D = 0.0333 in.; giới hạn 0.020 in.",
+  "ref": "ASME V-2025 T-274",
+  "verify": false
+ },
+ {
+  "id": "M8-Q057",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ug",
+  "diff": 2,
+  "stem": "F = 0.08 in., D = 30 in., d = 3.5 in., thickness 3.0 in. Is Ug within the T-274.2 recommended maximum?",
+  "stem_vi": "F = 0.08 in., D = 30 in., d = 3.5 in., chiều dày 3.0 in. Ug có trong giới hạn khuyến nghị T-274.2 không?",
+  "options": [
+   "Yes, Ug = 0.0093 in. ≤ 0.030 in.",
+   "Yes, Ug = 0.6857 in. ≤ 0.070 in.",
+   "No, Ug = 0.2800 in. > 0.030 in.",
+   "No, Ug = 0.0093 in. > 0.015 in."
+  ],
+  "options_vi": [
+   "Có, Ug = 0.0093 in. ≤ 0.030 in.",
+   "Có, Ug = 0.6857 in. ≤ 0,070 in.",
+   "Không, Ug = 0.2800 in. > 0.030 in.",
+   "Không, Ug = 0.0093 in. > 0.015 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Ug = Fd/D = 0.0093 in.; giới hạn 0.030 in.",
+  "ref": "ASME V-2025 T-274",
+  "verify": false
+ },
+ {
+  "id": "M8-Q058",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ug",
+  "diff": 2,
+  "stem": "F = 0.15 in., D = 20 in., d = 1.0 in., thickness 0.5 in. Is Ug within the T-274.2 recommended maximum?",
+  "stem_vi": "F = 0.15 in., D = 20 in., d = 1.0 in., chiều dày 0.5 in. Ug có trong giới hạn khuyến nghị T-274.2 không?",
+  "options": [
+   "No, Ug = 0.1500 in. > 0.020 in.",
+   "Yes, Ug = 0.0075 in. ≤ 0.020 in.",
+   "No, Ug = 0.0075 in. > 0.010 in.",
+   "Yes, Ug = 3.0000 in. ≤ 0.070 in."
+  ],
+  "options_vi": [
+   "Không, Ug = 0.1500 in. > 0.020 in.",
+   "Có, Ug = 0.0075 in. ≤ 0.020 in.",
+   "Không, Ug = 0.0075 in. > 0.010 in.",
+   "Có, Ug = 3.0000 in. ≤ 0,070 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Ug = Fd/D = 0.0075 in.; giới hạn 0.020 in.",
+  "ref": "ASME V-2025 T-274",
+  "verify": false
+ },
+ {
+  "id": "M8-Q059",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "den",
+  "diff": 3,
+  "stem": "Density through the IQI is 2.6 (X-ray). A reading of 3.3 in the area of interest is:",
+  "stem_vi": "Độ đen qua IQI 2,6 (tia X). Vùng cần đọc đo được 3,3:",
+  "options": [
+   "acceptable if the \"B\" is not visible",
+   "not acceptable; an additional IQI and retake are needed",
+   "acceptable",
+   "acceptable only for gamma sources"
+  ],
+  "options_vi": [
+   "chấp nhận nếu không thấy \"B\"",
+   "không chấp nhận; thêm IQI và chụp lại",
+   "chấp nhận",
+   "chỉ chấp nhận với nguồn gamma"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Dải cho phép 2.2–3.4 (−15 %/+30 %, trong 1.8–4,0).",
+  "ref": "ASME V-2025 T-282",
+  "verify": false
+ },
+ {
+  "id": "M8-Q060",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "den",
+  "diff": 3,
+  "stem": "Density through the IQI is 2.4 (gamma). A reading of 2.0 in the area of interest is:",
+  "stem_vi": "Độ đen qua IQI 2,4 (gamma). Vùng cần đọc đo được 2,0:",
+  "options": [
+   "not acceptable; an additional IQI and retake are needed",
+   "acceptable if the \"B\" is not visible",
+   "acceptable only for gamma sources",
+   "acceptable"
+  ],
+  "options_vi": [
+   "không chấp nhận; thêm IQI và chụp lại",
+   "chấp nhận nếu không thấy \"B\"",
+   "chỉ chấp nhận với nguồn gamma",
+   "chấp nhận"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Dải cho phép 2.0–3.1 (−15 %/+30 %, trong 2.0–4,0).",
+  "ref": "ASME V-2025 T-282",
+  "verify": false
+ },
+ {
+  "id": "M8-Q061",
+  "lesson": "M8.2",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "den",
+  "diff": 3,
+  "stem": "Density through the IQI is 3.2 (X-ray). A reading of 4.1 in the area of interest is:",
+  "stem_vi": "Độ đen qua IQI 3,2 (tia X). Vùng cần đọc đo được 4,1:",
+  "options": [
+   "not acceptable; an additional IQI and retake are needed",
+   "acceptable if the \"B\" is not visible",
+   "acceptable",
+   "acceptable only for gamma sources"
+  ],
+  "options_vi": [
+   "không chấp nhận; thêm IQI và chụp lại",
+   "chấp nhận nếu không thấy \"B\"",
+   "chấp nhận",
+   "chỉ chấp nhận với nguồn gamma"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Dải cho phép 2.7–4.0 (−15 %/+30 %, trong 1.8–4,0).",
+  "ref": "ASME V-2025 T-282",
+  "verify": false
+ },
+ {
+  "id": "M8-Q062",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "PT detects discontinuities that are:",
+  "stem_vi": "PT phát hiện bất liên tục:",
+  "options": [
+   "anywhere in the volume of the weld metal",
+   "open to the surface of nonporous materials",
+   "just below the surface of ferromagnetic materials",
+   "on the surface of porous ceramics and castings"
+  ],
+  "options_vi": [
+   "ở bất kỳ đâu trong khối kim loại hàn",
+   "hở ra bề mặt vật liệu không xốp",
+   "ngay dưới bề mặt vật liệu sắt từ",
+   "trên bề mặt gốm xốp và vật đúc xốp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-620.",
+  "ref": "ASME V-2025 T-620",
+  "verify": false
+ },
+ {
+  "id": "M8-Q063",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Which is NOT one of the three penetrant techniques of T-651?",
+  "stem_vi": "Kỹ thuật nào KHÔNG thuộc ba kỹ thuật thẩm thấu T-651?",
+  "options": [
+   "water washable",
+   "solvent removable",
+   "magnetically removable",
+   "post-emulsifying"
+  ],
+  "options_vi": [
+   "water washable",
+   "solvent removable",
+   "magnetically removable",
+   "post-emulsifying"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-651.",
+  "ref": "ASME V-2025 T-651",
+  "verify": false
+ },
+ {
+  "id": "M8-Q064",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Before PT, the surface and adjacent areas shall be dry and clean within at least:",
+  "stem_vi": "Trước PT, bề mặt và vùng lân cận phải khô, sạch trong ít nhất:",
+  "options": [
+   "1/2 in. (13 mm)",
+   "2 in. (50 mm)",
+   "6 in. (150 mm)",
+   "1 in. (25 mm)"
+  ],
+  "options_vi": [
+   "1/2 in. (13 mm)",
+   "2 in. (50 mm)",
+   "6 in. (150 mm)",
+   "1 in. (25 mm)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-642(b).",
+  "ref": "ASME V-2025 T-642",
+  "verify": false
+ },
+ {
+  "id": "M8-Q065",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Standard temperature range for PT (penetrant and part surface):",
+  "stem_vi": "Dải nhiệt độ chuẩn cho PT:",
+  "options": [
+   "40 °F to 125 °F (5 °C to 52 °C)",
+   "50 °F to 100 °F (10 °C to 38 °C)",
+   "60 °F to 125 °F (16 °C to 52 °C)",
+   "32 °F to 150 °F (0 °C to 66 °C)"
+  ],
+  "options_vi": [
+   "40 °F to 125 °F (5 °C to 52 °C)",
+   "50 °F to 100 °F (10 °C to 38 °C)",
+   "60 °F to 125 °F (16 °C to 52 °C)",
+   "32 °F to 150 °F (0 °C to 66 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-652.",
+  "ref": "ASME V-2025 T-652",
+  "verify": false
+ },
+ {
+  "id": "M8-Q066",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Minimum penetrant dwell time for welds (cracks, lack of fusion, porosity) at 50–125 °F per Table T-672:",
+  "stem_vi": "Thời gian ngấm tối thiểu cho mối hàn ở 50–125 °F theo Table T-672:",
+  "options": [
+   "10 min",
+   "5 min",
+   "15 min",
+   "2 min"
+  ],
+  "options_vi": [
+   "10 min",
+   "5 min",
+   "15 min",
+   "2 min"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table T-672.",
+  "ref": "ASME V-2025 Table T-672",
+  "verify": false
+ },
+ {
+  "id": "M8-Q067",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Minimum penetrant dwell time for laps and cracks in wrought plate or forgings at 50–125 °F:",
+  "stem_vi": "Thời gian ngấm tối thiểu cho chồng mép, nứt ở tấm cán hoặc rèn, 50–125 °F:",
+  "options": [
+   "30 min",
+   "5 min",
+   "10 min",
+   "20 min"
+  ],
+  "options_vi": [
+   "30 min",
+   "5 min",
+   "10 min",
+   "20 min"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table T-672.",
+  "ref": "ASME V-2025 Table T-672",
+  "verify": false
+ },
+ {
+  "id": "M8-Q068",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 3,
+  "stem": "For a weld examined at 45 °F, the minimum penetrant dwell time is:",
+  "stem_vi": "Mối hàn kiểm ở 45 °F, thời gian ngấm tối thiểu là:",
+  "options": [
+   "not permitted without Appendix III qualification",
+   "20 min",
+   "5 min",
+   "10 min"
+  ],
+  "options_vi": [
+   "không được phép nếu chưa đánh giá Phụ lục III",
+   "20 min",
+   "5 min",
+   "10 min"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table T-672 Note (1): 40–50 °F gấp đôi.",
+  "ref": "ASME V-2025 Table T-672",
+  "verify": false
+ },
+ {
+  "id": "M8-Q069",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Maximum penetrant dwell time (unless qualified by demonstration):",
+  "stem_vi": "Thời gian ngấm tối đa (trừ khi đã trình diễn):",
+  "options": [
+   "2 h",
+   "1 h",
+   "30 min",
+   "4 h"
+  ],
+  "options_vi": [
+   "2 h",
+   "1 h",
+   "30 min",
+   "4 h"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-672.",
+  "ref": "ASME V-2025 T-672",
+  "verify": false
+ },
+ {
+  "id": "M8-Q070",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "If the penetrant dries during the dwell time:",
+  "stem_vi": "Nếu chất thẩm thấu bị khô trong thời gian ngấm:",
+  "options": [
+   "developer is applied immediately",
+   "the examination is repeated starting with cleaning",
+   "the dwell time is doubled from that point",
+   "more penetrant is applied over the dried layer and the dwell time restarts"
+  ],
+  "options_vi": [
+   "phủ chất hiện ngay",
+   "làm lại từ bước làm sạch",
+   "gấp đôi thời gian ngấm từ lúc đó",
+   "phủ thêm chất thẩm thấu lên lớp khô và tính lại thời gian ngấm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-672.",
+  "ref": "ASME V-2025 T-672",
+  "verify": false
+ },
+ {
+  "id": "M8-Q071",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Water spray for removing water-washable penetrant shall not exceed:",
+  "stem_vi": "Nước rửa chất thẩm thấu rửa nước không vượt:",
+  "options": [
+   "50 psi and 150 °F",
+   "100 psi and 110 °F",
+   "50 psi and 110 °F",
+   "40 psi and 125 °F"
+  ],
+  "options_vi": [
+   "50 psi and 150 °F",
+   "100 psi and 110 °F",
+   "50 psi and 110 °F",
+   "40 psi and 125 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-673.1.",
+  "ref": "ASME V-2025 T-673.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q072",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "For solvent removable penetrants, which is prohibited?",
+  "stem_vi": "Với chất tẩy bằng dung môi, điều gì bị cấm?",
+  "options": [
+   "wiping with a clean, dry, lint-free cloth",
+   "drying by normal evaporation or blotting",
+   "wiping with a cloth lightly moistened with solvent",
+   "flushing the surface with solvent before developing"
+  ],
+  "options_vi": [
+   "lau bằng khăn khô sạch không xơ",
+   "sấy bay hơi tự nhiên hoặc thấm",
+   "lau bằng khăn ẩm dung môi",
+   "xối dung môi lên bề mặt trước khi phủ chất hiện"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-673.3.",
+  "ref": "ASME V-2025 T-673.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q073",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "With color contrast penetrants, the developer used shall be:",
+  "stem_vi": "Với chất màu tương phản, chất hiện phải là:",
+  "options": [
+   "wet developer only",
+   "wet or dry developer",
+   "no developer is required",
+   "dry developer only"
+  ],
+  "options_vi": [
+   "chỉ hiện ướt",
+   "ướt hoặc khô",
+   "không cần chất hiện",
+   "chỉ hiện khô"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-675.",
+  "ref": "ASME V-2025 T-675",
+  "verify": false
+ },
+ {
+  "id": "M8-Q074",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Final interpretation of PT shall be made:",
+  "stem_vi": "Giải đoán cuối của PT làm trong khoảng:",
+  "options": [
+   "immediately after the developer is applied",
+   "10 to 60 min after the developer is dry",
+   "5 to 30 min after penetrant removal",
+   "at least 2 h after the developer is applied"
+  ],
+  "options_vi": [
+   "ngay sau khi phủ chất hiện",
+   "10 đến 60 phút sau khi chất hiện khô",
+   "5 đến 30 phút sau khi tẩy",
+   "ít nhất 2 h sau khi phủ chất hiện"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-676.1.",
+  "ref": "ASME V-2025 T-676.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q075",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Indications with a light pink color in color contrast PT may indicate:",
+  "stem_vi": "Chỉ thị màu hồng nhạt trong PT màu tương phản có thể cho thấy:",
+  "options": [
+   "excessive developer",
+   "overly long dwell",
+   "excessive cleaning",
+   "inadequate cleaning"
+  ],
+  "options_vi": [
+   "excessive developer",
+   "overly long dwell",
+   "excessive cleaning",
+   "inadequate cleaning"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-676.3.",
+  "ref": "ASME V-2025 T-676.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q076",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Minimum white light intensity at the surface for color contrast PT:",
+  "stem_vi": "Cường độ ánh sáng trắng tối thiểu cho PT màu tương phản:",
+  "options": [
+   "200 fc (2 152 lx)",
+   "50 fc (538 lx)",
+   "20 fc (215 lx)",
+   "100 fc (1 076 lx)"
+  ],
+  "options_vi": [
+   "200 fc (2 152 lx)",
+   "50 fc (538 lx)",
+   "20 fc (215 lx)",
+   "100 fc (1 076 lx)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-676.3.",
+  "ref": "ASME V-2025 T-676.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q077",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "For fluorescent PT, maximum ambient white light at the surface is:",
+  "stem_vi": "PT huỳnh quang: ánh sáng trắng nền tối đa:",
+  "options": [
+   "2 fc (21.5 lx)",
+   "10 fc (108 lx)",
+   "0.5 fc (5 lx)",
+   "20 fc (215 lx)"
+  ],
+  "options_vi": [
+   "2 fc (21.5 lx)",
+   "10 fc (108 lx)",
+   "0.5 fc (5 lx)",
+   "20 fc (215 lx)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-676.4(a).",
+  "ref": "ASME V-2025 T-676.4",
+  "verify": false
+ },
+ {
+  "id": "M8-Q078",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Examiners performing fluorescent PT shall be in the darkened area before examination for at least:",
+  "stem_vi": "Người đọc PT huỳnh quang phải ở chỗ tối trước khi đọc ít nhất:",
+  "options": [
+   "15 min",
+   "5 min",
+   "1 min",
+   "10 min"
+  ],
+  "options_vi": [
+   "15 min",
+   "5 min",
+   "1 min",
+   "10 min"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-676.4(b).",
+  "ref": "ASME V-2025 T-676.4",
+  "verify": false
+ },
+ {
+  "id": "M8-Q079",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Minimum UV-A intensity at the examination surface for fluorescent PT:",
+  "stem_vi": "Cường độ UV-A tối thiểu trên bề mặt khi PT huỳnh quang:",
+  "options": [
+   "2000 µW/cm²",
+   "100 µW/cm²",
+   "1000 µW/cm²",
+   "800 µW/cm²"
+  ],
+  "options_vi": [
+   "2000 µW/cm²",
+   "100 µW/cm²",
+   "1000 µW/cm²",
+   "800 µW/cm²"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-676.4(d).",
+  "ref": "ASME V-2025 T-676.4",
+  "verify": false
+ },
+ {
+  "id": "M8-Q080",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Which is an essential variable of a PT procedure in Table T-621.1?",
+  "stem_vi": "Biến nào là biến thiết yếu của quy trình PT (Table T-621.1)?",
+  "options": [
+   "personnel qualification requirements",
+   "post-examination cleaning technique",
+   "materials, shapes or sizes to be examined",
+   "decrease in penetrant dwell time"
+  ],
+  "options_vi": [
+   "yêu cầu trình độ nhân viên",
+   "cách làm sạch sau kiểm tra",
+   "vật liệu, hình dạng, kích thước được kiểm",
+   "giảm thời gian ngấm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table T-621.1.",
+  "ref": "ASME V-2025 Table T-621.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q081",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Which change to a PT procedure is a nonessential variable?",
+  "stem_vi": "Thay đổi nào là biến không thiết yếu của quy trình PT?",
+  "options": [
+   "post-examination cleaning technique",
+   "method of applying the developer",
+   "method of removing excess penetrant",
+   "minimum light intensity at the surface"
+  ],
+  "options_vi": [
+   "cách làm sạch sau kiểm tra",
+   "cách phủ chất hiện",
+   "cách tẩy chất thẩm thấu thừa",
+   "cường độ ánh sáng tối thiểu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table T-621.1.",
+  "ref": "ASME V-2025 Table T-621.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q082",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Which is prohibited by T-653?",
+  "stem_vi": "T-653 cấm điều gì?",
+  "options": [
+   "color contrast PT on austenitic stainless steel",
+   "fluorescent PT following a color contrast PT",
+   "PT performed at a temperature of 100 °F",
+   "solvent removable PT on carbon steel welds"
+  ],
+  "options_vi": [
+   "PT màu tương phản trên inox austenit",
+   "PT huỳnh quang sau PT màu tương phản",
+   "làm PT ở 100 °F",
+   "PT tẩy dung môi trên mối hàn thép cacbon"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-653.",
+  "ref": "ASME V-2025 T-653",
+  "verify": false
+ },
+ {
+  "id": "M8-Q083",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "cont",
+  "diff": 1,
+  "stem": "Penetrant materials used on austenitic stainless steel are limited to total chlorine plus fluorine of:",
+  "stem_vi": "Vật tư PT dùng cho inox austenit giới hạn tổng clo + flo:",
+  "options": [
+   "0.01 % by weight",
+   "0.5 % by weight",
+   "0.1 % by weight",
+   "1 % by weight"
+  ],
+  "options_vi": [
+   "0.01 % by weight",
+   "0.5 % by weight",
+   "0.1 % by weight",
+   "1 % by weight"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "App. II-642.",
+  "ref": "ASME V-2025 App. II-642",
+  "verify": false
+ },
+ {
+  "id": "M8-Q084",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cont",
+  "diff": 2,
+  "stem": "For nickel-base alloys, penetrant materials are analyzed for:",
+  "stem_vi": "Với hợp kim niken, vật tư PT được phân tích:",
+  "options": [
+   "fluorine content, not to exceed 1 % by weight",
+   "chlorine content, not to exceed 0.1 % by weight",
+   "halogen content, not to exceed 0.5 % by weight",
+   "sulfur content, not to exceed 0.1 % by weight"
+  ],
+  "options_vi": [
+   "hàm lượng flo, ≤ 1 %",
+   "hàm lượng clo, ≤ 0,1 %",
+   "hàm lượng halogen, ≤ 0,5 %",
+   "hàm lượng lưu huỳnh, ≤ 0,1 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "App. II-641.",
+  "ref": "ASME V-2025 App. II-641",
+  "verify": false
+ },
+ {
+  "id": "M8-Q085",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cont",
+  "diff": 2,
+  "stem": "Potable water used for precleaning before PT on stainless steel:",
+  "stem_vi": "Nước sinh hoạt dùng làm sạch trước PT trên inox:",
+  "options": [
+   "is not required to be analyzed",
+   "must be deionized before use",
+   "must be analyzed for chlorine and fluorine before each use",
+   "is not permitted at all"
+  ],
+  "options_vi": [
+   "không cần phân tích",
+   "phải khử ion trước khi dùng",
+   "phải phân tích clo và flo trước mỗi lần dùng",
+   "hoàn toàn không được dùng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "App. II-643.",
+  "ref": "ASME V-2025 App. II-643",
+  "verify": false
+ },
+ {
+  "id": "M8-Q086",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cont",
+  "diff": 2,
+  "stem": "Certifications for penetrant contaminant content shall include:",
+  "stem_vi": "Chứng nhận tạp chất của vật tư PT phải ghi:",
+  "options": [
+   "the expiry date of the developer only",
+   "the manufacturer's batch numbers and test results",
+   "the examiner's name, certification level and employer",
+   "the weld numbers that were examined"
+  ],
+  "options_vi": [
+   "chỉ hạn dùng chất hiện",
+   "số lô của nhà sản xuất và kết quả thử",
+   "tên, bậc chứng nhận và đơn vị của người kiểm",
+   "số mối hàn đã kiểm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-641; App. II-690.",
+  "ref": "ASME V-2025 T-641",
+  "verify": false
+ },
+ {
+  "id": "M8-Q087",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "nst",
+  "diff": 2,
+  "stem": "PT at a temperature outside 40–125 °F requires:",
+  "stem_vi": "PT ở nhiệt độ ngoài 40–125 °F cần:",
+  "options": [
+   "doubling the dwell time and developing time without any qualification",
+   "approval from the penetrant manufacturer",
+   "qualification using comparator blocks per Appendix III",
+   "switching to fluorescent penetrant only"
+  ],
+  "options_vi": [
+   "gấp đôi thời gian ngấm và hiện mà không cần đánh giá",
+   "chấp thuận của hãng chất thẩm thấu",
+   "đánh giá bằng khối so sánh theo Phụ lục III",
+   "chuyển sang chất huỳnh quang"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-652, T-653; App. III.",
+  "ref": "ASME V-2025 App. III",
+  "verify": false
+ },
+ {
+  "id": "M8-Q088",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "nst",
+  "diff": 2,
+  "stem": "The Appendix III comparator block is made of:",
+  "stem_vi": "Khối so sánh của Phụ lục III làm bằng:",
+  "options": [
+   "stainless steel 304, 1/4 in. thick",
+   "carbon steel, 1/2 in. thick",
+   "titanium, 3/8 in. thick",
+   "aluminum 2024, 3/8 in. thick"
+  ],
+  "options_vi": [
+   "stainless steel 304, 1/4 in. thick",
+   "carbon steel, 1/2 in. thick",
+   "titanium, 3/8 in. thick",
+   "aluminum 2024, 3/8 in. thick"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "III-630.",
+  "ref": "ASME V-2025 III-630",
+  "verify": false
+ },
+ {
+  "id": "M8-Q089",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "nst",
+  "diff": 3,
+  "stem": "A procedure qualified at 20 °F per Appendix III may be used:",
+  "stem_vi": "Quy trình đánh giá ở 20 °F theo Phụ lục III được dùng:",
+  "options": [
+   "from 20 °F to 40 °F",
+   "only at exactly 20 °F",
+   "from 0 °F to 40 °F",
+   "from 20 °F to 125 °F"
+  ],
+  "options_vi": [
+   "from 20 °F to 40 °F",
+   "only at exactly 20 °F",
+   "from 0 °F to 40 °F",
+   "from 20 °F to 125 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "III-641.1.",
+  "ref": "ASME V-2025 III-641.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q090",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Rejectable PT indications shall be recorded with, as a minimum:",
+  "stem_vi": "Chỉ thị PT bị loại phải ghi tối thiểu:",
+  "options": [
+   "only the number of indications found in each weld",
+   "type (linear or rounded), location and extent",
+   "a photograph of each indication",
+   "the depth measured by grinding"
+  ],
+  "options_vi": [
+   "chỉ số lượng chỉ thị trong mỗi mối hàn",
+   "loại (thẳng hay tròn), vị trí và kích thước",
+   "ảnh chụp từng chỉ thị",
+   "chiều sâu đo bằng mài"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-691.2.",
+  "ref": "ASME V-2025 T-691.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q091",
+  "lesson": "M8.3",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 1,
+  "stem": "Visible light meters and UV-A radiometers used for PT shall be calibrated:",
+  "stem_vi": "Máy đo ánh sáng và máy đo UV-A dùng cho PT hiệu chuẩn:",
+  "options": [
+   "before each examination and after each battery change",
+   "every 5 years",
+   "at least once a year or when repaired",
+   "every 3 months"
+  ],
+  "options_vi": [
+   "trước mỗi lần kiểm và sau mỗi lần thay pin",
+   "mỗi 5 năm",
+   "ít nhất mỗi năm hoặc khi sửa chữa",
+   "mỗi 3 tháng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-660.",
+  "ref": "ASME V-2025 T-660",
+  "verify": false
+ },
+ {
+  "id": "M8-Q092",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "MT is most sensitive to linear discontinuities oriented:",
+  "stem_vi": "MT nhạy nhất với bất liên tục thẳng có hướng:",
+  "options": [
+   "parallel to the lines of flux",
+   "at 45° to the lines of flux",
+   "parallel to the surface and located deep below it",
+   "perpendicular to the lines of flux"
+  ],
+  "options_vi": [
+   "parallel to the lines of flux",
+   "at 45° to the lines of flux",
+   "song song bề mặt và nằm sâu dưới bề mặt",
+   "perpendicular to the lines of flux"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-720.",
+  "ref": "ASME V-2025 T-720",
+  "verify": false
+ },
+ {
+  "id": "M8-Q093",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "Each area examined by MT shall be examined at least:",
+  "stem_vi": "Mỗi vùng kiểm MT phải kiểm ít nhất:",
+  "options": [
+   "twice, with flux directions approximately perpendicular",
+   "twice, with the same flux direction",
+   "three times, at 60° to each other",
+   "once, along the weld axis"
+  ],
+  "options_vi": [
+   "hai lần, đường sức gần vuông góc nhau",
+   "hai lần, cùng hướng đường sức",
+   "ba lần, lệch nhau 60°",
+   "một lần, dọc trục mối hàn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-772.",
+  "ref": "ASME V-2025 T-772",
+  "verify": false
+ },
+ {
+  "id": "M8-Q094",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "Examinations per Article 7 shall be done by:",
+  "stem_vi": "Kiểm tra theo Article 7 dùng:",
+  "options": [
+   "the residual method",
+   "the continuous method",
+   "the residual method for yokes only",
+   "either method at the examiner's option"
+  ],
+  "options_vi": [
+   "the residual method",
+   "the continuous method",
+   "phương pháp dư cho gông",
+   "phương pháp nào cũng được"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-773.",
+  "ref": "ASME V-2025 T-773",
+  "verify": false
+ },
+ {
+  "id": "M8-Q095",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "yoke",
+  "diff": 1,
+  "stem": "Minimum lifting power of an AC electromagnetic yoke at maximum pole spacing:",
+  "stem_vi": "Lực nâng tối thiểu của gông điện từ AC ở khoảng cách cực lớn nhất:",
+  "options": [
+   "20 lb (9 kg)",
+   "5 lb (2.3 kg)",
+   "10 lb (4.5 kg)",
+   "40 lb (18 kg)"
+  ],
+  "options_vi": [
+   "20 lb (9 kg)",
+   "5 lb (2.3 kg)",
+   "10 lb (4.5 kg)",
+   "40 lb (18 kg)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-762(b).",
+  "ref": "ASME V-2025 T-762",
+  "verify": false
+ },
+ {
+  "id": "M8-Q096",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "yoke",
+  "diff": 1,
+  "stem": "Minimum lifting power of a DC or permanent magnet yoke:",
+  "stem_vi": "Lực nâng tối thiểu của gông DC hoặc nam châm vĩnh cửu:",
+  "options": [
+   "30 lb (13.6 kg)",
+   "50 lb (23 kg)",
+   "10 lb (4.5 kg)",
+   "40 lb (18 kg)"
+  ],
+  "options_vi": [
+   "30 lb (13.6 kg)",
+   "50 lb (23 kg)",
+   "10 lb (4.5 kg)",
+   "40 lb (18 kg)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-762(c).",
+  "ref": "ASME V-2025 T-762",
+  "verify": false
+ },
+ {
+  "id": "M8-Q097",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "yoke",
+  "diff": 2,
+  "stem": "Yoke lifting power shall be verified:",
+  "stem_vi": "Lực nâng của gông phải kiểm:",
+  "options": [
+   "prior to use each day, and after damage or repair",
+   "once a year during calibration only",
+   "only when no indications are found during an examination",
+   "every 3 months in the laboratory"
+  ],
+  "options_vi": [
+   "trước khi dùng mỗi ngày, và sau hư hỏng hoặc sửa chữa",
+   "chỉ mỗi năm khi hiệu chuẩn",
+   "chỉ khi không thấy chỉ thị trong lần kiểm",
+   "mỗi 3 tháng tại phòng thí nghiệm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-762(a).",
+  "ref": "ASME V-2025 T-762",
+  "verify": false
+ },
+ {
+  "id": "M8-Q098",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 1,
+  "stem": "For the prod technique, the magnetizing current shall be:",
+  "stem_vi": "Kỹ thuật que dùng dòng:",
+  "options": [
+   "any current type at the examiner's option",
+   "direct or rectified current",
+   "alternating current only",
+   "half-wave AC only"
+  ],
+  "options_vi": [
+   "loại nào cũng được",
+   "direct or rectified current",
+   "alternating current only",
+   "half-wave AC only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-752.2.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q099",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "For sections 3/4 in. thick or greater, prod current shall be:",
+  "stem_vi": "Chi tiết dày từ 3/4 in. trở lên, dòng que là:",
+  "options": [
+   "125 to 150 A per inch of prod spacing",
+   "300 to 800 A per inch of diameter",
+   "100 to 125 A per inch of prod spacing",
+   "90 to 110 A per inch of prod spacing"
+  ],
+  "options_vi": [
+   "125 to 150 A per inch of prod spacing",
+   "300 to 800 A per inch of diameter",
+   "100 to 125 A per inch of prod spacing",
+   "90 to 110 A per inch of prod spacing"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-752.2.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q100",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 1,
+  "stem": "Maximum prod spacing per T-752.3:",
+  "stem_vi": "Khoảng cách que tối đa theo T-752.3:",
+  "options": [
+   "3 in. (75 mm)",
+   "6 in. (150 mm)",
+   "12 in. (300 mm)",
+   "8 in. (200 mm)"
+  ],
+  "options_vi": [
+   "3 in. (75 mm)",
+   "6 in. (150 mm)",
+   "12 in. (300 mm)",
+   "8 in. (200 mm)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-752.3.",
+  "ref": "ASME V-2025 T-752.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q101",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "Prod spacings of less than 3 in. are usually not practical because of:",
+  "stem_vi": "Khoảng cách que dưới 3 in. thường không thực tế vì:",
+  "options": [
+   "banding of the particles around the prods",
+   "excessive heating of the prod tips",
+   "arc strikes at every contact",
+   "insufficient current from the unit"
+  ],
+  "options_vi": [
+   "bột dồn thành dải quanh que",
+   "đầu que nóng quá mức",
+   "hồ quang ở mọi điểm tiếp xúc",
+   "máy không đủ dòng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-752.3.",
+  "ref": "ASME V-2025 T-752.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q102",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 1,
+  "stem": "A remote control switch on prods is required to:",
+  "stem_vi": "Công tắc từ xa trên que dùng để:",
+  "options": [
+   "demagnetize the part after examination",
+   "avoid arcing by applying current only after the prods are positioned",
+   "measure the current at the prod tips",
+   "reverse the current direction automatically for a second magnetizing shot"
+  ],
+  "options_vi": [
+   "khử từ sau khi kiểm",
+   "tránh hồ quang, chỉ bật dòng khi que đã đặt",
+   "đo dòng tại đầu que",
+   "tự đảo chiều dòng cho lần từ hoá thứ hai"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-752.1.",
+  "ref": "ASME V-2025 T-752.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q103",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "Prod technique on 1.0 in. thick plate with prods 6 in. apart. Required current:",
+  "stem_vi": "Kỹ thuật que trên tấm dày 1.0 in., que cách 6 in. Dòng cần:",
+  "options": [
+   "480 A to 600 A",
+   "540 A to 660 A",
+   "600 A to 750 A",
+   "1800 A to 4800 A"
+  ],
+  "options_vi": [
+   "480 A to 600 A",
+   "540 A to 660 A",
+   "600 A to 750 A",
+   "1800 A to 4800 A"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "≥ 3/4 in. → 100–125 A/in. × 6 in.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q104",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "Prod technique on 0.5 in. thick plate with prods 6 in. apart. Required current:",
+  "stem_vi": "Kỹ thuật que trên tấm dày 0.5 in., que cách 6 in. Dòng cần:",
+  "options": [
+   "1800 A to 4800 A",
+   "480 A to 600 A",
+   "600 A to 750 A",
+   "540 A to 660 A"
+  ],
+  "options_vi": [
+   "1800 A to 4800 A",
+   "480 A to 600 A",
+   "600 A to 750 A",
+   "540 A to 660 A"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "< 3/4 in. → 90–110 A/in. × 6 in.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q105",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "Prod technique on 0.75 in. thick plate with prods 5 in. apart. Required current:",
+  "stem_vi": "Kỹ thuật que trên tấm dày 0.75 in., que cách 5 in. Dòng cần:",
+  "options": [
+   "500 A to 625 A",
+   "1500 A to 4000 A",
+   "400 A to 500 A",
+   "450 A to 550 A"
+  ],
+  "options_vi": [
+   "500 A to 625 A",
+   "1500 A to 4000 A",
+   "400 A to 500 A",
+   "450 A to 550 A"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "≥ 3/4 in. → 100–125 A/in. × 5 in.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q106",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "prod",
+  "diff": 2,
+  "stem": "Prod technique on 0.375 in. thick plate with prods 4 in. apart. Required current:",
+  "stem_vi": "Kỹ thuật que trên tấm dày 0.375 in., que cách 4 in. Dòng cần:",
+  "options": [
+   "1200 A to 3200 A",
+   "360 A to 440 A",
+   "400 A to 500 A",
+   "320 A to 400 A"
+  ],
+  "options_vi": [
+   "1200 A to 3200 A",
+   "360 A to 440 A",
+   "400 A to 500 A",
+   "320 A to 400 A"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "< 3/4 in. → 90–110 A/in. × 4 in.",
+  "ref": "ASME V-2025 T-752.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q107",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "MT units with an ammeter shall be calibrated at least once a year and the meter reading shall not deviate by more than:",
+  "stem_vi": "Máy MT có ampe kế hiệu chuẩn mỗi năm, sai lệch không quá:",
+  "options": [
+   "±5 % of full scale",
+   "±20 % of full scale",
+   "±10 % of full scale",
+   "±10 % of the reading"
+  ],
+  "options_vi": [
+   "±5 % of full scale",
+   "±20 % of full scale",
+   "±10 % of full scale",
+   "±10 % of the reading"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-761.1.",
+  "ref": "ASME V-2025 T-761.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q108",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "When calibrating an MT unit ammeter, comparative readings are taken at least at:",
+  "stem_vi": "Khi hiệu chuẩn ampe kế máy MT, so sánh ở ít nhất:",
+  "options": [
+   "one current output level",
+   "the maximum output only",
+   "five current output levels",
+   "three current output levels"
+  ],
+  "options_vi": [
+   "one current output level",
+   "the maximum output only",
+   "five current output levels",
+   "three current output levels"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-761.1(b).",
+  "ref": "ASME V-2025 T-761.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q109",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "susp",
+  "diff": 2,
+  "stem": "Required settling volume for fluorescent wet particle suspensions (per 100 mL):",
+  "stem_vi": "Thể tích lắng yêu cầu cho dung dịch bột huỳnh quang (trên 100 mL):",
+  "options": [
+   "0.1 to 0.4 mL",
+   "2.0 to 4.0 mL",
+   "0.5 to 1.0 mL",
+   "1.2 to 2.4 mL"
+  ],
+  "options_vi": [
+   "0.1 to 0.4 mL",
+   "2.0 to 4.0 mL",
+   "0.5 to 1.0 mL",
+   "1.2 to 2.4 mL"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-765.2.",
+  "ref": "ASME V-2025 T-765.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q110",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "susp",
+  "diff": 2,
+  "stem": "Required settling volume for nonfluorescent wet particle suspensions (per 100 mL):",
+  "stem_vi": "Thể tích lắng yêu cầu cho dung dịch bột không huỳnh quang (trên 100 mL):",
+  "options": [
+   "0.4 to 1.2 mL",
+   "1.2 to 2.4 mL",
+   "2.5 to 5.0 mL",
+   "0.1 to 0.4 mL"
+  ],
+  "options_vi": [
+   "0.4 to 1.2 mL",
+   "1.2 to 2.4 mL",
+   "2.5 to 5.0 mL",
+   "0.1 to 0.4 mL"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-765.2.",
+  "ref": "ASME V-2025 T-765.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q111",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "susp",
+  "diff": 3,
+  "stem": "Settling time for a petroleum distillate suspension sample is approximately:",
+  "stem_vi": "Thời gian lắng mẫu dung dịch gốc dầu khoảng:",
+  "options": [
+   "2 h",
+   "30 min",
+   "60 min",
+   "15 min"
+  ],
+  "options_vi": [
+   "2 h",
+   "30 min",
+   "60 min",
+   "15 min"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-765.1.",
+  "ref": "ASME V-2025 T-765.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q112",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "When using dry particles, the magnetizing current shall:",
+  "stem_vi": "Khi dùng bột khô, dòng từ hoá phải:",
+  "options": [
+   "be pulsed once after the particles have settled",
+   "be turned off before excess particles are removed",
+   "be turned on only after particles are applied",
+   "remain on while particles are applied and excess is removed"
+  ],
+  "options_vi": [
+   "bật một xung sau khi bột lắng",
+   "tắt trước khi thổi bột thừa",
+   "chỉ bật sau khi rắc bột",
+   "bật suốt khi rắc bột và khi thổi bột thừa"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-773(a).",
+  "ref": "ASME V-2025 T-773",
+  "verify": false
+ },
+ {
+  "id": "M8-Q113",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 3,
+  "stem": "Half-wave rectified current measured with a DC test meter: the readings shall be:",
+  "stem_vi": "Đo dòng chỉnh lưu nửa sóng bằng đồng hồ một chiều: số đọc phải:",
+  "options": [
+   "multiplied by two",
+   "multiplied by 1.41",
+   "used as read",
+   "divided by two"
+  ],
+  "options_vi": [
+   "multiplied by two",
+   "multiplied by 1.41",
+   "used as read",
+   "divided by two"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-775(d).",
+  "ref": "ASME V-2025 T-775",
+  "verify": false
+ },
+ {
+  "id": "M8-Q114",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "Minimum white light intensity for visible (color contrast) MT evaluation:",
+  "stem_vi": "Cường độ ánh sáng trắng tối thiểu khi đánh giá MT màu:",
+  "options": [
+   "1000 µW/cm²",
+   "100 fc (1 076 lx)",
+   "2 fc (21.5 lx)",
+   "50 fc (538 lx)"
+  ],
+  "options_vi": [
+   "1000 µW/cm²",
+   "100 fc (1 076 lx)",
+   "2 fc (21.5 lx)",
+   "50 fc (538 lx)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-777.1.",
+  "ref": "ASME V-2025 T-777.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q115",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "MT interpretation classifies each indication as:",
+  "stem_vi": "Giải đoán MT phân loại chỉ thị thành:",
+  "options": [
+   "acceptable or rejectable only",
+   "linear, rounded or aligned only",
+   "false, nonrelevant or relevant",
+   "surface, subsurface or internal"
+  ],
+  "options_vi": [
+   "chỉ đạt hoặc loại",
+   "chỉ thẳng, tròn hoặc thẳng hàng",
+   "giả, không liên quan hoặc liên quan",
+   "bề mặt, sát bề mặt hoặc bên trong"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-777.",
+  "ref": "ASME V-2025 T-777",
+  "verify": false
+ },
+ {
+  "id": "M8-Q116",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "When nonmagnetic coatings are left on the part, it shall be:",
+  "stem_vi": "Khi để lại lớp phủ không từ tính, phải:",
+  "options": [
+   "accepted without demonstration if the coating is paint",
+   "examined using prods only, never with a yoke",
+   "removed if thicker than 1 mil regardless of any demonstration",
+   "demonstrated that indications can be detected through the maximum coating thickness"
+  ],
+  "options_vi": [
+   "chấp nhận không trình diễn nếu là sơn",
+   "chỉ kiểm bằng que, không dùng gông",
+   "loại bỏ nếu dày hơn 1 mil, bất kể trình diễn",
+   "trình diễn phát hiện được chỉ thị qua chiều dày phủ lớn nhất"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-741.1(d).",
+  "ref": "ASME V-2025 T-741.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q117",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "Demagnetization after MT is required:",
+  "stem_vi": "Khử từ sau MT được yêu cầu:",
+  "options": [
+   "when residual magnetism could interfere with subsequent processing or usage",
+   "never; it is prohibited by Article 7",
+   "after every yoke or prod examination, in all cases, before any coating",
+   "only for austenitic stainless steels"
+  ],
+  "options_vi": [
+   "khi từ dư có thể ảnh hưởng gia công hoặc sử dụng sau đó",
+   "không bao giờ, Article 7 cấm",
+   "sau mọi lần kiểm bằng gông hoặc que, mọi trường hợp, trước khi sơn",
+   "chỉ cho inox austenit"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-778.",
+  "ref": "ASME V-2025 T-778",
+  "verify": false
+ },
+ {
+  "id": "M8-Q118",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "Which item is NOT required in an MT examination record per T-793?",
+  "stem_vi": "Mục nào KHÔNG bắt buộc trong hồ sơ MT theo T-793?",
+  "options": [
+   "magnetic particle equipment and type of current",
+   "the yoke serial number calibration certificate",
+   "map or record of indications",
+   "material and thickness"
+  ],
+  "options_vi": [
+   "thiết bị và loại dòng",
+   "giấy hiệu chuẩn theo số sêri của gông",
+   "sơ đồ chỉ thị",
+   "vật liệu và chiều dày"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-793.",
+  "ref": "ASME V-2025 T-793",
+  "verify": false
+ },
+ {
+  "id": "M8-Q119",
+  "lesson": "M8.4",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "When placing a pie-shaped field indicator, the copper-plated side faces:",
+  "stem_vi": "Khi đặt dưỡng hình bánh, mặt mạ đồng hướng:",
+  "options": [
+   "perpendicular to the inspected surface",
+   "toward the nearest yoke leg",
+   "away from the inspected surface",
+   "toward the inspected surface"
+  ],
+  "options_vi": [
+   "vuông góc bề mặt kiểm",
+   "về phía chân gông gần nhất",
+   "ra ngoài, không áp vào bề mặt kiểm",
+   "áp vào bề mặt kiểm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-764.2(a).",
+  "ref": "ASME V-2025 T-764.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q120",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "Direct visual examination per Article 9 may usually be made when the eye is within:",
+  "stem_vi": "Kiểm tra trực tiếp theo Article 9 khi mắt cách bề mặt trong vòng:",
+  "options": [
+   "36 in. (900 mm), at an angle not less than 30°",
+   "12 in. (300 mm), at an angle not less than 45°",
+   "24 in. (600 mm), at an angle not less than 60°",
+   "24 in. (600 mm), at an angle not less than 30°"
+  ],
+  "options_vi": [
+   "36 in. (900 mm), at an angle not less than 30°",
+   "12 in. (300 mm), at an angle not less than 45°",
+   "24 in. (600 mm), at an angle not less than 60°",
+   "24 in. (600 mm), at an angle not less than 30°"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-952.",
+  "ref": "ASME V-2025 T-952",
+  "verify": false
+ },
+ {
+  "id": "M8-Q121",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "Minimum light intensity for direct visual examination:",
+  "stem_vi": "Ánh sáng tối thiểu cho kiểm tra trực tiếp:",
+  "options": [
+   "100 fc (1 076 lx)",
+   "50 fc (538 lx)",
+   "15 fc (161 lx)",
+   "500 fc (5 380 lx)"
+  ],
+  "options_vi": [
+   "100 fc (1 076 lx)",
+   "50 fc (538 lx)",
+   "15 fc (161 lx)",
+   "500 fc (5 380 lx)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-952.",
+  "ref": "ASME V-2025 T-952",
+  "verify": false
+ },
+ {
+  "id": "M8-Q122",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "Visual examination personnel shall have a near-vision test:",
+  "stem_vi": "Nhân viên VT kiểm thị lực gần:",
+  "options": [
+   "every 3 years, reading J-2 letters on a Jaeger chart",
+   "annually, reading J-1 letters on a Jaeger chart",
+   "annually, reading 20/40 on a Snellen chart",
+   "only at initial certification"
+  ],
+  "options_vi": [
+   "mỗi 3 năm, đọc chữ J-2",
+   "mỗi năm, đọc chữ J-1 trên bảng Jaeger",
+   "mỗi năm, đọc 20/40 bảng Snellen",
+   "chỉ khi chứng nhận lần đầu"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-923.",
+  "ref": "ASME V-2025 T-923",
+  "verify": false
+ },
+ {
+  "id": "M8-Q123",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "Remote visual examination systems shall have:",
+  "stem_vi": "Hệ thống kiểm tra từ xa phải có:",
+  "options": [
+   "a recording function for every image taken",
+   "approval by the camera manufacturer",
+   "resolution and lighting at least equivalent to direct observation",
+   "a magnification of at least 10× in all cases and a recording function"
+  ],
+  "options_vi": [
+   "chức năng ghi mọi hình ảnh",
+   "chấp thuận của hãng camera",
+   "độ phân giải và ánh sáng ít nhất bằng nhìn trực tiếp",
+   "độ phóng đại ít nhất 10× mọi trường hợp và chức năng ghi hình"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-953.",
+  "ref": "ASME V-2025 T-953",
+  "verify": false
+ },
+ {
+  "id": "M8-Q124",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "Translucent visual examination is:",
+  "stem_vi": "Kiểm tra xuyên sáng là:",
+  "options": [
+   "remote examination through a borescope",
+   "a substitute for radiography on thick welds in composite or steel piping",
+   "visual examination using UV-A light only",
+   "a supplement to direct VT using artificial directional lighting"
+  ],
+  "options_vi": [
+   "kiểm tra từ xa qua ống soi",
+   "thay thế RT cho mối hàn dày trong ống composite hoặc thép",
+   "VT chỉ dùng đèn UV-A",
+   "bổ sung cho VT trực tiếp, dùng ánh sáng nhân tạo có hướng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-954.",
+  "ref": "ASME V-2025 T-954",
+  "verify": false
+ },
+ {
+  "id": "M8-Q125",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "A fine line used to demonstrate a VT procedure is typically:",
+  "stem_vi": "Vạch mảnh dùng trình diễn quy trình VT thường:",
+  "options": [
+   "1/32 in. (0.8 mm) or less in width",
+   "0.010 in. (0.25 mm) or less in width",
+   "1/16 in. (1.5 mm) or less in width",
+   "1/8 in. (3 mm) or less in width"
+  ],
+  "options_vi": [
+   "1/32 in. (0.8 mm) or less in width",
+   "0.010 in. (0.25 mm) or less in width",
+   "1/16 in. (1.5 mm) or less in width",
+   "1/8 in. (3 mm) or less in width"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-921.3.",
+  "ref": "ASME V-2025 T-921.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q126",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "Per T-980, the tool used to plan VT and verify that required observations were performed is:",
+  "stem_vi": "Theo T-980, công cụ để lập kế hoạch VT và xác nhận đã quan sát đủ là:",
+  "options": [
+   "a photograph log of each weld",
+   "an examination checklist",
+   "a weld map with marker positions",
+   "the WPS for the joint"
+  ],
+  "options_vi": [
+   "nhật ký ảnh từng mối hàn",
+   "danh mục kiểm tra (checklist)",
+   "sơ đồ mối hàn có vị trí dấu",
+   "WPS của mối nối"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-980(b).",
+  "ref": "ASME V-2025 T-980",
+  "verify": false
+ },
+ {
+  "id": "M8-Q127",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "Light meters for VT shall be calibrated:",
+  "stem_vi": "Máy đo ánh sáng cho VT hiệu chuẩn:",
+  "options": [
+   "every 6 months",
+   "only when first purchased",
+   "at least once a year or whenever repaired",
+   "before each shift"
+  ],
+  "options_vi": [
+   "mỗi 6 tháng",
+   "chỉ khi mới mua",
+   "ít nhất mỗi năm hoặc khi sửa chữa",
+   "trước mỗi ca"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-955.",
+  "ref": "ASME V-2025 T-955",
+  "verify": false
+ },
+ {
+  "id": "M8-Q128",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "Must every viewing and every dimensional check made during VT be documented?",
+  "stem_vi": "Có phải ghi hồ sơ mọi lần nhìn và mọi lần đo khi VT không?",
+  "options": [
+   "Yes, but only dimensional checks over 1 in.",
+   "No; VT never requires any documentation",
+   "Yes, every viewing and check must be recorded",
+   "No; only observations and checks required by the referencing Code"
+  ],
+  "options_vi": [
+   "Có, nhưng chỉ phép đo trên 1 in.",
+   "Không, VT không cần hồ sơ",
+   "Có, phải ghi mọi lần",
+   "Không; chỉ những gì bộ luật viện dẫn yêu cầu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "T-991.",
+  "ref": "ASME V-2025 T-991",
+  "verify": false
+ },
+ {
+  "id": "M8-Q129",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "Dial pressure gages for leak testing should preferably have a range of about:",
+  "stem_vi": "Đồng hồ áp dùng thử kín nên có dải khoảng:",
+  "options": [
+   "double the intended maximum pressure",
+   "equal to the intended maximum pressure",
+   "ten times the intended maximum pressure",
+   "half the intended maximum pressure"
+  ],
+  "options_vi": [
+   "gấp đôi áp tối đa dự định",
+   "bằng áp tối đa dự định",
+   "gấp 10 lần áp tối đa dự định",
+   "một nửa áp tối đa dự định"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "T-1031(a).",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q130",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "The range of a leak-test pressure gage shall not be:",
+  "stem_vi": "Dải đồng hồ áp thử kín không được:",
+  "options": [
+   "less than 1 time nor more than 3 times the test pressure",
+   "less than 1½ times nor more than 4 times the test pressure",
+   "less than 2 times nor more than 5 times the test pressure",
+   "less than 1¼ times nor more than 2 times the test pressure"
+  ],
+  "options_vi": [
+   "less than 1 time nor more than 3 times the test pressure",
+   "less than 1½ times nor more than 4 times the test pressure",
+   "less than 2 times nor more than 5 times the test pressure",
+   "less than 1¼ times nor more than 2 times the test pressure"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "T-1031(a).",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q131",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Leak test at 150 psi using a gage with a 300 psi range. The gage is:",
+  "stem_vi": "Thử kín ở 150 psi, đồng hồ dải 300 psi. Đồng hồ:",
+  "options": [
+   "acceptable only if recalibrated first",
+   "not acceptable",
+   "acceptable",
+   "acceptable only for vacuum box tests"
+  ],
+  "options_vi": [
+   "chỉ đạt nếu hiệu chuẩn lại",
+   "không đạt",
+   "đạt",
+   "chỉ đạt cho hộp chân không"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "300/150 = 2.00 lần; cho phép 1,5–4 lần.",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q132",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Leak test at 100 psi using a gage with a 450 psi range. The gage is:",
+  "stem_vi": "Thử kín ở 100 psi, đồng hồ dải 450 psi. Đồng hồ:",
+  "options": [
+   "acceptable only if recalibrated first",
+   "acceptable",
+   "acceptable only for vacuum box tests",
+   "not acceptable"
+  ],
+  "options_vi": [
+   "chỉ đạt nếu hiệu chuẩn lại",
+   "đạt",
+   "chỉ đạt cho hộp chân không",
+   "không đạt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "450/100 = 4.50 lần; cho phép 1,5–4 lần.",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q133",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Leak test at 80 psi using a gage with a 100 psi range. The gage is:",
+  "stem_vi": "Thử kín ở 80 psi, đồng hồ dải 100 psi. Đồng hồ:",
+  "options": [
+   "not acceptable",
+   "acceptable only if recalibrated first",
+   "acceptable only for vacuum box tests",
+   "acceptable"
+  ],
+  "options_vi": [
+   "không đạt",
+   "chỉ đạt nếu hiệu chuẩn lại",
+   "chỉ đạt cho hộp chân không",
+   "đạt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "100/80 = 1.25 lần; cho phép 1,5–4 lần.",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q134",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Leak test at 200 psi using a gage with a 600 psi range. The gage is:",
+  "stem_vi": "Thử kín ở 200 psi, đồng hồ dải 600 psi. Đồng hồ:",
+  "options": [
+   "not acceptable",
+   "acceptable",
+   "acceptable only for vacuum box tests",
+   "acceptable only if recalibrated first"
+  ],
+  "options_vi": [
+   "không đạt",
+   "đạt",
+   "chỉ đạt cho hộp chân không",
+   "chỉ đạt nếu hiệu chuẩn lại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "600/200 = 3.00 lần; cho phép 1,5–4 lần.",
+  "ref": "ASME V-2025 T-1031",
+  "verify": true
+ },
+ {
+  "id": "M8-Q135",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "Leak-test pressure gages shall be calibrated against a deadweight tester, a calibrated master gage or a mercury column:",
+  "stem_vi": "Đồng hồ thử kín hiệu chuẩn với cân áp chuẩn, đồng hồ mẫu hoặc cột thuỷ ngân:",
+  "options": [
+   "before each test",
+   "every 5 years",
+   "at least once a year",
+   "every 3 months"
+  ],
+  "options_vi": [
+   "before each test",
+   "every 5 years",
+   "at least once a year",
+   "every 3 months"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "T-1061(a).",
+  "ref": "ASME V-2025 T-1061",
+  "verify": true
+ },
+ {
+  "id": "M8-Q136",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "In a direct-pressure bubble test, leakage is indicated by:",
+  "stem_vi": "Trong thử bọt áp trực tiếp, rò được nhận biết bởi:",
+  "options": [
+   "discoloration of the bubble solution",
+   "a pressure drop of 10 % on the gage",
+   "foam that appears and disappears once",
+   "continuous bubble formation"
+  ],
+  "options_vi": [
+   "dung dịch bọt đổi màu",
+   "áp trên đồng hồ giảm 10 %",
+   "bọt xuất hiện một lần rồi mất",
+   "bọt hình thành liên tục"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "App. I.",
+  "ref": "ASME V-2025 App. I",
+  "verify": true
+ },
+ {
+  "id": "M8-Q137",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Which is NOT acceptable as a bubble-forming solution?",
+  "stem_vi": "Dung dịch nào KHÔNG được dùng để tạo bọt?",
+  "options": [
+   "household soap or detergent substituted for the solution",
+   "a solution producing a film that does not break away",
+   "a commercial solution meeting the procedure",
+   "a solution compatible with the surface temperature"
+  ],
+  "options_vi": [
+   "xà phòng, nước rửa gia dụng thay dung dịch",
+   "dung dịch tạo màng không tự vỡ",
+   "dung dịch thương mại đúng quy trình",
+   "dung dịch phù hợp nhiệt độ bề mặt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "App. I.",
+  "ref": "ASME V-2025 App. I",
+  "verify": true
+ },
+ {
+  "id": "M8-Q138",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Before applying bubble solution in a direct-pressure test, the test pressure is:",
+  "stem_vi": "Trước khi phủ dung dịch bọt trong thử áp trực tiếp, áp thử được:",
+  "options": [
+   "raised to 1.5 times design pressure",
+   "held for a minimum soak time",
+   "pulsed three times",
+   "released to zero and reapplied"
+  ],
+  "options_vi": [
+   "tăng tới 1,5 lần áp thiết kế",
+   "giữ trong thời gian tối thiểu (soak)",
+   "tăng giảm ba lần",
+   "xả về 0 rồi tăng lại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "App. I.",
+  "ref": "ASME V-2025 App. I",
+  "verify": true
+ },
+ {
+  "id": "M8-Q139",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "In pulse-echo contact thickness measurement, thickness equals:",
+  "stem_vi": "Trong đo dày xung phản hồi tiếp xúc, chiều dày bằng:",
+  "options": [
+   "velocity × round-trip time",
+   "2 × velocity × round-trip time",
+   "velocity × round-trip time ÷ 2",
+   "velocity ÷ round-trip time"
+  ],
+  "options_vi": [
+   "vận tốc × thời gian đi về",
+   "2 × vận tốc × thời gian đi về",
+   "vận tốc × thời gian đi về ÷ 2",
+   "vận tốc ÷ thời gian đi về"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "SE-797 nguyên lý.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q140",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "SE-797 calibration should use reference blocks with thickness:",
+  "stem_vi": "Hiệu chuẩn theo SE-797 nên dùng khối chuẩn có chiều dày:",
+  "options": [
+   "of any value, provided that the velocity of the material is known",
+   "twice the maximum of the range",
+   "equal to the nominal wall only",
+   "one near the maximum and one near the minimum of the range"
+  ],
+  "options_vi": [
+   "bất kỳ, miễn là đã biết vận tốc của vật liệu",
+   "gấp đôi lớn nhất của dải",
+   "chỉ bằng chiều dày danh định",
+   "một gần lớn nhất và một gần nhỏ nhất của dải"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q141",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "Reference blocks for SE-797 shall have:",
+  "stem_vi": "Khối chuẩn theo SE-797 phải có:",
+  "options": [
+   "known velocity or be of the same material as examined",
+   "side-drilled holes for DAC",
+   "a calibration certificate from the instrument maker issued each year",
+   "a polished surface finish of 63 µin."
+  ],
+  "options_vi": [
+   "vận tốc đã biết hoặc cùng vật liệu với vật đo",
+   "lỗ khoan ngang để dựng DAC",
+   "giấy hiệu chuẩn hằng năm của hãng máy",
+   "bề mặt bóng 63 µin."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q142",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Apparent thickness readings on hot steel walls are:",
+  "stem_vi": "Số đọc chiều dày trên thành thép nóng:",
+  "options": [
+   "low by about 1 % per 100 °F",
+   "high by about 1 % per 100 °F",
+   "unaffected below 1000 °F",
+   "high by about 10 % per 100 °F"
+  ],
+  "options_vi": [
+   "thấp hơn thật khoảng 1 % mỗi 100 °F",
+   "cao hơn thật khoảng 1 % mỗi 100 °F",
+   "không ảnh hưởng dưới 1000 °F",
+   "cao hơn thật khoảng 10 % mỗi 100 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "SE-797 (nhiệt độ cao).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q143",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "With specially designed instruments and search units, thickness may be measured on materials up to about:",
+  "stem_vi": "Với máy và đầu dò chuyên dụng, đo được vật nóng tới khoảng:",
+  "options": [
+   "200 °F",
+   "1500 °F",
+   "1000 °F",
+   "500 °F"
+  ],
+  "options_vi": [
+   "200 °F",
+   "1500 °F",
+   "1000 °F",
+   "500 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "SE-797 (nhiệt độ cao).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q144",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Calibrated at 70 °F, a reading of 0.412 in. is taken on steel at 470 °F. Corrected thickness is approximately:",
+  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 470 °F được 0.412 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.428 in.",
+   "0.412 in.",
+   "0.247 in.",
+   "0.396 in."
+  ],
+  "options_vi": [
+   "0.428 in.",
+   "0.412 in.",
+   "0.247 in.",
+   "0.396 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Cao hơn khoảng 4 % → 0.412 × (1 − 0.04) = 0.396 in.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q145",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Calibrated at 70 °F, a reading of 0.5 in. is taken on steel at 370 °F. Corrected thickness is approximately:",
+  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 370 °F được 0.5 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.485 in.",
+   "0.350 in.",
+   "0.500 in.",
+   "0.515 in."
+  ],
+  "options_vi": [
+   "0.485 in.",
+   "0.350 in.",
+   "0.500 in.",
+   "0.515 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Cao hơn khoảng 3 % → 0.5 × (1 − 0.03) = 0.485 in.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q146",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Calibrated at 70 °F, a reading of 0.28 in. is taken on steel at 570 °F. Corrected thickness is approximately:",
+  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 570 °F được 0.28 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.294 in.",
+   "0.266 in.",
+   "0.280 in.",
+   "0.140 in."
+  ],
+  "options_vi": [
+   "0.294 in.",
+   "0.266 in.",
+   "0.280 in.",
+   "0.140 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Cao hơn khoảng 5 % → 0.28 × (1 − 0.05) = 0.266 in.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q147",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "A direct-reading digital thickness meter on very thin material may display:",
+  "stem_vi": "Máy đọc số trực tiếp trên vật rất mỏng có thể hiển thị:",
+  "options": [
+   "the thickness of the coating only",
+   "a value one-half of the true thickness",
+   "a doubled value from the second back-wall echo",
+   "the nominal thickness stored in memory"
+  ],
+  "options_vi": [
+   "chỉ chiều dày lớp phủ",
+   "giá trị bằng một nửa thật",
+   "giá trị gấp đôi do phản hồi mặt sau thứ hai",
+   "chiều dày danh định trong bộ nhớ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "SE-797 (yếu tố ảnh hưởng).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q148",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Paint on the surface during a contact UT thickness reading generally causes the reading to be:",
+  "stem_vi": "Lớp sơn trên bề mặt khi đo dày tiếp xúc thường làm số đọc:",
+  "options": [
+   "impossible to obtain with any instrument",
+   "exactly equal to the metal thickness",
+   "smaller than the metal thickness in all cases, whatever the technique",
+   "greater than the metal thickness unless echo-to-echo is used"
+  ],
+  "options_vi": [
+   "không đo được bằng máy nào",
+   "đúng bằng chiều dày kim loại",
+   "nhỏ hơn chiều dày kim loại mọi trường hợp, dù dùng kỹ thuật nào",
+   "lớn hơn chiều dày kim loại, trừ khi đo phản hồi tới phản hồi"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797 (yếu tố ảnh hưởng).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q149",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "A mid-wall lamination in a pipe will most likely cause a UT thickness reading that is:",
+  "stem_vi": "Tách lớp giữa thành ống thường làm số đo dày UT:",
+  "options": [
+   "less than the actual wall, mimicking metal loss",
+   "equal to the actual wall thickness",
+   "doubled by the second back-wall echo",
+   "greater than the actual wall thickness by the lamination width"
+  ],
+  "options_vi": [
+   "nhỏ hơn thật, giống như bị ăn mòn",
+   "bằng chiều dày thật",
+   "gấp đôi do phản hồi thứ hai",
+   "lớn hơn chiều dày thật một lượng bằng bề rộng tách lớp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797; RP 574.",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q150",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Which search unit is generally preferred for corroded, pitted back surfaces?",
+  "stem_vi": "Đầu dò nào thường hợp với mặt sau ăn mòn, rỗ?",
+  "options": [
+   "angle-beam shear wave search unit",
+   "dual-element search unit",
+   "single-element contact search unit",
+   "immersion focused search unit"
+  ],
+  "options_vi": [
+   "angle-beam shear wave search unit",
+   "dual-element search unit",
+   "single-element contact search unit",
+   "immersion focused search unit"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "SE-797 (thiết bị).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q151",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "Which instrument type does NOT allow the operator to see the echo pattern?",
+  "stem_vi": "Loại máy nào KHÔNG cho người đo thấy dạng tín hiệu?",
+  "options": [
+   "phased-array unit with A-scan view",
+   "flaw detector with A-scan and readout",
+   "direct thickness readout meter",
+   "flaw detector with A-scan display"
+  ],
+  "options_vi": [
+   "máy mảng pha có hiển thị A-scan",
+   "máy dò khuyết tật có A-scan và số",
+   "direct thickness readout meter",
+   "flaw detector with A-scan display"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "SE-797 (thiết bị).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ },
+ {
+  "id": "M8-Q152",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "The maximum scanning speed for UT thickness measurement should be:",
+  "stem_vi": "Tốc độ quét tối đa khi đo dày UT nên:",
+  "options": [
+   "set by the referencing Code only",
+   "6 in. per second in all cases",
+   "chosen freely by the examiner",
+   "stated in the procedure"
+  ],
+  "options_vi": [
+   "chỉ do bộ luật viện dẫn đặt",
+   "6 in./giây mọi trường hợp",
+   "người đo tự chọn",
+   "ghi trong quy trình"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797 (quét).",
+  "ref": "ASME V-2025 Art. 23 SE-797",
+  "verify": true
+ }
+]

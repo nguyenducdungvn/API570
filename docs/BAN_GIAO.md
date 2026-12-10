@@ -56,7 +56,13 @@
 | M7.4 | Công tác kiểm tra hàn trước, trong, sau (§9) | II | Đã kiểm tra |
 | M7.5 | Luyện kim hàn, gia nhiệt, nhiệt luyện, độ cứng (§10) | II | Đã kiểm tra |
 | M7.6 | Hàn trên thiết bị đang vận hành, CDW, an toàn (§11, §12) | II | Đã kiểm tra |
-| M8 | ASME V | III | Kế hoạch |
+| **M8** | **ASME V: Article 1, 2, 6, 7, 9, 10, SE-797** | **III** | **Đã kiểm tra 4/6 bài, 152 câu** |
+| M8.1 | Section V tổng quát và Article 1 | III | Đã kiểm tra |
+| M8.2 | Article 2 RT (IQI Table T-276, Ug, độ đen, "B") | III | Đã kiểm tra |
+| M8.3 | Article 6 PT và Phụ lục II, III | III | Đã kiểm tra |
+| M8.4 | Article 7 MT (gông, que) | III | Đã kiểm tra |
+| M8.5 | Article 9 VT và Article 10 thử kín (Phụ lục I) | III | Bản nháp: thiếu văn bản Article 10 |
+| M8.6 | SE-797 đo dày siêu âm | III | Bản nháp: thiếu văn bản SE-797 |
 | M9 | API RP 571 | V | Kế hoạch |
 | M10 | API RP 574 | V | Kế hoạch |
 | M11 | API RP 576, RP 578 | V | Kế hoạch |
@@ -90,3 +96,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12:** xong M6 (ASME IX-2025: 5 bài, 98 câu, máy tính `ix-calc` phạm vi PQR/WPQ; xem `BAO_CAO_KIEM_TRA_M6.md`). Đề 2027 dùng ASME IX 2023, bài ghi rõ điểm cần đối chiếu. Tiếp theo: M7 (RP 577), M8 (ASME V), M9–M12, M0.
 
 **Cập nhật 10/12 (M7):** xong M7 (API RP 577-2025: 6 bài, 127 câu, máy tính `rp577-calc` gồm CE, IQI, hot tap, độ cứng Table 11; xem `BAO_CAO_KIEM_TRA_M7.md`). Đề 2027 dùng RP 577 bản 2020. Tiếp theo: M8 (ASME V), M9–M12, M0.
+
+**Cập nhật 10/12 (M8):** xong M8 (ASME V-2025: 6 bài, 152 câu, máy tính `asmev-calc`; xem `BAO_CAO_KIEM_TRA_M8.md`). Bản ASME V trong thư mục thiếu thân Article 10 và SE-797 nên M8.5, M8.6 để bản nháp, cần anh bổ sung tài liệu. Tiếp theo: M9 (RP 571), M10–M12, M0.
