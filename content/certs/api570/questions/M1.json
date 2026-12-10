@@ -1448,5 +1448,614 @@
   "explain_vi": "Records review: kết quả cũ, sửa chữa cũ, kế hoạch hiện tại, kinh nghiệm dịch vụ tương tự, lịch sử vận hành gần đây.",
   "ref": "API 570 (2024+Add.1) §5.3.2",
   "verify": false
+ },
+ {
+  "id": "M1-Q051",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Before any repair work on a piping system may begin, it shall be authorized by:",
+  "stem_vi": "Trước khi bắt đầu bất kỳ việc sửa chữa nào trên đường ống, việc đó phải được ai cho phép?",
+  "options": [
+   "the owner-operator",
+   "the piping engineer",
+   "the authorized piping inspector",
+   "the jurisdiction"
+  ],
+  "options_vi": [
+   "owner-operator",
+   "piping engineer",
+   "inspector đường ống được ủy quyền",
+   "cơ quan có thẩm quyền"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Mọi việc sửa chữa và cải tạo phải được <b>inspector</b> cho phép trước khi bắt đầu.",
+  "ref": "API 570 (2024+Add.1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q052",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Authorization for alteration work may NOT be given by the inspector without prior consultation with, and approval by:",
+  "stem_vi": "Inspector KHÔNG được cho phép cải tạo nếu chưa tham vấn và được phê duyệt bởi:",
+  "options": [
+   "the inspection supervisor",
+   "the owner-operator",
+   "the repair organization",
+   "the piping engineer"
+  ],
+  "options_vi": [
+   "trưởng bộ phận kiểm tra",
+   "owner-operator",
+   "tổ chức sửa chữa",
+   "piping engineer"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Cải tạo (alteration) cần <b>piping engineer</b> phê duyệt trước, rồi inspector mới cho phép.",
+  "ref": "API 570 (2024+Add.1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q053",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "Who may give prior general authorization for limited or routine repairs?",
+  "stem_vi": "Ai được cho phép chung trước cho các sửa chữa hạn chế, thường lệ?",
+  "options": [
+   "The inspector, if satisfied with the competency of the repair organization",
+   "The repair organization, under its own quality system",
+   "The piping engineer, for any repair that does not involve welding",
+   "Nobody; every repair needs a separate authorization"
+  ],
+  "options_vi": [
+   "Inspector, nếu tin năng lực của tổ chức sửa chữa",
+   "Tổ chức sửa chữa, theo hệ thống chất lượng của chính họ",
+   "Piping engineer, cho mọi sửa chữa không có hàn",
+   "Không ai; mỗi sửa chữa đều cần cho phép riêng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Inspector có thể cho phép chung trước cho sửa chữa hạn chế/thường lệ khi tin năng lực tổ chức sửa chữa.",
+  "ref": "API 570 (2024+Add.1) §8.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q054",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Inspection hold points during a repair or alteration are designated by:",
+  "stem_vi": "Các điểm dừng kiểm tra trong quá trình sửa chữa hoặc cải tạo do ai chỉ định?",
+  "options": [
+   "the owner-operator",
+   "the authorized piping inspector",
+   "the repair organization",
+   "the piping engineer"
+  ],
+  "options_vi": [
+   "owner-operator",
+   "inspector đường ống được ủy quyền",
+   "tổ chức sửa chữa",
+   "piping engineer"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Inspector chỉ định hold point và nghiệm thu tại các điểm này và khi hoàn thành.",
+  "ref": "API 570 (2024+Add.1) §8.1.2, §8.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q055",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "Approval of on-stream welding is required from:",
+  "stem_vi": "Hàn khi đường ống đang vận hành (on-stream welding) cần sự phê duyệt của:",
+  "options": [
+   "the repair organization",
+   "the authorized piping inspector",
+   "the owner-operator",
+   "the piping engineer"
+  ],
+  "options_vi": [
+   "tổ chức sửa chữa",
+   "inspector đường ống được ủy quyền",
+   "owner-operator",
+   "piping engineer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Theo §8.1.3, <b>owner-operator</b> phải phê duyệt hàn on-stream. Bẫy hay gặp: chọn inspector.",
+  "ref": "API 570 (2024+Add.1) §8.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q056",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Welding repair of cracks that occurred in service should not be attempted without prior consultation with:",
+  "stem_vi": "Không nên hàn sửa vết nứt phát sinh trong vận hành khi chưa tham vấn:",
+  "options": [
+   "the examiner",
+   "the welding inspector of the repair organization",
+   "the repair organization",
+   "the piping engineer"
+  ],
+  "options_vi": [
+   "examiner (người làm NDE)",
+   "giám sát hàn của tổ chức sửa chữa",
+   "tổ chức sửa chữa",
+   "piping engineer"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Phải tham vấn piping engineer để xác định và khắc phục nguyên nhân nứt (rung, chu kỳ nhiệt, giãn nở, nứt do môi trường).",
+  "ref": "API 570 (2024+Add.1) §8.1.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q057",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "The design of a temporary full-encirclement welded split sleeve shall be approved by:",
+  "stem_vi": "Thiết kế ống bọc hàn tạm bao quanh toàn chu vi phải được ai phê duyệt?",
+  "options": [
+   "the piping engineer",
+   "the owner-operator",
+   "the repair organization",
+   "the authorized piping inspector"
+  ],
+  "options_vi": [
+   "piping engineer",
+   "owner-operator",
+   "tổ chức sửa chữa",
+   "inspector đường ống được ủy quyền"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Ống bọc và hộp bao tạm do piping engineer thiết kế và phê duyệt.",
+  "ref": "API 570 (2024+Add.1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q058",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "Longitudinal cracks may be repaired with a temporary welded sleeve only when:",
+  "stem_vi": "Vết nứt dọc chỉ được sửa bằng ống bọc hàn tạm khi:",
+  "options": [
+   "the owner-operator accepts the risk in writing",
+   "the piping engineer has determined the cracks would not be expected to propagate from under the sleeve",
+   "the crack has been removed by grinding and verified by MT",
+   "the inspector has confirmed the crack length is less than the sleeve length"
+  ],
+  "options_vi": [
+   "owner-operator chấp nhận rủi ro bằng văn bản",
+   "piping engineer xác định nứt không lan ra ngoài ống bọc",
+   "vết nứt đã được mài bỏ và kiểm tra bằng MT",
+   "inspector xác nhận vết nứt ngắn hơn ống bọc"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Nứt dọc không được bọc tạm trừ khi piping engineer kết luận nứt không lan ra ngoài ống bọc.",
+  "ref": "API 570 (2024+Add.1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q059",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Exceptions to the preheat requirements for a temporary repair shall be approved by:",
+  "stem_vi": "Ngoại lệ về gia nhiệt trước cho sửa chữa tạm phải được ai phê duyệt?",
+  "options": [
+   "the repair organization",
+   "the owner-operator",
+   "the piping engineer",
+   "the authorized piping inspector"
+  ],
+  "options_vi": [
+   "tổ chức sửa chữa",
+   "owner-operator",
+   "piping engineer",
+   "inspector đường ống được ủy quyền"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Ngoại lệ gia nhiệt và PWHT cho sửa tạm do piping engineer phê duyệt.",
+  "ref": "API 570 (2024+Add.1) §8.2.3.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q060",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Thickness measurements shall be obtained by:",
+  "stem_vi": "Đo chiều dày phải do ai thực hiện?",
+  "options": [
+   "the piping engineer or a corrosion specialist",
+   "any operator, provided the gauge is calibrated",
+   "a level III UT examiner only",
+   "the inspector, or the examiner at the direction of the inspector"
+  ],
+  "options_vi": [
+   "piping engineer hoặc chuyên gia ăn mòn",
+   "bất kỳ vận hành viên nào, miễn máy đo đã hiệu chuẩn",
+   "chỉ kiểm tra viên UT bậc III",
+   "inspector, hoặc examiner theo chỉ đạo của inspector"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Đo chiều dày do inspector hoặc examiner theo chỉ đạo của inspector; owner-operator đảm bảo người đo được đào tạo.",
+  "ref": "API 570 (2024+Add.1) §5.5.4",
+  "verify": false
+ },
+ {
+  "id": "M1-Q061",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "NDE may be performed by personnel who are not authorized piping inspectors. Their examination results shall be:",
+  "stem_vi": "NDE có thể do người không phải inspector thực hiện. Kết quả của họ phải:",
+  "options": [
+   "evaluated and accepted by the authorized piping inspector",
+   "approved by the piping engineer",
+   "accepted automatically if the examiner holds SNT-TC-1A Level II",
+   "submitted to the jurisdiction"
+  ],
+  "options_vi": [
+   "được inspector đánh giá và chấp nhận",
+   "được piping engineer phê duyệt",
+   "tự động được chấp nhận nếu examiner có SNT-TC-1A bậc II",
+   "nộp cho cơ quan có thẩm quyền"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Mọi kết quả kiểm tra phải được inspector đánh giá và chấp nhận.",
+  "ref": "API 570 (2024+Add.1) §4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q062",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Which statement about the examiner is correct?",
+  "stem_vi": "Phát biểu nào đúng về examiner?",
+  "options": [
+   "The examiner shall be an employee of the owner-operator",
+   "The examiner need not be certified per Annex A nor be an employee of the owner-operator",
+   "The examiner evaluates and accepts the NDE results",
+   "The examiner shall hold API 570 certification"
+  ],
+  "options_vi": [
+   "Examiner phải là nhân viên owner-operator",
+   "Examiner không cần chứng chỉ theo Annex A và không cần là nhân viên owner-operator",
+   "Examiner đánh giá và chấp nhận kết quả NDE",
+   "Examiner phải có chứng chỉ API 570"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Examiner làm NDE theo yêu cầu công việc, phải có chứng chỉ phương pháp nhưng không cần chứng chỉ API 570.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q063",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "Certification records of examiners shall be maintained by:",
+  "stem_vi": "Hồ sơ chứng chỉ của examiner do ai lưu giữ?",
+  "options": [
+   "the owner-operator only",
+   "API",
+   "the examiner's employer, available to the inspector",
+   "the jurisdiction"
+  ],
+  "options_vi": [
+   "chỉ owner-operator",
+   "API",
+   "công ty chủ quản của examiner, sẵn cho inspector xem",
+   "cơ quan có thẩm quyền"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Công ty chủ quản của examiner lưu hồ sơ, gồm ngày và kết quả đánh giá năng lực.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q064",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "The selection of the corrosion rate (long-term or short-term) that best reflects the current process is made by:",
+  "stem_vi": "Ai chọn tốc độ ăn mòn (dài hạn hay ngắn hạn) phản ánh đúng nhất quá trình hiện tại?",
+  "options": [
+   "the piping engineer alone",
+   "the examiner who took the readings",
+   "the process engineer",
+   "the authorized inspector in consultation with a corrosion specialist"
+  ],
+  "options_vi": [
+   "riêng piping engineer",
+   "examiner đã đo",
+   "kỹ sư công nghệ",
+   "inspector phối hợp với chuyên gia ăn mòn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> So sánh LT và ST; inspector cùng chuyên gia ăn mòn chọn tốc độ phù hợp.",
+  "ref": "API 570 (2024+Add.1) §7.1.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q065",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Revisions to the inspection plan shall be approved by:",
+  "stem_vi": "Sửa đổi kế hoạch kiểm tra phải được ai phê duyệt?",
+  "options": [
+   "the inspector and/or piping engineer",
+   "the RBI team leader",
+   "the jurisdiction",
+   "the owner-operator management only"
+  ],
+  "options_vi": [
+   "inspector và/hoặc piping engineer",
+   "trưởng nhóm RBI",
+   "cơ quan có thẩm quyền",
+   "chỉ ban quản lý owner-operator"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Sửa đổi kế hoạch kiểm tra do inspector và/hoặc piping engineer phê duyệt.",
+  "ref": "API 570 (2024+Add.1) §5.5.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q066",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 2,
+  "stem": "Rerating calculations are performed by:",
+  "stem_vi": "Tính toán định mức lại (rerating) do ai thực hiện?",
+  "options": [
+   "the original manufacturer only",
+   "the piping engineer or the inspector",
+   "the piping engineer only",
+   "the repair organization"
+  ],
+  "options_vi": [
+   "chỉ nhà chế tạo ban đầu",
+   "piping engineer hoặc inspector",
+   "chỉ piping engineer",
+   "tổ chức sửa chữa"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Điều kiện (a) của rerating: tính toán do piping engineer <b>hoặc</b> inspector.",
+  "ref": "API 570 (2024+Add.1) §8.3",
+  "verify": false
+ },
+ {
+  "id": "M1-Q067",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Who shall specify owner-operator-approved or industry-qualified UT angle beam examiners when required?",
+  "stem_vi": "Ai chỉ định kiểm tra viên UT góc nghiêng được duyệt hoặc có chứng chỉ ngành khi cần?",
+  "options": [
+   "the NDE contractor",
+   "the authorized piping inspector",
+   "the owner-operator",
+   "the piping engineer"
+  ],
+  "options_vi": [
+   "nhà thầu NDE",
+   "inspector đường ống được ủy quyền",
+   "owner-operator",
+   "piping engineer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Owner-operator chỉ định kiểm tra viên UT góc nghiêng (§5.7.6).",
+  "ref": "API 570 (2024+Add.1) §5.7.6",
+  "verify": false
+ },
+ {
+  "id": "M1-Q068",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "The need for, and extent of, a material verification program consistent with API 578 is assessed by:",
+  "stem_vi": "Ai đánh giá nhu cầu và phạm vi chương trình xác minh vật liệu theo API 578?",
+  "options": [
+   "the examiner",
+   "the authorized piping inspector",
+   "the piping engineer",
+   "the owner-operator"
+  ],
+  "options_vi": [
+   "examiner (người làm NDE)",
+   "inspector đường ống được ủy quyền",
+   "piping engineer",
+   "owner-operator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Owner-operator đánh giá; sau đó owner-operator và inspector cùng chuyên gia ăn mòn lập lịch thay chi tiết không đạt.",
+  "ref": "API 570 (2024+Add.1) §5.12.1",
+  "verify": false
+ },
+ {
+  "id": "M1-Q069",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "The role responsible for leading the mechanical integrity programs under API 570 (e.g. chief inspector) is designated by:",
+  "stem_vi": "Vai trò dẫn dắt chương trình toàn vẹn cơ khí theo API 570 (ví dụ chief inspector) do ai chỉ định?",
+  "options": [
+   "the owner-operator",
+   "the authorized piping inspector",
+   "API",
+   "the jurisdiction"
+  ],
+  "options_vi": [
+   "owner-operator",
+   "inspector đường ống được ủy quyền",
+   "API",
+   "cơ quan có thẩm quyền"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Owner-operator chỉ định inspection supervisor (chief inspector, inspection authority).",
+  "ref": "API 570 (2024+Add.1) §4.3.3.4",
+  "verify": false
+ },
+ {
+  "id": "M1-Q070",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Records of welding procedures and welder performance qualifications for a repair shall be available to the inspector:",
+  "stem_vi": "Hồ sơ WPS và chứng chỉ thợ hàn cho việc sửa chữa phải sẵn cho inspector xem khi nào?",
+  "options": [
+   "only on request of the jurisdiction",
+   "prior to the start of welding",
+   "within 90 days after completion",
+   "before the final pressure test"
+  ],
+  "options_vi": [
+   "chỉ khi cơ quan có thẩm quyền yêu cầu",
+   "trước khi bắt đầu hàn",
+   "trong 90 ngày sau khi xong",
+   "trước khi thử áp cuối"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Tổ chức sửa chữa lưu hồ sơ và đưa inspector xem trước khi hàn.",
+  "ref": "API 570 (2024+Add.1) §8.2.2",
+  "verify": false
+ },
+ {
+  "id": "M1-Q071",
+  "lesson": "M1.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "IV",
+  "topic": "roles",
+  "diff": 1,
+  "stem": "Operating and maintenance personnel who become aware of an issue that may affect piping integrity shall:",
+  "stem_vi": "Nhân viên vận hành, bảo trì phát hiện vấn đề có thể ảnh hưởng toàn vẹn đường ống phải:",
+  "options": [
+   "stop the unit immediately in all cases",
+   "repair it and inform the inspector afterwards",
+   "notify the inspector and/or engineer in a timely manner",
+   "record it in the next turnaround worklist only"
+  ],
+  "options_vi": [
+   "dừng phân xưởng ngay trong mọi trường hợp",
+   "tự sửa rồi báo inspector sau",
+   "báo kịp thời cho inspector và/hoặc engineer",
+   "chỉ ghi vào danh sách việc của đợt dừng máy sau"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "<b>[Bổ sung]</b> Nhân sự khác có kiến thức chuyên môn phải báo kịp thời cho inspector và/hoặc engineer.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.5",
+  "verify": false
  }
 ]

@@ -102,11 +102,18 @@
   if (form && run) {
     var p = new URLSearchParams(location.search);
     if (p.get('ch')) form.ch.value = p.get('ch');
+    var LES = p.get('les') ? p.get('les').split(',') : null;
+    if (LES) {
+      var note = document.createElement('p'); note.className = 'tip';
+      note.innerHTML = '<b>Luyện cấp tốc theo mảng yếu' + (p.get('dom') ? ': ' + esc(p.get('dom')) : '') + '.</b> Chỉ lấy câu của các bài ' + esc(LES.join(', ')) + '. <a href="' + location.pathname + '">Bỏ lọc</a>';
+      form.parentNode.insertBefore(note, form);
+      if (p.get('n') && form.n) form.n.value = p.get('n');
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       load(run.dataset.cert).then(function (all) {
         var st = A.get('qstats', {});
-        var pool = all.filter(function (q) { return (!form.ch.value || q.chapter === form.ch.value) && (!form.book.value || q.book === form.book.value); });
+        var pool = all.filter(function (q) { return (!form.ch.value || q.chapter === form.ch.value) && (!form.book.value || q.book === form.book.value) && (!LES || LES.indexOf(q.lesson) >= 0 || LES.indexOf(q.chapter) >= 0); });
         pool = shuffle(pool);
         if (form.weak.checked) pool.sort(function (a, b) { var sa = st[a.id], sb = st[b.id]; var wa = sa ? (sa.n - sa.ok) / sa.n : 0.5, wb = sb ? (sb.n - sb.ok) / sb.n : 0.5; return wb - wa; });
         var qs = pool.slice(0, +form.n.value);

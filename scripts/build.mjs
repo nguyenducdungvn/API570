@@ -107,6 +107,7 @@ for (const certInfo of site.certs.filter((c) => c.status === 'open')) {
   // luyện thi, công cụ
   write(`data/${cert.id}/questions.json`, JSON.stringify(allQuestions));
   write(`${cert.id}/luyen-thi/index.html`, T.practicePage(site, cert));
+  if (cert.mock?.domains) write(`${cert.id}/diem-yeu/index.html`, T.weakPage(site, cert));
   write(`${cert.id}/cong-cu/index.html`, T.toolsPage(site, cert));
   certsBuilt.push({ cert, questionCount: allQuestions.length });
 }

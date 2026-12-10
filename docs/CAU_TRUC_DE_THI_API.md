@@ -20,9 +20,16 @@ Cập nhật 10/12/2026.
 
 ## Chấm điểm thi thử (thang quy đổi 200–500)
 
-- Cấu hình trong `cert.json` → `mock.scale` = `{min 200, pass 400, max 500, cut_pct 70}`.
-- Tỷ lệ đúng x (%) trên toàn đề (đóng sách + mở sách): x ≤ 70 → 200 + 200·x/70; x > 70 → 400 + 100·(x − 70)/30; làm tròn. Đạt khi ≥ 400. Ví dụ 75 % ≈ 417, 60 % ≈ 371.
-- Lý do: API ICP báo điểm quy đổi 200–500, đỗ 400 cho mọi kỳ thi, số câu đúng ứng với 400 thay đổi theo từng đề và không công bố. 70 % là giả định luyện tập; đổi `cut_pct` nếu muốn khắt khe hơn.
+- Cấu hình trong `cert.json` → `mock.scale` = `{min 200, pass 400, max 500, cut_pct 67}`.
+- Tỷ lệ đúng x (%) trên toàn đề (đóng sách + mở sách): x ≤ 67 → 200 + 200·x/67; x > 67 → 400 + 100·(x − 67)/33; làm tròn. Đạt khi ≥ 400. Ví dụ 75 % ≈ 424, 60 % ≈ 379.
+- Lý do: API ICP báo điểm quy đổi 200–500, đỗ 400 cho mọi kỳ thi, số câu đúng ứng với 400 thay đổi theo từng đề và không công bố. Ban đầu giả định 70 %; ngày 10/12/2026 hiệu chỉnh còn 67 % theo 5 phiếu điểm API 570 thật (ẩn danh, `mock.calib`): mốc 70 % chấm thấp hơn thực tế 6–12 điểm, mốc 67 % lệch ≤ 4 điểm.
 - Phiếu kết quả: ô tròn ĐẠT/CHƯA ĐẠT + điểm, thông tin thí sinh (họ tên tự nhập), ngày, đề, chế độ, mã kết quả; 11 mảng kiến thức (`mock.domains`, gán theo bài học hoặc chương) dạng thanh cam → xanh; bảng điểm từng phần (đúng/tổng, %, thời gian); nút in/lưu PDF. Không dùng logo hay nhãn hiệu của API hoặc Prometric.
 - Khi làm web 510/653: khai báo `mock.domains` theo các mảng trong BOK của từng chứng chỉ.
 - Phiếu có mục **Nhận xét và hướng ôn tập**: điểm ước tính nếu thi thật (dao động = quy đổi với ngưỡng 65 % và 75 %), số câu cần đúng thêm để chạm 400, các mảng dưới 70 % (yếu nhất trước) kèm tối đa 4 bài có câu sai nhiều nhất, có liên kết tới bài.
+
+## Trang Các điểm yếu của bạn (`/api570/diem-yeu/`, `src/assets/weak.js`)
+
+- Nguồn: lịch sử thi thử (mỗi lần lưu điểm từng mảng), phiếu điểm thật người học tự nhập (vị trí chấm 0–100, lưu localStorage), hoặc ví dụ ẩn danh `cert.json → weakcase`.
+- Phân loại mỗi mảng: Cải thiện (lần cuối − lần đầu ≥ +10), Đi xuống (≤ −10 so với lần đầu hoặc lần trước), Không ổn định (lên rồi xuống ≥ 15, hoặc tụt ≥ 15 từ mức ≥ 65), Dậm chân còn thấp (< 65), Ổn định.
+- Ưu tiên = (100 − điểm lần cuối) + thưởng theo xu hướng; 3 mảng đầu vào giai đoạn cấp tốc, 4 mảng tiếp vào củng cố. Mỗi mảng có link bài và nút luyện câu lọc theo bài (`/luyen-thi/?les=...`).
+- Bổ sung 10/12/2026: bài M1.5 Ma trận trách nhiệm + 21 câu [Bổ sung] cho mảng Roles and Responsibilities.

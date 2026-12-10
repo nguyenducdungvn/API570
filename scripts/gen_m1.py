@@ -342,6 +342,113 @@ add('M1.4', 'plans', 'Before performing any required inspection, inspectors shal
      ('re-establish all CMLs from the original construction isometrics', 'thiết lập lại toàn bộ CML theo bản vẽ isometric chế tạo ban đầu')],
     'Records review: kết quả cũ, sửa chữa cũ, kế hoạch hiện tại, kinh nghiệm dịch vụ tương tự, lịch sử vận hành gần đây.', f'{REF} §5.3.2')
 
+# ---------- M1.5 (Bổ sung 10/12/2026) Ma trận trách nhiệm ----------
+def r(stem, stem_vi, c, ds, ex, ref, diff=1):
+    add('M1.5', 'roles', stem, stem_vi, c, ds, '<b>[Bổ sung]</b> ' + ex, f'{REF} {ref}', diff=diff)
+INS=('the authorized piping inspector','inspector đường ống được ủy quyền')
+ENG=('the piping engineer','piping engineer')
+OWN=('the owner-operator','owner-operator')
+EXA=('the examiner','examiner (người làm NDE)')
+REP=('the repair organization','tổ chức sửa chữa')
+JUR=('the jurisdiction','cơ quan có thẩm quyền')
+r('Before any repair work on a piping system may begin, it shall be authorized by:',
+  'Trước khi bắt đầu bất kỳ việc sửa chữa nào trên đường ống, việc đó phải được ai cho phép?',
+  INS,[ENG,OWN,JUR],'Mọi việc sửa chữa và cải tạo phải được <b>inspector</b> cho phép trước khi bắt đầu.','§8.1.2')
+r('Authorization for alteration work may NOT be given by the inspector without prior consultation with, and approval by:',
+  'Inspector KHÔNG được cho phép cải tạo nếu chưa tham vấn và được phê duyệt bởi:',
+  ENG,[OWN,REP,('the inspection supervisor','trưởng bộ phận kiểm tra')],'Cải tạo (alteration) cần <b>piping engineer</b> phê duyệt trước, rồi inspector mới cho phép.','§8.1.2')
+r('Who may give prior general authorization for limited or routine repairs?',
+  'Ai được cho phép chung trước cho các sửa chữa hạn chế, thường lệ?',
+  ('The inspector, if satisfied with the competency of the repair organization','Inspector, nếu tin năng lực của tổ chức sửa chữa'),
+  [('The piping engineer, for any repair that does not involve welding','Piping engineer, cho mọi sửa chữa không có hàn'),
+   ('The repair organization, under its own quality system','Tổ chức sửa chữa, theo hệ thống chất lượng của chính họ'),
+   ('Nobody; every repair needs a separate authorization','Không ai; mỗi sửa chữa đều cần cho phép riêng')],
+  'Inspector có thể cho phép chung trước cho sửa chữa hạn chế/thường lệ khi tin năng lực tổ chức sửa chữa.','§8.1.2',2)
+r('Inspection hold points during a repair or alteration are designated by:',
+  'Các điểm dừng kiểm tra trong quá trình sửa chữa hoặc cải tạo do ai chỉ định?',
+  INS,[REP,ENG,OWN],'Inspector chỉ định hold point và nghiệm thu tại các điểm này và khi hoàn thành.','§8.1.2, §8.1.3')
+r('Approval of on-stream welding is required from:',
+  'Hàn khi đường ống đang vận hành (on-stream welding) cần sự phê duyệt của:',
+  OWN,[INS,ENG,REP],'Theo §8.1.3, <b>owner-operator</b> phải phê duyệt hàn on-stream. Bẫy hay gặp: chọn inspector.','§8.1.3',2)
+r('Welding repair of cracks that occurred in service should not be attempted without prior consultation with:',
+  'Không nên hàn sửa vết nứt phát sinh trong vận hành khi chưa tham vấn:',
+  ENG,[EXA,REP,('the welding inspector of the repair organization','giám sát hàn của tổ chức sửa chữa')],'Phải tham vấn piping engineer để xác định và khắc phục nguyên nhân nứt (rung, chu kỳ nhiệt, giãn nở, nứt do môi trường).','§8.1.3')
+r('The design of a temporary full-encirclement welded split sleeve shall be approved by:',
+  'Thiết kế ống bọc hàn tạm bao quanh toàn chu vi phải được ai phê duyệt?',
+  ENG,[INS,REP,OWN],'Ống bọc và hộp bao tạm do piping engineer thiết kế và phê duyệt.','§8.1.4.1')
+r('Longitudinal cracks may be repaired with a temporary welded sleeve only when:',
+  'Vết nứt dọc chỉ được sửa bằng ống bọc hàn tạm khi:',
+  ('the piping engineer has determined the cracks would not be expected to propagate from under the sleeve','piping engineer xác định nứt không lan ra ngoài ống bọc'),
+  [('the inspector has confirmed the crack length is less than the sleeve length','inspector xác nhận vết nứt ngắn hơn ống bọc'),
+   ('the crack has been removed by grinding and verified by MT','vết nứt đã được mài bỏ và kiểm tra bằng MT'),
+   ('the owner-operator accepts the risk in writing','owner-operator chấp nhận rủi ro bằng văn bản')],
+  'Nứt dọc không được bọc tạm trừ khi piping engineer kết luận nứt không lan ra ngoài ống bọc.','§8.1.4.1',2)
+r('Exceptions to the preheat requirements for a temporary repair shall be approved by:',
+  'Ngoại lệ về gia nhiệt trước cho sửa chữa tạm phải được ai phê duyệt?',
+  ENG,[INS,OWN,REP],'Ngoại lệ gia nhiệt và PWHT cho sửa tạm do piping engineer phê duyệt.','§8.2.3.2')
+r('Thickness measurements shall be obtained by:',
+  'Đo chiều dày phải do ai thực hiện?',
+  ('the inspector, or the examiner at the direction of the inspector','inspector, hoặc examiner theo chỉ đạo của inspector'),
+  [('a level III UT examiner only','chỉ kiểm tra viên UT bậc III'),
+   ('the piping engineer or a corrosion specialist','piping engineer hoặc chuyên gia ăn mòn'),
+   ('any operator, provided the gauge is calibrated','bất kỳ vận hành viên nào, miễn máy đo đã hiệu chuẩn')],
+  'Đo chiều dày do inspector hoặc examiner theo chỉ đạo của inspector; owner-operator đảm bảo người đo được đào tạo.','§5.5.4')
+r('NDE may be performed by personnel who are not authorized piping inspectors. Their examination results shall be:',
+  'NDE có thể do người không phải inspector thực hiện. Kết quả của họ phải:',
+  ('evaluated and accepted by the authorized piping inspector','được inspector đánh giá và chấp nhận'),
+  [('accepted automatically if the examiner holds SNT-TC-1A Level II','tự động được chấp nhận nếu examiner có SNT-TC-1A bậc II'),
+   ('approved by the piping engineer','được piping engineer phê duyệt'),
+   ('submitted to the jurisdiction','nộp cho cơ quan có thẩm quyền')],
+  'Mọi kết quả kiểm tra phải được inspector đánh giá và chấp nhận.','§4.3.3')
+r('Which statement about the examiner is correct?',
+  'Phát biểu nào đúng về examiner?',
+  ('The examiner need not be certified per Annex A nor be an employee of the owner-operator','Examiner không cần chứng chỉ theo Annex A và không cần là nhân viên owner-operator'),
+  [('The examiner shall hold API 570 certification','Examiner phải có chứng chỉ API 570'),
+   ('The examiner shall be an employee of the owner-operator','Examiner phải là nhân viên owner-operator'),
+   ('The examiner evaluates and accepts the NDE results','Examiner đánh giá và chấp nhận kết quả NDE')],
+  'Examiner làm NDE theo yêu cầu công việc, phải có chứng chỉ phương pháp nhưng không cần chứng chỉ API 570.','§4.3.3.3')
+r('Certification records of examiners shall be maintained by:',
+  'Hồ sơ chứng chỉ của examiner do ai lưu giữ?',
+  ("the examiner's employer, available to the inspector",'công ty chủ quản của examiner, sẵn cho inspector xem'),
+  [('the owner-operator only','chỉ owner-operator'),('API','API'),('the jurisdiction','cơ quan có thẩm quyền')],
+  'Công ty chủ quản của examiner lưu hồ sơ, gồm ngày và kết quả đánh giá năng lực.','§4.3.3.3',2)
+r('The selection of the corrosion rate (long-term or short-term) that best reflects the current process is made by:',
+  'Ai chọn tốc độ ăn mòn (dài hạn hay ngắn hạn) phản ánh đúng nhất quá trình hiện tại?',
+  ('the authorized inspector in consultation with a corrosion specialist','inspector phối hợp với chuyên gia ăn mòn'),
+  [('the piping engineer alone','riêng piping engineer'),('the examiner who took the readings','examiner đã đo'),('the process engineer','kỹ sư công nghệ')],
+  'So sánh LT và ST; inspector cùng chuyên gia ăn mòn chọn tốc độ phù hợp.','§7.1.2',2)
+r('Revisions to the inspection plan shall be approved by:',
+  'Sửa đổi kế hoạch kiểm tra phải được ai phê duyệt?',
+  ('the inspector and/or piping engineer','inspector và/hoặc piping engineer'),
+  [('the owner-operator management only','chỉ ban quản lý owner-operator'),('the jurisdiction','cơ quan có thẩm quyền'),('the RBI team leader','trưởng nhóm RBI')],
+  'Sửa đổi kế hoạch kiểm tra do inspector và/hoặc piping engineer phê duyệt.','§5.5.1')
+r('Rerating calculations are performed by:',
+  'Tính toán định mức lại (rerating) do ai thực hiện?',
+  ('the piping engineer or the inspector','piping engineer hoặc inspector'),
+  [('the piping engineer only','chỉ piping engineer'),('the original manufacturer only','chỉ nhà chế tạo ban đầu'),('the repair organization','tổ chức sửa chữa')],
+  'Điều kiện (a) của rerating: tính toán do piping engineer <b>hoặc</b> inspector.','§8.3',2)
+r('Who shall specify owner-operator-approved or industry-qualified UT angle beam examiners when required?',
+  'Ai chỉ định kiểm tra viên UT góc nghiêng được duyệt hoặc có chứng chỉ ngành khi cần?',
+  OWN,[INS,ENG,('the NDE contractor','nhà thầu NDE')],'Owner-operator chỉ định kiểm tra viên UT góc nghiêng (§5.7.6).','§5.7.6')
+r('The need for, and extent of, a material verification program consistent with API 578 is assessed by:',
+  'Ai đánh giá nhu cầu và phạm vi chương trình xác minh vật liệu theo API 578?',
+  OWN,[INS,EXA,ENG],'Owner-operator đánh giá; sau đó owner-operator và inspector cùng chuyên gia ăn mòn lập lịch thay chi tiết không đạt.','§5.12.1')
+r('The role responsible for leading the mechanical integrity programs under API 570 (e.g. chief inspector) is designated by:',
+  'Vai trò dẫn dắt chương trình toàn vẹn cơ khí theo API 570 (ví dụ chief inspector) do ai chỉ định?',
+  OWN,[('API','API'),JUR,INS],'Owner-operator chỉ định inspection supervisor (chief inspector, inspection authority).','§4.3.3.4')
+r('Records of welding procedures and welder performance qualifications for a repair shall be available to the inspector:',
+  'Hồ sơ WPS và chứng chỉ thợ hàn cho việc sửa chữa phải sẵn cho inspector xem khi nào?',
+  ('prior to the start of welding','trước khi bắt đầu hàn'),
+  [('before the final pressure test','trước khi thử áp cuối'),('within 90 days after completion','trong 90 ngày sau khi xong'),('only on request of the jurisdiction','chỉ khi cơ quan có thẩm quyền yêu cầu')],
+  'Tổ chức sửa chữa lưu hồ sơ và đưa inspector xem trước khi hàn.','§8.2.2')
+r('Operating and maintenance personnel who become aware of an issue that may affect piping integrity shall:',
+  'Nhân viên vận hành, bảo trì phát hiện vấn đề có thể ảnh hưởng toàn vẹn đường ống phải:',
+  ('notify the inspector and/or engineer in a timely manner','báo kịp thời cho inspector và/hoặc engineer'),
+  [('record it in the next turnaround worklist only','chỉ ghi vào danh sách việc của đợt dừng máy sau'),
+   ('stop the unit immediately in all cases','dừng phân xưởng ngay trong mọi trường hợp'),
+   ('repair it and inform the inspector afterwards','tự sửa rồi báo inspector sau')],
+  'Nhân sự khác có kiến thức chuyên môn phải báo kịp thời cho inspector và/hoặc engineer.','§4.3.3.5')
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as f:
     json.dump(Q, f, ensure_ascii=False, indent=1)

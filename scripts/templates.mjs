@@ -29,6 +29,7 @@ ${extraHead}
   <nav aria-label="Chính" class="nav">
    <a href="/${cert}/">Lộ trình</a>
    <a href="/${cert}/luyen-thi/">Luyện thi</a>
+   <a href="/${cert}/diem-yeu/">Điểm yếu</a>
    <a href="/${cert}/cong-cu/">Tính toán &amp; mô phỏng</a>
    <a href="/tra-cuu/">Tra cứu</a>
   </nav>
@@ -241,6 +242,64 @@ export function practicePage(site, cert) {
  <section class="card pad"><h2>Thống kê điểm yếu</h2><div data-weak-stats data-cert="${cert.id}"><p class="muted">Chưa có dữ liệu.</p></div></section>
 </div>`;
   return layout(site, { title: `Luyện thi ${cert.code}`, body, cert: cert.id, extraHead: `<script src="/assets/quiz.js" defer></script><script src="/assets/mock.js" defer></script>` });
+}
+
+// ---------- Các điểm yếu của bạn ----------
+export function weakPage(site, cert) {
+  const byId = Object.fromEntries(cert.chapters.flatMap((c) => c.lessons.map((L) => [L.meta.id, L])));
+  const explicit = new Set((cert.mock.domains || []).flatMap((D) => D.from.filter((f) => f.includes('.'))));
+  const doms = (cert.mock.domains || []).map((D) => ({ vi: D.vi, en: D.en, from: D.from,
+    lessons: D.from.flatMap((f) => f.includes('.') ? (byId[f] ? [byId[f]] : []) : (cert.chapters.find((c) => c.id === f)?.lessons || []).filter((L) => !explicit.has(L.meta.id)))
+      .map((L) => ({ id: L.meta.id, url: L.url, t: L.meta.title_vi, sup: /Bổ sung/i.test(L.meta.title_vi) })) }));
+  const data = { cert: cert.id, scale: cert.mock.scale, calib: cert.mock.calib, domains: doms, example: cert.weakcase };
+  const sc = cert.mock.scale;
+  const calRows = (cert.mock.calib?.points || []).map(([x, y], i) => {
+    const est = x <= sc.cut_pct ? 200 + 200 * x / sc.cut_pct : 400 + 100 * (x - sc.cut_pct) / (100 - sc.cut_pct);
+    const old = x <= 70 ? 200 + 200 * x / 70 : 400 + 100 * (x - 70) / 30;
+    return `<tr><td>Phiếu ${i + 1}</td><td>${String(x).replace('.', ',')} %</td><td><b>${y}</b> ${y >= 400 ? '(đỗ)' : ''}</td><td>${Math.round(old)}</td><td>${Math.round(est)}</td></tr>`;
+  }).join('');
+  const body = `
+<div class="wrap stack">
+ <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> › <a href="/${cert.id}/">${esc(cert.code)}</a> › Các điểm yếu của bạn</nav>
+ <h1>Các điểm yếu của bạn</h1>
+ <p class="lead">So sánh kết quả qua các lần thi (thi thật hoặc thi thử trên web): mảng nào đã cải thiện, mảng nào không ổn định, mảng nào đi xuống, mảng nào yếu nhất; kèm lộ trình khắc phục và bài cần ôn cấp tốc.</p>
+ <section class="card pad stack" data-weak-app data-weak='${esc(JSON.stringify(data))}'>
+  <h2>1. Dữ liệu của bạn</h2>
+  <div class="weak-src">
+   <label class="chk"><input type="radio" name="src" value="mock" checked> Các lần thi thử trên web này</label>
+   <label class="chk"><input type="radio" name="src" value="real"> Phiếu điểm thi thật bạn tự nhập</label>
+   <label class="chk"><input type="radio" name="src" value="example"> Ví dụ: ${esc(cert.weakcase?.name || 'Học viên A')} (3 lần thi thật, ẩn danh)</label>
+  </div>
+  <details class="weak-entry" data-entry><summary><b>Nhập phiếu điểm thi thật</b> (mỗi lần thi một phiếu)</summary>
+   <p class="small muted">Trên phiếu điểm API, mỗi mảng có một thanh màu với một chấm tròn. Ước lượng vị trí chấm: 0 = đầu trái (cam), 50 = giữa (vàng), 100 = đầu phải (xanh). Dữ liệu chỉ lưu trên máy của bạn.</p>
+   <form data-real-form class="stack"><div class="fields"><label>Tên lần thi<input name="label" placeholder="Lần 1"></label><label>Điểm quy đổi trên phiếu<input name="scaled" type="number" min="200" max="500" placeholder="vd 381"></label></div>
+   <div class="weak-grid">${doms.map((D, k) => `<label>${esc(D.en)}<input type="number" min="0" max="100" step="1" name="d${k}" placeholder="0–100"></label>`).join('')}</div>
+   <p><button class="btn pri" type="submit">Lưu phiếu</button> <button class="btn" type="button" data-real-clear>Xoá hết phiếu đã nhập</button></p></form>
+  </details>
+  <div data-weak-out><p class="muted">Đang tải…</p></div>
+ </section>
+ <section class="card pad stack" id="vi-du">
+  <h2>2. Phân tích mẫu: ${esc(cert.weakcase?.name || 'Học viên A')} (ẩn danh), suýt đạt ở lần 3</h2>
+  <p>${esc(cert.weakcase?.note || '')}</p>
+  <ul>
+   <li><b>Tổng điểm đi lên đều</b>: 366 → 381 → 398. Lần 3 chỉ thiếu 2 điểm quy đổi, tương đương <b>1–2 câu đúng</b> trên đề 170 câu (khoảng 0,7 % câu đúng). Hướng ôn đúng, chỉ cần vá các lỗ hổng còn lại.</li>
+   <li><b>Cải thiện rõ</b>: Damage Mechanisms (34 → 69), Inspection and Testing Practices (28 → 64), NDE (58 → 76), Pressure-Relief Devices (52 → 98), Repairs and Alterations (65 → 80), Scope (59 → 84). Đây là kết quả của việc học kỹ RP 571, RP 574, ASME V, RP 576 và API 570 §8.</li>
+   <li><b>Không ổn định</b>: Inspection Planning (65 → 69 → <b>46</b>) và Roles and Responsibilities (76 → 77 → <b>52</b>). Hai mảng từng khá lại tụt mạnh ở lần 3: dấu hiệu "học bù chỗ khác, bỏ quên chỗ đã biết". Đề hỏi kiểu "ai được làm gì", "chu kỳ bao lâu", rất dễ nhầm nếu không ôn lại sát ngày thi.</li>
+   <li><b>Đi xuống</b>: Welding (52 → 41 → 41) và Piping Design Issues (73 → 73 → 62). Welding là mảng thấp nhất cả ba lần gần đây và có nhiều câu (ASME IX + RP 577).</li>
+   <li><b>Dậm chân</b>: Data Evaluation (54 → 53 → 60): tính tốc độ ăn mòn, tuổi thọ còn lại, MAWP còn chậm hoặc sai bước.</li>
+   <li><b>Vùng yếu nhất lần 3</b>: Welding 41, Inspection Planning 46, Roles and Responsibilities 52, Data Evaluation 60, Piping Design 62.</li>
+  </ul>
+  <p>Lộ trình và danh sách bài ôn cấp tốc chi tiết cho ví dụ này được tạo tự động ở mục 1 khi chọn <b>"Ví dụ: ${esc(cert.weakcase?.name || 'Học viên A')}"</b>.</p>
+  <div class="tip"><b>Bổ sung chương trình (10/12/2026):</b> mảng Roles and Responsibilities trước đây chỉ có 1 bài và 14 câu đóng sách. Đã thêm bài <a href="${byId['M1.5']?.url || '#'}">M1.5 · Ma trận trách nhiệm xuyên suốt API 570</a> và 21 câu hỏi "ai được làm gì" (gắn nhãn <b>[Bổ sung]</b>).</div>
+ </section>
+ <section class="card pad stack">
+  <h2>3. Kiểm tra lại cách quy đổi điểm</h2>
+  <p>Đối chiếu ${cert.mock.calib?.points?.length || 0} phiếu điểm API 570 thật (ẩn danh): lấy trung bình vị trí chấm của 11 mảng làm tỷ lệ đúng gần đúng, so với điểm quy đổi in trên phiếu. Với mốc cũ 70 % = 400, web <b>chấm thấp hơn thực tế 6–12 điểm</b>. Mốc <b>${sc.cut_pct} % = 400</b> khớp thực tế trong khoảng ±4 điểm nên đã được dùng từ 10/12/2026.</p>
+  <div class="tbl"><table><thead><tr><th>Phiếu</th><th>Trung bình vị trí chấm</th><th>Điểm thật</th><th>Ước tính mốc cũ (70 %)</th><th>Ước tính mốc mới (${sc.cut_pct} %)</th></tr></thead><tbody>${calRows}</tbody></table></div>
+  <p class="small muted">Giới hạn: vị trí chấm chỉ gần đúng với tỷ lệ đúng của mảng; các mảng có số câu khác nhau nhưng ở đây lấy trung bình đều; API thay đổi ngưỡng theo từng đề. Thêm phiếu điểm thật thì phép hiệu chỉnh càng chắc.</p>
+ </section>
+</div>`;
+  return layout(site, { title: `Các điểm yếu của bạn · ${cert.code}`, body, cert: cert.id, extraHead: `<script src="/assets/weak.js" defer></script>` });
 }
 
 // ---------- Công cụ ----------

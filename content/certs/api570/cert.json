@@ -173,8 +173,8 @@
       "min": 200,
       "pass": 400,
       "max": 500,
-      "cut_pct": 70,
-      "note": "Quy tắc PHATECO mô phỏng thang điểm quy đổi 200–500 của ICP: tỷ lệ đúng trên toàn đề (đóng sách + mở sách) đổi tuyến tính từng đoạn, 0 % → 200, ngưỡng cut_pct → 400 (đỗ), 100 % → 500. Ngưỡng thật của API thay đổi theo từng đề và không công bố; 70 % là giả định luyện tập."
+      "cut_pct": 67,
+      "note": "Quy tắc PHATECO mô phỏng thang điểm quy đổi 200–500 của ICP: tỷ lệ đúng trên toàn đề đổi tuyến tính từng đoạn, 0 % → 200, cut_pct → 400 (đỗ), 100 % → 500. Hiệu chỉnh 10/12/2026 theo 5 phiếu điểm API 570 thật (ẩn danh): mốc 400 ứng với khoảng 67 % (trước đó giả định 70 %). Ngưỡng thật của API đổi theo từng đề và không công bố."
     },
     "domains": [
       {
@@ -189,7 +189,8 @@
         "vi": "Vai trò và trách nhiệm",
         "en": "Roles and Responsibilities",
         "from": [
-          "M1.3"
+          "M1.3",
+          "M1.5"
         ]
       },
       {
@@ -275,6 +276,91 @@
         "from": [
           "M6",
           "M7"
+        ]
+      }
+    ],
+    "calib": {
+      "note": "5 phiếu điểm API 570 thật (ẩn danh). x = trung bình vị trí chấm của 11 mảng (%), y = điểm quy đổi.",
+      "points": [
+        [
+          56.0,
+          366
+        ],
+        [
+          57.5,
+          376
+        ],
+        [
+          59.4,
+          381
+        ],
+        [
+          66.5,
+          398
+        ],
+        [
+          76.7,
+          430
+        ]
+      ]
+    }
+  },
+  "weakcase": {
+    "name": "Học viên A",
+    "note": "Số liệu đọc từ 3 phiếu điểm API 570 thật của một học viên (đã ẩn danh: bỏ tên, ngày, mã xác nhận). Giá trị mỗi mảng là vị trí chấm trên thanh của phiếu điểm, đo bằng máy (0 = đầu trái, 100 = đầu phải), sai số khoảng ±3.",
+    "attempts": [
+      {
+        "label": "Lần 1",
+        "gap": "",
+        "scaled": 366,
+        "dom": [
+          59,
+          76,
+          65,
+          54,
+          28,
+          34,
+          58,
+          73,
+          52,
+          65,
+          52
+        ]
+      },
+      {
+        "label": "Lần 2",
+        "gap": "sau khoảng 3,5 tháng",
+        "scaled": 381,
+        "dom": [
+          59,
+          77,
+          69,
+          53,
+          40,
+          66,
+          58,
+          73,
+          52,
+          65,
+          41
+        ]
+      },
+      {
+        "label": "Lần 3",
+        "gap": "sau khoảng 8,5 tháng",
+        "scaled": 398,
+        "dom": [
+          84,
+          52,
+          46,
+          60,
+          64,
+          69,
+          76,
+          62,
+          98,
+          80,
+          41
         ]
       }
     ]
