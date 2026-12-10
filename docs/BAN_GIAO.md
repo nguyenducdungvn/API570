@@ -12,7 +12,9 @@
 
 | Chương | Nội dung | BOK | Trạng thái |
 |---|---|---|---|
-| M0 | Định hướng kỳ thi API ICP và cách học | Chung | Kế hoạch |
+| **M0** | **Định hướng kỳ thi API ICP và cách học** | **Chung** | **Đã kiểm tra 2/2 bài, 34 câu** |
+| M0.1 | Kỳ thi, BOK, Effectivity Sheet 2/2027–6/2027 | Chung | Đã kiểm tra |
+| M0.2 | Lộ trình học, đóng/mở sách, dùng website, chiến lược phòng thi | Chung | Đã kiểm tra |
 | **M1** | **API 570: phạm vi, định nghĩa, tổ chức, kế hoạch kiểm tra, RBI** | **IV** | **Đã kiểm tra, chờ duyệt** |
 | M1.1 | Phạm vi áp dụng (§1) | IV | Đã kiểm tra |
 | M1.2 | Thuật ngữ cốt lõi (§3) | IV | Đã kiểm tra |
@@ -130,3 +132,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12 (M11):** xong M11 (RP 576-2024 phần thi §5, 6.1–6.5, §7 và RP 578-2023: 5 bài, 172 câu, máy tính `rp576-calc`; xem `BAO_CAO_KIEM_TRA_M11.md`). Tiếp theo: M12 (PCC-2), M0.
 
 **Cập nhật 10/12 (M12):** xong M12 (ASME PCC-2–2022: 6 bài phủ 12 Article BOK, 149 câu, máy tính `pcc2-calc` 6 chế độ; xem `BAO_CAO_KIEM_TRA_M12.md`). Bản PCC-2 trong thư mục đúng bản Effectivity 2027. Tiếp theo: M0 (định hướng kỳ thi), M13 (thi thử).
+
+**Cập nhật 10/12 (M0):** xong M0 (2 bài, 34 câu; xem `BAO_CAO_KIEM_TRA_M0.md`). Số liệu cấu trúc đề, điều kiện dự thi lấy từ khung chương trình PHATECO, cần kiểm chứng với Candidate Handbook trên api.org/ICP. Đã xong M0–M12 (67 bài, 1 370 câu). Còn lại: M13 (ôn tổng hợp, đề thi thử 170 câu); bổ sung ASME V Article 10 và SE-797 cho M8.5, M8.6.

@@ -1,0 +1,988 @@
+[
+ {
+  "id": "M0-Q001",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 1,
+  "stem": "Exam questions are based only on:",
+  "stem_vi": "Câu hỏi thi chỉ dựa trên:",
+  "options": [
+   "the BOK references in the editions on the effectivity sheet",
+   "any API or ASME standard on piping",
+   "the latest edition of each referenced code published at exam time",
+   "the editions used by local jurisdictions"
+  ],
+  "options_vi": [
+   "tài liệu BOK theo phiên bản trong Effectivity Sheet",
+   "bất kỳ tiêu chuẩn API, ASME nào về ống",
+   "bản mới nhất của mỗi bộ luật được ban hành vào lúc thi",
+   "bản mà cơ quan quản lý địa phương dùng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK: chỉ tài liệu BOK, đúng phiên bản trong Effectivity Sheet.",
+  "ref": "API 570 BOK 2027 Introduction",
+  "verify": false
+ },
+ {
+  "id": "M0-Q002",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "When the BOK cites a paragraph as an example (e.g. API 570 7.1.2), this means:",
+  "stem_vi": "Khi BOK nêu một điều khoản làm ví dụ (như API 570 7.1.2), nghĩa là:",
+  "options": [
+   "the paragraph is open-book only",
+   "it shows where the item is; other paragraphs are not excluded",
+   "only that paragraph may be tested; the rest of the section is excluded",
+   "that paragraph is excluded from the exam"
+  ],
+  "options_vi": [
+   "điều khoản đó chỉ thi mở sách",
+   "chỉ chỗ có nội dung đó; các điều khác không bị loại",
+   "chỉ điều khoản đó được thi; phần còn lại của mục bị loại",
+   "điều khoản đó bị loại khỏi đề"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK, phần giới thiệu.",
+  "ref": "API 570 BOK 2027 Introduction",
+  "verify": false
+ },
+ {
+  "id": "M0-Q003",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Where API 570 and B31.3 both give welding rules on the same subject:",
+  "stem_vi": "Khi API 570 và B31.3 cùng có quy tắc hàn cho một nội dung:",
+  "options": [
+   "the owner chooses either one freely",
+   "B31.3 takes precedence",
+   "API 570 takes precedence",
+   "the more conservative rule always applies"
+  ],
+  "options_vi": [
+   "chủ sở hữu tự chọn tuỳ ý",
+   "B31.3 được ưu tiên",
+   "API 570 được ưu tiên",
+   "luôn dùng quy tắc khắt khe hơn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK II.C.",
+  "ref": "API 570 BOK 2027 II.C",
+  "verify": false
+ },
+ {
+  "id": "M0-Q004",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Which B31.3 topic is excluded from the API 570 exam?",
+  "stem_vi": "Nội dung B31.3 nào bị loại khỏi đề API 570?",
+  "options": [
+   "302.3.4 weld joint quality factor",
+   "345.4 hydrostatic leak test",
+   "304.5.3 blanks",
+   "304.3 branch connections"
+  ],
+  "options_vi": [
+   "302.3.4 hệ số chất lượng mối hàn",
+   "345.4 thử rò thủy lực",
+   "304.5.3 tấm bịt",
+   "304.3 mối nối nhánh"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "BOK I.B.",
+  "ref": "API 570 BOK 2027 I.B",
+  "verify": false
+ },
+ {
+  "id": "M0-Q005",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Which B31.3 chapter is excluded?",
+  "stem_vi": "Chương nào của B31.3 bị loại?",
+  "options": [
+   "Chapter VIII, Category M fluid service",
+   "Chapter III, materials",
+   "Chapter VI, inspection and testing",
+   "Chapter V, fabrication, assembly and erection"
+  ],
+  "options_vi": [
+   "Chương VIII, môi chất Category M",
+   "Chương III, vật liệu",
+   "Chương VI, kiểm tra và thử",
+   "Chương V, chế tạo, lắp ráp và lắp dựng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK I.B.",
+  "ref": "API 570 BOK 2027 I.B",
+  "verify": false
+ },
+ {
+  "id": "M0-Q006",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Which B31.3 calculation IS in the API 570 BOK?",
+  "stem_vi": "Phép tính B31.3 nào CÓ trong BOK API 570?",
+  "options": [
+   "flexibility analysis per 319.4",
+   "thermal expansion from Table C-1",
+   "external pressure per 304.1.3",
+   "branch connection reinforcement per 304.3"
+  ],
+  "options_vi": [
+   "phân tích mềm dẻo theo 319.4",
+   "giãn nở nhiệt theo Table C-1",
+   "áp ngoài theo 304.1.3",
+   "gia cường mối nối nhánh theo 304.3"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK I.A.7.",
+  "ref": "API 570 BOK 2027 I.A.7",
+  "verify": false
+ },
+ {
+  "id": "M0-Q007",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Welding procedure review on the exam is limited to base metals:",
+  "stem_vi": "Rà soát quy trình hàn trong đề giới hạn kim loại gốc:",
+  "options": [
+   "P-No. 1 through 11",
+   "P-No. 1 and 8 only",
+   "P-No. 1, 3, 4, 5 and 8",
+   "P-No. 1, 4, 10H, 43 and 45"
+  ],
+  "options_vi": [
+   "P-No. 1 through 11",
+   "P-No. 1 and 8 only",
+   "P-No. 1, 3, 4, 5 and 8",
+   "P-No. 1, 4, 10H, 43 and 45"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK II.A(e).",
+  "ref": "API 570 BOK 2027 II.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q008",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "For the exam, the lower transformation temperature of P-No. 1, 3, 4 and 5 is taken as:",
+  "stem_vi": "Trong đề, nhiệt độ chuyển biến dưới của P-No. 1, 3, 4, 5 lấy bằng:",
+  "options": [
+   "1,600 °F (871 °C)",
+   "1,400 °F (760 °C)",
+   "1,100 °F (593 °C)",
+   "1,330 °F (720 °C)"
+  ],
+  "options_vi": [
+   "1,600 °F (871 °C)",
+   "1,400 °F (760 °C)",
+   "1,100 °F (593 °C)",
+   "1,330 °F (720 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "BOK II.A(h); trên là 1 600 °F.",
+  "ref": "API 570 BOK 2027 II.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q009",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Supplementary essential variables on the exam WPS/PQR:",
+  "stem_vi": "Biến số thiết yếu bổ sung trong WPS/PQR của đề:",
+  "options": [
+   "are not part of the WPS/PQR",
+   "are always included",
+   "apply only when impact testing is required",
+   "apply only to GTAW"
+  ],
+  "options_vi": [
+   "không có trong WPS/PQR",
+   "luôn có",
+   "chỉ áp dụng khi có yêu cầu thử va đập",
+   "chỉ áp dụng cho GTAW"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK II.A(b).",
+  "ref": "API 570 BOK 2027 II.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q010",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 1,
+  "stem": "The number of welding processes on one exam WPS, PQR or WPQ is at most:",
+  "stem_vi": "Số quá trình hàn tối đa trên một WPS, PQR, WPQ của đề:",
+  "options": [
+   "no limit",
+   "one",
+   "two",
+   "three"
+  ],
+  "options_vi": [
+   "no limit",
+   "one",
+   "two",
+   "three"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK II.A(a).",
+  "ref": "API 570 BOK 2027 II.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q011",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Which editorial item must the inspector still know for welding records?",
+  "stem_vi": "Mục \"hành chính\" nào thanh tra vẫn phải biết với hồ sơ hàn?",
+  "options": [
+   "the testing laboratory name",
+   "the company name and logo shown on the WPS",
+   "PQR and WPQ must be signed and dated",
+   "the WPS revision level"
+  ],
+  "options_vi": [
+   "tên phòng thí nghiệm",
+   "tên và logo công ty ghi trên WPS",
+   "PQR và WPQ phải ký và ghi ngày",
+   "số phiên bản WPS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK II, Note.",
+  "ref": "API 570 BOK 2027 II Note",
+  "verify": false
+ },
+ {
+  "id": "M0-Q012",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "Magnetic particle techniques covered on the exam:",
+  "stem_vi": "Kỹ thuật MT có trong đề:",
+  "options": [
+   "coil and central conductor only",
+   "wet fluorescent only",
+   "all Article 7 techniques",
+   "yoke and prod only"
+  ],
+  "options_vi": [
+   "chỉ cuộn dây và dây dẫn giữa",
+   "chỉ huỳnh quang ướt",
+   "mọi kỹ thuật Article 7",
+   "chỉ yoke và prod"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "BOK III.A.D.",
+  "ref": "API 570 BOK 2027 III.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q013",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 1,
+  "stem": "Calculation questions on the exam use:",
+  "stem_vi": "Câu tính toán trong đề dùng:",
+  "options": [
+   "both US customary and SI units",
+   "SI units only",
+   "US customary units only",
+   "whichever unit the candidate selects"
+  ],
+  "options_vi": [
+   "cả đơn vị Mỹ và SI",
+   "chỉ đơn vị SI",
+   "chỉ đơn vị Mỹ",
+   "đơn vị thí sinh tự chọn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK I.A Note.",
+  "ref": "API 570 BOK 2027 I.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q014",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 1,
+  "stem": "Calculation questions are oriented toward:",
+  "stem_vi": "Câu tính toán hướng vào:",
+  "options": [
+   "pipelines under B31.4",
+   "existing in-service piping",
+   "pressure vessels",
+   "new piping design and construction only"
+  ],
+  "options_vi": [
+   "đường ống dẫn theo B31.4",
+   "đường ống đang vận hành",
+   "bình áp lực",
+   "chỉ thiết kế và xây dựng ống mới"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK I.A.",
+  "ref": "API 570 BOK 2027 I.A",
+  "verify": false
+ },
+ {
+  "id": "M0-Q015",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "bok",
+  "diff": 2,
+  "stem": "The formulas for corrosion rate, remaining life and intervals may be:",
+  "stem_vi": "Công thức tốc độ ăn mòn, tuổi thọ còn lại, chu kỳ có thể:",
+  "options": [
+   "provided on a formula sheet",
+   "excluded",
+   "closed-book",
+   "open-book only"
+  ],
+  "options_vi": [
+   "cho sẵn trên tờ công thức",
+   "bị loại",
+   "thi đóng sách",
+   "chỉ thi mở sách"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK I.A.1.",
+  "ref": "API 570 BOK 2027 I.A.1",
+  "verify": false
+ },
+ {
+  "id": "M0-Q016",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of API 570 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản API 570 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "5th Edition with Addendum 2, 2026",
+   "4th Edition, February 2016",
+   "3rd Edition, November 2009",
+   "5th Edition, February 2024"
+  ],
+  "options_vi": [
+   "5th Edition with Addendum 2, 2026",
+   "4th Edition, February 2016",
+   "3rd Edition, November 2009",
+   "5th Edition, February 2024"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q017",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of API RP 571 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản API RP 571 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "3rd Edition, March 2020",
+   "4th Edition, March 2025",
+   "2nd Edition, April 2011",
+   "3rd Edition, March 2023"
+  ],
+  "options_vi": [
+   "3rd Edition, March 2020",
+   "4th Edition, March 2025",
+   "2nd Edition, April 2011",
+   "3rd Edition, March 2023"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q018",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of API RP 577 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản API RP 577 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "3rd Edition, October 2023",
+   "3rd Edition, October 2020",
+   "4th Edition, October 2025",
+   "2nd Edition, December 2013"
+  ],
+  "options_vi": [
+   "3rd Edition, October 2023",
+   "3rd Edition, October 2020",
+   "4th Edition, October 2025",
+   "2nd Edition, December 2013"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q019",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of ASME B16.5 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản ASME B16.5 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "2025 Edition",
+   "2017 Edition",
+   "2020 Edition",
+   "2013 Edition"
+  ],
+  "options_vi": [
+   "2025 Edition",
+   "2017 Edition",
+   "2020 Edition",
+   "2013 Edition"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q020",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of ASME B31.3 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản ASME B31.3 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "2022 Edition",
+   "2020 Edition",
+   "2018 Edition",
+   "2024 Edition"
+  ],
+  "options_vi": [
+   "2022 Edition",
+   "2020 Edition",
+   "2018 Edition",
+   "2024 Edition"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q021",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Effective edition of ASME PCC-2 for the February/June 2027 exams:",
+  "stem_vi": "Phiên bản ASME PCC-2 dùng cho kỳ thi 2/2027 và 6/2027:",
+  "options": [
+   "2022 Edition",
+   "2015 Edition",
+   "2025 Edition",
+   "2018 Edition"
+  ],
+  "options_vi": [
+   "2022 Edition",
+   "2015 Edition",
+   "2025 Edition",
+   "2018 Edition"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Effectivity Sheet 2/2027, 6/2027.",
+  "ref": "API 570 Effectivity Sheet 2027 list",
+  "verify": false
+ },
+ {
+  "id": "M0-Q022",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 1,
+  "stem": "Which RP 576 sections are on the exam?",
+  "stem_vi": "Các mục RP 576 nào được thi?",
+  "options": [
+   "4, 5 and 6 only",
+   "5, 6.1–6.5 and 7",
+   "6 and 7 only",
+   "entire document including annexes"
+  ],
+  "options_vi": [
+   "4, 5 and 6 only",
+   "5, 6.1–6.5 and 7",
+   "6 and 7 only",
+   "entire document including annexes"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Effectivity Sheet.",
+  "ref": "API 570 Effectivity Sheet 2027 RP 576",
+  "verify": false
+ },
+ {
+  "id": "M0-Q023",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 1,
+  "stem": "Section V Article 23 is tested for:",
+  "stem_vi": "Section V Article 23 được thi phần:",
+  "options": [
+   "SA materials only",
+   "all SE standards",
+   "SE-797 only",
+   "SE-213 and SE-797"
+  ],
+  "options_vi": [
+   "chỉ vật liệu SA",
+   "mọi tiêu chuẩn SE",
+   "chỉ SE-797",
+   "SE-213 và SE-797"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Effectivity Sheet.",
+  "ref": "API 570 Effectivity Sheet 2027 ASME V",
+  "verify": false
+ },
+ {
+  "id": "M0-Q024",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Which Section V Article is NOT on the API 570 exam?",
+  "stem_vi": "Article nào của Section V KHÔNG có trong đề API 570?",
+  "options": [
+   "Article 2, radiography",
+   "Article 10, leak testing including bubble test",
+   "Article 9, visual examination",
+   "Article 4, ultrasonic examination of welds"
+  ],
+  "options_vi": [
+   "Article 2, chụp ảnh phóng xạ",
+   "Article 10, thử rò gồm thử bọt",
+   "Article 9, kiểm tra bằng mắt",
+   "Article 4, siêu âm mối hàn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Effectivity Sheet: Art. 1, 2, 6, 7, 9, 10, 23.",
+  "ref": "API 570 Effectivity Sheet 2027 ASME V",
+  "verify": false
+ },
+ {
+  "id": "M0-Q025",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Which RP 571 damage mechanism is NOT on the API 570 exam?",
+  "stem_vi": "Cơ chế RP 571 nào KHÔNG có trong đề API 570?",
+  "options": [
+   "high temperature hydrogen attack",
+   "corrosion under insulation",
+   "chloride stress corrosion cracking",
+   "sulfidation"
+  ],
+  "options_vi": [
+   "tấn công hydro nhiệt độ cao",
+   "ăn mòn dưới bảo ôn",
+   "nứt ăn mòn ứng suất clorua",
+   "sunfua hoá"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Effectivity Sheet: 15 cơ chế.",
+  "ref": "API 570 Effectivity Sheet 2027 RP 571",
+  "verify": false
+ },
+ {
+  "id": "M0-Q026",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "How many PCC-2 Articles are listed for the exam?",
+  "stem_vi": "Có bao nhiêu Article PCC-2 trong đề?",
+  "options": [
+   "all Articles",
+   "12",
+   "8",
+   "15"
+  ],
+  "options_vi": [
+   "all Articles",
+   "12",
+   "8",
+   "15"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Effectivity Sheet: 101, 201, 206, 209, 210, 211, 212, 304, 305, 306, 501, 502.",
+  "ref": "API 570 Effectivity Sheet 2027 PCC-2",
+  "verify": false
+ },
+ {
+  "id": "M0-Q027",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 2,
+  "stem": "Which PCC-2 Article is NOT listed for the API 570 exam?",
+  "stem_vi": "Article PCC-2 nào KHÔNG có trong đề API 570?",
+  "options": [
+   "Article 502, NDE in lieu of pressure testing",
+   "Article 305, flange repair",
+   "Article 401, nonmetallic composite repair",
+   "Article 210, in-service welding"
+  ],
+  "options_vi": [
+   "Article 502, NDE thay cho thử áp",
+   "Article 305, sửa mặt bích",
+   "Article 401, sửa composite phi kim",
+   "Article 210, hàn khi vận hành"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Effectivity Sheet.",
+  "ref": "API 570 Effectivity Sheet 2027 PCC-2",
+  "verify": false
+ },
+ {
+  "id": "M0-Q028",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "eff",
+  "diff": 1,
+  "stem": "Section IX coverage on the exam:",
+  "stem_vi": "Phạm vi Section IX trong đề:",
+  "options": [
+   "welding, brazing and fusing",
+   "fusing of plastics only",
+   "brazing only",
+   "welding only, no brazing"
+  ],
+  "options_vi": [
+   "hàn, hàn vảy và hàn nóng chảy",
+   "chỉ hàn nhựa",
+   "chỉ hàn vảy",
+   "chỉ hàn, không hàn vảy"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Effectivity Sheet; BOK II.",
+  "ref": "API 570 Effectivity Sheet 2027 ASME IX",
+  "verify": false
+ },
+ {
+  "id": "M0-Q029",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "exam",
+  "diff": 1,
+  "stem": "The closed-book portion tests:",
+  "stem_vi": "Phần đóng sách kiểm tra:",
+  "options": [
+   "everyday working knowledge of API 570 and references",
+   "only B16.5 ratings",
+   "only calculations",
+   "detailed table lookups and dimensional data"
+  ],
+  "options_vi": [
+   "kiến thức làm việc hằng ngày về API 570 và tài liệu",
+   "chỉ định mức B16.5",
+   "chỉ tính toán",
+   "tra bảng chi tiết và số liệu kích thước"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK, phần giới thiệu.",
+  "ref": "API 570 BOK 2027 Introduction",
+  "verify": false
+ },
+ {
+  "id": "M0-Q030",
+  "lesson": "M0.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "exam",
+  "diff": 2,
+  "stem": "Unscored pretest questions on the exam (per course framework):",
+  "stem_vi": "Số câu pretest không tính điểm (theo khung khoá học):",
+  "options": [
+   "10",
+   "30",
+   "20",
+   "50"
+  ],
+  "options_vi": [
+   "10",
+   "30",
+   "20",
+   "50"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Khung PHATECO: 170 câu = 140 tính điểm + 30 pretest (cần kiểm chứng với Candidate Handbook).",
+  "ref": "API 570 BOK 2027 format",
+  "verify": true
+ },
+ {
+  "id": "M0-Q031",
+  "lesson": "M0.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "study",
+  "diff": 1,
+  "stem": "For the open-book portion, the most useful preparation is:",
+  "stem_vi": "Chuẩn bị hiệu quả nhất cho phần mở sách:",
+  "options": [
+   "bringing personal notes",
+   "memorizing every value in every code table",
+   "knowing where tables and paragraphs are",
+   "skipping calculations"
+  ],
+  "options_vi": [
+   "mang ghi chú cá nhân",
+   "thuộc lòng mọi giá trị trong mọi bảng",
+   "biết vị trí bảng và điều khoản",
+   "bỏ qua phần tính toán"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK: phần mở sách đòi hỏi biết tra thông tin chi tiết.",
+  "ref": "API 570 BOK 2027 Introduction",
+  "verify": false
+ },
+ {
+  "id": "M0-Q032",
+  "lesson": "M0.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "study",
+  "diff": 1,
+  "stem": "In a question containing \"EXCEPT\", the correct answer is:",
+  "stem_vi": "Câu có chữ \"EXCEPT\", đáp án đúng là:",
+  "options": [
+   "the first true statement",
+   "the longest statement",
+   "always the option \"all of the above\"",
+   "the statement that is not true"
+  ],
+  "options_vi": [
+   "phát biểu đúng đầu tiên",
+   "phát biểu dài nhất",
+   "luôn là phương án \"tất cả các ý trên\"",
+   "phát biểu không đúng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Kỹ năng làm bài.",
+  "ref": "API 570 BOK 2027 strategy",
+  "verify": false
+ },
+ {
+  "id": "M0-Q033",
+  "lesson": "M0.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "study",
+  "diff": 1,
+  "stem": "A common source of wrong-answer options in thickness calculations is:",
+  "stem_vi": "Nguồn phổ biến của phương án nhiễu trong câu tính chiều dày:",
+  "options": [
+   "forgetting the corrosion allowance",
+   "reading the table header",
+   "using the correct weld joint quality factor",
+   "checking units"
+  ],
+  "options_vi": [
+   "quên dư ăn mòn",
+   "đọc tiêu đề bảng",
+   "dùng đúng hệ số chất lượng mối hàn",
+   "kiểm tra đơn vị"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK I.A.3: cộng hoặc trừ dư ăn mòn theo đề.",
+  "ref": "API 570 BOK 2027 I.A.3",
+  "verify": false
+ },
+ {
+  "id": "M0-Q034",
+  "lesson": "M0.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "Chung",
+  "topic": "study",
+  "diff": 1,
+  "stem": "For in-service piping questions, when API 570 and B31.3 differ, the governing document is usually:",
+  "stem_vi": "Câu về ống đang vận hành, khi API 570 và B31.3 khác nhau, tài liệu chi phối thường là:",
+  "options": [
+   "ASME B31.3",
+   "API 570",
+   "API RP 574",
+   "ASME B16.5"
+  ],
+  "options_vi": [
+   "ASME B31.3",
+   "API 570",
+   "API RP 574",
+   "ASME B16.5"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK II.C; API 570 là bộ luật sau xây dựng.",
+  "ref": "API 570 BOK 2027 II.C",
+  "verify": false
+ }
+]
