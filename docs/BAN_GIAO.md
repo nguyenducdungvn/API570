@@ -49,7 +49,13 @@
 | M6.3 | PQR: phạm vi chiều dày, thử kéo, thử uốn (QW-451.1, QW-153, QW-163) | II | Đã kiểm tra |
 | M6.4 | WPQ: biến của thợ, phạm vi, RT/UT, hạn 6 tháng (QW-300, QW-452, QW-461.9) | II | Đã kiểm tra |
 | M6.5 | Bài tập soát một bộ WPS – PQR – WPQ có lỗi | II | Đã kiểm tra |
-| M7 | API RP 577 | II · V | Kế hoạch |
+| **M7** | **API RP 577: kiểm tra hàn và luyện kim** | **II · V** | **Đã kiểm tra (6/6 bài, 127 câu)** |
+| M7.1 | Quá trình hàn và ký hiệu que (§4, Annex A) | II | Đã kiểm tra |
+| M7.2 | Vật liệu hàn, quy trình, thợ hàn (§5–§7) | II | Đã kiểm tra |
+| M7.3 | Khuyết tật hàn và các phương pháp NDE (§8) | II · V | Đã kiểm tra |
+| M7.4 | Công tác kiểm tra hàn trước, trong, sau (§9) | II | Đã kiểm tra |
+| M7.5 | Luyện kim hàn, gia nhiệt, nhiệt luyện, độ cứng (§10) | II | Đã kiểm tra |
+| M7.6 | Hàn trên thiết bị đang vận hành, CDW, an toàn (§11, §12) | II | Đã kiểm tra |
 | M8 | ASME V | III | Kế hoạch |
 | M9 | API RP 571 | V | Kế hoạch |
 | M10 | API RP 574 | V | Kế hoạch |
@@ -82,3 +88,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 - Tài liệu tiêu chuẩn và bản trích chỉ nằm trên máy anh (D:\Cong-viec\02_Dao-tao-API\_md), không bao giờ đưa vào kho.
 
 **Cập nhật 10/12:** xong M6 (ASME IX-2025: 5 bài, 98 câu, máy tính `ix-calc` phạm vi PQR/WPQ; xem `BAO_CAO_KIEM_TRA_M6.md`). Đề 2027 dùng ASME IX 2023, bài ghi rõ điểm cần đối chiếu. Tiếp theo: M7 (RP 577), M8 (ASME V), M9–M12, M0.
+
+**Cập nhật 10/12 (M7):** xong M7 (API RP 577-2025: 6 bài, 127 câu, máy tính `rp577-calc` gồm CE, IQI, hot tap, độ cứng Table 11; xem `BAO_CAO_KIEM_TRA_M7.md`). Đề 2027 dùng RP 577 bản 2020. Tiếp theo: M8 (ASME V), M9–M12, M0.

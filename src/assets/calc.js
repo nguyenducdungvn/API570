@@ -253,6 +253,57 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+
+  // ---- API RP 577: đương lượng cacbon, IQI, hot tap, giới hạn độ cứng ----
+  SIMS['rp577-calc'] = function (el) {
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m">' +
+      '<option value="ce">Đương lượng cacbon CE (§10.8)</option><option value="iqi">Chọn IQI lỗ ASTM E94 và nguồn (§8.8, Table 7)</option>' +
+      '<option value="hot">Hot tap: lưu lượng và que hàn (§11.2)</option><option value="hb">Độ cứng Brinell trong lọc dầu (Table 11)</option></select></label>' +
+      '<div class="g ce" style="display:contents">' + field('C', 'C %', '0.22') + field('Mn', 'Mn %', '0.90') + field('Cr', 'Cr %', '0.10') + field('Mo', 'Mo %', '0.02') + field('V', 'V %', '0') + field('Ni', 'Ni %', '0.10') + field('Cu', 'Cu %', '0.15') + '</div>' +
+      '<div class="g iqi" style="display:contents">' + field('tb', 'Chiều dày thành (in.)', '0.432') + field('rf', 'Phần nhô mối hàn trong + ngoài (in.)', '0.06') + field('bk', 'Tấm/vòng lót (in.)', '0.125') + '</div>' +
+      '<div class="g hot" style="display:contents"><label><span>Môi chất</span><select name="fl"><option value="liq">Chất lỏng</option><option value="gas">Khí</option></select></label>' + field('v', 'Vận tốc dòng (ft/s)', '2.5') + field('ce2', 'CE của ống', '0.38') + field('wt', 'Chiều dày thành (in.)', '0.28') + '</div>' +
+      '<div class="g hb" style="display:contents"><label><span>Vật liệu</span><select name="mt"><option value="200">Thép cacbon</option><option value="225">C–½Mo</option><option value="225 ">1¼Cr–½Mo</option><option value="241">2¼Cr–1Mo</option><option value="241 ">5, 7, 9Cr–Mo</option><option value="241  ">12Cr</option></select></label>' + field('hv', 'Độ cứng đo được (HB)', '215') + '</div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    var IQ = [[0.25, 12, 0.025], [0.375, 15, 0.030], [0.5, 17, 0.035], [0.75, 20, 0.040], [1.0, 25, 0.050], [2.0, 30, 0.060]];
+    function go() {
+      var m = f.m.value, h = '';
+      el.querySelectorAll('.g').forEach(function (g) { g.style.display = g.classList.contains(m) ? 'contents' : 'none'; });
+      if (m === 'ce') {
+        var C = num(f, 'C'), Mn = num(f, 'Mn'), Cr = num(f, 'Cr'), Mo = num(f, 'Mo'), V = num(f, 'V'), Ni = num(f, 'Ni'), Cu = num(f, 'Cu');
+        var ce = C + Mn / 6 + (Cr + Mo + V) / 5 + (Ni + Cu) / 15;
+        var adv = ce < 0.35 ? 'thường <b>không cần gia nhiệt</b>' : (ce <= 0.55 ? 'thường <b>cần gia nhiệt</b>' : 'cần <b>gia nhiệt và PWHT</b>');
+        h = '<ol><li>CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15 = ' + r(C, 3) + ' + ' + r(Mn / 6, 4) + ' + ' + r((Cr + Mo + V) / 5, 4) + ' + ' + r((Ni + Cu) / 15, 4) + ' = <b>' + r(ce, 3) + '</b></li>' +
+          '<li>Theo RP 577: ' + adv + ' (ngưỡng 0,35 và 0,55; vẫn xét hydro, độ ẩm, chiều dày).</li>' +
+          '<li>Nếu hàn trên thiết bị đang vận hành: ' + (ce > 0.42 ? 'CE > 0,42 → dùng que <b>hydro cực thấp (H4)</b>' : 'CE ≤ 0,42 → que hydro thấp (E7016, E7018, E7048)') + '.</li></ol>';
+      } else if (m === 'iqi') {
+        var tb = num(f, 'tb'), rf = num(f, 'rf'), T = tb + rf, row = null;
+        for (var i = 0; i < IQ.length; i++) { if (T <= IQ[i][0]) { row = IQ[i]; break; } }
+        var src = [];
+        if (tb >= 0.25 && tb <= 3) src.push('Ir-192 (0,25–3 in.)');
+        if (tb >= 1.5 && tb <= 7) src.push('Co-60 (1,5–7 in.)');
+        h = '<ol><li>Chiều dày chọn IQI = thành + phần nhô = ' + r(tb, 3) + ' + ' + r(rf, 3) + ' = <b>' + r(T, 3) + ' in.</b> (không cộng tấm lót ' + r(num(f, 'bk'), 3) + ' in.)</li>' +
+          (row ? '<li>IQI lỗ ASTM E94: <b>No. ' + row[1] + '</b> (dày ' + r(row[1] / 1000, 3) + ' in.), lỗ cốt yếu <b>' + row[2] + ' in.</b></li>' : '<li class="warn">Ngoài bảng Table 7 (trên 2 in.).</li>') +
+          '<li>Nguồn đồng vị phù hợp theo chiều dày thép: <b>' + (src.length ? src.join(', ') : 'xem máy X quang hoặc Se-75') + '</b></li>' +
+          '<li>Độ đen qua IQI: 1,8–4,0 (tia X), 2,0–4,0 (gamma).</li></ol>';
+      } else if (m === 'hot') {
+        var liq = f.fl.value === 'liq', v = num(f, 'v'), ce2 = num(f, 'ce2'), wt = num(f, 'wt'), msg;
+        if (v < 1.3) msg = '<b>Thấp hơn 1,3 ft/s</b>: không đủ tản nhiệt, nguy cơ thủng và cháy → không nên hàn';
+        else if (liq && v > 4.0) msg = '<b>Cao hơn 4,0 ft/s</b> với chất lỏng: nguội quá nhanh, vùng hàn cứng → cần xem xét lại';
+        else msg = '<b>Trong khoảng chấp nhận</b> (' + (liq ? '1,3–4,0 ft/s với chất lỏng' : '≥ 1,3 ft/s với khí, không giới hạn trên nếu giữ được gia nhiệt') + ')';
+        h = '<ol><li>Lưu lượng: ' + msg + '.</li>' +
+          '<li>Que: ' + (ce2 > 0.42 ? '<b>hydro cực thấp EXXXX-H4</b> (CE > 0,42)' : '<b>hydro thấp</b> E7016/E7018/E7048') + '; que xenlulô chỉ cho lớp chân/lớp nóng nếu được chấp thuận (dễ thủng, nhiều hydro).</li>' +
+          '<li>Chiều dày ' + r(wt, 3) + ' in.: ' + (wt < 0.25 ? '<b>dưới ¼ in.</b> → nên làm <b>mẫu mô phỏng</b> kiểm tra độ ngấu' : 'từ ¼ in. trở lên; vẫn đo UT dọc đường hàn') + '.</li>' +
+          '<li>Gia nhiệt tối thiểu 70 °F (20 °C) để bù mất nhiệt.</li></ol>';
+      } else {
+        var lim = parseFloat(f.mt.value), hv = num(f, 'hv');
+        h = '<ol><li>Giới hạn Table 11: <b>' + lim + ' HB</b></li><li>Đo được ' + hv + ' HB → ' + (hv > lim ? '<b class="warn">vượt giới hạn</b>: thường cần PWHT (nguy cơ nứt do sunfua)' : '<b>đạt</b>') + '</li></ol>';
+      }
+      out.innerHTML = h + '<p class="small">Theo API RP 577 (bản 2025; đề 2027 dùng bản 2020). Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

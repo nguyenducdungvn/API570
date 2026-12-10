@@ -1,0 +1,3685 @@
+[
+ {
+  "id": "M7-Q001",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "Which welding process is described by RP 577 as the most widely used arc welding process?",
+  "stem_vi": "Quá trình nào được RP 577 mô tả là quá trình hàn hồ quang dùng rộng rãi nhất?",
+  "options": [
+   "SMAW",
+   "GMAW",
+   "GTAW",
+   "SAW"
+  ],
+  "options_vi": [
+   "SMAW",
+   "GMAW",
+   "GTAW",
+   "SAW"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.2.",
+  "ref": "API RP 577-2025 §4.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q002",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "An advantage of SMAW compared with other processes is that it is:",
+  "stem_vi": "Ưu điểm của SMAW so với quá trình khác là:",
+  "options": [
+   "free of slag",
+   "less sensitive to wind and draft",
+   "the highest deposition rate process",
+   "always performed with a CV power supply"
+  ],
+  "options_vi": [
+   "không có xỉ",
+   "ít nhạy với gió lùa",
+   "tốc độ đắp cao nhất",
+   "luôn dùng nguồn CV"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.2.",
+  "ref": "API RP 577-2025 §4.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q003",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "GTAW uses:",
+  "stem_vi": "GTAW dùng:",
+  "options": [
+   "a granular flux blanket",
+   "a continuously fed consumable wire",
+   "a nonconsumable tungsten electrode",
+   "a covered consumable electrode"
+  ],
+  "options_vi": [
+   "lớp thuốc hạt",
+   "dây nóng chảy cấp liên tục",
+   "điện cực vonfram không nóng chảy",
+   "que bọc nóng chảy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.3.",
+  "ref": "API RP 577-2025 §4.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q004",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "A limitation of GTAW is:",
+  "stem_vi": "Hạn chế của GTAW là:",
+  "options": [
+   "poor control of root penetration",
+   "heavy slag removal between passes",
+   "it cannot be used on thin sections because of excessive heat input",
+   "low tolerance for contaminants on filler or base metals"
+  ],
+  "options_vi": [
+   "khó kiểm soát ngấu chân",
+   "phải gõ xỉ nhiều giữa lớp",
+   "không dùng được cho chi tiết mỏng vì nhiệt đầu vào quá lớn",
+   "kém chịu bẩn trên que và vật liệu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.3.",
+  "ref": "API RP 577-2025 §4.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q005",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "Direct current GTAW is typically performed with:",
+  "stem_vi": "GTAW một chiều thường dùng:",
+  "options": [
+   "DCEN",
+   "DCEP",
+   "a CV power supply",
+   "AC only"
+  ],
+  "options_vi": [
+   "DCEN",
+   "DCEP",
+   "a CV power supply",
+   "AC only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.3.",
+  "ref": "API RP 577-2025 §4.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q006",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "GMAW employs which type of power supply?",
+  "stem_vi": "GMAW dùng loại nguồn nào?",
+  "options": [
+   "AC only",
+   "Constant voltage (CV)",
+   "Constant current (CC)",
+   "Capacitor discharge"
+  ],
+  "options_vi": [
+   "Chỉ xoay chiều",
+   "Áp không đổi (CV)",
+   "Dòng không đổi (CC)",
+   "Phóng tụ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q007",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 1,
+  "stem": "GMAW short-circuiting transfer is prone to:",
+  "stem_vi": "GMAW chuyển dịch ngắn mạch dễ bị:",
+  "options": [
+   "excessive penetration and burn-through when welding thin sheet metal",
+   "tungsten inclusions",
+   "lack of sidewall and interpass fusion on thick sections",
+   "slag inclusions between passes"
+  ],
+  "options_vi": [
+   "ngấu quá và cháy thủng khi hàn tấm mỏng",
+   "ngậm vonfram",
+   "không ngấu cạnh và giữa lớp ở chi tiết dày",
+   "ngậm xỉ giữa lớp"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q008",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 1,
+  "stem": "Because lack of fusion from GMAW-S is hard to detect with RT, the method generally employed is:",
+  "stem_vi": "Vì không ngấu do GMAW-S khó thấy bằng RT, phương pháp thường dùng là:",
+  "options": [
+   "MT",
+   "VT",
+   "PT",
+   "UT"
+  ],
+  "options_vi": [
+   "MT",
+   "VT",
+   "PT",
+   "UT"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q009",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 2,
+  "stem": "Typical shielding gas for GMAW short-circuiting transfer is:",
+  "stem_vi": "Khí bảo vệ điển hình cho GMAW ngắn mạch là:",
+  "options": [
+   "75 % Ar / 25 % CO2",
+   "100 % N2",
+   "100 % He",
+   "98 % Ar / 2 % O2"
+  ],
+  "options_vi": [
+   "75 % Ar / 25 % CO2",
+   "100 % N2",
+   "100 % He",
+   "98 % Ar / 2 % O2"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q010",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 2,
+  "stem": "Which GMAW transfer mode is considered the least desirable because of spatter, poor surface and cold lap?",
+  "stem_vi": "Dạng chuyển dịch GMAW nào bị coi là kém nhất do bắn tóe, bề mặt xấu, dính nguội?",
+  "options": [
+   "Short-circuiting",
+   "Globular",
+   "Spray",
+   "Pulsed"
+  ],
+  "options_vi": [
+   "Short-circuiting",
+   "Globular",
+   "Spray",
+   "Pulsed"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q011",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 2,
+  "stem": "Spray transfer may be difficult on materials thinner than:",
+  "stem_vi": "Chuyển dịch phun khó dùng cho vật liệu mỏng hơn:",
+  "options": [
+   "0.500 in. (13 mm)",
+   "0.125 in. (3 mm)",
+   "0.250 in. (6 mm)",
+   "1.0 in. (25 mm)"
+  ],
+  "options_vi": [
+   "0.500 in. (13 mm)",
+   "0.125 in. (3 mm)",
+   "0.250 in. (6 mm)",
+   "1.0 in. (25 mm)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.4.",
+  "ref": "API RP 577-2025 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q012",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "Which statement about FCAW is correct?",
+  "stem_vi": "Phát biểu nào đúng về FCAW?",
+  "options": [
+   "FCAW is less tolerant of air currents and drafts than GMAW in all field conditions",
+   "FCAW never requires backing for root passes",
+   "FCAW produces no slag",
+   "Self-shielded FCAW is typically not recommended for pressure-containing welds"
+  ],
+  "options_vi": [
+   "FCAW kém chịu gió lùa hơn GMAW trong mọi điều kiện hiện trường",
+   "FCAW không bao giờ cần lót chân",
+   "FCAW không tạo xỉ",
+   "FCAW tự bảo vệ thường không khuyên dùng cho mối hàn chịu áp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.5.",
+  "ref": "API RP 577-2025 §4.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q013",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "A limitation of SAW is that:",
+  "stem_vi": "Hạn chế của SAW là:",
+  "options": [
+   "the weld is not visible during welding",
+   "it requires a tungsten electrode",
+   "deposition rates are low",
+   "it is best suited to overhead field welds"
+  ],
+  "options_vi": [
+   "không nhìn thấy mối hàn khi hàn",
+   "cần điện cực vonfram",
+   "tốc độ đắp thấp",
+   "hợp nhất hàn trần ngoài hiện trường"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.6.",
+  "ref": "API RP 577-2025 §4.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q014",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 1,
+  "stem": "Stud arc welding is predominantly used in refineries for:",
+  "stem_vi": "Hàn đinh trong nhà máy lọc dầu chủ yếu để:",
+  "options": [
+   "nozzle-to-shell joints",
+   "insulation and refractory support pins",
+   "tube-to-tubesheet joints in shell-and-tube heat exchangers",
+   "pipe girth welds"
+  ],
+  "options_vi": [
+   "mối nối cổ ống với thân",
+   "đinh giữ bảo ôn và gạch chịu lửa",
+   "mối nối ống với mặt sàng trong thiết bị trao đổi nhiệt",
+   "mối hàn vòng ống"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.7.",
+  "ref": "API RP 577-2025 §4.7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q015",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "The nontransferred plasma arc (plasma spray) process is used for:",
+  "stem_vi": "Plasma hồ quang không chuyển (plasma spray) dùng để:",
+  "options": [
+   "hot tapping",
+   "root passes in pipe",
+   "surface coatings only",
+   "strength welds in thick plate"
+  ],
+  "options_vi": [
+   "khoan nóng",
+   "lớp chân ống",
+   "chỉ phủ bề mặt",
+   "mối hàn chịu lực tấm dày"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.8.",
+  "ref": "API RP 577-2025 §4.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q016",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "proc",
+  "diff": 2,
+  "stem": "A limitation of electrogas welding is:",
+  "stem_vi": "Hạn chế của hàn điện khí là:",
+  "options": [
+   "very low deposition rate",
+   "it can only be used in the overhead position",
+   "multiple passes are always required",
+   "low toughness"
+  ],
+  "options_vi": [
+   "tốc độ đắp rất thấp",
+   "chỉ dùng tư thế trần",
+   "luôn cần nhiều lượt",
+   "độ dai thấp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.9.",
+  "ref": "API RP 577-2025 §4.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q017",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "elec",
+  "diff": 1,
+  "stem": "In E7018, the \"70\" designates:",
+  "stem_vi": "Trong E7018, \"70\" chỉ:",
+  "options": [
+   "70 ksi minimum tensile strength of the weld metal",
+   "maximum welding current of 70 A per mm of electrode diameter",
+   "70 % iron powder",
+   "maximum preheat of 70 °F"
+  ],
+  "options_vi": [
+   "bền kéo tối thiểu kim loại hàn 70 ksi",
+   "dòng hàn tối đa 70 A cho mỗi mm đường kính que",
+   "70 % bột sắt",
+   "gia nhiệt tối đa 70 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 577-2025 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M7-Q018",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "elec",
+  "diff": 2,
+  "stem": "In E7018, the digit \"1\" (third digit) indicates the electrode is usable in:",
+  "stem_vi": "Trong E7018, chữ số \"1\" cho biết que dùng được ở:",
+  "options": [
+   "vertical-down only",
+   "all positions",
+   "flat and horizontal only",
+   "flat only"
+  ],
+  "options_vi": [
+   "vertical-down only",
+   "all positions",
+   "flat and horizontal only",
+   "flat only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 577-2025 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M7-Q019",
+  "lesson": "M7.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "elec",
+  "diff": 1,
+  "stem": "Low-hydrogen SMAW electrodes are identified by a final digit of:",
+  "stem_vi": "Que SMAW hydro thấp có chữ số cuối:",
+  "options": [
+   "4 or 7",
+   "2 or 3",
+   "5, 6 or 8",
+   "0 or 1"
+  ],
+  "options_vi": [
+   "4 or 7",
+   "2 or 3",
+   "5, 6 or 8",
+   "0 or 1"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.7.",
+  "ref": "API RP 577-2025 §5.7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q020",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "mat",
+  "diff": 1,
+  "stem": "F-Numbers group filler metals primarily on the basis of:",
+  "stem_vi": "F-No. gộp kim loại điền đầy chủ yếu theo:",
+  "options": [
+   "cost",
+   "chemical composition of the deposited weld metal and its strength",
+   "tensile strength",
+   "usability characteristics affecting welder ability"
+  ],
+  "options_vi": [
+   "giá thành",
+   "thành phần hoá học và độ bền của kim loại đắp",
+   "bền kéo",
+   "đặc tính sử dụng ảnh hưởng tay nghề thợ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.3.",
+  "ref": "API RP 577-2025 §5.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q021",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "mat",
+  "diff": 1,
+  "stem": "A-Numbers group steel filler metals on the basis of:",
+  "stem_vi": "A-No. gộp que thép theo:",
+  "options": [
+   "chemical composition of the deposited weld metal",
+   "coating type",
+   "the P-Number of the base metal on which the filler is used",
+   "usability"
+  ],
+  "options_vi": [
+   "thành phần hoá kim loại đắp",
+   "loại vỏ bọc",
+   "số P-No. của vật liệu cơ bản mà que được dùng để hàn",
+   "tính sử dụng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.5.",
+  "ref": "API RP 577-2025 §5.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q022",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "Which group of P-Numbers covers nickel and nickel-base alloys for welding?",
+  "stem_vi": "Dải P-No. nào cho niken và hợp kim niken khi hàn?",
+  "options": [
+   "P-No. 21 through 25",
+   "P-No. 41 through 47",
+   "P-No. 31 through 35",
+   "P-No. 51 through 53"
+  ],
+  "options_vi": [
+   "P-No. 21 through 25",
+   "P-No. 41 through 47",
+   "P-No. 31 through 35",
+   "P-No. 51 through 53"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 1.",
+  "ref": "API RP 577-2025 Table 1",
+  "verify": false
+ },
+ {
+  "id": "M7-Q023",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "mat",
+  "diff": 1,
+  "stem": "Low-hydrogen electrodes should be stored after opening:",
+  "stem_vi": "Que hydro thấp sau khi mở hộp nên cất:",
+  "options": [
+   "in a refrigerator",
+   "together with E6010 electrodes",
+   "in heated holding ovens, separate from cellulosic electrodes",
+   "in the open shop so that they equalize with the ambient temperature and humidity"
+  ],
+  "options_vi": [
+   "trong tủ lạnh",
+   "chung với que E6010",
+   "trong lò sấy giữ, tách riêng que xenlulô",
+   "để ngoài xưởng cho cân bằng với nhiệt độ và độ ẩm môi trường"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.7.",
+  "ref": "API RP 577-2025 §5.7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q024",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "Which is NOT listed by RP 577 as a filler metal selection consideration?",
+  "stem_vi": "Yếu tố nào KHÔNG được RP 577 nêu khi chọn kim loại điền đầy?",
+  "options": [
+   "Susceptibility to hot cracking",
+   "Dilution of alloying elements from base metal",
+   "Hardenability of filler metal",
+   "Electrode packaging color"
+  ],
+  "options_vi": [
+   "Nhạy nứt nóng",
+   "Pha loãng nguyên tố từ vật liệu",
+   "Khả năng tôi của que",
+   "Màu bao bì que"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.6.",
+  "ref": "API RP 577-2025 §5.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q025",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wps",
+  "diff": 2,
+  "stem": "According to RP 577, the PQR:",
+  "stem_vi": "Theo RP 577, PQR:",
+  "options": [
+   "should be available to the inspector but need not be available to the welder",
+   "may support only one WPS",
+   "must be certified by the testing laboratory",
+   "must be posted at the welder's station"
+  ],
+  "options_vi": [
+   "phải sẵn cho inspector nhưng không cần đưa thợ",
+   "chỉ hỗ trợ một WPS",
+   "phải do phòng thí nghiệm xác nhận",
+   "phải dán tại chỗ thợ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§6.3.",
+  "ref": "API RP 577-2025 §6.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q026",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wps",
+  "diff": 2,
+  "stem": "The third step of the RP 577 WPS/PQR review is to confirm that:",
+  "stem_vi": "Bước thứ ba khi soát WPS/PQR theo RP 577 là xác nhận:",
+  "options": [
+   "the WPS uses Form QW-482",
+   "the PQR essential variable values support the ranges on the WPS",
+   "the PQR was radiographed",
+   "the welder assigned to the job holds a current, unexpired WPQ for that process"
+  ],
+  "options_vi": [
+   "WPS dùng Form QW-482",
+   "giá trị biến cốt yếu PQR hỗ trợ phạm vi trên WPS",
+   "PQR đã chụp phim",
+   "thợ được giao việc có WPQ còn hiệu lực cho quá trình đó"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.4.",
+  "ref": "API RP 577-2025 §6.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q027",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wps",
+  "diff": 3,
+  "stem": "If nonessential variables are recorded on a PQR, they:",
+  "stem_vi": "Nếu biến không cốt yếu được ghi trên PQR thì chúng:",
+  "options": [
+   "invalidate the PQR",
+   "automatically become essential variables for every WPS that the PQR supports",
+   "must also be addressed in, and be within the ranges of, the WPS",
+   "may be ignored"
+  ],
+  "options_vi": [
+   "làm PQR mất hiệu lực",
+   "tự động trở thành biến thiết yếu cho mọi WPS mà PQR hỗ trợ",
+   "cũng phải có trên WPS và nằm trong phạm vi WPS",
+   "có thể bỏ qua"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.3.",
+  "ref": "API RP 577-2025 §6.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q028",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wpq",
+  "diff": 2,
+  "stem": "A welder qualified per one WPS is also qualified to weld per other WPSs:",
+  "stem_vi": "Thợ đạt theo một WPS cũng được hàn theo WPS khác:",
+  "options": [
+   "of any process",
+   "only after a written exam",
+   "only if every one of those WPS is supported by the same PQR and base metal",
+   "using the same process within the welder essential variable limits"
+  ],
+  "options_vi": [
+   "của mọi quá trình",
+   "chỉ sau khi thi viết",
+   "chỉ khi mọi WPS đó cùng dựa trên một PQR và cùng vật liệu cơ bản",
+   "cùng quá trình, trong giới hạn biến cốt yếu của thợ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§7.2.",
+  "ref": "API RP 577-2025 §7.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q029",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wpq",
+  "diff": 2,
+  "stem": "The \"two-for-one\" rule refers to:",
+  "stem_vi": "Quy tắc \"hai đổi một\" nói về:",
+  "options": [
+   "immediate retesting of a welder who failed a qualification test",
+   "qualifying two WPS with a single PQR when both use the same process",
+   "two preheat checks per weld",
+   "two inspectors for each RT"
+  ],
+  "options_vi": [
+   "thi lại ngay của thợ trượt sát hạch",
+   "đánh giá hai WPS bằng một PQR khi cùng quá trình hàn",
+   "hai lần đo gia nhiệt mỗi mối",
+   "hai inspector cho mỗi phim"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§7.6.",
+  "ref": "API RP 577-2025 §7.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q030",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wpq",
+  "diff": 2,
+  "stem": "A welder who qualified without backing is qualified to weld:",
+  "stem_vi": "Thợ thi không tấm lót được hàn:",
+  "options": [
+   "with backing only",
+   "with or without backing",
+   "only with consumable inserts",
+   "without backing only"
+  ],
+  "options_vi": [
+   "chỉ có lót",
+   "có hoặc không có lót",
+   "chỉ với vòng chèn",
+   "chỉ không lót"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§7.7.",
+  "ref": "API RP 577-2025 §7.7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q031",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wpq",
+  "diff": 3,
+  "stem": "Consumable inserts are an essential variable for welders only for:",
+  "stem_vi": "Vòng chèn là biến cốt yếu của thợ chỉ với:",
+  "options": [
+   "All processes",
+   "SAW and GMAW",
+   "GTAW and PAW",
+   "SMAW"
+  ],
+  "options_vi": [
+   "All processes",
+   "SAW and GMAW",
+   "GTAW and PAW",
+   "SMAW"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§7.7.",
+  "ref": "API RP 577-2025 §7.7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q032",
+  "lesson": "M7.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wpq",
+  "diff": 2,
+  "stem": "A welder's qualification approval signature:",
+  "stem_vi": "Chữ ký chấp thuận chứng chỉ thợ:",
+  "options": [
+   "is given by the welder",
+   "is not required",
+   "may be delegated to the independent testing laboratory",
+   "cannot be delegated to another organization"
+  ],
+  "options_vi": [
+   "do thợ tự ký",
+   "không bắt buộc",
+   "có thể uỷ quyền cho phòng thí nghiệm độc lập",
+   "không được giao cho tổ chức khác"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§7.6.",
+  "ref": "API RP 577-2025 §7.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q033",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "nde",
+  "diff": 1,
+  "stem": "Which NDE method is best for detecting incomplete fusion?",
+  "stem_vi": "Phương pháp NDE nào tốt nhất phát hiện không ngấu?",
+  "options": [
+   "UT",
+   "RT",
+   "VT",
+   "PT"
+  ],
+  "options_vi": [
+   "UT",
+   "RT",
+   "VT",
+   "PT"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 5.",
+  "ref": "API RP 577-2025 Table 5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q034",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "nde",
+  "diff": 2,
+  "stem": "Per Table 5, RT is an applicable method for:",
+  "stem_vi": "Theo Table 5, RT áp dụng tốt cho:",
+  "options": [
+   "overlap",
+   "porosity and slag inclusions",
+   "incomplete fusion",
+   "laminations"
+  ],
+  "options_vi": [
+   "overlap",
+   "porosity and slag inclusions",
+   "incomplete fusion",
+   "laminations"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 5.",
+  "ref": "API RP 577-2025 Table 5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q035",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "nde",
+  "diff": 2,
+  "stem": "Laminations in plate are best detected by:",
+  "stem_vi": "Tách lớp trong tấm phát hiện tốt nhất bằng:",
+  "options": [
+   "RT",
+   "MT on the plate surface",
+   "straight-beam UT",
+   "VT of the plate surface"
+  ],
+  "options_vi": [
+   "RT",
+   "MT trên mặt tấm",
+   "UT đầu dò thẳng",
+   "VT bề mặt tấm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 5; §8.9.",
+  "ref": "API RP 577-2025 Table 5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q036",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "For direct visual examination, the eye should be within:",
+  "stem_vi": "Khi VT trực tiếp, mắt phải cách bề mặt:",
+  "options": [
+   "2 in. to 6 in. at 90° only",
+   "24 in. to 48 in. at any angle",
+   "12 in. to 36 in. at an angle not less than 45°",
+   "6 in. to 24 in. at an angle not less than 30°"
+  ],
+  "options_vi": [
+   "2 đến 6 in., chỉ 90°",
+   "24 đến 48 in., góc bất kỳ",
+   "12 in. đến 36 in., góc không nhỏ hơn 45°",
+   "6 đến 24 in., góc không nhỏ hơn 30°"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.3.",
+  "ref": "API RP 577-2025 §8.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q037",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "Minimum illumination at the examination surface for VT (ASME V Art. 9) is:",
+  "stem_vi": "Chiếu sáng tối thiểu tại bề mặt VT (ASME V Art. 9):",
+  "options": [
+   "100 fc (1000 lux)",
+   "50 fc (500 lux)",
+   "15 fc (150 lux)",
+   "200 fc (2000 lux)"
+  ],
+  "options_vi": [
+   "100 fc (1000 lux)",
+   "50 fc (500 lux)",
+   "15 fc (150 lux)",
+   "200 fc (2000 lux)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.3.",
+  "ref": "API RP 577-2025 §8.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q038",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "vt",
+  "diff": 1,
+  "stem": "VT personnel must document a J-1 Jaeger vision test:",
+  "stem_vi": "Nhân viên VT phải có kết quả thử thị lực Jaeger J-1:",
+  "options": [
+   "every 6 months",
+   "annually",
+   "every 3 years",
+   "once at certification"
+  ],
+  "options_vi": [
+   "every 6 months",
+   "annually",
+   "every 3 years",
+   "once at certification"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.3.",
+  "ref": "API RP 577-2025 §8.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q039",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "vt",
+  "diff": 2,
+  "stem": "Which tool measures internal misalignment after fit-up?",
+  "stem_vi": "Dụng cụ nào đo lệch mép trong sau khi lắp ghép?",
+  "options": [
+   "Skew-T fillet gauge",
+   "Pie gauge",
+   "Hi-lo welding gauge",
+   "Feeler gauge"
+  ],
+  "options_vi": [
+   "Dưỡng góc Skew-T",
+   "Dưỡng bánh",
+   "Dưỡng hi-lo",
+   "Thước lá"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.3.",
+  "ref": "API RP 577-2025 §8.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q040",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "mt",
+  "diff": 1,
+  "stem": "MT is limited to:",
+  "stem_vi": "MT chỉ dùng cho:",
+  "options": [
+   "austenitic stainless steels",
+   "aluminum alloys",
+   "nonmetallic materials",
+   "ferromagnetic materials"
+  ],
+  "options_vi": [
+   "inox austenit",
+   "hợp kim nhôm",
+   "vật liệu phi kim",
+   "vật liệu sắt từ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.4.",
+  "ref": "API RP 577-2025 §8.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q041",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "A pie gauge in MT is used to:",
+  "stem_vi": "Dưỡng bánh trong MT dùng để:",
+  "options": [
+   "indicate the direction of the magnetic flux",
+   "demagnetize the part",
+   "calibrate the blacklight",
+   "measure the particle concentration of the wet bath suspension"
+  ],
+  "options_vi": [
+   "chỉ hướng từ thông",
+   "khử từ chi tiết",
+   "hiệu chuẩn đèn UV",
+   "đo nồng độ hạt từ trong dung dịch huyền phù"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.4.",
+  "ref": "API RP 577-2025 §8.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q042",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "mt",
+  "diff": 2,
+  "stem": "ASME V Article 7 requires MT examinations to be performed:",
+  "stem_vi": "ASME V Art. 7 yêu cầu MT thực hiện:",
+  "options": [
+   "once along the weld axis",
+   "twice, with the lines of flux approximately perpendicular",
+   "only with fluorescent particles",
+   "only after PWHT, with the yoke placed along the weld axis"
+  ],
+  "options_vi": [
+   "một lần dọc trục mối hàn",
+   "hai lần, đường sức từ gần vuông góc nhau",
+   "chỉ bằng bột huỳnh quang",
+   "chỉ sau PWHT, đặt gông dọc trục mối hàn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.4.",
+  "ref": "API RP 577-2025 §8.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q043",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Standard liquid penetrant systems are limited to a maximum surface temperature of:",
+  "stem_vi": "Hệ thẩm thấu tiêu chuẩn giới hạn nhiệt độ bề mặt tối đa:",
+  "options": [
+   "350 °F (177 °C)",
+   "100 °F (38 °C)",
+   "125 °F (52 °C)",
+   "200 °F (93 °C)"
+  ],
+  "options_vi": [
+   "350 °F (177 °C)",
+   "100 °F (38 °C)",
+   "125 °F (52 °C)",
+   "200 °F (93 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.6.",
+  "ref": "API RP 577-2025 §8.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q044",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Which is NOT one of the three penetrant systems?",
+  "stem_vi": "Đâu KHÔNG phải một trong ba hệ thẩm thấu?",
+  "options": [
+   "Solvent removable",
+   "Post emulsifiable",
+   "Water washable",
+   "Magnetically removable"
+  ],
+  "options_vi": [
+   "Solvent removable",
+   "Post emulsifiable",
+   "Water washable",
+   "Magnetically removable"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.6.",
+  "ref": "API RP 577-2025 §8.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q045",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "The principle by which penetrant enters a discontinuity is:",
+  "stem_vi": "Nguyên lý chất thấm đi vào khuyết tật:",
+  "options": [
+   "capillary action",
+   "electrostatic charge",
+   "magnetic attraction",
+   "gravity only"
+  ],
+  "options_vi": [
+   "capillary action",
+   "electrostatic charge",
+   "magnetic attraction",
+   "gravity only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.6.",
+  "ref": "API RP 577-2025 §8.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q046",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "acfm",
+  "diff": 2,
+  "stem": "ACFM can be used at elevated temperatures up to about:",
+  "stem_vi": "ACFM dùng được ở nhiệt độ tới khoảng:",
+  "options": [
+   "125 °F (52 °C)",
+   "900 °F (480 °C)",
+   "350 °F (177 °C)",
+   "1500 °F (815 °C)"
+  ],
+  "options_vi": [
+   "125 °F (52 °C)",
+   "900 °F (480 °C)",
+   "350 °F (177 °C)",
+   "1500 °F (815 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.5.",
+  "ref": "API RP 577-2025 §8.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q047",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "RT film interpretation shall be performed by personnel certified at a minimum to:",
+  "stem_vi": "Giải đoán phim RT phải do người có tối thiểu:",
+  "options": [
+   "ASNT Level I",
+   "API 570 certification",
+   "ASNT Level II",
+   "ASNT Level III"
+  ],
+  "options_vi": [
+   "ASNT Level I",
+   "API 570 certification",
+   "ASNT Level II",
+   "ASNT Level III"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q048",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "IQIs are used in radiography to:",
+  "stem_vi": "IQI trong chụp phim dùng để:",
+  "options": [
+   "determine film density",
+   "detect backscatter",
+   "measure the actual size and depth of imperfections in the weld",
+   "establish the quality level (sensitivity) of the technique"
+  ],
+  "options_vi": [
+   "đo độ đen phim",
+   "phát hiện tán xạ ngược",
+   "đo kích thước và chiều sâu thực của khuyết tật trong mối hàn",
+   "xác lập mức chất lượng (độ nhạy) của kỹ thuật"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q049",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "When selecting an IQI, the thickness of a backing ring is:",
+  "stem_vi": "Khi chọn IQI, chiều dày vòng lót:",
+  "options": [
+   "not considered",
+   "used instead of the reinforcement",
+   "doubled",
+   "added to the wall thickness"
+  ],
+  "options_vi": [
+   "not considered",
+   "used instead of the reinforcement",
+   "doubled",
+   "added to the wall thickness"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q050",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Per RP 577 Table 7 (ASTM E94), a weld thickness of 0.2 in. (including reinforcement) requires hole-type IQI:",
+  "stem_vi": "Theo Table 7 (ASTM E94), mối hàn dày 0,2 in. (gồm phần nhô) cần IQI lỗ:",
+  "options": [
+   "No. 17, essential hole 0.035 in.",
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in."
+  ],
+  "options_vi": [
+   "No. 17, essential hole 0.035 in.",
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 7.",
+  "ref": "API RP 577-2025 Table 7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q051",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Per RP 577 Table 7 (ASTM E94), a weld thickness of 0.312 in. (including reinforcement) requires hole-type IQI:",
+  "stem_vi": "Theo Table 7 (ASTM E94), mối hàn dày 0,312 in. (gồm phần nhô) cần IQI lỗ:",
+  "options": [
+   "No. 12, essential hole 0.025 in.",
+   "No. 17, essential hole 0.035 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in."
+  ],
+  "options_vi": [
+   "No. 12, essential hole 0.025 in.",
+   "No. 17, essential hole 0.035 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 7.",
+  "ref": "API RP 577-2025 Table 7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q052",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Per RP 577 Table 7 (ASTM E94), a weld thickness of 0.45 in. (including reinforcement) requires hole-type IQI:",
+  "stem_vi": "Theo Table 7 (ASTM E94), mối hàn dày 0,45 in. (gồm phần nhô) cần IQI lỗ:",
+  "options": [
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in.",
+   "No. 17, essential hole 0.035 in."
+  ],
+  "options_vi": [
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 20, essential hole 0.040 in.",
+   "No. 17, essential hole 0.035 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 7.",
+  "ref": "API RP 577-2025 Table 7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q053",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Per RP 577 Table 7 (ASTM E94), a weld thickness of 0.6 in. (including reinforcement) requires hole-type IQI:",
+  "stem_vi": "Theo Table 7 (ASTM E94), mối hàn dày 0,6 in. (gồm phần nhô) cần IQI lỗ:",
+  "options": [
+   "No. 20, essential hole 0.040 in.",
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 17, essential hole 0.035 in."
+  ],
+  "options_vi": [
+   "No. 20, essential hole 0.040 in.",
+   "No. 12, essential hole 0.025 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 17, essential hole 0.035 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 7.",
+  "ref": "API RP 577-2025 Table 7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q054",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "iqi",
+  "diff": 2,
+  "stem": "Per RP 577 Table 7 (ASTM E94), a weld thickness of 0.9 in. (including reinforcement) requires hole-type IQI:",
+  "stem_vi": "Theo Table 7 (ASTM E94), mối hàn dày 0,9 in. (gồm phần nhô) cần IQI lỗ:",
+  "options": [
+   "No. 17, essential hole 0.035 in.",
+   "No. 25, essential hole 0.050 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 12, essential hole 0.025 in."
+  ],
+  "options_vi": [
+   "No. 17, essential hole 0.035 in.",
+   "No. 25, essential hole 0.050 in.",
+   "No. 15, essential hole 0.030 in.",
+   "No. 12, essential hole 0.025 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 7.",
+  "ref": "API RP 577-2025 Table 7",
+  "verify": false
+ },
+ {
+  "id": "M7-Q055",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "Iridium 192 is normally used for steel in the thickness range:",
+  "stem_vi": "Ir-192 thường dùng cho thép dày:",
+  "options": [
+   "1.5 in. to 7 in.",
+   "0.06 in. to 0.5 in.",
+   "0.25 in. to 3 in.",
+   "3 in. to 9 in."
+  ],
+  "options_vi": [
+   "1.5 in. to 7 in.",
+   "0.06 in. to 0.5 in.",
+   "0.25 in. to 3 in.",
+   "3 in. to 9 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q056",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 1,
+  "stem": "Cobalt 60 is used for steel thickness of:",
+  "stem_vi": "Co-60 dùng cho thép dày:",
+  "options": [
+   "0.1 in. to 1 in.",
+   "0.25 in. to 3 in.",
+   "7 in. to 12 in.",
+   "1.5 in. to 7 in."
+  ],
+  "options_vi": [
+   "0.1 in. to 1 in.",
+   "0.25 in. to 3 in.",
+   "7 in. to 12 in.",
+   "1.5 in. to 7 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q057",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "Film density through the IQI for gamma-ray radiography should be within:",
+  "stem_vi": "Độ đen phim qua IQI với tia gamma nên trong khoảng:",
+  "options": [
+   "2.0 to 4.0 H&D",
+   "1.8 to 4.0 H&D",
+   "1.0 to 3.0 H&D",
+   "2.5 to 5.0 H&D"
+  ],
+  "options_vi": [
+   "2.0 to 4.0 H&D",
+   "1.8 to 4.0 H&D",
+   "1.0 to 3.0 H&D",
+   "2.5 to 5.0 H&D"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q058",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "A light image of the lead letter \"B\" on a radiograph indicates:",
+  "stem_vi": "Hình chữ \"B\" sáng trên phim cho biết:",
+  "options": [
+   "acceptable backscatter protection, so the film can be interpreted normally",
+   "excessive backscatter; the radiograph is unacceptable",
+   "the film was underdeveloped",
+   "the wrong IQI was used"
+  ],
+  "options_vi": [
+   "chống tán xạ ngược đạt, phim được giải đoán bình thường",
+   "tán xạ ngược quá mức; phim không chấp nhận",
+   "phim tráng thiếu",
+   "dùng sai IQI"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q059",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "For double-wall exposure, single-wall viewing of a circumferential weld, the minimum number of exposures is:",
+  "stem_vi": "Chụp hai thành – xem một thành mối hàn vòng cần tối thiểu bao nhiêu lần chụp?",
+  "options": [
+   "one",
+   "two, at 180°",
+   "three, at 120° to each other",
+   "four, at 90°"
+  ],
+  "options_vi": [
+   "một lần",
+   "hai lần, cách 180°",
+   "ba lần, cách nhau 120°",
+   "bốn lần, cách 90°"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q060",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "Double-wall exposure, double-wall viewing is permitted for components of:",
+  "stem_vi": "Chụp hai thành – xem hai thành được dùng cho:",
+  "options": [
+   "NPS 12 and larger",
+   "any diameter",
+   "NPS 6 and smaller",
+   "NPS 3 and smaller (OD 3.5 in. or less)"
+  ],
+  "options_vi": [
+   "NPS 12 trở lên",
+   "mọi đường kính",
+   "NPS 6 trở xuống",
+   "NPS 3 trở xuống (OD ≤ 3,5 in.)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.8.",
+  "ref": "API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q061",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "On a radiograph, a darker density band with straight parallel edges in the center of the weld is typical of:",
+  "stem_vi": "Trên phim, dải tối mép thẳng song song ở giữa mối hàn là đặc trưng của:",
+  "options": [
+   "incomplete penetration",
+   "tungsten inclusion",
+   "excessive penetration",
+   "transverse crack"
+  ],
+  "options_vi": [
+   "incomplete penetration",
+   "tungsten inclusion",
+   "excessive penetration",
+   "transverse crack"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Figure 35.",
+  "ref": "API RP 577-2025 Figure 35",
+  "verify": false
+ },
+ {
+  "id": "M7-Q062",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "Tungsten inclusions appear on a radiograph as:",
+  "stem_vi": "Ngậm vonfram trên phim trông như:",
+  "options": [
+   "darker elongated lines",
+   "irregular lighter (lower density) spots",
+   "feathery dark lines across the weld",
+   "a dark band at the weld center"
+  ],
+  "options_vi": [
+   "đường tối kéo dài",
+   "đốm sáng (độ đen thấp) không đều",
+   "đường tối mảnh ngang mối hàn",
+   "dải tối giữa mối hàn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Figure 45.",
+  "ref": "API RP 577-2025 Figure 45",
+  "verify": false
+ },
+ {
+  "id": "M7-Q063",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 3,
+  "stem": "Elongated slag (\"wagon tracks\") differs from lack of sidewall fusion on film because slag lines are:",
+  "stem_vi": "Xỉ dài (\"đường ray\") khác không ngấu cạnh trên phim vì đường xỉ:",
+  "options": [
+   "perfectly straight",
+   "always transverse to the weld",
+   "irregular in width and slightly winding",
+   "lighter than the weld"
+  ],
+  "options_vi": [
+   "thẳng tuyệt đối",
+   "luôn ngang mối hàn",
+   "rộng không đều và hơi uốn lượn",
+   "sáng hơn mối hàn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Figures 38–39.",
+  "ref": "API RP 577-2025 Figures 38–39",
+  "verify": false
+ },
+ {
+  "id": "M7-Q064",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "UT calibration system checks are required before and after an examination and also:",
+  "stem_vi": "Kiểm tra hệ thống UT bắt buộc trước, sau khi kiểm tra và cả:",
+  "options": [
+   "once per week",
+   "only when a defect is found",
+   "only at the start of each shift",
+   "with any change of search unit, cable or examiner, and at set intervals such as 4 h"
+  ],
+  "options_vi": [
+   "mỗi tuần một lần",
+   "chỉ khi thấy khuyết tật",
+   "chỉ đầu ca",
+   "khi đổi đầu dò, cáp, người kiểm tra và theo chu kỳ như 4 h"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q065",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "The calibration block temperature should be within what range of the part examined?",
+  "stem_vi": "Nhiệt độ mẫu chuẩn phải chênh với vật kiểm tra không quá:",
+  "options": [
+   "25 °F (14 °C)",
+   "50 °F (28 °C)",
+   "100 °F (55 °C)",
+   "10 °F (5 °C)"
+  ],
+  "options_vi": [
+   "25 °F (14 °C)",
+   "50 °F (28 °C)",
+   "100 °F (55 °C)",
+   "10 °F (5 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q066",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "If a UT system check fails, the examiner should:",
+  "stem_vi": "Nếu kiểm tra hệ thống UT không đạt, người kiểm tra phải:",
+  "options": [
+   "increase the gain by 6 dB",
+   "re-examine all areas tested since the last successful calibration",
+   "re-examine only the last weld",
+   "report the results as conditional until a new calibration block is obtained"
+  ],
+  "options_vi": [
+   "tăng gain 6 dB",
+   "kiểm tra lại mọi vùng từ lần hiệu chuẩn đạt gần nhất",
+   "chỉ kiểm tra lại mối cuối",
+   "ghi kết quả là có điều kiện cho đến khi có mẫu chuẩn mới"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q067",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Angle beam scanning should be performed at a gain of at least:",
+  "stem_vi": "Quét đầu dò góc nên ở gain tối thiểu:",
+  "options": [
+   "half the reference level",
+   "+14 dB above reference",
+   "two times (+6 dB) the reference level",
+   "the reference level"
+  ],
+  "options_vi": [
+   "một nửa mức chuẩn",
+   "+14 dB trên mức chuẩn",
+   "gấp đôi (+6 dB) mức chuẩn",
+   "bằng mức chuẩn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q068",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Each pass of the UT search unit should overlap the previous pass by at least:",
+  "stem_vi": "Mỗi lượt quét UT phải chồng lượt trước ít nhất:",
+  "options": [
+   "50 % of the transducer width",
+   "1 in.",
+   "25 % of the weld width",
+   "10 % of the transducer element dimension"
+  ],
+  "options_vi": [
+   "50 % bề rộng đầu dò",
+   "1 in.",
+   "25 % bề rộng mối hàn",
+   "10 % kích thước biến tử"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q069",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Which UT technique uses diffracted signals between a transmitter and receiver on opposite sides of the weld?",
+  "stem_vi": "Kỹ thuật UT nào dùng tín hiệu nhiễu xạ giữa đầu phát và đầu thu hai bên mối hàn?",
+  "options": [
+   "TOFD",
+   "Straight beam",
+   "6 dB drop",
+   "A-scan pulse echo"
+  ],
+  "options_vi": [
+   "TOFD",
+   "Straight beam",
+   "6 dB drop",
+   "A-scan pulse echo"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.9.",
+  "ref": "API RP 577-2025 §8.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q070",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hard",
+  "diff": 3,
+  "stem": "Per RP 577 (referencing RP 582), a hardness test of a repair weld HAZ typically consists of:",
+  "stem_vi": "Theo RP 577 (dẫn RP 582), một lần thử độ cứng HAZ mối sửa thường gồm:",
+  "options": [
+   "three impressions in the base metal only",
+   "five impressions in an area of about 1 in²",
+   "ten impressions spaced evenly along 6 in. of the weld and HAZ",
+   "one impression at the weld centerline"
+  ],
+  "options_vi": [
+   "ba vết đo chỉ ở vật liệu",
+   "năm vết đo trong khoảng 1 in²",
+   "mười vết đo cách đều dọc 6 in. mối hàn và HAZ",
+   "một vết đo giữa mối hàn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8.10.",
+  "ref": "API RP 577-2025 §8.10",
+  "verify": false
+ },
+ {
+  "id": "M7-Q071",
+  "lesson": "M7.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "Leak testing (LT):",
+  "stem_vi": "Thử kín (LT):",
+  "options": [
+   "replaces hydrostatic testing for piping when the owner-user approves it",
+   "is required after every weld pass",
+   "is not a substitute for hydrostatic or pneumatic testing",
+   "is only done with helium"
+  ],
+  "options_vi": [
+   "thay thế thử thuỷ lực cho đường ống khi chủ sở hữu chấp thuận",
+   "bắt buộc sau mỗi lớp hàn",
+   "không thay thế thử thuỷ lực hay khí nén",
+   "chỉ làm bằng heli"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.11.",
+  "ref": "API RP 577-2025 §8.11",
+  "verify": false
+ },
+ {
+  "id": "M7-Q072",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "insp",
+  "diff": 1,
+  "stem": "Welding inspection activities are separated into which three stages?",
+  "stem_vi": "Công tác kiểm tra hàn chia thành ba giai đoạn nào?",
+  "options": [
+   "VT, NDE and pressure test",
+   "Design, fabrication and operation",
+   "Procedure qualification, welder qualification and NDE",
+   "Prior to, during and upon completion of welding"
+  ],
+  "options_vi": [
+   "VT, NDE và thử áp",
+   "Thiết kế, chế tạo, vận hành",
+   "Đánh giá quy trình, đánh giá thợ và NDE",
+   "Trước, trong và sau khi hàn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.1.",
+  "ref": "API RP 577-2025 §9.1",
+  "verify": false
+ },
+ {
+  "id": "M7-Q073",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "insp",
+  "diff": 2,
+  "stem": "Which item is checked during welding rather than before welding?",
+  "stem_vi": "Mục nào kiểm tra trong khi hàn chứ không phải trước khi hàn?",
+  "options": [
+   "Interpass temperature",
+   "Bevel angle and root opening",
+   "Material test certifications",
+   "NDE examiner certifications"
+  ],
+  "options_vi": [
+   "Nhiệt độ giữa lớp",
+   "Góc vát và khe hở chân",
+   "Chứng chỉ vật liệu",
+   "Chứng chỉ nhân viên NDE"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.3.",
+  "ref": "API RP 577-2025 §9.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q074",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "insp",
+  "diff": 2,
+  "stem": "RP 577 identifies the primary element in determining heat input as:",
+  "stem_vi": "RP 577 nêu yếu tố chính quyết định năng lượng đường là:",
+  "options": [
+   "electrode diameter",
+   "travel speed",
+   "joint design",
+   "preheat temperature"
+  ],
+  "options_vi": [
+   "electrode diameter",
+   "travel speed",
+   "joint design",
+   "preheat temperature"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.3.",
+  "ref": "API RP 577-2025 §9.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q075",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "insp",
+  "diff": 2,
+  "stem": "Storage ovens for welding consumables should have:",
+  "stem_vi": "Lò sấy que hàn nên có:",
+  "options": [
+   "a humidity of at least 50 %",
+   "a lock controlled by the inspector and a written daily humidity log",
+   "a visible temperature indication and automatic heat control",
+   "a CO2 atmosphere"
+  ],
+  "options_vi": [
+   "độ ẩm ít nhất 50 %",
+   "khoá do kiểm tra viên giữ và sổ ghi độ ẩm hằng ngày",
+   "chỉ thị nhiệt độ nhìn thấy và điều khiển nhiệt tự động",
+   "môi trường CO2"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.2.",
+  "ref": "API RP 577-2025 §9.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q076",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "insp",
+  "diff": 2,
+  "stem": "Regarding NDE timing, RP 577 states NDE should be performed:",
+  "stem_vi": "Về thời điểm NDE, RP 577 nêu NDE nên làm:",
+  "options": [
+   "before the root pass",
+   "before any PWHT only",
+   "only at the pressure test",
+   "after final PWHT"
+  ],
+  "options_vi": [
+   "trước lớp chân",
+   "chỉ trước PWHT",
+   "chỉ khi thử áp",
+   "sau PWHT cuối cùng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.4.",
+  "ref": "API RP 577-2025 §9.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q077",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "Which is checked AFTER PWHT is completed?",
+  "stem_vi": "Mục nào kiểm tra SAU khi PWHT xong?",
+  "options": [
+   "Heating and cooling rates per the procedure",
+   "Thermocouples fastened properly",
+   "Temporary attachments removed",
+   "Machined surfaces protected"
+  ],
+  "options_vi": [
+   "Tốc độ nung và nguội theo quy trình",
+   "Can nhiệt gắn chắc",
+   "Gỡ chi tiết tạm",
+   "Bảo vệ mặt gia công"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.4.",
+  "ref": "API RP 577-2025 §9.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q078",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "During a pressure test, welds should be:",
+  "stem_vi": "Khi thử áp, mối hàn phải:",
+  "options": [
+   "covered with tape for identification",
+   "accessible and not covered with paint or insulation",
+   "insulated to stabilize the metal temperature during the hold period",
+   "painted to prevent corrosion"
+  ],
+  "options_vi": [
+   "dán băng để nhận diện",
+   "tiếp cận được, không bị sơn hay bảo ôn che",
+   "bọc bảo ôn để ổn định nhiệt độ kim loại trong thời gian giữ áp",
+   "sơn để chống gỉ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.4.",
+  "ref": "API RP 577-2025 §9.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q079",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rep",
+  "diff": 1,
+  "stem": "After a rejectable defect is removed, removal is typically verified by:",
+  "stem_vi": "Sau khi loại khuyết tật phải loại, việc loại hết thường xác nhận bằng:",
+  "options": [
+   "RT",
+   "a pressure test",
+   "PT or MT",
+   "hardness testing"
+  ],
+  "options_vi": [
+   "RT",
+   "a pressure test",
+   "PT or MT",
+   "hardness testing"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.5.",
+  "ref": "API RP 577-2025 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q080",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ndeq",
+  "diff": 2,
+  "stem": "In an owner-user NDE qualification test, candidates should detect, characterize and locate at least:",
+  "stem_vi": "Trong thi NDE do chủ sở hữu tổ chức, thí sinh phải phát hiện, mô tả, định vị ít nhất:",
+  "options": [
+   "50 % of the known flaws",
+   "100 % of the known flaws",
+   "90 % of the known flaws",
+   "80 % of the known flaws"
+  ],
+  "options_vi": [
+   "50 % khuyết tật",
+   "100 % khuyết tật",
+   "90 % khuyết tật",
+   "80 % khuyết tật đã biết"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9.6.",
+  "ref": "API RP 577-2025 §9.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q081",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ndeq",
+  "diff": 2,
+  "stem": "An owner-user NDE approval is typically valid for:",
+  "stem_vi": "Chấp thuận NDE do chủ sở hữu cấp thường có hiệu lực:",
+  "options": [
+   "3 years",
+   "1 year",
+   "6 months",
+   "5 years"
+  ],
+  "options_vi": [
+   "3 years",
+   "1 year",
+   "6 months",
+   "5 years"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9.6.",
+  "ref": "API RP 577-2025 §9.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q082",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ndeq",
+  "diff": 2,
+  "stem": "An owner-user NDE approval:",
+  "stem_vi": "Chấp thuận NDE của chủ sở hữu:",
+  "options": [
+   "is transferable to any refinery",
+   "is restricted to that owner-user and is not an API certification",
+   "replaces ASNT Level II certification for all examiners of that company",
+   "is issued by API"
+  ],
+  "options_vi": [
+   "dùng được ở mọi nhà máy",
+   "chỉ có giá trị với chủ sở hữu đó, không phải chứng chỉ API",
+   "thay chứng chỉ ASNT bậc II cho mọi kỹ thuật viên của công ty",
+   "do API cấp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.6.",
+  "ref": "API RP 577-2025 §9.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q083",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "term",
+  "diff": 2,
+  "stem": "Which statement is correct?",
+  "stem_vi": "Phát biểu nào đúng?",
+  "options": [
+   "An indication is always a crack",
+   "A flaw is always rejectable",
+   "A defect is always rejectable",
+   "A discontinuity is always a defect"
+  ],
+  "options_vi": [
+   "Indication luôn là vết nứt",
+   "Flaw luôn bị loại",
+   "Defect luôn bị loại",
+   "Discontinuity luôn là defect"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Tables 8–10.",
+  "ref": "API RP 577-2025 Tables 8–10",
+  "verify": false
+ },
+ {
+  "id": "M7-Q084",
+  "lesson": "M7.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "term",
+  "diff": 1,
+  "stem": "The response or evidence from the application of an NDE method is called:",
+  "stem_vi": "Phản hồi thu được khi áp dụng phương pháp NDE gọi là:",
+  "options": [
+   "a flaw",
+   "an imperfection",
+   "a defect",
+   "an indication"
+  ],
+  "options_vi": [
+   "a flaw",
+   "an imperfection",
+   "a defect",
+   "an indication"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 9.",
+  "ref": "API RP 577-2025 Table 9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q085",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "met",
+  "diff": 1,
+  "stem": "The HAZ is the portion of the base metal that:",
+  "stem_vi": "HAZ là phần kim loại cơ bản:",
+  "options": [
+   "has not melted but whose properties or microstructure were altered by welding heat",
+   "lies more than 2 in. from the weld",
+   "is removed by back-gouging",
+   "was melted and mixed with filler"
+  ],
+  "options_vi": [
+   "không chảy nhưng bị nhiệt hàn làm đổi tính chất hoặc cấu trúc",
+   "cách mối hàn hơn 2 in.",
+   "bị khoét mặt sau loại bỏ",
+   "đã chảy và trộn với que"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§10.2.",
+  "ref": "API RP 577-2025 §10.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q086",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "met",
+  "diff": 2,
+  "stem": "Finer grain size, which improves strength and toughness, is promoted by:",
+  "stem_vi": "Hạt nhỏ (bền và dai hơn) đạt được nhờ:",
+  "options": [
+   "higher heat input",
+   "faster cooling or lower heat input",
+   "higher interpass temperature",
+   "slower cooling in the furnace"
+  ],
+  "options_vi": [
+   "năng lượng đường cao hơn",
+   "nguội nhanh hơn hoặc năng lượng đường thấp hơn",
+   "nhiệt độ giữa lớp cao hơn",
+   "nguội chậm trong lò"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§10.2.",
+  "ref": "API RP 577-2025 §10.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q087",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "met",
+  "diff": 1,
+  "stem": "Which is a physical (not mechanical) property?",
+  "stem_vi": "Đâu là tính chất vật lý (không phải cơ học)?",
+  "options": [
+   "Toughness",
+   "Yield strength",
+   "Thermal conductivity",
+   "Hardness"
+  ],
+  "options_vi": [
+   "Toughness",
+   "Yield strength",
+   "Thermal conductivity",
+   "Hardness"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§10.3.",
+  "ref": "API RP 577-2025 §10.3",
+  "verify": false
+ },
+ {
+  "id": "M7-Q088",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "met",
+  "diff": 2,
+  "stem": "Design is generally based on which property, as the elastic/plastic limit?",
+  "stem_vi": "Thiết kế thường dựa trên tính chất nào, coi là giới hạn đàn hồi/dẻo?",
+  "options": [
+   "Elongation",
+   "Ultimate tensile strength",
+   "Hardness",
+   "Yield strength"
+  ],
+  "options_vi": [
+   "Elongation",
+   "Ultimate tensile strength",
+   "Hardness",
+   "Yield strength"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§10.4.",
+  "ref": "API RP 577-2025 §10.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q089",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "met",
+  "diff": 2,
+  "stem": "High hardness in an alloy steel weld or HAZ could indicate:",
+  "stem_vi": "Độ cứng cao ở mối hàn hoặc HAZ thép hợp kim có thể cho thấy:",
+  "options": [
+   "untempered martensite",
+   "full annealing",
+   "overtempering",
+   "excessive ferrite"
+  ],
+  "options_vi": [
+   "untempered martensite",
+   "full annealing",
+   "overtempering",
+   "excessive ferrite"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§10.4.",
+  "ref": "API RP 577-2025 §10.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q090",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "met",
+  "diff": 2,
+  "stem": "In Rockwell testing, the minor load is always:",
+  "stem_vi": "Trong thử Rockwell, tải phụ luôn là:",
+  "options": [
+   "100 kg",
+   "10 kg",
+   "150 kg",
+   "60 kg"
+  ],
+  "options_vi": [
+   "100 kg",
+   "10 kg",
+   "150 kg",
+   "60 kg"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§10.4.",
+  "ref": "API RP 577-2025 §10.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q091",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "pre",
+  "diff": 1,
+  "stem": "The primary purpose of preheating carbon and low-alloy steels is to:",
+  "stem_vi": "Mục đích chính của gia nhiệt thép cacbon và hợp kim thấp là:",
+  "options": [
+   "replace PWHT",
+   "increase weld metal hardness so that the joint resists wear in service",
+   "reduce the tendency for hydrogen-induced delayed cracking",
+   "increase deposition rate"
+  ],
+  "options_vi": [
+   "thay PWHT",
+   "tăng độ cứng kim loại hàn để mối nối chịu mài mòn khi vận hành",
+   "giảm xu hướng nứt chậm do hydro",
+   "tăng tốc độ đắp"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§10.5.",
+  "ref": "API RP 577-2025 §10.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q092",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pre",
+  "diff": 2,
+  "stem": "Preheat should extend on either side of the weld at least:",
+  "stem_vi": "Vùng gia nhiệt mỗi bên mối hàn ít nhất:",
+  "options": [
+   "½ in. (13 mm)",
+   "6 in. (150 mm) in all cases",
+   "one weld width only",
+   "2 in. (50 mm), and good practice is three times the weld width"
+  ],
+  "options_vi": [
+   "½ in. (13 mm)",
+   "6 in. (150 mm) mọi trường hợp",
+   "chỉ bằng một bề rộng mối hàn",
+   "2 in. (50 mm), thực hành tốt là 3 lần bề rộng mối hàn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§10.5.",
+  "ref": "API RP 577-2025 §10.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q093",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pre",
+  "diff": 2,
+  "stem": "When two metals with different preheat requirements are welded together:",
+  "stem_vi": "Khi hàn hai kim loại có yêu cầu gia nhiệt khác nhau:",
+  "options": [
+   "the higher preheat requirement typically governs",
+   "the average of the two preheat temperatures is used",
+   "no preheat is required",
+   "the lower preheat governs"
+  ],
+  "options_vi": [
+   "yêu cầu gia nhiệt cao hơn thường quyết định",
+   "dùng trung bình của hai nhiệt độ gia nhiệt",
+   "không cần gia nhiệt",
+   "lấy mức thấp hơn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§10.5.",
+  "ref": "API RP 577-2025 §10.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q094",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ht",
+  "diff": 2,
+  "stem": "Normalizing differs from full annealing in that the steel is:",
+  "stem_vi": "Thường hoá khác ủ hoàn toàn ở chỗ thép được:",
+  "options": [
+   "held for 24 h",
+   "cooled in still air rather than in the furnace",
+   "heated only below the lower transformation temperature",
+   "quenched in water"
+  ],
+  "options_vi": [
+   "giữ 24 h",
+   "nguội ngoài không khí tĩnh thay vì trong lò",
+   "chỉ nung dưới nhiệt độ chuyển biến dưới",
+   "tôi trong nước"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§10.6.",
+  "ref": "API RP 577-2025 §10.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q095",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ht",
+  "diff": 3,
+  "stem": "Hardenability is strongly affected by:",
+  "stem_vi": "Khả năng tôi chịu ảnh hưởng mạnh bởi:",
+  "options": [
+   "only the carbon content",
+   "the shielding gas",
+   "alloying elements such as Cr, Mo and V",
+   "the electrode diameter and the travel speed used for welding"
+  ],
+  "options_vi": [
+   "chỉ hàm lượng cacbon",
+   "khí bảo vệ",
+   "nguyên tố hợp kim như Cr, Mo, V",
+   "đường kính que và tốc độ hàn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§10.6.",
+  "ref": "API RP 577-2025 §10.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q096",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "ht",
+  "diff": 1,
+  "stem": "The primary reason for PWHT is to:",
+  "stem_vi": "Lý do chính của PWHT là:",
+  "options": [
+   "remove porosity",
+   "increase tensile strength",
+   "improve weld appearance",
+   "relieve residual stresses"
+  ],
+  "options_vi": [
+   "loại rỗ khí",
+   "tăng bền kéo",
+   "làm đẹp mối hàn",
+   "khử ứng suất dư"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§10.6.",
+  "ref": "API RP 577-2025 §10.6",
+  "verify": false
+ },
+ {
+  "id": "M7-Q097",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hb",
+  "diff": 2,
+  "stem": "A carbon steel weld in refinery service measures 215 HB. Per RP 577 Table 11 this is:",
+  "stem_vi": "Mối hàn carbon steel trong lọc dầu đo 215 HB. Theo Table 11 kết quả:",
+  "options": [
+   "Not acceptable",
+   "Acceptable",
+   "Not evaluated by hardness",
+   "Acceptable only if PWHT was performed"
+  ],
+  "options_vi": [
+   "Không chấp nhận",
+   "Chấp nhận",
+   "Không đánh giá bằng độ cứng",
+   "Chỉ chấp nhận nếu đã PWHT"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 11: carbon steel ≤ 200 HB.",
+  "ref": "API RP 577-2025 Table 11",
+  "verify": false
+ },
+ {
+  "id": "M7-Q098",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hb",
+  "diff": 2,
+  "stem": "A 2¼Cr–1Mo weld in refinery service measures 230 HB. Per RP 577 Table 11 this is:",
+  "stem_vi": "Mối hàn 2¼Cr–1Mo trong lọc dầu đo 230 HB. Theo Table 11 kết quả:",
+  "options": [
+   "Not evaluated by hardness",
+   "Acceptable",
+   "Not acceptable",
+   "Acceptable only if PWHT was performed"
+  ],
+  "options_vi": [
+   "Không đánh giá bằng độ cứng",
+   "Chấp nhận",
+   "Không chấp nhận",
+   "Chỉ chấp nhận nếu đã PWHT"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 11: 2¼Cr–1Mo ≤ 241 HB.",
+  "ref": "API RP 577-2025 Table 11",
+  "verify": false
+ },
+ {
+  "id": "M7-Q099",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hb",
+  "diff": 2,
+  "stem": "A 1¼Cr–½Mo weld in refinery service measures 236 HB. Per RP 577 Table 11 this is:",
+  "stem_vi": "Mối hàn 1¼Cr–½Mo trong lọc dầu đo 236 HB. Theo Table 11 kết quả:",
+  "options": [
+   "Acceptable only if PWHT was performed",
+   "Not evaluated by hardness",
+   "Not acceptable",
+   "Acceptable"
+  ],
+  "options_vi": [
+   "Chỉ chấp nhận nếu đã PWHT",
+   "Không đánh giá bằng độ cứng",
+   "Không chấp nhận",
+   "Chấp nhận"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 11: 1¼Cr–½Mo ≤ 225 HB.",
+  "ref": "API RP 577-2025 Table 11",
+  "verify": false
+ },
+ {
+  "id": "M7-Q100",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hb",
+  "diff": 2,
+  "stem": "A carbon steel weld in refinery service measures 195 HB. Per RP 577 Table 11 this is:",
+  "stem_vi": "Mối hàn carbon steel trong lọc dầu đo 195 HB. Theo Table 11 kết quả:",
+  "options": [
+   "Not acceptable",
+   "Acceptable only if PWHT was performed",
+   "Not evaluated by hardness",
+   "Acceptable"
+  ],
+  "options_vi": [
+   "Không chấp nhận",
+   "Chỉ chấp nhận nếu đã PWHT",
+   "Không đánh giá bằng độ cứng",
+   "Chấp nhận"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 11: carbon steel ≤ 200 HB.",
+  "ref": "API RP 577-2025 Table 11",
+  "verify": false
+ },
+ {
+  "id": "M7-Q101",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "Calculate CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 for C 0.2, Mn 0.8, Cr 0, Mo 0, V 0, Ni 0, Cu 0:",
+  "stem_vi": "Tính CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 với C 0.2, Mn 0.8, Cr 0, Mo 0, V 0, Ni 0, Cu 0:",
+  "options": [
+   "0.33",
+   "0.38",
+   "0.40",
+   "0.28"
+  ],
+  "options_vi": [
+   "0.33",
+   "0.38",
+   "0.40",
+   "0.28"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "CE = 0.333.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q102",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "Calculate CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 for C 0.25, Mn 1.2, Cr 0.2, Mo 0.05, V 0.02, Ni 0.2, Cu 0.2:",
+  "stem_vi": "Tính CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 với C 0.25, Mn 1.2, Cr 0.2, Mo 0.05, V 0.02, Ni 0.2, Cu 0.2:",
+  "options": [
+   "0.55",
+   "0.53",
+   "0.58",
+   "0.45"
+  ],
+  "options_vi": [
+   "0.55",
+   "0.53",
+   "0.58",
+   "0.45"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "CE = 0.531.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q103",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "Calculate CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 for C 0.18, Mn 0.6, Cr 0, Mo 0, V 0, Ni 0, Cu 0:",
+  "stem_vi": "Tính CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 với C 0.18, Mn 0.6, Cr 0, Mo 0, V 0, Ni 0, Cu 0:",
+  "options": [
+   "0.38",
+   "0.23",
+   "0.28",
+   "0.33"
+  ],
+  "options_vi": [
+   "0.38",
+   "0.23",
+   "0.28",
+   "0.33"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "CE = 0.280.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q104",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "Calculate CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 for C 0.3, Mn 1.4, Cr 0.3, Mo 0.1, V 0.05, Ni 0.3, Cu 0.3:",
+  "stem_vi": "Tính CE = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 với C 0.3, Mn 1.4, Cr 0.3, Mo 0.1, V 0.05, Ni 0.3, Cu 0.3:",
+  "options": [
+   "0.71",
+   "0.53",
+   "0.65",
+   "0.66"
+  ],
+  "options_vi": [
+   "0.71",
+   "0.53",
+   "0.65",
+   "0.66"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "CE = 0.663.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q105",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "A carbon steel has CE = 0.3. Per RP 577 guidance:",
+  "stem_vi": "Thép cacbon có CE = 0,3. Theo RP 577:",
+  "options": [
+   "No preheat typically required",
+   "Preheat usually required",
+   "Both preheat and PWHT required",
+   "PWHT only, without any preheat before welding"
+  ],
+  "options_vi": [
+   "Thường không cần gia nhiệt",
+   "Thường cần gia nhiệt",
+   "Cần cả gia nhiệt và PWHT",
+   "Chỉ PWHT, không gia nhiệt trước khi hàn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§10.8: < 0,35; 0,35–0,55; > 0,55.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q106",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "A carbon steel has CE = 0.45. Per RP 577 guidance:",
+  "stem_vi": "Thép cacbon có CE = 0,45. Theo RP 577:",
+  "options": [
+   "Both preheat and PWHT required",
+   "Preheat usually required",
+   "PWHT only, without any preheat before welding",
+   "No preheat typically required"
+  ],
+  "options_vi": [
+   "Cần cả gia nhiệt và PWHT",
+   "Thường cần gia nhiệt",
+   "Chỉ PWHT, không gia nhiệt trước khi hàn",
+   "Thường không cần gia nhiệt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§10.8: < 0,35; 0,35–0,55; > 0,55.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q107",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ce",
+  "diff": 2,
+  "stem": "A carbon steel has CE = 0.6. Per RP 577 guidance:",
+  "stem_vi": "Thép cacbon có CE = 0,6. Theo RP 577:",
+  "options": [
+   "PWHT only, without any preheat before welding",
+   "Preheat usually required",
+   "Both preheat and PWHT required",
+   "No preheat typically required"
+  ],
+  "options_vi": [
+   "Chỉ PWHT, không gia nhiệt trước khi hàn",
+   "Thường cần gia nhiệt",
+   "Cần cả gia nhiệt và PWHT",
+   "Thường không cần gia nhiệt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§10.8: < 0,35; 0,35–0,55; > 0,55.",
+  "ref": "API RP 577-2025 §10.8",
+  "verify": false
+ },
+ {
+  "id": "M7-Q108",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ss",
+  "diff": 2,
+  "stem": "Austenitic stainless steel welds require a minimum amount of delta ferrite to:",
+  "stem_vi": "Mối hàn inox austenit cần một lượng ferit delta tối thiểu để:",
+  "options": [
+   "reduce distortion",
+   "increase magnetic permeability so the weld can be examined by MT",
+   "improve sigma phase formation",
+   "resist hot (solidification) cracking"
+  ],
+  "options_vi": [
+   "giảm cong vênh",
+   "tăng độ từ thẩm để kiểm tra mối hàn bằng MT",
+   "tăng tạo pha sigma",
+   "chống nứt nóng (nứt đông đặc)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§10.9.",
+  "ref": "API RP 577-2025 §10.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q109",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ss",
+  "diff": 3,
+  "stem": "Compared with carbon steel, austenitic stainless steel has thermal conductivity about ___ and thermal expansion about ___:",
+  "stem_vi": "So với thép cacbon, inox austenit có độ dẫn nhiệt khoảng ___ và giãn nở khoảng ___:",
+  "options": [
+   "one-third; 30 % greater",
+   "the same; the same",
+   "one-half; 50 % less",
+   "three times; 30 % less"
+  ],
+  "options_vi": [
+   "một phần ba; lớn hơn 30 %",
+   "như nhau; như nhau",
+   "một nửa; nhỏ hơn 50 %",
+   "gấp ba; nhỏ hơn 30 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§10.9.",
+  "ref": "API RP 577-2025 §10.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q110",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ss",
+  "diff": 2,
+  "stem": "Chromium carbide precipitation (sensitization) in austenitic stainless HAZ occurs in the range:",
+  "stem_vi": "Tiết cacbit crôm (nhạy hoá) ở HAZ inox austenit xảy ra trong khoảng:",
+  "options": [
+   "125 °F to 400 °F (52 °C to 205 °C)",
+   "800 °F to 1650 °F (430 °C to 900 °C)",
+   "300 °F to 600 °F (150 °C to 315 °C)",
+   "1800 °F to 2100 °F (980 °C to 1150 °C)"
+  ],
+  "options_vi": [
+   "125 °F to 400 °F (52 °C to 205 °C)",
+   "800 °F to 1650 °F (430 °C to 900 °C)",
+   "300 °F to 600 °F (150 °C to 315 °C)",
+   "1800 °F to 2100 °F (980 °C to 1150 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§10.9.",
+  "ref": "API RP 577-2025 §10.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q111",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ss",
+  "diff": 2,
+  "stem": "Sensitization can be prevented by using:",
+  "stem_vi": "Có thể phòng nhạy hoá bằng cách dùng:",
+  "options": [
+   "Type 304H",
+   "slower cooling after welding through the 800–1650 °F range",
+   "Type 304L/316L or stabilized Types 321/347",
+   "higher carbon filler"
+  ],
+  "options_vi": [
+   "loại 304H",
+   "nguội chậm sau hàn qua dải 800–1650 °F",
+   "loại 304L/316L hoặc loại ổn định 321/347",
+   "que nhiều cacbon hơn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§10.9.",
+  "ref": "API RP 577-2025 §10.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q112",
+  "lesson": "M7.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ni",
+  "diff": 3,
+  "stem": "To help prevent hot cracking in nickel alloy welds:",
+  "stem_vi": "Để giúp tránh nứt nóng ở mối hàn hợp kim niken:",
+  "options": [
+   "use a high preheat",
+   "use a narrow bevel with thick land",
+   "increase heat input",
+   "minimize restraint and let the weld cool quickly; preheat is generally not used"
+  ],
+  "options_vi": [
+   "gia nhiệt cao",
+   "vát hẹp, mặt chân dày",
+   "tăng năng lượng đường",
+   "giảm ràng buộc, cho nguội nhanh; thường không gia nhiệt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§10.9.",
+  "ref": "API RP 577-2025 §10.9",
+  "verify": false
+ },
+ {
+  "id": "M7-Q113",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 1,
+  "stem": "The two primary concerns when welding on in-service piping are:",
+  "stem_vi": "Hai mối lo chính khi hàn trên ống đang vận hành:",
+  "options": [
+   "burn-through and cracking",
+   "porosity and slag",
+   "spatter and arc strikes",
+   "distortion of the run pipe and undercut"
+  ],
+  "options_vi": [
+   "thủng và nứt",
+   "rỗ và xỉ",
+   "bắn tóe và vết mồi hồ quang",
+   "biến dạng ống chính và cháy cạnh"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q114",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Extra-low-hydrogen consumables (H4) should be used for hot tapping carbon steel with CE greater than:",
+  "stem_vi": "Que hydro cực thấp (H4) nên dùng khi hot tap thép cacbon có CE lớn hơn:",
+  "options": [
+   "0.55 %",
+   "0.42 %",
+   "0.35 %",
+   "0.30 %"
+  ],
+  "options_vi": [
+   "0.55 %",
+   "0.42 %",
+   "0.35 %",
+   "0.30 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q115",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Minimum flow rate during in-service welding for liquid and gas is:",
+  "stem_vi": "Lưu lượng tối thiểu khi hàn trên thiết bị đang vận hành (lỏng và khí):",
+  "options": [
+   "0.5 ft/s (0.15 m/s)",
+   "10 ft/s (3 m/s)",
+   "1.3 ft/s (0.4 m/s)",
+   "4.0 ft/s (1.2 m/s)"
+  ],
+  "options_vi": [
+   "0.5 ft/s (0.15 m/s)",
+   "10 ft/s (3 m/s)",
+   "1.3 ft/s (0.4 m/s)",
+   "4.0 ft/s (1.2 m/s)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q116",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "For liquids, the upper limit of flow rate generally recommended during in-service welding is:",
+  "stem_vi": "Với chất lỏng, giới hạn trên của lưu lượng thường khuyên khi hàn:",
+  "options": [
+   "1.3 ft/s (0.4 m/s)",
+   "8 ft/s (2.4 m/s)",
+   "no upper limit",
+   "4.0 ft/s (1.2 m/s)"
+  ],
+  "options_vi": [
+   "1.3 ft/s (0.4 m/s)",
+   "8 ft/s (2.4 m/s)",
+   "no upper limit",
+   "4.0 ft/s (1.2 m/s)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q117",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Attachment welds on a storage tank containing liquid should be at least how far below the liquid level?",
+  "stem_vi": "Mối hàn gắn lên bồn chứa chất lỏng nên ở dưới mặt chất lỏng ít nhất:",
+  "options": [
+   "36 in. (900 mm)",
+   "12 in. (300 mm)",
+   "72 in. (1.8 m)",
+   "6 in. (150 mm)"
+  ],
+  "options_vi": [
+   "36 in. (900 mm)",
+   "12 in. (300 mm)",
+   "72 in. (1.8 m)",
+   "6 in. (150 mm)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q118",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Many users require mock-up weld coupons for in-service welding when wall thickness is less than:",
+  "stem_vi": "Nhiều đơn vị yêu cầu mẫu mô phỏng khi chiều dày thành nhỏ hơn:",
+  "options": [
+   "½ in. (13 mm)",
+   "¼ in. (6 mm)",
+   "⅛ in. (3 mm)",
+   "1 in. (25 mm)"
+  ],
+  "options_vi": [
+   "½ in. (13 mm)",
+   "¼ in. (6 mm)",
+   "⅛ in. (3 mm)",
+   "1 in. (25 mm)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q119",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Per Table 13, the hazard of hot tapping a chlorine line is that:",
+  "stem_vi": "Theo Table 13, nguy cơ hot tap đường clo là:",
+  "options": [
+   "exothermic decomposition",
+   "high temperature hydrogen attack of the carbon steel run pipe at the weld",
+   "carbon steel burns in the presence of chlorine and high heat",
+   "pyrophoric scale"
+  ],
+  "options_vi": [
+   "phân huỷ toả nhiệt",
+   "ăn mòn hydro nhiệt độ cao ở ống chính thép cacbon tại mối hàn",
+   "thép cacbon cháy trong clo ở nhiệt độ cao",
+   "cặn tự cháy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 13.",
+  "ref": "API RP 577-2025 Table 13",
+  "verify": false
+ },
+ {
+  "id": "M7-Q120",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 2,
+  "stem": "Buttering the run pipe before attaching a hot-tap nozzle is particularly recommended to prevent:",
+  "stem_vi": "Đắp đệm ống chính trước khi hàn cổ hot tap đặc biệt để phòng:",
+  "options": [
+   "porosity",
+   "undercut",
+   "arc blow",
+   "lamellar tearing"
+  ],
+  "options_vi": [
+   "porosity",
+   "undercut",
+   "arc blow",
+   "lamellar tearing"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q121",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "hot",
+  "diff": 3,
+  "stem": "For hot tap inspection, RP 577 states the required MT is generally provided by:",
+  "stem_vi": "Khi kiểm tra hot tap, RP 577 nêu MT thường đủ khi dùng:",
+  "options": [
+   "dry, color-contrast particles",
+   "wet fluorescent particles only",
+   "yoke with AC only and no particles",
+   "MT is not permitted"
+  ],
+  "options_vi": [
+   "bột khô màu tương phản",
+   "chỉ bột huỳnh quang ướt",
+   "gông AC không dùng bột",
+   "không được dùng MT"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§11.2.",
+  "ref": "API RP 577-2025 §11.2",
+  "verify": false
+ },
+ {
+  "id": "M7-Q122",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "caustic",
+  "diff": 2,
+  "stem": "Before welding in caustic service, the weld area should be cleaned for at least 6 in. with:",
+  "stem_vi": "Trước khi hàn trong môi trường xút, vùng hàn làm sạch ít nhất 6 in. bằng:",
+  "options": [
+   "acetone",
+   "a 5 % acetic acid solution, then water wash",
+   "a 10 % caustic solution followed by a hot water rinse",
+   "steam only"
+  ],
+  "options_vi": [
+   "axeton",
+   "dung dịch axit axetic 5 %, rồi rửa nước",
+   "dung dịch xút 10 % rồi tráng nước nóng",
+   "chỉ hơi nước"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§11.4.",
+  "ref": "API RP 577-2025 §11.4",
+  "verify": false
+ },
+ {
+  "id": "M7-Q123",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "cdw",
+  "diff": 2,
+  "stem": "Controlled deposition welding (CDW) in lieu of PWHT is limited to:",
+  "stem_vi": "Hàn đắp có kiểm soát (CDW) thay PWHT giới hạn cho:",
+  "options": [
+   "P-No. 8 and 4X",
+   "P-No. 1 through 5B",
+   "P-No. 1, 3 and 4",
+   "P-No. 1 only"
+  ],
+  "options_vi": [
+   "P-No. 8 and 4X",
+   "P-No. 1 through 5B",
+   "P-No. 1, 3 and 4",
+   "P-No. 1 only"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§11.5.",
+  "ref": "API RP 577-2025 §11.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q124",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "cdw",
+  "diff": 2,
+  "stem": "For CDW, electrodes and fillers must have a diffusible-hydrogen designator of:",
+  "stem_vi": "Với CDW, que/dây phải có ký hiệu hydro khuếch tán:",
+  "options": [
+   "H4 only",
+   "H16 or lower",
+   "no designator required",
+   "H8 or lower"
+  ],
+  "options_vi": [
+   "H4 only",
+   "H16 or lower",
+   "no designator required",
+   "H8 or lower"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§11.5.",
+  "ref": "API RP 577-2025 §11.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q125",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "cdw",
+  "diff": 3,
+  "stem": "For CDW by SMAW, after welding the weldment is held at:",
+  "stem_vi": "Với CDW bằng SMAW, sau khi hàn mối hàn được giữ ở:",
+  "options": [
+   "500 °F ± 50 °F for a minimum of 2 h",
+   "ambient temperature for 48 h before any NDE is performed",
+   "1100 °F for 1 h",
+   "200 °F for 30 min"
+  ],
+  "options_vi": [
+   "500 ± 50 °F tối thiểu 2 h",
+   "nhiệt độ môi trường 48 h trước khi làm NDE",
+   "1100 °F trong 1 h",
+   "200 °F trong 30 phút"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§11.5.",
+  "ref": "API RP 577-2025 §11.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q126",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "cdw",
+  "diff": 3,
+  "stem": "For CDW, preheat must be maintained on each side of the joint for:",
+  "stem_vi": "Với CDW, gia nhiệt phải duy trì mỗi bên mối hàn trên:",
+  "options": [
+   "2 in.",
+   "the greater of 4 in. or four times the material thickness",
+   "three times the weld width",
+   "the lesser of 4 in. or four times the deposited weld thickness"
+  ],
+  "options_vi": [
+   "2 in.",
+   "giá trị lớn hơn của 4 in. và 4 lần chiều dày",
+   "3 lần bề rộng mối hàn",
+   "giá trị nhỏ hơn của 4 in. và 4 lần chiều dày kim loại đắp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§11.5.",
+  "ref": "API RP 577-2025 §11.5",
+  "verify": false
+ },
+ {
+  "id": "M7-Q127",
+  "lesson": "M7.6",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "gmaws",
+  "diff": 2,
+  "stem": "Which ASME IX restriction on GMAW-S is mentioned in RP 577?",
+  "stem_vi": "RP 577 nêu hạn chế nào của ASME IX với GMAW-S?",
+  "options": [
+   "It is limited to P-No. 8",
+   "It may not be used for root passes on any pressure-retaining joint",
+   "Welders must qualify by mechanical testing, not radiography",
+   "It requires PWHT"
+  ],
+  "options_vi": [
+   "Chỉ cho P-8",
+   "Không được dùng cho lớp chân ở mọi mối nối chịu áp",
+   "Thợ phải thi bằng thử cơ tính, không bằng RT",
+   "Bắt buộc PWHT"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§11.3.",
+  "ref": "API RP 577-2025 §11.3",
+  "verify": false
+ }
+]

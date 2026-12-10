@@ -10,7 +10,7 @@
     "API RP 571, 3rd Ed. (2020) — Mục 2 và 15 cơ chế",
     "API RP 574, 5th Ed. (2024) + Addendum 1 (2025)",
     "API RP 576, 5th Ed. (2024) — Mục 5, 6.1–6.5, 7",
-    "API RP 577 (bản 2025 có trong kho)",
+    "API RP 577 (bản 2025 có trong kho; đề 2027 quy định 3rd Ed. 2020)",
     "API RP 578, 4th Ed. (2023)",
     "ASME B31.3-2024",
     "ASME B16.5-2020 (đối chiếu thêm bản 2025)",
@@ -82,7 +82,7 @@
       "title_en": "API RP 577: welding and metallurgy",
       "bok": "II · V",
       "docs": "API RP 577",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "M8",
