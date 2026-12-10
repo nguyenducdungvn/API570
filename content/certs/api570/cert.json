@@ -173,8 +173,8 @@
       "min": 200,
       "pass": 400,
       "max": 500,
-      "cut_pct": 67,
-      "note": "Quy tắc PHATECO mô phỏng thang điểm quy đổi 200–500 của ICP: tỷ lệ đúng trên toàn đề đổi tuyến tính từng đoạn, 0 % → 200, cut_pct → 400 (đỗ), 100 % → 500. Hiệu chỉnh 10/12/2026 theo 5 phiếu điểm API 570 thật (ẩn danh): mốc 400 ứng với khoảng 67 % (trước đó giả định 70 %). Ngưỡng thật của API đổi theo từng đề và không công bố."
+      "cut_pct": 70,
+      "note": "Quy tắc PHATECO mô phỏng thang điểm quy đổi 200–500 của ICP, tính trên toàn bộ 170 câu của đề thi thử: tỷ lệ đúng đổi tuyến tính từng đoạn, 0 % → 200, 70 % → 400 (đỗ), 100 % → 500. API chỉ chấm 140 câu chính thức (30 câu pretest không tính) và điều chỉnh ngưỡng theo từng đề bằng phương pháp equating."
     },
     "domains": [
       {
@@ -278,32 +278,7 @@
           "M7"
         ]
       }
-    ],
-    "calib": {
-      "note": "5 phiếu điểm API 570 thật (ẩn danh). x = trung bình vị trí chấm của 11 mảng (%), y = điểm quy đổi.",
-      "points": [
-        [
-          56.0,
-          366
-        ],
-        [
-          57.5,
-          376
-        ],
-        [
-          59.4,
-          381
-        ],
-        [
-          66.5,
-          398
-        ],
-        [
-          76.7,
-          430
-        ]
-      ]
-    }
+    ]
   },
   "weakcase": {
     "name": "Học viên A",

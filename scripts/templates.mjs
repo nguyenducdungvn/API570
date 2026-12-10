@@ -250,14 +250,8 @@ export function weakPage(site, cert) {
   const explicit = new Set((cert.mock.domains || []).flatMap((D) => D.from.filter((f) => f.includes('.'))));
   const doms = (cert.mock.domains || []).map((D) => ({ vi: D.vi, en: D.en, from: D.from,
     lessons: D.from.flatMap((f) => f.includes('.') ? (byId[f] ? [byId[f]] : []) : (cert.chapters.find((c) => c.id === f)?.lessons || []).filter((L) => !explicit.has(L.meta.id)))
-      .map((L) => ({ id: L.meta.id, url: L.url, t: L.meta.title_vi, sup: /Bổ sung/i.test(L.meta.title_vi) })) }));
-  const data = { cert: cert.id, scale: cert.mock.scale, calib: cert.mock.calib, domains: doms, example: cert.weakcase };
-  const sc = cert.mock.scale;
-  const calRows = (cert.mock.calib?.points || []).map(([x, y], i) => {
-    const est = x <= sc.cut_pct ? 200 + 200 * x / sc.cut_pct : 400 + 100 * (x - sc.cut_pct) / (100 - sc.cut_pct);
-    const old = x <= 70 ? 200 + 200 * x / 70 : 400 + 100 * (x - 70) / 30;
-    return `<tr><td>Phiếu ${i + 1}</td><td>${String(x).replace('.', ',')} %</td><td><b>${y}</b> ${y >= 400 ? '(đỗ)' : ''}</td><td>${Math.round(old)}</td><td>${Math.round(est)}</td></tr>`;
-  }).join('');
+      .map((L) => ({ id: L.meta.id, url: L.url, t: L.meta.title_vi })) }));
+  const data = { cert: cert.id, scale: cert.mock.scale, domains: doms, example: cert.weakcase };
   const body = `
 <div class="wrap stack">
  <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> › <a href="/${cert.id}/">${esc(cert.code)}</a> › Các điểm yếu của bạn</nav>
@@ -290,13 +284,12 @@ export function weakPage(site, cert) {
    <li><b>Vùng yếu nhất lần 3</b>: Welding 41, Inspection Planning 46, Roles and Responsibilities 52, Data Evaluation 60, Piping Design 62.</li>
   </ul>
   <p>Lộ trình và danh sách bài ôn cấp tốc chi tiết cho ví dụ này được tạo tự động ở mục 1 khi chọn <b>"Ví dụ: ${esc(cert.weakcase?.name || 'Học viên A')}"</b>.</p>
-  <div class="tip"><b>Bổ sung chương trình (10/12/2026):</b> mảng Roles and Responsibilities trước đây chỉ có 1 bài và 14 câu đóng sách. Đã thêm bài <a href="${byId['M1.5']?.url || '#'}">M1.5 · Ma trận trách nhiệm xuyên suốt API 570</a> và 21 câu hỏi "ai được làm gì" (gắn nhãn <b>[Bổ sung]</b>).</div>
  </section>
- <section class="card pad stack">
-  <h2>3. Kiểm tra lại cách quy đổi điểm</h2>
-  <p>Đối chiếu ${cert.mock.calib?.points?.length || 0} phiếu điểm API 570 thật (ẩn danh): lấy trung bình vị trí chấm của 11 mảng làm tỷ lệ đúng gần đúng, so với điểm quy đổi in trên phiếu. Với mốc cũ 70 % = 400, web <b>chấm thấp hơn thực tế 6–12 điểm</b>. Mốc <b>${sc.cut_pct} % = 400</b> khớp thực tế trong khoảng ±4 điểm nên đã được dùng từ 10/12/2026.</p>
-  <div class="tbl"><table><thead><tr><th>Phiếu</th><th>Trung bình vị trí chấm</th><th>Điểm thật</th><th>Ước tính mốc cũ (70 %)</th><th>Ước tính mốc mới (${sc.cut_pct} %)</th></tr></thead><tbody>${calRows}</tbody></table></div>
-  <p class="small muted">Giới hạn: vị trí chấm chỉ gần đúng với tỷ lệ đúng của mảng; các mảng có số câu khác nhau nhưng ở đây lấy trung bình đều; API thay đổi ngưỡng theo từng đề. Thêm phiếu điểm thật thì phép hiệu chỉnh càng chắc.</p>
+ <section class="card pad stack weak-cta">
+  <h2>3. Bạn muốn biết mình yếu ở đâu và cần cải thiện chỗ nào?</h2>
+  <p>Hãy gửi cho PHATECO phiếu điểm thi thật hoặc kết quả các lần thi thử của bạn. Giảng viên sẽ phân tích và làm <b>lộ trình khắc phục điểm yếu riêng cho bạn</b>: mảng nào cần ôn cấp tốc, bài nào cần đọc lại, bộ câu nào cần luyện và kế hoạch theo ngày đến hôm thi.</p>
+  <p><b>Đăng ký học chính thức</b> để sau mỗi lần thi thử bạn đều nhận được bảng phân tích điểm yếu và lộ trình khắc phục cập nhật, có giảng viên theo sát đến ngày thi.</p>
+  <p class="cta"><a class="btn pri" href="${esc(site.contact)}">Gửi thông tin cho PHATECO</a><a class="btn line" href="/gioi-thieu/">Đăng ký học chính thức</a></p>
  </section>
 </div>`;
   return layout(site, { title: `Các điểm yếu của bạn · ${cert.code}`, body, cert: cert.id, extraHead: `<script src="/assets/weak.js" defer></script>` });

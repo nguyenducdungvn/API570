@@ -46,7 +46,7 @@
 
   function lessonLinks(k, max) {
     return D[k].lessons.slice(0, max || 99).map(function (L) {
-      return '<a href="' + L.url + '">' + esc(L.id) + ' · ' + esc(L.t) + '</a>' + (L.sup ? ' <span class="st st-approved">bổ sung</span>' : '');
+      return '<a href="' + L.url + '">' + esc(L.id) + ' · ' + esc(L.t) + '</a>';
     }).join('; ');
   }
   function drillLink(k, n) {

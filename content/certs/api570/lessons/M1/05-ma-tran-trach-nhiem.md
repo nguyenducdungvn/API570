@@ -1,18 +1,16 @@
 ---
 id: M1.5
-title_vi: (Bổ sung) Ai quyết định gì? Ma trận trách nhiệm xuyên suốt API 570
-title_en: (Supplement) Who decides what? Responsibility matrix across API 570
+title_vi: Ai quyết định gì? Ma trận trách nhiệm xuyên suốt API 570
+title_en: Who decides what? Responsibility matrix across API 570
 bok: IV
 status: reviewed
 updated: 2026-12-10
-refs: API 570, 5th Ed. (02/2024) + Addendum 1 (10/2025), §4.3.1–4.3.3.5, §5.5.1, §5.5.4, §5.7.6, §5.12.1, §7.1.2, §7.9.7, §8.1.2–8.1.4, §8.2.2–8.2.3, §8.3 | Bài bổ sung 10/12/2026 sau khi phân tích phiếu điểm thi thật (mảng Roles and Responsibilities)
+refs: API 570, 5th Ed. (02/2024) + Addendum 1 (10/2025), §4.3.1–4.3.3.5, §5.5.1, §5.5.4, §5.7.6, §5.12.1, §7.1.2, §7.9.7, §8.1.2–8.1.4, §8.2.2–8.2.3, §8.3
 objectives_vi: Trả lời nhanh câu hỏi "ai được phép/ai phải" cho từng việc trong API 570 | Phân biệt quyền của inspector, piping engineer, owner-operator, examiner, tổ chức sửa chữa | Nhận ra bẫy "inspector hay engineer" trong đề
 objectives_en: Answer "who may / who shall" questions for each API 570 activity | Separate the authority of inspector, piping engineer, owner-operator, examiner and repair organization | Spot the "inspector or engineer" trap in exam questions
 terms: phê duyệt = approve | ủy quyền, cho phép bắt đầu = authorize | điểm dừng kiểm tra = hold point | chuyên gia ăn mòn = corrosion specialist | trưởng bộ phận kiểm tra = inspection supervisor | kiểm tra viên NDE = examiner
 ---
 ::: dd
-<div class="tip"><b>Bài bổ sung (10/12/2026).</b> Thêm sau khi phân tích phiếu điểm thi thật: mảng <b>Roles and Responsibilities</b> hay tụt điểm vì đề hỏi kiểu "ai được làm việc này". Bài này gom mọi câu "ai" rải rác trong API 570 vào một bảng để học thuộc.</div>
-
 ## Mẹo nhớ một câu
 
 **Inspector cho phép và nghiệm thu, engineer thiết kế và tính, owner-operator chịu trách nhiệm chung và chọn người, examiner chỉ đo và báo.**
@@ -67,8 +65,6 @@ terms: phê duyệt = approve | ủy quyền, cho phép bắt đầu = authorize
 | Examiner có cần chứng chỉ API 570? | Không | Có |
 :::
 ::: cm
-<div class="tip"><b>Bài bổ sung (10/12/2026).</b> Soạn thêm sau khi phân tích phiếu điểm thi thật cho thấy mảng <b>Roles and Responsibilities</b> giảm điểm. Bài tổng hợp các quy định về thẩm quyền rải rác trong API 570.</div>
-
 ## Inspector được ủy quyền (§4.3.3, §5.5.4, §7.1.2, §8.1.2–8.1.3)
 
 - Mọi công việc sửa chữa và cải tạo do tổ chức sửa chữa (§4.3.2) thực hiện và **phải được inspector cho phép trước khi bắt đầu** (§8.1.2). Inspector có thể cho phép chung trước cho các sửa chữa hạn chế, thường lệ nếu thỏa mãn về năng lực của tổ chức sửa chữa.
@@ -110,8 +106,6 @@ terms: phê duyệt = approve | ủy quyền, cho phép bắt đầu = authorize
 - Báo cáo kết quả kiểm tra được inspector, kỹ sư hoặc người được chỉ định của owner-operator phê duyệt; nên đưa vào hệ thống quản lý dữ liệu kiểm tra (IDMS) trong **90 ngày** kể từ khi hoàn thành kiểm tra hoặc khởi động lại thiết bị.
 :::
 ::: en
-<div class="tip"><b>Supplement (10 Dec 2026).</b> Added after the analysis of real score reports showed drops in <b>Roles and Responsibilities</b>. It collects the "who may / who shall" rules spread through API 570.</div>
-
 ## Authorized piping inspector
 
 - Authorizes all repair and alteration work before it starts (§8.1.2); may give prior general authorization for limited or routine repairs if satisfied with the repair organization's competency.

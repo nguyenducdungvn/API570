@@ -1474,7 +1474,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Mọi việc sửa chữa và cải tạo phải được <b>inspector</b> cho phép trước khi bắt đầu.",
+  "explain_vi": "Mọi việc sửa chữa và cải tạo phải được <b>inspector</b> cho phép trước khi bắt đầu.",
   "ref": "API 570 (2024+Add.1) §8.1.2",
   "verify": false
  },
@@ -1503,7 +1503,7 @@
   "answer": [
    3
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Cải tạo (alteration) cần <b>piping engineer</b> phê duyệt trước, rồi inspector mới cho phép.",
+  "explain_vi": "Cải tạo (alteration) cần <b>piping engineer</b> phê duyệt trước, rồi inspector mới cho phép.",
   "ref": "API 570 (2024+Add.1) §8.1.2",
   "verify": false
  },
@@ -1532,7 +1532,7 @@
   "answer": [
    0
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Inspector có thể cho phép chung trước cho sửa chữa hạn chế/thường lệ khi tin năng lực tổ chức sửa chữa.",
+  "explain_vi": "Inspector có thể cho phép chung trước cho sửa chữa hạn chế/thường lệ khi tin năng lực tổ chức sửa chữa.",
   "ref": "API 570 (2024+Add.1) §8.1.2",
   "verify": false
  },
@@ -1561,7 +1561,7 @@
   "answer": [
    1
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Inspector chỉ định hold point và nghiệm thu tại các điểm này và khi hoàn thành.",
+  "explain_vi": "Inspector chỉ định hold point và nghiệm thu tại các điểm này và khi hoàn thành.",
   "ref": "API 570 (2024+Add.1) §8.1.2, §8.1.3",
   "verify": false
  },
@@ -1590,7 +1590,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Theo §8.1.3, <b>owner-operator</b> phải phê duyệt hàn on-stream. Bẫy hay gặp: chọn inspector.",
+  "explain_vi": "Theo §8.1.3, <b>owner-operator</b> phải phê duyệt hàn on-stream. Bẫy hay gặp: chọn inspector.",
   "ref": "API 570 (2024+Add.1) §8.1.3",
   "verify": false
  },
@@ -1619,7 +1619,7 @@
   "answer": [
    3
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Phải tham vấn piping engineer để xác định và khắc phục nguyên nhân nứt (rung, chu kỳ nhiệt, giãn nở, nứt do môi trường).",
+  "explain_vi": "Phải tham vấn piping engineer để xác định và khắc phục nguyên nhân nứt (rung, chu kỳ nhiệt, giãn nở, nứt do môi trường).",
   "ref": "API 570 (2024+Add.1) §8.1.3",
   "verify": false
  },
@@ -1648,7 +1648,7 @@
   "answer": [
    0
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Ống bọc và hộp bao tạm do piping engineer thiết kế và phê duyệt.",
+  "explain_vi": "Ống bọc và hộp bao tạm do piping engineer thiết kế và phê duyệt.",
   "ref": "API 570 (2024+Add.1) §8.1.4.1",
   "verify": false
  },
@@ -1677,7 +1677,7 @@
   "answer": [
    1
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Nứt dọc không được bọc tạm trừ khi piping engineer kết luận nứt không lan ra ngoài ống bọc.",
+  "explain_vi": "Nứt dọc không được bọc tạm trừ khi piping engineer kết luận nứt không lan ra ngoài ống bọc.",
   "ref": "API 570 (2024+Add.1) §8.1.4.1",
   "verify": false
  },
@@ -1706,7 +1706,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Ngoại lệ gia nhiệt và PWHT cho sửa tạm do piping engineer phê duyệt.",
+  "explain_vi": "Ngoại lệ gia nhiệt và PWHT cho sửa tạm do piping engineer phê duyệt.",
   "ref": "API 570 (2024+Add.1) §8.2.3.2",
   "verify": false
  },
@@ -1735,7 +1735,7 @@
   "answer": [
    3
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Đo chiều dày do inspector hoặc examiner theo chỉ đạo của inspector; owner-operator đảm bảo người đo được đào tạo.",
+  "explain_vi": "Đo chiều dày do inspector hoặc examiner theo chỉ đạo của inspector; owner-operator đảm bảo người đo được đào tạo.",
   "ref": "API 570 (2024+Add.1) §5.5.4",
   "verify": false
  },
@@ -1764,7 +1764,7 @@
   "answer": [
    0
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Mọi kết quả kiểm tra phải được inspector đánh giá và chấp nhận.",
+  "explain_vi": "Mọi kết quả kiểm tra phải được inspector đánh giá và chấp nhận.",
   "ref": "API 570 (2024+Add.1) §4.3.3",
   "verify": false
  },
@@ -1793,7 +1793,7 @@
   "answer": [
    1
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Examiner làm NDE theo yêu cầu công việc, phải có chứng chỉ phương pháp nhưng không cần chứng chỉ API 570.",
+  "explain_vi": "Examiner làm NDE theo yêu cầu công việc, phải có chứng chỉ phương pháp nhưng không cần chứng chỉ API 570.",
   "ref": "API 570 (2024+Add.1) §4.3.3.3",
   "verify": false
  },
@@ -1822,7 +1822,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Công ty chủ quản của examiner lưu hồ sơ, gồm ngày và kết quả đánh giá năng lực.",
+  "explain_vi": "Công ty chủ quản của examiner lưu hồ sơ, gồm ngày và kết quả đánh giá năng lực.",
   "ref": "API 570 (2024+Add.1) §4.3.3.3",
   "verify": false
  },
@@ -1851,7 +1851,7 @@
   "answer": [
    3
   ],
-  "explain_vi": "<b>[Bổ sung]</b> So sánh LT và ST; inspector cùng chuyên gia ăn mòn chọn tốc độ phù hợp.",
+  "explain_vi": "So sánh LT và ST; inspector cùng chuyên gia ăn mòn chọn tốc độ phù hợp.",
   "ref": "API 570 (2024+Add.1) §7.1.2",
   "verify": false
  },
@@ -1880,7 +1880,7 @@
   "answer": [
    0
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Sửa đổi kế hoạch kiểm tra do inspector và/hoặc piping engineer phê duyệt.",
+  "explain_vi": "Sửa đổi kế hoạch kiểm tra do inspector và/hoặc piping engineer phê duyệt.",
   "ref": "API 570 (2024+Add.1) §5.5.1",
   "verify": false
  },
@@ -1909,7 +1909,7 @@
   "answer": [
    1
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Điều kiện (a) của rerating: tính toán do piping engineer <b>hoặc</b> inspector.",
+  "explain_vi": "Điều kiện (a) của rerating: tính toán do piping engineer <b>hoặc</b> inspector.",
   "ref": "API 570 (2024+Add.1) §8.3",
   "verify": false
  },
@@ -1938,7 +1938,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Owner-operator chỉ định kiểm tra viên UT góc nghiêng (§5.7.6).",
+  "explain_vi": "Owner-operator chỉ định kiểm tra viên UT góc nghiêng (§5.7.6).",
   "ref": "API 570 (2024+Add.1) §5.7.6",
   "verify": false
  },
@@ -1967,7 +1967,7 @@
   "answer": [
    3
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Owner-operator đánh giá; sau đó owner-operator và inspector cùng chuyên gia ăn mòn lập lịch thay chi tiết không đạt.",
+  "explain_vi": "Owner-operator đánh giá; sau đó owner-operator và inspector cùng chuyên gia ăn mòn lập lịch thay chi tiết không đạt.",
   "ref": "API 570 (2024+Add.1) §5.12.1",
   "verify": false
  },
@@ -1996,7 +1996,7 @@
   "answer": [
    0
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Owner-operator chỉ định inspection supervisor (chief inspector, inspection authority).",
+  "explain_vi": "Owner-operator chỉ định inspection supervisor (chief inspector, inspection authority).",
   "ref": "API 570 (2024+Add.1) §4.3.3.4",
   "verify": false
  },
@@ -2025,7 +2025,7 @@
   "answer": [
    1
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Tổ chức sửa chữa lưu hồ sơ và đưa inspector xem trước khi hàn.",
+  "explain_vi": "Tổ chức sửa chữa lưu hồ sơ và đưa inspector xem trước khi hàn.",
   "ref": "API 570 (2024+Add.1) §8.2.2",
   "verify": false
  },
@@ -2054,7 +2054,7 @@
   "answer": [
    2
   ],
-  "explain_vi": "<b>[Bổ sung]</b> Nhân sự khác có kiến thức chuyên môn phải báo kịp thời cho inspector và/hoặc engineer.",
+  "explain_vi": "Nhân sự khác có kiến thức chuyên môn phải báo kịp thời cho inspector và/hoặc engineer.",
   "ref": "API 570 (2024+Add.1) §4.3.3.5",
   "verify": false
  }

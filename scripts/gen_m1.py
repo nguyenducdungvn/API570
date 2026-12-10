@@ -342,9 +342,9 @@ add('M1.4', 'plans', 'Before performing any required inspection, inspectors shal
      ('re-establish all CMLs from the original construction isometrics', 'thiết lập lại toàn bộ CML theo bản vẽ isometric chế tạo ban đầu')],
     'Records review: kết quả cũ, sửa chữa cũ, kế hoạch hiện tại, kinh nghiệm dịch vụ tương tự, lịch sử vận hành gần đây.', f'{REF} §5.3.2')
 
-# ---------- M1.5 (Bổ sung 10/12/2026) Ma trận trách nhiệm ----------
+# ---------- M1.5 Ma trận trách nhiệm (thêm 10/12/2026) ----------
 def r(stem, stem_vi, c, ds, ex, ref, diff=1):
-    add('M1.5', 'roles', stem, stem_vi, c, ds, '<b>[Bổ sung]</b> ' + ex, f'{REF} {ref}', diff=diff)
+    add('M1.5', 'roles', stem, stem_vi, c, ds, ex, f'{REF} {ref}', diff=diff)
 INS=('the authorized piping inspector','inspector đường ống được ủy quyền')
 ENG=('the piping engineer','piping engineer')
 OWN=('the owner-operator','owner-operator')
