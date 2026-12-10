@@ -15,7 +15,7 @@
     "ASME B31.3-2024",
     "ASME B16.5-2020 (đối chiếu thêm bản 2025)",
     "ASME BPVC Section IX-2025 (đề 2027 quy định bản 2023; bài ghi rõ điểm cần đối chiếu)",
-    "ASME BPVC Section V (bản 2025 có trong kho)",
+    "ASME BPVC Section V-2023 (bản thi; đã đối chiếu bản 2025)",
     "ASME PCC-2 (2022)"
   ],
   "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, RP 577 2020. Website dùng B16.5 đúng bản 2020; các code khác dùng bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
@@ -129,8 +129,44 @@
       "title_vi": "Ôn tổng hợp và thi thử",
       "title_en": "Final review and mock exams",
       "bok": "Toàn bộ",
-      "docs": "Closed-book + open-book",
-      "status": "planned"
+      "docs": "Tổng hợp M1–M12; đề thi thử 170 câu (đóng sách + mở sách)",
+      "status": "reviewed"
     }
-  ]
+  ],
+  "mock": {
+    "note": "Khung đề thi thử PHATECO: 170 câu, phần đóng sách 110 câu/165 phút, phần mở sách 60 câu/225 phút (theo khung chương trình PHATECO; cần đối chiếu Candidate Handbook). Hạn ngạch theo chương bám trọng tâm BOK.",
+    "closed_n": 110,
+    "open_n": 60,
+    "closed_min": 165,
+    "open_min": 225,
+    "short": 50,
+    "target": 75,
+    "closed": {
+      "M1": 14,
+      "M2": 18,
+      "M3": 12,
+      "M4": 6,
+      "M5": 4,
+      "M6": 4,
+      "M7": 8,
+      "M8": 8,
+      "M9": 12,
+      "M10": 12,
+      "M11": 8,
+      "M12": 4
+    },
+    "open": {
+      "M2": 4,
+      "M3": 4,
+      "M4": 12,
+      "M5": 6,
+      "M6": 8,
+      "M7": 5,
+      "M8": 6,
+      "M9": 3,
+      "M10": 5,
+      "M11": 3,
+      "M12": 4
+    }
+  }
 }

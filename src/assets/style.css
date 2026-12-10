@@ -97,3 +97,11 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px
 @media (max-width:640px){body{font-size:16px}.content{font-size:16.5px}.search{order:5;flex-basis:100%}.search input{max-width:none}.top{position:static}.timer{top:8px}}
 .calc-out .warn{color:#b3261e;font-weight:600}
 .calc-out table{margin:4px 0 8px}
+.mock-bar{position:sticky;top:64px;z-index:4;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.mock-bar .timer{position:static}
+.mock-nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}
+.mock-nav button{min-width:34px;height:30px;border:1px solid #c5d0db;background:#fff;border-radius:6px;font:inherit;font-size:13px;cursor:pointer}
+.mock-nav button.ans{background:#e7f1fb;border-color:#0b4f94}.mock-nav button.flg{outline:2px solid #d97706}
+.q li button.sel{border-color:var(--blue);background:#e7f1fb}
+.q .flag{float:right;font-weight:500;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;cursor:pointer}.q .flag input{width:18px;height:18px;min-height:0;margin:0;padding:0;flex:none}
+@media (max-width:640px){.mock-bar{top:0}}

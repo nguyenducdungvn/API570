@@ -222,10 +222,23 @@ export function practicePage(site, cert) {
   <button class="btn pri" type="submit">Bắt đầu</button>
  </form>
  <div data-quiz-run data-cert="${cert.id}"></div>
- <section id="thi-thu" class="card pad"><h2>Thi thử đầy đủ</h2><p class="muted">Đề thi thử đủ cấu trúc closed-book + open-book sẽ mở khi ngân hàng câu hỏi phủ đủ các chương (Đợt 3 của kế hoạch). Hiện có thể luyện theo chương ở trên.</p></section>
+ <section id="thi-thu" class="card pad stack"><h2>Thi thử đầy đủ</h2>
+  ${cert.mock ? `<p class="muted">Đề ${cert.mock.closed_n + cert.mock.open_n} câu: phần 1 đóng sách ${cert.mock.closed_n} câu (${cert.mock.closed_min} phút), phần 2 mở sách ${cert.mock.open_n} câu (${cert.mock.open_min} phút), tỷ lệ câu theo chương bám trọng tâm BOK. Khi làm bài không hiện đáp án; nộp xong mới có điểm theo phần, theo chương và lời giải. Mục tiêu luyện tập: ≥ ${cert.mock.target} % mỗi phần (không phải điểm đỗ chính thức). Cấu trúc đề theo khung chương trình PHATECO, nên đối chiếu Candidate Handbook mới nhất của API.</p>
+  <form class="practice-form" data-mock data-cert="${cert.id}" data-blueprint='${esc(JSON.stringify({ ...cert.mock, chapters: Object.keys({ ...cert.mock.closed, ...cert.mock.open }), titles: Object.fromEntries(cert.chapters.map((c) => [c.id, c.title_vi])) }))}'>
+   <div class="fields">
+    <label>Loại đề<select name="size"><option value="full">Đầy đủ ${cert.mock.closed_n + cert.mock.open_n} câu</option><option value="short">Rút gọn ${cert.mock.short} câu</option></select></label>
+    <label>Đề<select name="no"><option value="1">Đề số 1</option><option value="2">Đề số 2</option><option value="3">Đề số 3</option><option value="0">Ngẫu nhiên</option></select></label>
+    <label>Ngôn ngữ đề<select name="lang"><option value="en">EN (như đề thật)</option><option value="both" selected>EN + VI</option><option value="vi">VI</option></select></label>
+    <label class="chk"><input type="checkbox" name="timed" checked> Bấm giờ từng phần</label>
+   </div>
+   <button class="btn pri" type="submit">Bắt đầu thi thử</button>
+  </form>
+  <div data-mock-run></div>
+  <h3>Lịch sử thi thử</h3><div data-mock-hist><p class="muted">Chưa làm đề thi thử nào.</p></div>` : '<p class="muted">Chưa có khung đề thi thử cho chứng chỉ này.</p>'}
+ </section>
  <section class="card pad"><h2>Thống kê điểm yếu</h2><div data-weak-stats data-cert="${cert.id}"><p class="muted">Chưa có dữ liệu.</p></div></section>
 </div>`;
-  return layout(site, { title: `Luyện thi ${cert.code}`, body, cert: cert.id, extraHead: `<script src="/assets/quiz.js" defer></script>` });
+  return layout(site, { title: `Luyện thi ${cert.code}`, body, cert: cert.id, extraHead: `<script src="/assets/quiz.js" defer></script><script src="/assets/mock.js" defer></script>` });
 }
 
 // ---------- Công cụ ----------

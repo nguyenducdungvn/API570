@@ -95,7 +95,7 @@
 | M13 | Ôn tổng hợp và thi thử | Toàn bộ | Kế hoạch |
 
 ## 3. Phiên bản tiêu chuẩn đã dùng
-Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn đang có trong thư mục (API 570 kèm Addendum 1 10/2025; ASME V/IX 2025; B16.5 2020 (đúng bản thi); RP 577 2025) thay cho bản Effectivity Sheet 2027 yêu cầu. Mỗi bài ghi phiên bản đã dùng.
+Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn đang có trong thư mục (API 570 kèm Addendum 1 10/2025; ASME IX 2025; ASME V 2023 (đúng bản thi, anh bổ sung 10/12, đã đối chiếu 2025); B16.5 2020 (đúng bản thi); RP 577 2025) thay cho bản Effectivity Sheet 2027 yêu cầu. Mỗi bài ghi phiên bản đã dùng.
 
 ## 4. Xuất bản
 - **GitHub Pages (đang dùng):** đẩy lên `main` là tự dựng và xuất bản.
@@ -134,3 +134,11 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12 (M12):** xong M12 (ASME PCC-2–2022: 6 bài phủ 12 Article BOK, 149 câu, máy tính `pcc2-calc` 6 chế độ; xem `BAO_CAO_KIEM_TRA_M12.md`). Bản PCC-2 trong thư mục đúng bản Effectivity 2027. Tiếp theo: M0 (định hướng kỳ thi), M13 (thi thử).
 
 **Cập nhật 10/12 (M0):** xong M0 (2 bài, 34 câu; xem `BAO_CAO_KIEM_TRA_M0.md`). Số liệu cấu trúc đề, điều kiện dự thi lấy từ khung chương trình PHATECO, cần kiểm chứng với Candidate Handbook trên api.org/ICP. Đã xong M0–M12 (67 bài, 1 370 câu). Còn lại: M13 (ôn tổng hợp, đề thi thử 170 câu); bổ sung ASME V Article 10 và SE-797 cho M8.5, M8.6.
+
+**Cập nhật 10/12 (chiều): ASME V 2023 và M13, chương trình đủ M0–M13.**
+- Anh bổ sung ASME V 2023 (1007 trang) và 2025 (1125 trang); đã chuyển sang Markdown (`_md/API 570 - Piping Inspector/ASME Sec V ... 2023.pdf.md`, `...2025.pdf.md`), thêm vào `_md/_MUC_LUC.md`, thư viện `E:\0_KhoKienThuc\Thu-vien-API` (ASME V nay lấy bản 2023 làm chính, dựng lại chỉ mục, ghi nhật ký).
+- M8 soát lại theo bản 2023: viết lại M8.5 phần Article 10 + Phụ lục I và toàn bộ M8.6 SE-797; M8.1–M8.4 giá trị giống 2025 (khác năm SNT-TC-1A/CP-189; T-940 chỉ có ở 2025). 166 câu, bỏ hết cờ kiểm chứng. Xem lần soát 2 trong `BAO_CAO_KIEM_TRA_M8.md`.
+- M13 xong: 2 bài (ôn đóng sách, bản đồ tra cứu mở sách + thi thử), 41 câu, đề thi thử 170 câu/50 câu ở trang Luyện thi. Xem `BAO_CAO_KIEM_TRA_M13.md`.
+- Sửa lỗi thống kê câu sai không lưu (quiz.js).
+- Tổng: 69 bài, 1 425 câu, 14 chương đều `reviewed`.
+- **Tài liệu còn thiếu so với Effectivity Sheet 2027:** ASME IX bản 2023 (đang dùng 2025, M6 còn hộp kiểm chứng), API RP 577 3rd Ed. 2020 (đang dùng 2025, M7 còn hộp kiểm chứng), API Candidate Handbook mới nhất (để chốt cấu trúc đề, điểm, thời gian). Các hộp kiểm chứng còn lại khác: M3.1 (ký hiệu căn bị mất khi chuyển MD), M4 (tên bảng E theo BOK), M9 (đối chiếu bảng dạng ảnh RP 571).

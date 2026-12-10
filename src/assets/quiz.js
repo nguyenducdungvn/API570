@@ -1,7 +1,8 @@
 // Ngân hàng câu hỏi: kiểm tra nhanh cuối bài, luyện theo chương, thống kê điểm yếu.
 (function () {
   'use strict';
-  var A = window.APIT || { get: function (k, d) { return d; }, set: function () {} };
+  // app.js nạp sau file này: gọi window.APIT lúc dùng, không chụp lúc nạp
+  var A = { get: function (k, d) { return window.APIT ? window.APIT.get(k, d) : d; }, set: function (k, v) { if (window.APIT) window.APIT.set(k, v); } };
   var cache = {};
   function load(cert) {
     if (!cache[cert]) cache[cert] = fetch((window.APIT_ROOT || '/') + 'data/' + cert + '/questions.json').then(function (r) { return r.json(); });
@@ -118,16 +119,19 @@
     });
   }
 
-  // Thống kê điểm yếu theo chủ đề
+  // Thống kê điểm yếu theo chủ đề (chạy sau khi app.js sẵn sàng)
+  function weakStats() {
   var ws = document.querySelector('[data-weak-stats]');
   if (ws) {
     var s = A.get('qstats', {}), agg = {};
-    Object.keys(s).forEach(function (k) { var r = s[k], t = r.topic || 'khác'; agg[t] = agg[t] || { n: 0, ok: 0 }; agg[t].n += r.n; agg[t].ok += r.ok; });
+    Object.keys(s).forEach(function (k) { var r = s[k], t = (r.ch ? r.ch + ' · ' : '') + (TOPIC[r.topic] || r.topic || 'khác'); agg[t] = agg[t] || { n: 0, ok: 0 }; agg[t].n += r.n; agg[t].ok += r.ok; });
     var keys = Object.keys(agg);
-    if (keys.length) ws.innerHTML = '<div class="tbl"><table><thead><tr><th>Chủ đề</th><th>Lượt làm</th><th>Tỷ lệ đúng</th></tr></thead><tbody>' +
+    if (keys.length) ws.innerHTML = '<div class="tbl"><table><thead><tr><th>Chương · chủ đề</th><th>Lượt làm</th><th>Tỷ lệ đúng</th></tr></thead><tbody>' +
       keys.sort(function (a, b) { return agg[a].ok / agg[a].n - agg[b].ok / agg[b].n; }).map(function (t) {
         var pc = Math.round(100 * agg[t].ok / agg[t].n);
-        return '<tr><td>' + esc(TOPIC[t] || t) + '</td><td>' + agg[t].n + '</td><td><div class="bar" title="' + pc + '%"><i style="width:' + pc + '%"></i></div> ' + pc + '%</td></tr>';
+        return '<tr><td>' + esc(t) + '</td><td>' + agg[t].n + '</td><td><div class="bar" title="' + pc + '%"><i style="width:' + pc + '%"></i></div> ' + pc + '%</td></tr>';
       }).join('') + '</tbody></table></div>';
   }
+  }
+  if (window.APIT) weakStats(); else window.addEventListener('DOMContentLoaded', weakStats);
 })();

@@ -1,0 +1,1191 @@
+[
+ {
+  "id": "M13-Q001",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Unless otherwise specified, ASME V Article 10 limits the leak-test pressure to:",
+  "stem_vi": "Trừ khi có quy định khác, ASME V Article 10 giới hạn áp thử kín ở:",
+  "options": [
+   "25 % of the design pressure",
+   "110 % of the operating pressure",
+   "35 % of the design pressure",
+   "50 % of the design pressure"
+  ],
+  "options_vi": [
+   "25 % áp thiết kế",
+   "110 % áp vận hành",
+   "35 % áp thiết kế",
+   "50 % áp thiết kế"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "ASME V T-1044: ≤ 25 %. RP 574 và PCC-2 Art. 501 dùng 35 % cho thử kín: đừng lẫn.",
+  "ref": "ASME V-2023 T-1044",
+  "verify": false
+ },
+ {
+  "id": "M13-Q002",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Per RP 574 (referring to PCC-2 Article 501), a tightness (leak) test is limited to about what percentage of the design pressure?",
+  "stem_vi": "Theo RP 574 (dẫn PCC-2 Article 501), thử kín giới hạn khoảng bao nhiêu % áp thiết kế?",
+  "options": [
+   "50 %",
+   "35 %",
+   "25 %",
+   "90 %"
+  ],
+  "options_vi": [
+   "50 %",
+   "35 %",
+   "25 %",
+   "90 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "RP 574 §13 dẫn PCC-2 Art. 501: ≤ 35 %; ASME V Article 10 mặc định ≤ 25 %.",
+  "ref": "API RP 574-2024 §13; ASME PCC-2–2022 Art. 501",
+  "verify": false
+ },
+ {
+  "id": "M13-Q003",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Match the minimum hold time: B31.3 hydrostatic test / ASME V direct-pressure bubble test soak / API 570 buried piping leak test:",
+  "stem_vi": "Ghép thời gian giữ áp: thuỷ lực B31.3 / thử bọt áp trực tiếp ASME V / thử kín ống chôn API 570:",
+  "options": [
+   "10 min / 15 min / 4 h",
+   "15 min / 10 min / 8 h",
+   "10 min / 15 min / 8 h",
+   "30 min / 15 min / 24 h"
+  ],
+  "options_vi": [
+   "10 min / 15 min / 4 h",
+   "15 min / 10 min / 8 h",
+   "10 min / 15 min / 8 h",
+   "30 min / 15 min / 24 h"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "B31.3 §345.2.2: 10 phút; ASME V I-1071: 15 phút; API 570 §9: 8 giờ (kiểm lại ở 4 giờ).",
+  "ref": "ASME B31.3-2024 §345.2.2(a); ASME V-2023 I-1071; API 570 §9.2.6",
+  "verify": false
+ },
+ {
+  "id": "M13-Q004",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Direct visual examination distance: ASME V Article 9 versus RP 577:",
+  "stem_vi": "Khoảng cách nhìn trực tiếp: ASME V Article 9 so với RP 577:",
+  "options": [
+   "6 to 24 in. / within 24 in.",
+   "within 24 in. / 12 to 36 in.",
+   "within 12 in. / 6 to 12 in.",
+   "within 24 in. / 6 to 24 in."
+  ],
+  "options_vi": [
+   "6 to 24 in. / within 24 in.",
+   "within 24 in. / 12 to 36 in.",
+   "within 12 in. / 6 to 12 in.",
+   "within 24 in. / 6 to 24 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "ASME V T-952: trong 24 in., góc ≥ 30°; RP 577 viết 6–24 in.",
+  "ref": "ASME V-2023 T-952; API RP 577-2025 §8.8",
+  "verify": false
+ },
+ {
+  "id": "M13-Q005",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "An unadjusted contact UT reading on hot carbon steel is typically:",
+  "stem_vi": "Số đo UT chưa hiệu chỉnh trên thép cacbon nóng thường:",
+  "options": [
+   "about 1 % too thick per 100 °F (55 °C) above the standardization temperature",
+   "about 10 % too thick per 100 °F above the standardization temperature",
+   "about 1 % too thin per 100 °F above the standardization temperature",
+   "accurate up to 500 °F with any standard search unit"
+  ],
+  "options_vi": [
+   "dày hơn thật khoảng 1 % mỗi 100 °F (55 °C) so với nhiệt độ chuẩn hoá",
+   "dày hơn thật khoảng 10 % mỗi 100 °F",
+   "mỏng hơn thật khoảng 1 % mỗi 100 °F",
+   "chính xác tới 500 °F với mọi đầu dò thường"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797 §9.5 và RP 574 (M10.6) cùng quy tắc: đọc dày hơn ~1 %/100 °F → phải trừ.",
+  "ref": "ASME V-2023 SE-797 §9.5; API RP 574-2024",
+  "verify": false
+ },
+ {
+  "id": "M13-Q006",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Which pair of surface-temperature ranges is correct (standard technique)?",
+  "stem_vi": "Cặp khoảng nhiệt độ bề mặt nào đúng (kỹ thuật chuẩn)?",
+  "options": [
+   "PT 40–200 °F; bubble test 40–125 °F",
+   "PT 40–125 °F (5–52 °C); bubble test 40–125 °F (5–50 °C)",
+   "PT 50–125 °F; bubble test 40–200 °F",
+   "PT 60–100 °F; bubble test 60–100 °F"
+  ],
+  "options_vi": [
+   "PT 40–200 °F; thử bọt 40–125 °F",
+   "PT 40–125 °F (5–52 °C); thử bọt 40–125 °F (5–50 °C)",
+   "PT 50–125 °F; thử bọt 40–200 °F",
+   "PT 60–100 °F; thử bọt 60–100 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "ASME V T-652 (PT) và I-1072 (thử bọt): cùng 40–125 °F.",
+  "ref": "ASME V-2023 T-652; I-1072",
+  "verify": false
+ },
+ {
+  "id": "M13-Q007",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Magnetic particle yoke lifting power: AC yoke / DC or permanent-magnet yoke:",
+  "stem_vi": "Lực nâng gông MT: gông AC / gông DC hoặc nam châm vĩnh cửu:",
+  "options": [
+   "20 lb / 40 lb",
+   "40 lb / 10 lb",
+   "10 lb / 40 lb",
+   "10 lb / 50 lb"
+  ],
+  "options_vi": [
+   "20 lb / 40 lb",
+   "40 lb / 10 lb",
+   "10 lb / 40 lb",
+   "10 lb / 50 lb"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "ASME V T-762.",
+  "ref": "ASME V-2023 T-762",
+  "verify": false
+ },
+ {
+  "id": "M13-Q008",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Radiographic density through the IQI and area of interest (single film viewing):",
+  "stem_vi": "Độ đen qua IQI và vùng cần đọc (xem phim đơn):",
+  "options": [
+   "2.0 min X-ray, 1.8 min gamma, 4.0 max",
+   "1.5 min X-ray, 2.0 min gamma, 4.5 max",
+   "1.8 min X-ray, 2.0 min gamma, 3.5 max",
+   "1.8 min X-ray, 2.0 min gamma, 4.0 max"
+  ],
+  "options_vi": [
+   "2.0 min X-ray, 1.8 min gamma, 4.0 max",
+   "1.5 min X-ray, 2.0 min gamma, 4.5 max",
+   "1.8 min X-ray, 2.0 min gamma, 3.5 max",
+   "1.8 min X-ray, 2.0 min gamma, 4.0 max"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "ASME V T-282.1.",
+  "ref": "ASME V-2023 T-282.1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q009",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "look-alike",
+  "diff": 2,
+  "stem": "Where are the acceptance criteria for a new B31.3 girth weld examined by RT?",
+  "stem_vi": "Tiêu chí chấp nhận mối hàn vòng B31.3 mới chụp RT nằm ở:",
+  "options": [
+   "B31.3 Table 341.3.2-1",
+   "API RP 577 Table 7",
+   "ASME V Article 2",
+   "ASME IX QW-191"
+  ],
+  "options_vi": [
+   "B31.3 Table 341.3.2-1",
+   "API RP 577 Table 7",
+   "ASME V Article 2",
+   "ASME IX QW-191"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Section V chỉ nêu cách kiểm, không nêu tiêu chí chấp nhận (M8.1).",
+  "ref": "ASME B31.3-2024 Table 341.3.2-1; ASME V-2023 T-150",
+  "verify": false
+ },
+ {
+  "id": "M13-Q010",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "API 570 Table 1 maximum intervals for a Class 1 circuit (thickness / external visual):",
+  "stem_vi": "Table 1 API 570, chu kỳ tối đa cho mạch Class 1 (đo chiều dày / quan sát ngoài):",
+  "options": [
+   "3 years / 5 years",
+   "5 years / 5 years",
+   "10 years / 5 years",
+   "10 years / 10 years"
+  ],
+  "options_vi": [
+   "3 years / 5 years",
+   "5 years / 5 years",
+   "10 years / 5 years",
+   "10 years / 10 years"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 1: Class 1 5/5, Class 2 10/5, Class 3 10/10.",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q011",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "API 570 Table 1 maximum intervals for a Class 2 circuit (thickness / external visual):",
+  "stem_vi": "Table 1 API 570, chu kỳ tối đa cho mạch Class 2 (đo chiều dày / quan sát ngoài):",
+  "options": [
+   "10 years / 10 years",
+   "3 years / 5 years",
+   "10 years / 5 years",
+   "5 years / 5 years"
+  ],
+  "options_vi": [
+   "10 years / 10 years",
+   "3 years / 5 years",
+   "10 years / 5 years",
+   "5 years / 5 years"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 1: Class 1 5/5, Class 2 10/5, Class 3 10/10.",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q012",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "API 570 Table 1 maximum intervals for a Class 3 circuit (thickness / external visual):",
+  "stem_vi": "Table 1 API 570, chu kỳ tối đa cho mạch Class 3 (đo chiều dày / quan sát ngoài):",
+  "options": [
+   "10 years / 5 years",
+   "5 years / 5 years",
+   "3 years / 5 years",
+   "10 years / 10 years"
+  ],
+  "options_vi": [
+   "10 years / 5 years",
+   "5 years / 5 years",
+   "3 years / 5 years",
+   "10 years / 10 years"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 1: Class 1 5/5, Class 2 10/5, Class 3 10/10.",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q013",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 2,
+  "stem": "The maximum thickness-measurement interval for an injection point is:",
+  "stem_vi": "Chu kỳ đo chiều dày tối đa của điểm phun:",
+  "options": [
+   "3 years",
+   "the same as the parent circuit class",
+   "5 years",
+   "1 year"
+  ],
+  "options_vi": [
+   "3 years",
+   "the same as the parent circuit class",
+   "5 years",
+   "1 year"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 1: điểm phun 3 năm.",
+  "ref": "API 570 (2024+Add.1) Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q014",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "deferral",
+  "diff": 2,
+  "stem": "A simple inspection due-date deferral (no prior deferral) may be granted for the lesser of:",
+  "stem_vi": "Hoãn đơn giản (chưa từng hoãn) được tối đa giá trị nhỏ hơn của:",
+  "options": [
+   "25 % of the interval or 12 months",
+   "10 % of the inspection interval or 6 months",
+   "10 % of the interval or 12 months",
+   "half the remaining life or 2 years"
+  ],
+  "options_vi": [
+   "25 % chu kỳ hoặc 12 tháng",
+   "10 % chu kỳ hoặc 6 tháng",
+   "10 % chu kỳ hoặc 12 tháng",
+   "nửa tuổi thọ còn lại hoặc 2 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "M3.3.",
+  "ref": "API 570 (2024+Add.1) §7.13.2",
+  "verify": false
+ },
+ {
+  "id": "M13-Q015",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "scope",
+  "diff": 2,
+  "stem": "Which piping is NOT mandatory under API 570 (optional at the owner/user's discretion)?",
+  "stem_vi": "Đường ống nào KHÔNG bắt buộc theo API 570 (tuỳ chủ sở hữu)?",
+  "options": [
+   "mothballed hydrocarbon piping",
+   "hydrogen piping inside a process unit",
+   "steam and steam condensate piping",
+   "nitrogen piping at 200 psig"
+  ],
+  "options_vi": [
+   "ống hydrocacbon đang để dành",
+   "ống hydro trong phân xưởng",
+   "ống hơi nước và nước ngưng",
+   "ống nitơ 200 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "M1.1.",
+  "ref": "API 570 (2024+Add.1) §1.2.2",
+  "verify": false
+ },
+ {
+  "id": "M13-Q016",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "org",
+  "diff": 2,
+  "stem": "Who evaluates and accepts NDE results under API 570?",
+  "stem_vi": "Theo API 570, ai đánh giá và chấp nhận kết quả NDE?",
+  "options": [
+   "the corrosion specialist",
+   "the NDE examiner who performed the test",
+   "the piping engineer only",
+   "the authorized piping inspector"
+  ],
+  "options_vi": [
+   "chuyên gia ăn mòn",
+   "người kiểm NDE đã thực hiện",
+   "chỉ kỹ sư đường ống",
+   "inspector đường ống được uỷ quyền"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "M1.3: examiner không cần chứng chỉ API 570; inspector đánh giá, chấp nhận.",
+  "ref": "API 570 (2024+Add.1) §4.3.3.2",
+  "verify": false
+ },
+ {
+  "id": "M13-Q017",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "repair",
+  "diff": 2,
+  "stem": "A fillet-welded patch per API 570 is allowed only when:",
+  "stem_vi": "Miếng vá hàn góc theo API 570 chỉ được dùng khi:",
+  "options": [
+   "SMYS ≤ 40 ksi and a fitness-for-service assessment supports it",
+   "the patch overlaps an existing patch",
+   "the pipe is Class 1 and fully radiographed",
+   "SMYS ≤ 60 ksi with no assessment"
+  ],
+  "options_vi": [
+   "SMYS ≤ 40 ksi và có đánh giá FFS",
+   "miếng vá chồng lên miếng vá cũ",
+   "ống Class 1 và chụp phim 100 %",
+   "SMYS ≤ 60 ksi, không cần đánh giá"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "M3.1.",
+  "ref": "API 570 (2024+Add.1) §8.1.4.1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q018",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "buried",
+  "diff": 2,
+  "stem": "A buried line with no cathodic protection in soil of 1 500 ohm-cm. The leak-test alternative interval is:",
+  "stem_vi": "Ống chôn không CP, đất 1.500 ohm-cm. Chu kỳ thử kín thay thế:",
+  "options": [
+   "10 years",
+   "2.5 years",
+   "7.5 years",
+   "5 years"
+  ],
+  "options_vi": [
+   "10 years",
+   "2.5 years",
+   "7.5 years",
+   "5 years"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Đất < 2.000 ohm-cm → chu kỳ 5 năm; không CP thì thử kín với chu kỳ một nửa: 2,5 năm (M3.4).",
+  "ref": "API 570 (2024+Add.1) §9.2.6, Table 4",
+  "verify": false
+ },
+ {
+  "id": "M13-Q019",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "A welder qualified on plate in 3G and 4G may weld pipe of 24 in. O.D. and smaller in:",
+  "stem_vi": "Thợ thi trên tấm 3G và 4G được hàn ống ≤ 24 in. ở:",
+  "options": [
+   "vertical and overhead only",
+   "all positions",
+   "the flat position only",
+   "no positions at all"
+  ],
+  "options_vi": [
+   "chỉ đứng và trần",
+   "mọi tư thế",
+   "chỉ tư thế bằng",
+   "không tư thế nào"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-461.9 (M6.4).",
+  "ref": "ASME IX-2025 Table QW-461.9",
+  "verify": false
+ },
+ {
+  "id": "M13-Q020",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "For a WPS, which change is NONESSENTIAL but becomes ESSENTIAL for a welder (WPQ)?",
+  "stem_vi": "Thay đổi nào KHÔNG cốt yếu với WPS nhưng CỐT YẾU với thợ hàn (WPQ)?",
+  "options": [
+   "P-Number of base metal",
+   "PWHT condition",
+   "thickness range qualified",
+   "welding position"
+  ],
+  "options_vi": [
+   "số P kim loại cơ bản",
+   "điều kiện PWHT",
+   "phạm vi chiều dày",
+   "tư thế hàn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "M6.2.",
+  "ref": "ASME IX-2025 QW-405, QW-353",
+  "verify": false
+ },
+ {
+  "id": "M13-Q021",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "dm",
+  "diff": 2,
+  "stem": "Chloride stress corrosion cracking is a concern mainly for:",
+  "stem_vi": "Nứt ăn mòn ứng suất clorua chủ yếu đáng lo với:",
+  "options": [
+   "300 series austenitic stainless steels",
+   "duplex at any temperature, more than 300 series",
+   "carbon steel",
+   "low-alloy Cr-Mo steel"
+  ],
+  "options_vi": [
+   "inox austenit dòng 300",
+   "duplex ở mọi nhiệt độ, hơn cả dòng 300",
+   "thép cacbon",
+   "thép hợp kim thấp Cr-Mo"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "M9.2.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M13-Q022",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "dm",
+  "diff": 2,
+  "stem": "Carbon steel CUI is of most concern at metal temperatures of about:",
+  "stem_vi": "CUI thép cacbon đáng lo nhất ở nhiệt độ kim loại khoảng:",
+  "options": [
+   "−50 °F to 10 °F",
+   "10 °F to 350 °F",
+   "140 °F to 350 °F",
+   "350 °F to 750 °F"
+  ],
+  "options_vi": [
+   "−50 °F to 10 °F",
+   "10 °F to 350 °F",
+   "140 °F to 350 °F",
+   "350 °F to 750 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "140–350 °F là của inox 300 (M9.1).",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M13-Q023",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "prd",
+  "diff": 2,
+  "stem": "PRV seat tightness testing per API 527 is normally done at:",
+  "stem_vi": "Thử độ kín đế van an toàn theo API 527 thường ở:",
+  "options": [
+   "110 % of the set pressure",
+   "75 % of the set pressure",
+   "90 % of the set pressure",
+   "100 % of the set pressure"
+  ],
+  "options_vi": [
+   "110 % of the set pressure",
+   "75 % of the set pressure",
+   "90 % of the set pressure",
+   "100 % of the set pressure"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "M11.3.",
+  "ref": "API RP 576-2024 6.4.4.14",
+  "verify": false
+ },
+ {
+  "id": "M13-Q024",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "pmi",
+  "diff": 2,
+  "stem": "Which statement about PMI is correct?",
+  "stem_vi": "Phát biểu nào về PMI đúng?",
+  "options": [
+   "a mill test report can replace PMI for alloy piping",
+   "carbon steel is treated as an alloy material in RP 578",
+   "color coding replaces the manufacturer's marking",
+   "XRF cannot measure carbon, so it cannot distinguish carbon grades"
+  ],
+  "options_vi": [
+   "MTR thay được PMI cho ống hợp kim",
+   "RP 578 coi thép cacbon là vật liệu hợp kim",
+   "mã màu thay ký hiệu nhà sản xuất",
+   "XRF không đo được cacbon nên không phân biệt được mác theo cacbon"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "M11.4, M11.5.",
+  "ref": "API RP 578-2023 §6.5.1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q025",
+  "lesson": "M13.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "Toàn bộ",
+  "topic": "pcc2",
+  "diff": 2,
+  "stem": "A PCC-2 Type A full-encirclement sleeve:",
+  "stem_vi": "Ống bọc toàn chu vi Type A theo PCC-2:",
+  "options": [
+   "is not pressure-containing and is not for leaking defects",
+   "can be thinner than one-third of the carrier pipe wall",
+   "must be fillet-welded to the carrier pipe at both ends",
+   "is preferred for growing circumferential cracks"
+  ],
+  "options_vi": [
+   "không chứa áp và không dùng cho khuyết tật đang rò",
+   "có thể mỏng hơn 1/3 thành ống mang",
+   "phải hàn góc hai đầu vào ống mang",
+   "ưu tiên cho nứt chu vi đang phát triển"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "M12.2.",
+  "ref": "ASME PCC-2–2022 Art. 206-1, 206-3",
+  "verify": false
+ },
+ {
+  "id": "M13-Q026",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 3,
+  "stem": "Class 2 circuit: 0.380 in. measured 6 years ago, 0.344 in. now; t<sub>required</sub> = 0.250 in. Maximum next thickness inspection interval:",
+  "stem_vi": "Mạch Class 2: 0.380 in. đo cách đây 6 năm, nay 0.344 in.; t yêu cầu = 0.250 in. Chu kỳ đo chiều dày tối đa tiếp theo:",
+  "options": [
+   "10.0 years",
+   "7.8 years",
+   "15.7 years",
+   "3.9 years"
+  ],
+  "options_vi": [
+   "10.0 years",
+   "7.8 years",
+   "15.7 years",
+   "3.9 years"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "CR = (0.380 − 0.344)/6 = 0.0060 in./năm; RL = (0.344 − 0.250)/0.0060 = 15.7 năm; min(½RL = 7.8; Table 1 = 10) = 7.8 năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2, §6.3.4, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q027",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 3,
+  "stem": "Class 1 circuit: 0.320 in. measured 5 years ago, 0.290 in. now; t<sub>required</sub> = 0.240 in. Maximum next thickness inspection interval:",
+  "stem_vi": "Mạch Class 1: 0.320 in. đo cách đây 5 năm, nay 0.290 in.; t yêu cầu = 0.240 in. Chu kỳ đo chiều dày tối đa tiếp theo:",
+  "options": [
+   "8.3 years",
+   "2.1 years",
+   "4.2 years",
+   "5.0 years"
+  ],
+  "options_vi": [
+   "8.3 years",
+   "2.1 years",
+   "4.2 years",
+   "5.0 years"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "CR = (0.320 − 0.290)/5 = 0.0060 in./năm; RL = (0.290 − 0.240)/0.0060 = 8.3 năm; min(½RL = 4.2; Table 1 = 5) = 4.2 năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2, §6.3.4, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q028",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 3,
+  "stem": "Class 3 circuit: 0.500 in. measured 8 years ago, 0.452 in. now; t<sub>required</sub> = 0.300 in. Maximum next thickness inspection interval:",
+  "stem_vi": "Mạch Class 3: 0.500 in. đo cách đây 8 năm, nay 0.452 in.; t yêu cầu = 0.300 in. Chu kỳ đo chiều dày tối đa tiếp theo:",
+  "options": [
+   "25.3 years",
+   "12.7 years",
+   "6.3 years",
+   "10.0 years"
+  ],
+  "options_vi": [
+   "25.3 years",
+   "12.7 years",
+   "6.3 years",
+   "10.0 years"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "CR = (0.500 − 0.452)/8 = 0.0060 in./năm; RL = (0.452 − 0.300)/0.0060 = 25.3 năm; min(½RL = 12.7; Table 1 = 10) = 10.0 năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2, §6.3.4, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q029",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "interval",
+  "diff": 3,
+  "stem": "Class 2 circuit: 0.280 in. measured 4 years ago, 0.262 in. now; t<sub>required</sub> = 0.230 in. Maximum next thickness inspection interval:",
+  "stem_vi": "Mạch Class 2: 0.280 in. đo cách đây 4 năm, nay 0.262 in.; t yêu cầu = 0.230 in. Chu kỳ đo chiều dày tối đa tiếp theo:",
+  "options": [
+   "3.6 years",
+   "10.0 years",
+   "1.8 years",
+   "7.1 years"
+  ],
+  "options_vi": [
+   "3.6 years",
+   "10.0 years",
+   "1.8 years",
+   "7.1 years"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "CR = (0.280 − 0.262)/4 = 0.0045 in./năm; RL = (0.262 − 0.230)/0.0045 = 7.1 năm; min(½RL = 3.6; Table 1 = 10) = 3.6 năm.",
+  "ref": "API 570 (2024+Add.1) §7.1.2, §6.3.4, Table 1",
+  "verify": false
+ },
+ {
+  "id": "M13-Q030",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "hydro",
+  "diff": 2,
+  "stem": "B31.3 hydrostatic test, design pressure 300 psig, S<sub>T</sub> = 20,000 psi at test temperature, S = 20,000 psi at design temperature. Minimum test pressure:",
+  "stem_vi": "Thử thuỷ lực B31.3, áp thiết kế 300 psig, S<sub>T</sub> = 20,000 psi ở nhiệt độ thử, S = 20,000 psi ở nhiệt độ thiết kế. Áp thử tối thiểu:",
+  "options": [
+   "399 psig",
+   "450 psig",
+   "375 psig",
+   "330 psig"
+  ],
+  "options_vi": [
+   "399 psig",
+   "450 psig",
+   "375 psig",
+   "330 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "P<sub>T</sub> = 1,5 × P × S<sub>T</sub>/S = 1,5 × 300 × 20000/20000 = 450 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M13-Q031",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "hydro",
+  "diff": 2,
+  "stem": "B31.3 hydrostatic test, design pressure 450 psig, S<sub>T</sub> = 20,000 psi at test temperature, S = 16,500 psi at design temperature. Minimum test pressure:",
+  "stem_vi": "Thử thuỷ lực B31.3, áp thiết kế 450 psig, S<sub>T</sub> = 20,000 psi ở nhiệt độ thử, S = 16,500 psi ở nhiệt độ thiết kế. Áp thử tối thiểu:",
+  "options": [
+   "495 psig",
+   "557 psig",
+   "818 psig",
+   "675 psig"
+  ],
+  "options_vi": [
+   "495 psig",
+   "557 psig",
+   "818 psig",
+   "675 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "P<sub>T</sub> = 1,5 × P × S<sub>T</sub>/S = 1,5 × 450 × 20000/16500 = 818 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M13-Q032",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "hydro",
+  "diff": 2,
+  "stem": "B31.3 hydrostatic test, design pressure 250 psig, S<sub>T</sub> = 23,300 psi at test temperature, S = 18,900 psi at design temperature. Minimum test pressure:",
+  "stem_vi": "Thử thuỷ lực B31.3, áp thiết kế 250 psig, S<sub>T</sub> = 23,300 psi ở nhiệt độ thử, S = 18,900 psi ở nhiệt độ thiết kế. Áp thử tối thiểu:",
+  "options": [
+   "275 psig",
+   "304 psig",
+   "375 psig",
+   "462 psig"
+  ],
+  "options_vi": [
+   "275 psig",
+   "304 psig",
+   "375 psig",
+   "462 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "P<sub>T</sub> = 1,5 × P × S<sub>T</sub>/S = 1,5 × 250 × 23300/18900 = 462 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M13-Q033",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "hydro",
+  "diff": 2,
+  "stem": "B31.3 hydrostatic test, design pressure 600 psig, S<sub>T</sub> = 20,000 psi at test temperature, S = 20,000 psi at design temperature. Minimum test pressure:",
+  "stem_vi": "Thử thuỷ lực B31.3, áp thiết kế 600 psig, S<sub>T</sub> = 20,000 psi ở nhiệt độ thử, S = 20,000 psi ở nhiệt độ thiết kế. Áp thử tối thiểu:",
+  "options": [
+   "900 psig",
+   "750 psig",
+   "798 psig",
+   "660 psig"
+  ],
+  "options_vi": [
+   "900 psig",
+   "750 psig",
+   "798 psig",
+   "660 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "P<sub>T</sub> = 1,5 × P × S<sub>T</sub>/S = 1,5 × 600 × 20000/20000 = 900 psig.",
+  "ref": "ASME B31.3-2024 §345.4.2 eq. (24)",
+  "verify": false
+ },
+ {
+  "id": "M13-Q034",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "flange",
+  "diff": 2,
+  "stem": "B16.5-2020 system hydrostatic test for a Class 150 Group 1.1 flanged joint (rating 285 psig at 100 °F):",
+  "stem_vi": "Thử hệ thống B16.5-2020 cho mối bích Class 150 nhóm 1.1 (định mức 285 psig ở 100 °F):",
+  "options": [
+   "475 psig",
+   "450 psig",
+   "425 psig",
+   "428 psig"
+  ],
+  "options_vi": [
+   "475 psig",
+   "450 psig",
+   "425 psig",
+   "428 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "1,5 × 285 = 427.5 → làm tròn lên bội số 25 psi = 450 psig (M5.3).",
+  "ref": "ASME B16.5-2020 §2.6",
+  "verify": false
+ },
+ {
+  "id": "M13-Q035",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "flange",
+  "diff": 2,
+  "stem": "B16.5-2020 system hydrostatic test for a Class 300 Group 1.1 flanged joint (rating 740 psig at 100 °F):",
+  "stem_vi": "Thử hệ thống B16.5-2020 cho mối bích Class 300 nhóm 1.1 (định mức 740 psig ở 100 °F):",
+  "options": [
+   "1,110 psig",
+   "1,150 psig",
+   "1,125 psig",
+   "1,100 psig"
+  ],
+  "options_vi": [
+   "1,110 psig",
+   "1,150 psig",
+   "1,125 psig",
+   "1,100 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "1,5 × 740 = 1,110.0 → làm tròn lên bội số 25 psi = 1,125 psig (M5.3).",
+  "ref": "ASME B16.5-2020 §2.6",
+  "verify": false
+ },
+ {
+  "id": "M13-Q036",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "flange",
+  "diff": 2,
+  "stem": "B16.5-2020 system hydrostatic test for a Class 600 Group 1.1 flanged joint (rating 1480 psig at 100 °F):",
+  "stem_vi": "Thử hệ thống B16.5-2020 cho mối bích Class 600 nhóm 1.1 (định mức 1480 psig ở 100 °F):",
+  "options": [
+   "2,250 psig",
+   "2,220 psig",
+   "2,200 psig",
+   "2,225 psig"
+  ],
+  "options_vi": [
+   "2,250 psig",
+   "2,220 psig",
+   "2,200 psig",
+   "2,225 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "1,5 × 1480 = 2,220.0 → làm tròn lên bội số 25 psi = 2,225 psig (M5.3).",
+  "ref": "ASME B16.5-2020 §2.6",
+  "verify": false
+ },
+ {
+  "id": "M13-Q037",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A UT reading of 0.360 in. is taken on carbon steel at 570 °F with the instrument standardized at 70 °F. Corrected thickness:",
+  "stem_vi": "Đo UT được 0.360 in. trên thép cacbon 570 °F, máy chuẩn hoá ở 70 °F. Chiều dày hiệu chỉnh:",
+  "options": [
+   "0.342 in.",
+   "0.360 in.",
+   "0.378 in.",
+   "0.324 in."
+  ],
+  "options_vi": [
+   "0.342 in.",
+   "0.360 in.",
+   "0.378 in.",
+   "0.324 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Dày hơn ~5 % → 0.360 × (1 − 0.05) = 0.342 in.",
+  "ref": "ASME V-2023 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M13-Q038",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A UT reading of 0.625 in. is taken on carbon steel at 270 °F with the instrument standardized at 70 °F. Corrected thickness:",
+  "stem_vi": "Đo UT được 0.625 in. trên thép cacbon 270 °F, máy chuẩn hoá ở 70 °F. Chiều dày hiệu chỉnh:",
+  "options": [
+   "0.600 in.",
+   "0.613 in.",
+   "0.625 in.",
+   "0.637 in."
+  ],
+  "options_vi": [
+   "0.600 in.",
+   "0.613 in.",
+   "0.625 in.",
+   "0.637 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Dày hơn ~2 % → 0.625 × (1 − 0.02) = 0.613 in.",
+  "ref": "ASME V-2023 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M13-Q039",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "gauge",
+  "diff": 2,
+  "stem": "Pressure test at 150 psig with a dial gage ranging 0–300 psig. Per ASME V Article 10 the gage range is:",
+  "stem_vi": "Thử áp 150 psig với đồng hồ 0–300 psig. Theo ASME V Article 10, dải đồng hồ:",
+  "options": [
+   "acceptable only for pneumatic tests",
+   "acceptable only if a recording gage is added",
+   "acceptable",
+   "not acceptable"
+  ],
+  "options_vi": [
+   "chỉ đạt cho thử khí nén",
+   "chỉ đạt nếu thêm đồng hồ tự ghi",
+   "đạt",
+   "không đạt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "300/150 = 2.00 lần; cho phép 1,5–4 lần (nên khoảng 2 lần).",
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
+ },
+ {
+  "id": "M13-Q040",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "gauge",
+  "diff": 2,
+  "stem": "Pressure test at 120 psig with a dial gage ranging 0–600 psig. Per ASME V Article 10 the gage range is:",
+  "stem_vi": "Thử áp 120 psig với đồng hồ 0–600 psig. Theo ASME V Article 10, dải đồng hồ:",
+  "options": [
+   "acceptable",
+   "acceptable only for pneumatic tests",
+   "acceptable only if a recording gage is added",
+   "not acceptable"
+  ],
+  "options_vi": [
+   "đạt",
+   "chỉ đạt cho thử khí nén",
+   "chỉ đạt nếu thêm đồng hồ tự ghi",
+   "không đạt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "600/120 = 5.00 lần; cho phép 1,5–4 lần (nên khoảng 2 lần).",
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
+ },
+ {
+  "id": "M13-Q041",
+  "lesson": "M13.2",
+  "type": "single",
+  "book": "open",
+  "bok": "Toàn bộ",
+  "topic": "gauge",
+  "diff": 2,
+  "stem": "Pressure test at 200 psig with a dial gage ranging 0–250 psig. Per ASME V Article 10 the gage range is:",
+  "stem_vi": "Thử áp 200 psig với đồng hồ 0–250 psig. Theo ASME V Article 10, dải đồng hồ:",
+  "options": [
+   "not acceptable",
+   "acceptable only if a recording gage is added",
+   "acceptable",
+   "acceptable only for pneumatic tests"
+  ],
+  "options_vi": [
+   "không đạt",
+   "chỉ đạt nếu thêm đồng hồ tự ghi",
+   "đạt",
+   "chỉ đạt cho thử khí nén"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "250/200 = 1.25 lần; cho phép 1,5–4 lần (nên khoảng 2 lần).",
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
+ }
+]
