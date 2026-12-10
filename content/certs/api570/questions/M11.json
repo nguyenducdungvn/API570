@@ -1,0 +1,4990 @@
+[
+ {
+  "id": "M11-Q001",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 1,
+  "stem": "According to RP 576, what is a basic cause of many difficulties encountered with PRDs?",
+  "stem_vi": "Theo RP 576, nguyên nhân cơ bản của nhiều trục trặc PRD là gì?",
+  "options": [
+   "corrosion",
+   "vibration",
+   "operator error",
+   "overpressure"
+  ],
+  "options_vi": [
+   "corrosion",
+   "vibration",
+   "operator error",
+   "overpressure"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.1: ăn mòn là nguyên nhân cơ bản.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q002",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 1,
+  "stem": "When process or operating conditions change, RP 576 says the evaluation should include:",
+  "stem_vi": "Khi điều kiện vận hành thay đổi, RP 576 nói phải đánh giá:",
+  "options": [
+   "only the relief valve set pressure",
+   "the corrosion potential of the relief valve",
+   "the paint color of the relief valve",
+   "only the size and routing of the outlet discharge header"
+  ],
+  "options_vi": [
+   "chỉ áp đặt của van",
+   "khả năng ăn mòn của van xả áp",
+   "màu sơn của van",
+   "chỉ cỡ và hướng đi của ống góp xả"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.1.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q003",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 2,
+  "stem": "Which component helps keep foreign particles away from the guiding surfaces of a PRV?",
+  "stem_vi": "Chi tiết nào giúp giữ hạt lạ xa bề mặt dẫn hướng của PRV?",
+  "options": [
+   "a test gag",
+   "a blowdown ring",
+   "a bellows",
+   "a lifting lever"
+  ],
+  "options_vi": [
+   "a test gag",
+   "a blowdown ring",
+   "a bellows",
+   "a lifting lever"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.1: ống xếp giữ hạt lạ xa bề mặt dẫn hướng.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q004",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 2,
+  "stem": "A leaking PRV contributes to corrosion of its moving parts because:",
+  "stem_vi": "PRV bị rò làm ăn mòn chi tiết chuyển động vì:",
+  "options": [
+   "the spring is cooled below the dew point",
+   "the bonnet becomes pressurized above its rated backpressure",
+   "the set pressure rises with each leak",
+   "fluid circulates in the upper parts of the valve"
+  ],
+  "options_vi": [
+   "lò xo bị làm lạnh dưới điểm sương",
+   "nắp chịu áp vượt định mức áp ngược",
+   "áp đặt tăng sau mỗi lần rò",
+   "môi chất lưu thông lên phần trên của van"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.1.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q005",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 2,
+  "stem": "Which is NOT listed by RP 576 as a cause of bellows fatigue failure?",
+  "stem_vi": "Điều nào KHÔNG được RP 576 nêu là nguyên nhân mỏi ống xếp?",
+  "options": [
+   "low set pressure",
+   "SCC and/or pitting",
+   "valve chatter",
+   "excessive backpressure"
+  ],
+  "options_vi": [
+   "áp đặt thấp",
+   "SCC và/hoặc rỗ",
+   "rung đập van",
+   "áp ngược quá mức"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.1: chatter, áp ngược quá mức, SCC/rỗ.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q006",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 2,
+  "stem": "Bellows material selection should consider:",
+  "stem_vi": "Chọn vật liệu ống xếp phải xét:",
+  "options": [
+   "only the ambient temperature",
+   "both the discharge header fluid and the atmosphere",
+   "only the spring material",
+   "only the process fluid present at the valve inlet nozzle"
+  ],
+  "options_vi": [
+   "chỉ nhiệt độ môi trường",
+   "cả môi chất ống góp xả và khí quyển",
+   "chỉ vật liệu lò xo",
+   "chỉ môi chất có tại ống phun đầu vào van"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.1.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q007",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 1,
+  "stem": "A device that can be installed on the inlet and/or outlet of a PRV to protect valve internals from corrosion is:",
+  "stem_vi": "Thiết bị lắp ở đầu vào và/hoặc đầu ra PRV để bảo vệ chi tiết trong khỏi ăn mòn là:",
+  "options": [
+   "a restricted lift device",
+   "a car seal",
+   "a rupture disk",
+   "a snubber"
+  ],
+  "options_vi": [
+   "a restricted lift device",
+   "a car seal",
+   "a rupture disk",
+   "a snubber"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.1: đĩa nổ trước/sau PRV.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q008",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "corr",
+  "diff": 2,
+  "stem": "A limitation of using O-ring or resilient seats to stop seat leakage is that:",
+  "stem_vi": "Hạn chế của O-ring hoặc đế mềm chống rò là:",
+  "options": [
+   "they always raise the set pressure by 10 %",
+   "they are prohibited by ASME Section XIII",
+   "they cannot be used on any spring-loaded valve design, regardless of the service conditions",
+   "elastomers have limited life due to temperature, chemicals, aging or swelling"
+  ],
+  "options_vi": [
+   "luôn làm tăng áp đặt 10 %",
+   "bị ASME Section XIII cấm",
+   "không dùng được cho bất kỳ van lò xo nào, bất kể điều kiện dịch vụ",
+   "elastome có tuổi thọ giới hạn do nhiệt, hoá chất, lão hoá, trương nở"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.1.",
+  "ref": "API RP 576-2024 5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q009",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 2,
+  "stem": "To prevent leakage, the flatness of metal seating surfaces should be maintained to about:",
+  "stem_vi": "Để tránh rò, độ phẳng mặt tựa kim loại nên đạt khoảng:",
+  "options": [
+   "three light bands",
+   "three thousandths of an inch",
+   "one light band",
+   "ten light bands"
+  ],
+  "options_vi": [
+   "three light bands",
+   "three thousandths of an inch",
+   "one light band",
+   "ten light bands"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.2: ~ba vân quang theo nhà sản xuất (API 527).",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q010",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 2,
+  "stem": "Chatter caused by high inlet pressure drop happens because:",
+  "stem_vi": "Rung đập do tổn thất áp đầu vào lớn xảy ra vì:",
+  "options": [
+   "the bellows vent is plugged and pressurizes the bonnet",
+   "once flow starts, pressure under the disc falls and the valve closes, then reopens",
+   "backpressure lifts the disc off the seat",
+   "the spring heats up from the flowing fluid and loses its force permanently over time"
+  ],
+  "options_vi": [
+   "lỗ thông ống xếp tắc làm tăng áp nắp",
+   "khi có dòng, áp dưới đĩa tụt nên van đóng, rồi lại mở",
+   "áp ngược nâng đĩa khỏi đế",
+   "lò xo bị dòng làm nóng và mất lực vĩnh viễn theo thời gian"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.2 c); xem API 520 Part II.",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q011",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 1,
+  "stem": "Erosion of seating surfaces caused by leakage past the seat is often called:",
+  "stem_vi": "Xói mòn mặt tựa do rò qua đế thường được gọi là:",
+  "options": [
+   "flutter",
+   "galling",
+   "wire drawing",
+   "simmer"
+  ],
+  "options_vi": [
+   "flutter",
+   "galling",
+   "wire drawing",
+   "simmer"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.2 e).",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q012",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 2,
+  "stem": "Springs and spring washers of a PRV should be:",
+  "stem_vi": "Lò xo và đĩa đệm lò xo của PRV nên:",
+  "options": [
+   "interchanged between valves of the same size",
+   "replaced separately at every overhaul to restore the spring rate",
+   "lubricated with heavy grease before assembly",
+   "kept together as an assembly during the life of the spring"
+  ],
+  "options_vi": [
+   "đổi lẫn giữa các van cùng cỡ",
+   "thay riêng mỗi lần đại tu để phục hồi độ cứng lò xo",
+   "bôi mỡ đặc trước khi lắp",
+   "giữ theo bộ trong suốt đời lò xo"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.2 e).",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q013",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 1,
+  "stem": "Severe oversizing of a PRV for its actual relief loads tends to cause:",
+  "stem_vi": "PRV quá cỡ nhiều so với tải xả thực thường gây:",
+  "options": [
+   "cycling with disc and nozzle seat damage",
+   "higher relieving capacity with no harmful side effects",
+   "spring stress corrosion cracking",
+   "a lower set pressure only"
+  ],
+  "options_vi": [
+   "đóng mở liên tục, hỏng mặt tựa đĩa và ống phun",
+   "tăng lưu lượng xả, không có tác hại",
+   "nứt ăn mòn ứng suất lò xo",
+   "chỉ làm giảm áp đặt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.2 g).",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q014",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "seat",
+  "diff": 2,
+  "stem": "Which is a cause of seat damage listed in RP 576?",
+  "stem_vi": "Điều nào là nguyên nhân hỏng mặt tựa nêu trong RP 576?",
+  "options": [
+   "using a balanced bellows design",
+   "venting liquids across vapor PRVs",
+   "sealing the inlet and outlet block valves open",
+   "installing the valve vertically"
+  ],
+  "options_vi": [
+   "dùng thiết kế ống xếp cân bằng",
+   "xả lỏng qua PRV thiết kế cho hơi",
+   "niêm van chặn vào, ra ở vị trí mở",
+   "lắp van thẳng đứng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.2 h).",
+  "ref": "API RP 576-2024 5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q015",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "spring",
+  "diff": 1,
+  "stem": "A weakened PRV spring typically results in:",
+  "stem_vi": "Lò xo PRV yếu đi thường dẫn tới:",
+  "options": [
+   "no change in set pressure",
+   "a higher set pressure and later opening than intended",
+   "a lower set pressure and possible premature opening",
+   "complete failure to open"
+  ],
+  "options_vi": [
+   "không đổi áp đặt",
+   "áp đặt tăng, mở muộn hơn dự định",
+   "áp đặt giảm, có thể mở sớm",
+   "hoàn toàn không mở"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.3.",
+  "ref": "API RP 576-2024 5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q016",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "spring",
+  "diff": 1,
+  "stem": "A complete break of a PRV spring causes:",
+  "stem_vi": "Lò xo PRV gãy hoàn toàn gây:",
+  "options": [
+   "no change in operation",
+   "a slight rise in set pressure",
+   "the valve to remain shut",
+   "uncontrolled valve opening"
+  ],
+  "options_vi": [
+   "no change in operation",
+   "a slight rise in set pressure",
+   "the valve to remain shut",
+   "uncontrolled valve opening"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.3.",
+  "ref": "API RP 576-2024 5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q017",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "spring",
+  "diff": 1,
+  "stem": "According to RP 576, failed springs are almost always caused by:",
+  "stem_vi": "Theo RP 576, lò xo hỏng gần như luôn do:",
+  "options": [
+   "corrosion",
+   "incorrect installation",
+   "manufacturing defects",
+   "overloading during testing"
+  ],
+  "options_vi": [
+   "corrosion",
+   "incorrect installation",
+   "manufacturing defects",
+   "overloading during testing"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.3: ăn mòn bề mặt và SCC.",
+  "ref": "API RP 576-2024 5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q018",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "spring",
+  "diff": 1,
+  "stem": "A frequent cause of stress corrosion cracking of PRV springs in refineries is:",
+  "stem_vi": "Nguyên nhân thường gặp gây SCC lò xo PRV trong nhà máy lọc dầu:",
+  "options": [
+   "caustic soda only",
+   "hydrogen sulfide (H2S)",
+   "nitrogen",
+   "steam condensate"
+  ],
+  "options_vi": [
+   "caustic soda only",
+   "hydrogen sulfide (H2S)",
+   "nitrogen",
+   "steam condensate"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.3: H2S; xem NACE MR0175, MR0103.",
+  "ref": "API RP 576-2024 5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q019",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "spring",
+  "diff": 2,
+  "stem": "Which is NOT a preventive action for spring corrosion in RP 576?",
+  "stem_vi": "Điều nào KHÔNG phải biện pháp chống ăn mòn lò xo trong RP 576?",
+  "options": [
+   "using a corrosion-resistant spring coating",
+   "isolating the spring with a bellows",
+   "increasing the spring set compression above the design",
+   "using a spring material that resists the corrosive agent involved"
+  ],
+  "options_vi": [
+   "dùng lớp phủ chống ăn mòn cho lò xo",
+   "cách ly lò xo bằng ống xếp",
+   "nén lò xo vượt thiết kế",
+   "dùng vật liệu lò xo chịu được tác nhân ăn mòn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.3.",
+  "ref": "API RP 576-2024 5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q020",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "set",
+  "diff": 1,
+  "stem": "Generally, direct-acting spring-loaded valves should be set:",
+  "stem_vi": "Thường thì van lò xo tác động trực tiếp nên được chỉnh:",
+  "options": [
+   "by the operator using the lifting lever",
+   "in place on the protected equipment",
+   "only at the manufacturer",
+   "in the maintenance shop on a test block"
+  ],
+  "options_vi": [
+   "bởi vận hành bằng cần nâng",
+   "tại chỗ trên thiết bị",
+   "chỉ tại nhà sản xuất",
+   "ở xưởng bảo dưỡng trên khối thử"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q021",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "set",
+  "diff": 1,
+  "stem": "A PRV in steam service should normally be set using:",
+  "stem_vi": "PRV dịch vụ hơi nước thường được chỉnh bằng:",
+  "options": [
+   "steam",
+   "hydraulic oil",
+   "nitrogen",
+   "water"
+  ],
+  "options_vi": [
+   "steam",
+   "hydraulic oil",
+   "nitrogen",
+   "water"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.4: khí → khí; hơi → hơi; lỏng → nước.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q022",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 1,
+  "stem": "A PRV in liquid service should be set using:",
+  "stem_vi": "PRV dịch vụ lỏng nên được chỉnh bằng:",
+  "options": [
+   "superheated steam",
+   "water or another suitable liquid",
+   "air or inert gas",
+   "any medium, provided a correction is applied"
+  ],
+  "options_vi": [
+   "hơi quá nhiệt",
+   "nước hoặc chất lỏng phù hợp",
+   "không khí hoặc khí trơ",
+   "bất kỳ môi chất nào, miễn có hiệu chỉnh"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q023",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "set",
+  "diff": 1,
+  "stem": "Pressure gauges used for PRV setting should be calibrated:",
+  "stem_vi": "Đồng hồ dùng chỉnh PRV phải hiệu chuẩn:",
+  "options": [
+   "only when a valve fails",
+   "monthly against the plant DCS",
+   "at least annually on a calibrated deadweight tester",
+   "every 5 years by comparison against another shop gauge"
+  ],
+  "options_vi": [
+   "chỉ khi van trượt",
+   "hằng tháng so với DCS",
+   "ít nhất hằng năm trên máy chuẩn quả cân đã hiệu chuẩn",
+   "mỗi 5 năm so với một đồng hồ khác của xưởng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q024",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "set",
+  "diff": 1,
+  "stem": "The test gauge range should be chosen so that the required set pressure falls:",
+  "stem_vi": "Chọn dải đồng hồ thử sao cho áp đặt nằm:",
+  "options": [
+   "at the top of the gauge range",
+   "exactly at the gauge midpoint only",
+   "in the lowest quarter of the gauge range for best resolution",
+   "within the middle third of the gauge range"
+  ],
+  "options_vi": [
+   "ở đỉnh dải đồng hồ",
+   "chỉ đúng điểm giữa",
+   "trong 1/4 dưới cùng của dải để đọc rõ nhất",
+   "trong một phần ba giữa dải đồng hồ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q025",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Which test gauge range (0 to maximum) is acceptable for setting a PRV at 150 psig, using the middle-third rule?",
+  "stem_vi": "Dải đồng hồ (0 tới tối đa) nào chấp nhận được để chỉnh PRV 150 psig theo quy tắc một phần ba giữa?",
+  "options": [
+   "0–300 psig",
+   "0–600 psig",
+   "0–180 psig",
+   "0–750 psig"
+  ],
+  "options_vi": [
+   "0–300 psig",
+   "0–600 psig",
+   "0–180 psig",
+   "0–750 psig"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.4: áp đặt phải trong 1/3 giữa → dải tối đa từ 1,5 tới 3 lần áp đặt (225–450 psig).",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q026",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Which test gauge range (0 to maximum) is acceptable for setting a PRV at 400 psig, using the middle-third rule?",
+  "stem_vi": "Dải đồng hồ (0 tới tối đa) nào chấp nhận được để chỉnh PRV 400 psig theo quy tắc một phần ba giữa?",
+  "options": [
+   "0–2000 psig",
+   "0–800 psig",
+   "0–1600 psig",
+   "0–480 psig"
+  ],
+  "options_vi": [
+   "0–2000 psig",
+   "0–800 psig",
+   "0–1600 psig",
+   "0–480 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.4: áp đặt phải trong 1/3 giữa → dải tối đa từ 1,5 tới 3 lần áp đặt (600–1200 psig).",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q027",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Which test gauge range (0 to maximum) is acceptable for setting a PRV at 60 psig, using the middle-third rule?",
+  "stem_vi": "Dải đồng hồ (0 tới tối đa) nào chấp nhận được để chỉnh PRV 60 psig theo quy tắc một phần ba giữa?",
+  "options": [
+   "0–240 psig",
+   "0–300 psig",
+   "0–120 psig",
+   "0–72 psig"
+  ],
+  "options_vi": [
+   "0–240 psig",
+   "0–300 psig",
+   "0–120 psig",
+   "0–72 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.4: áp đặt phải trong 1/3 giữa → dải tối đa từ 1,5 tới 3 lần áp đặt (90–180 psig).",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q028",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Snubbers on test pressure gauges are generally:",
+  "stem_vi": "Bộ giảm chấn trên đồng hồ thử nói chung:",
+  "options": [
+   "required on all test blocks",
+   "required only for steam testing",
+   "recommended to protect the gauge from pressure surges during popping",
+   "not recommended, because they clog and cause pressure lag"
+  ],
+  "options_vi": [
+   "bắt buộc trên mọi khối thử",
+   "chỉ bắt buộc khi thử hơi",
+   "khuyến nghị để bảo vệ đồng hồ khỏi xung áp khi van bật",
+   "không khuyến nghị vì dễ tắc, gây trễ áp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q029",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Why is it usually impractical to set a specific blowdown on a shop test block?",
+  "stem_vi": "Vì sao thường không thể đặt blowdown chính xác trên khối thử ở xưởng?",
+  "options": [
+   "test facilities lack the volume and flow capacity to fully cycle the valve",
+   "blowdown rings are only used on pilot valves",
+   "shop gauges cannot read below set pressure",
+   "blowdown is fixed by the spring design and cannot be changed in the repair shop"
+  ],
+  "options_vi": [
+   "bàn thử thiếu thể tích và lưu lượng để van đóng mở hoàn toàn",
+   "vòng blowdown chỉ có ở van phụ",
+   "đồng hồ xưởng không đọc dưới áp đặt",
+   "blowdown do thiết kế lò xo cố định, không đổi được ở xưởng sửa"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q030",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "set",
+  "diff": 2,
+  "stem": "Insufficient surge volume on a test stand may result in:",
+  "stem_vi": "Thể tích bình thử không đủ có thể gây:",
+  "options": [
+   "a higher blowdown setting",
+   "no distinct pop and an incorrect set pressure",
+   "bellows collapse",
+   "a permanently weakened spring and lower set pressure"
+  ],
+  "options_vi": [
+   "blowdown cao hơn",
+   "không bật rõ, áp đặt sai",
+   "ống xếp bẹp",
+   "lò xo yếu vĩnh viễn, áp đặt giảm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.4.",
+  "ref": "API RP 576-2024 5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q031",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "foul",
+  "diff": 1,
+  "stem": "In monomer service, PRVs and connected piping may plug because of:",
+  "stem_vi": "Trong dịch vụ monome, PRV và ống nối có thể tắc do:",
+  "options": [
+   "hydrogen blistering",
+   "chloride pitting",
+   "polymer formation",
+   "graphitization"
+  ],
+  "options_vi": [
+   "hydrogen blistering",
+   "chloride pitting",
+   "polymer formation",
+   "graphitization"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.5.",
+  "ref": "API RP 576-2024 5.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q032",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "gall",
+  "diff": 2,
+  "stem": "When galling is not due to corrosion or foreign particles, it is often caused by:",
+  "stem_vi": "Khi kẹt xước không do ăn mòn hay hạt lạ, thường do:",
+  "options": [
+   "setting the valve with steam",
+   "operating pressure kept far too low compared with the valve set pressure",
+   "using a balanced bellows",
+   "chatter or flutter from improper inlet/outlet piping or oversizing"
+  ],
+  "options_vi": [
+   "chỉnh van bằng hơi",
+   "áp vận hành quá thấp so với áp đặt van",
+   "dùng ống xếp cân bằng",
+   "rung đập do ống vào/ra sai hoặc van quá cỡ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.6.",
+  "ref": "API RP 576-2024 5.6",
+  "verify": false
+ },
+ {
+  "id": "M11-Q033",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "RP 576 gives which as an example of misapplication of materials?",
+  "stem_vi": "RP 576 nêu ví dụ nào về dùng sai vật liệu?",
+  "options": [
+   "H2S attack on a carbon steel spring",
+   "Alloy 400 trim in sour gas",
+   "stainless steel bellows used in cooling water service",
+   "Stellite seats in steam"
+  ],
+  "options_vi": [
+   "H2S tấn công lò xo thép cacbon",
+   "chi tiết Alloy 400 trong khí chua",
+   "ống xếp inox dùng trong nước làm mát",
+   "đế Stellite trong hơi"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.7: H2S với lò xo thép cacbon; clorua với đĩa 18Cr-8Ni.",
+  "ref": "API RP 576-2024 5.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q034",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mat",
+  "diff": 1,
+  "stem": "When service shows a selected valve material is unsuitable, RP 576 recommends:",
+  "stem_vi": "Khi thấy vật liệu van không phù hợp dịch vụ, RP 576 khuyên:",
+  "options": [
+   "removing the PRD and using a rupture disk",
+   "a system review of PRD materials to find other unsuitable materials",
+   "replacing only that one valve",
+   "doubling the test interval for that valve to reduce handling damage"
+  ],
+  "options_vi": [
+   "tháo PRD, dùng đĩa nổ thay",
+   "rà soát toàn hệ thống PRD tìm vật liệu không phù hợp khác",
+   "chỉ thay van đó",
+   "gấp đôi chu kỳ thử van đó để giảm hư hỏng do cầm nắm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.7.",
+  "ref": "API RP 576-2024 5.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q035",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Some owner-operators help ensure PRDs go back to the right location by:",
+  "stem_vi": "Một số chủ sở hữu đảm bảo PRD lắp đúng vị trí bằng cách:",
+  "options": [
+   "painting all PRVs the same color",
+   "removing manufacturer nameplates",
+   "stamping the device numbers on the mating pipe flanges",
+   "welding the valves to the piping so they cannot be swapped"
+  ],
+  "options_vi": [
+   "sơn mọi PRV cùng màu",
+   "tháo biển tên nhà sản xuất",
+   "đóng số thiết bị lên mặt bích ống nối",
+   "hàn van vào ống để không thể đổi lẫn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.8.",
+  "ref": "API RP 576-2024 5.8",
+  "verify": false
+ },
+ {
+  "id": "M11-Q036",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 1,
+  "stem": "PRVs, especially large and low-set-pressure valves, should be shipped:",
+  "stem_vi": "PRV, nhất là van lớn và áp đặt thấp, nên được vận chuyển:",
+  "options": [
+   "without covers to allow drying",
+   "with the lifting lever wired open",
+   "lying on their side to lower the center of gravity",
+   "braced in an upright position"
+  ],
+  "options_vi": [
+   "không bịt để khô",
+   "với cần nâng buộc ở vị trí mở",
+   "nằm ngang cho thấp trọng tâm",
+   "chằng ở tư thế đứng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.9.",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q037",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 1,
+  "stem": "Wires used to secure lifting levers during transport must be:",
+  "stem_vi": "Dây buộc cần nâng khi vận chuyển phải được:",
+  "options": [
+   "removed before installation",
+   "replaced with car seals",
+   "left in place to prevent tampering",
+   "painted red for identification"
+  ],
+  "options_vi": [
+   "tháo trước khi lắp",
+   "thay bằng niêm chì",
+   "để nguyên chống can thiệp",
+   "sơn đỏ để nhận biết"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.9.",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q038",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 2,
+  "stem": "Which PRVs are required to be vertically mounted?",
+  "stem_vi": "PRV nào bắt buộc lắp thẳng đứng?",
+  "options": [
+   "API 2000 tank vents only",
+   "ASME Section I valves",
+   "pilot-operated valves only",
+   "liquid relief valves only"
+  ],
+  "options_vi": [
+   "API 2000 tank vents only",
+   "ASME Section I valves",
+   "pilot-operated valves only",
+   "liquid relief valves only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.9: van Section I bắt buộc lắp đứng; các PRV khác nên lắp đứng.",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q039",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 1,
+  "stem": "Once a rupture disk has been removed from its holder, it should:",
+  "stem_vi": "Khi đã tháo đĩa nổ khỏi giá đỡ thì:",
+  "options": [
+   "be reinstalled in reverse",
+   "be reinstalled with a new gasket",
+   "not be reinstalled",
+   "be pressure tested and reused"
+  ],
+  "options_vi": [
+   "lắp lại theo chiều ngược",
+   "lắp lại với gioăng mới",
+   "không được lắp lại",
+   "thử áp rồi dùng lại"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.9: vết in trên đĩa → nổ sớm.",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q040",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 2,
+  "stem": "Some reverse-acting rupture disks installed upside down will:",
+  "stem_vi": "Một số đĩa nổ nghịch lắp ngược chiều sẽ:",
+  "options": [
+   "open at a significantly lower burst pressure than marked",
+   "never open under any pressure",
+   "behave exactly the same",
+   "open at a significantly higher burst pressure"
+  ],
+  "options_vi": [
+   "nổ ở áp thấp hơn nhiều so với nhãn",
+   "không bao giờ nổ",
+   "hoạt động y hệt",
+   "nổ ở áp cao hơn nhiều"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.9 a).",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q041",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 3,
+  "stem": "The marked burst pressure of a rupture disk:",
+  "stem_vi": "Áp nổ ghi nhãn của đĩa nổ:",
+  "options": [
+   "may differ from the specified pressure but must be within the manufacturing design range",
+   "must be at least 10 % above the MAWP",
+   "is not affected by temperature",
+   "must always equal the specified burst pressure exactly, with zero tolerance"
+  ],
+  "options_vi": [
+   "có thể khác áp chỉ định nhưng phải trong dải chế tạo",
+   "phải cao hơn MAWP ít nhất 10 %",
+   "không phụ thuộc nhiệt độ",
+   "luôn bằng đúng áp nổ chỉ định, không dung sai"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.9 d).",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q042",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hand",
+  "diff": 1,
+  "stem": "Why should the surface of a rupture disk not be touched?",
+  "stem_vi": "Vì sao không được chạm vào bề mặt đĩa nổ?",
+  "options": [
+   "it voids the ASME stamp",
+   "it could cause localized corrosion and premature failure",
+   "it can shift the disk orientation in the holder",
+   "it magnetizes the disk"
+  ],
+  "options_vi": [
+   "làm mất dấu ASME",
+   "có thể gây ăn mòn cục bộ, nổ sớm",
+   "có thể làm lệch chiều đĩa trong giá đỡ",
+   "làm nhiễm từ đĩa"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.9 e).",
+  "ref": "API RP 576-2024 5.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q043",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "diff",
+  "diff": 1,
+  "stem": "The differential between operating pressure and set pressure:",
+  "stem_vi": "Khoảng chênh giữa áp vận hành và áp đặt:",
+  "options": [
+   "is not important for metal-seated valves in clean service",
+   "sets the blowdown automatically",
+   "provides seat loading to keep the PRV tightly closed",
+   "determines the relieving capacity"
+  ],
+  "options_vi": [
+   "không quan trọng với van đế kim loại ở dịch vụ sạch",
+   "tự đặt blowdown",
+   "tạo lực ép đế giữ PRV đóng kín",
+   "quyết định lưu lượng xả"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.10.",
+  "ref": "API RP 576-2024 5.10",
+  "verify": false
+ },
+ {
+  "id": "M11-Q044",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "test",
+  "diff": 1,
+  "stem": "When hydrostatically testing PRV inlet/outlet piping, RP 576 requires:",
+  "stem_vi": "Khi thử thuỷ lực ống vào/ra của PRV, RP 576 yêu cầu:",
+  "options": [
+   "the spring to be removed",
+   "the set pressure to be raised",
+   "the PRV to be gagged",
+   "blinds to be installed"
+  ],
+  "options_vi": [
+   "tháo lò xo",
+   "tăng áp đặt",
+   "chặn PRV bằng gag",
+   "lắp bích mù"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.11: nếu không, bẩn, hỏng ống xếp, dome, quá áp phía xả.",
+  "ref": "API RP 576-2024 5.11",
+  "verify": false
+ },
+ {
+  "id": "M11-Q045",
+  "lesson": "M11.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "test",
+  "diff": 2,
+  "stem": "Without blinds during a piping hydrotest, the bellows of a balanced PRV may be damaged by:",
+  "stem_vi": "Không lắp bích mù khi thử thuỷ lực, ống xếp van cân bằng có thể hỏng do:",
+  "options": [
+   "excessive backpressure",
+   "chloride pitting",
+   "thermal shock",
+   "creep"
+  ],
+  "options_vi": [
+   "excessive backpressure",
+   "chloride pitting",
+   "thermal shock",
+   "creep"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.11 b).",
+  "ref": "API RP 576-2024 5.11",
+  "verify": false
+ },
+ {
+  "id": "M11-Q046",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "resp",
+  "diff": 1,
+  "stem": "Under RP 576, specifying test intervals and determining allowable pressure settings are typical duties of:",
+  "stem_vi": "Theo RP 576, quy định chu kỳ thử và xác định áp đặt cho phép là nhiệm vụ điển hình của:",
+  "options": [
+   "the valve manufacturer and its authorized repair shop only",
+   "engineering and/or inspection personnel",
+   "maintenance personnel",
+   "the purchasing department"
+  ],
+  "options_vi": [
+   "chỉ nhà sản xuất van và xưởng sửa được uỷ quyền",
+   "nhân sự kỹ thuật và/hoặc kiểm tra",
+   "nhân sự bảo dưỡng",
+   "phòng mua hàng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.1.",
+  "ref": "API RP 576-2024 6.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q047",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "resp",
+  "diff": 2,
+  "stem": "Checking that block valves are locked or sealed in the correct position is listed as a duty of:",
+  "stem_vi": "Kiểm van chặn khoá/niêm đúng vị trí là nhiệm vụ của:",
+  "options": [
+   "purchasing personnel",
+   "the authorized valve repair shop personnel only",
+   "operations and/or inspection personnel",
+   "the jurisdiction"
+  ],
+  "options_vi": [
+   "nhân sự mua hàng",
+   "chỉ nhân sự xưởng sửa van được uỷ quyền",
+   "vận hành và/hoặc kiểm tra",
+   "cơ quan quản lý"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.1.",
+  "ref": "API RP 576-2024 6.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q048",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "resp",
+  "diff": 2,
+  "stem": "Attaching identification tags after repair and testing is typically a duty of:",
+  "stem_vi": "Gắn thẻ nhận dạng sau sửa và thử thường là nhiệm vụ của:",
+  "options": [
+   "operations personnel",
+   "the insurer",
+   "process engineers",
+   "maintenance personnel"
+  ],
+  "options_vi": [
+   "operations personnel",
+   "the insurer",
+   "process engineers",
+   "maintenance personnel"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.1.",
+  "ref": "API RP 576-2024 6.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q049",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "resp",
+  "diff": 2,
+  "stem": "Profile radiography of PRD inlet and outlet piping looking for corrosion and fouling is listed under the duties of:",
+  "stem_vi": "Chụp profile ống vào/ra PRD tìm ăn mòn, bẩn thuộc nhiệm vụ của:",
+  "options": [
+   "engineering and/or inspection",
+   "maintenance only",
+   "the valve manufacturer",
+   "operations only"
+  ],
+  "options_vi": [
+   "kỹ thuật và/hoặc kiểm tra",
+   "chỉ bảo dưỡng",
+   "nhà sản xuất van",
+   "chỉ vận hành"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.1 j).",
+  "ref": "API RP 576-2024 6.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q050",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hist",
+  "diff": 2,
+  "stem": "Which history item is especially important when RBI is used to set PRD intervals?",
+  "stem_vi": "Thông tin lịch sử nào đặc biệt quan trọng khi dùng RBI đặt chu kỳ PRD?",
+  "options": [
+   "the color of the identification tag",
+   "overpressure demand rate and in-service leakage history",
+   "the name of the last repair mechanic",
+   "the purchase price and supplier of the valve"
+  ],
+  "options_vi": [
+   "màu thẻ nhận dạng",
+   "tần suất yêu cầu xả và lịch sử rò khi vận hành",
+   "tên thợ sửa gần nhất",
+   "giá mua và nhà cung cấp van"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.2.",
+  "ref": "API RP 576-2024 6.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q051",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hist",
+  "diff": 2,
+  "stem": "Why does evaluation of PRD leakage often rely on actual in-service history?",
+  "stem_vi": "Vì sao đánh giá rò PRD thường dựa vào lịch sử vận hành thực?",
+  "options": [
+   "API 527 prohibits bench leak testing",
+   "bench tests cannot detect any leakage",
+   "bench test results can be overly conservative",
+   "in-service leakage is never recorded by operations"
+  ],
+  "options_vi": [
+   "API 527 cấm thử rò trên bàn",
+   "thử trên bàn không phát hiện được rò",
+   "kết quả thử trên bàn có thể quá bảo thủ",
+   "vận hành không bao giờ ghi lại rò"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.2.",
+  "ref": "API RP 576-2024 6.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q052",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "why",
+  "diff": 1,
+  "stem": "The principal reason for inspecting PRDs is to:",
+  "stem_vi": "Lý do chính để kiểm tra PRD là:",
+  "options": [
+   "recalibrate the plant pressure gauges",
+   "reduce maintenance costs",
+   "meet the insurance company inspection schedule and nothing more",
+   "provide an acceptable level of confidence that they will protect the equipment"
+  ],
+  "options_vi": [
+   "hiệu chuẩn lại đồng hồ nhà máy",
+   "giảm chi phí bảo dưỡng",
+   "chỉ đáp ứng lịch kiểm tra của công ty bảo hiểm",
+   "tạo mức tin cậy chấp nhận được rằng chúng sẽ bảo vệ thiết bị"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.3.",
+  "ref": "API RP 576-2024 6.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q053",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "why",
+  "diff": 2,
+  "stem": "Hazards such as operational upsets and external fires that PRDs protect against are discussed in:",
+  "stem_vi": "Các mối nguy như sự cố vận hành, cháy ngoài mà PRD bảo vệ được nêu trong:",
+  "options": [
+   "API 521",
+   "API 527",
+   "API 585",
+   "API 2000"
+  ],
+  "options_vi": [
+   "API 521",
+   "API 527",
+   "API 585",
+   "API 2000"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.3.",
+  "ref": "API RP 576-2024 6.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q054",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "meth",
+  "diff": 1,
+  "stem": "Which is one of the three general inspection/testing methods for PRDs in RP 576?",
+  "stem_vi": "Đâu là một trong ba phương pháp kiểm tra/thử chung cho PRD trong RP 576?",
+  "options": [
+   "replica metallography",
+   "on-stream set point verification",
+   "acoustic emission of the vessel",
+   "hydrotest of the PRD inlet"
+  ],
+  "options_vi": [
+   "replica metallography",
+   "on-stream set point verification",
+   "acoustic emission of the vessel",
+   "hydrotest of the PRD inlet"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.1: mắt khi chạy, xác minh áp đặt khi chạy, xưởng.",
+  "ref": "API RP 576-2024 6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q055",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 1,
+  "stem": "During an on-stream visual inspection, the inspector should NOT:",
+  "stem_vi": "Khi kiểm bằng mắt lúc đang chạy, người kiểm KHÔNG được:",
+  "options": [
+   "check the bellows vent",
+   "check the test date on the tag",
+   "operate the lifting lever",
+   "check that seals are intact"
+  ],
+  "options_vi": [
+   "kiểm lỗ thông ống xếp",
+   "kiểm ngày thử trên thẻ",
+   "thao tác cần nâng",
+   "kiểm niêm còn nguyên"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.2.1 o): cảnh báo không thao tác cần nâng.",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q056",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 1,
+  "stem": "Bellows vents on balanced PRVs should be:",
+  "stem_vi": "Lỗ thông ống xếp của PRV cân bằng phải:",
+  "options": [
+   "pressurized with nitrogen",
+   "connected to the closed discharge header",
+   "plugged to prevent leakage",
+   "open, clear and referenced to atmospheric pressure"
+  ],
+  "options_vi": [
+   "nạp áp nitơ",
+   "nối vào ống góp xả",
+   "bịt kín để tránh rò",
+   "mở, thông và thông với khí quyển"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.2.1 g).",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q057",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 2,
+  "stem": "If a pressure gauge is installed between a rupture disk and a PRV, the inspector should verify:",
+  "stem_vi": "Nếu có đồng hồ giữa đĩa nổ và PRV, người kiểm phải xác nhận:",
+  "options": [
+   "there is no pressure buildup between the disk and the valve",
+   "the gauge reads at least 50 % of set",
+   "the gauge is isolated from the cavity by a closed root valve",
+   "the gauge reads the set pressure"
+  ],
+  "options_vi": [
+   "không có áp tích tụ giữa đĩa và van",
+   "đồng hồ chỉ ít nhất 50 % áp đặt",
+   "đồng hồ bị cô lập khỏi khoang bằng van gốc đóng",
+   "đồng hồ chỉ đúng áp đặt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.2.1 q).",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q058",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 1,
+  "stem": "Devices used to confirm block valves under PRVs are in the proper position include:",
+  "stem_vi": "Thiết bị xác nhận van chặn dưới PRV đúng vị trí gồm:",
+  "options": [
+   "restricted lift devices",
+   "car seals, chains and padlocks, or locking bands",
+   "gags and test clamps installed on the valve bonnet cap",
+   "pressure snubbers"
+  ],
+  "options_vi": [
+   "thiết bị hạn chế hành trình",
+   "niêm chì, xích và khoá, dây khoá nhựa",
+   "gag và kẹp thử lắp trên nắp chụp van",
+   "bộ giảm chấn áp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.2.1 h).",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q059",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 2,
+  "stem": "Detecting a PRV leaking past its seat while on-stream may be aided by:",
+  "stem_vi": "Phát hiện PRV rò qua đế khi đang chạy có thể nhờ:",
+  "options": [
+   "magnetic particle testing",
+   "PMI of the bonnet",
+   "acoustic methods or infrared thermography",
+   "hardness testing of the valve body and bonnet"
+  ],
+  "options_vi": [
+   "kiểm từ tính",
+   "PMI nắp van",
+   "phương pháp âm học hoặc ảnh nhiệt hồng ngoại",
+   "đo độ cứng thân và nắp van"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.2.1 f).",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q060",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "vis",
+  "diff": 1,
+  "stem": "PRVs that have opened in service:",
+  "stem_vi": "PRV đã mở khi vận hành:",
+  "options": [
+   "never leak afterwards",
+   "must be replaced",
+   "always need a new spring",
+   "frequently leak"
+  ],
+  "options_vi": [
+   "never leak afterwards",
+   "must be replaced",
+   "always need a new spring",
+   "frequently leak"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.2.1 f).",
+  "ref": "API RP 576-2024 6.4.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q061",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 1,
+  "stem": "Regarding the manufacturer nameplate on a PRV, RP 576 recommends that it:",
+  "stem_vi": "Về biển tên nhà sản xuất trên PRV, RP 576 khuyên:",
+  "options": [
+   "always remain on the valve and not be painted over",
+   "be kept in the records file",
+   "be replaced by the owner tag",
+   "be removed after the first shop overhaul and filed"
+  ],
+  "options_vi": [
+   "luôn giữ trên van, không sơn đè",
+   "cất trong hồ sơ",
+   "thay bằng thẻ chủ sở hữu",
+   "được tháo sau lần đại tu đầu và lưu hồ sơ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.2.2.",
+  "ref": "API RP 576-2024 6.4.2.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q062",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 1,
+  "stem": "A PRV identification tag should show:",
+  "stem_vi": "Thẻ nhận dạng PRV nên cho biết:",
+  "options": [
+   "the purchase order number",
+   "the equipment number, set pressure and date of last test",
+   "only the manufacturer serial number and model code",
+   "the inspector certification number"
+  ],
+  "options_vi": [
+   "số đơn mua hàng",
+   "số thiết bị, áp đặt và ngày thử gần nhất",
+   "chỉ số seri và mã kiểu của nhà sản xuất",
+   "số chứng chỉ người kiểm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.2.2.",
+  "ref": "API RP 576-2024 6.4.2.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q063",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "post",
+  "diff": 1,
+  "stem": "If a relief valve lifts or is suspected to have lifted in service, an incident investigation should follow the principles of:",
+  "stem_vi": "Nếu van xả áp đã mở hoặc nghi đã mở khi vận hành, điều tra sự cố theo nguyên tắc của:",
+  "options": [
+   "API 527",
+   "API 2000",
+   "API 585",
+   "API 580"
+  ],
+  "options_vi": [
+   "API 527",
+   "API 2000",
+   "API 585",
+   "API 580"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.2.3.",
+  "ref": "API RP 576-2024 6.4.2.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q064",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "post",
+  "diff": 2,
+  "stem": "Which is NOT one of the factors RP 576 lists for deciding whether a relief valve that lifted needs overhaul?",
+  "stem_vi": "Điều nào KHÔNG thuộc yếu tố RP 576 nêu để quyết định van đã mở có cần đại tu?",
+  "options": [
+   "whether it reseated without leakage",
+   "whether it relieved within limits of set pressure",
+   "whether lifting may have fouled downstream piping",
+   "whether the valve paint is still intact"
+  ],
+  "options_vi": [
+   "van đóng lại không rò không",
+   "van xả trong giới hạn áp đặt không",
+   "xả có gây bẩn ống phía sau không",
+   "sơn van còn nguyên không"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.2.3.",
+  "ref": "API RP 576-2024 6.4.2.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q065",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "post",
+  "diff": 1,
+  "stem": "A PRV in potentially fouling service that has lifted in service should be:",
+  "stem_vi": "PRV ở dịch vụ dễ bẩn đã mở khi vận hành nên:",
+  "options": [
+   "considered for servicing as soon as possible",
+   "left until the next scheduled interval",
+   "blocked in and left in place",
+   "reset in place to a slightly higher set pressure"
+  ],
+  "options_vi": [
+   "xem xét bảo dưỡng càng sớm càng tốt",
+   "để tới chu kỳ kế tiếp",
+   "chặn lại và để nguyên",
+   "chỉnh tại chỗ lên áp đặt cao hơn chút"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.2.3.",
+  "ref": "API RP 576-2024 6.4.2.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q066",
+  "lesson": "M11.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "post",
+  "diff": 1,
+  "stem": "If a PRD fails to open within user-defined limits, it should be:",
+  "stem_vi": "Nếu PRD không mở trong giới hạn do người dùng định, phải:",
+  "options": [
+   "ignored if it reseats",
+   "assessed immediately",
+   "retested at the next turnaround",
+   "replaced by a larger valve"
+  ],
+  "options_vi": [
+   "bỏ qua nếu đóng lại được",
+   "đánh giá ngay",
+   "thử lại ở đợt dừng tới",
+   "thay bằng van lớn hơn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.2.3.",
+  "ref": "API RP 576-2024 6.4.2.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q067",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inpl",
+  "diff": 2,
+  "stem": "Testing a metal-seated PRV in place can give inaccurate results unless the upstream volume allows the valve to open to about:",
+  "stem_vi": "Thử tại chỗ PRV đế kim loại có thể sai nếu thể tích phía trước không đủ cho van mở tới khoảng:",
+  "options": [
+   "one-quarter of full lift",
+   "10 % of full lift",
+   "half of full lift",
+   "full lift twice"
+  ],
+  "options_vi": [
+   "one-quarter of full lift",
+   "10 % of full lift",
+   "half of full lift",
+   "full lift twice"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.3.1, 6.4.3.2.",
+  "ref": "API RP 576-2024 6.4.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q068",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inpl",
+  "diff": 2,
+  "stem": "If upstream volume is not enough for about half lift when testing through a bleeder, RP 576 recommends:",
+  "stem_vi": "Nếu thể tích không đủ cho nửa hành trình khi thử qua bleeder, RP 576 khuyên:",
+  "options": [
+   "testing with steam instead",
+   "a larger test gauge",
+   "removing the spring",
+   "a restricted lift device"
+  ],
+  "options_vi": [
+   "thử bằng hơi thay thế",
+   "đồng hồ lớn hơn",
+   "tháo lò xo",
+   "thiết bị hạn chế hành trình"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.3.2.",
+  "ref": "API RP 576-2024 6.4.3.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q069",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 1,
+  "stem": "In lift assist testing, the set pressure is computed as:",
+  "stem_vi": "Trong thử lift assist, áp đặt được tính bằng:",
+  "options": [
+   "load at opening ÷ seat area + inlet pressure",
+   "load at opening × seat area − inlet pressure",
+   "spring rate × lift",
+   "inlet pressure ÷ seat area"
+  ],
+  "options_vi": [
+   "lực lúc mở ÷ diện tích đế + áp đầu vào",
+   "lực lúc mở × diện tích đế − áp vào",
+   "độ cứng lò xo × hành trình",
+   "áp vào ÷ diện tích đế"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.3.3.",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q070",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 2,
+  "stem": "A lift assist device records an auxiliary load of 850 lbf at opening on a valve with seat area 1.287 in.², inlet pressure 95 psig. The set pressure is about:",
+  "stem_vi": "Thiết bị lift assist ghi lực phụ 850 lbf lúc mở, diện tích đế 1.287 in.², áp vào 95 psig. Áp đặt khoảng:",
+  "options": [
+   "660 psig",
+   "755 psig",
+   "204 psig",
+   "565 psig"
+  ],
+  "options_vi": [
+   "660 psig",
+   "755 psig",
+   "204 psig",
+   "565 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.3.3: 850/1.287 + 95 = 755 psig.",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q071",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 2,
+  "stem": "A lift assist device records an auxiliary load of 2400 lbf at opening on a valve with seat area 3.6 in.², inlet pressure 180 psig. The set pressure is about:",
+  "stem_vi": "Thiết bị lift assist ghi lực phụ 2400 lbf lúc mở, diện tích đế 3.6 in.², áp vào 180 psig. Áp đặt khoảng:",
+  "options": [
+   "667 psig",
+   "1044 psig",
+   "847 psig",
+   "487 psig"
+  ],
+  "options_vi": [
+   "667 psig",
+   "1044 psig",
+   "847 psig",
+   "487 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.3.3: 2400/3.6 + 180 = 847 psig.",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q072",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 2,
+  "stem": "A lift assist device records an auxiliary load of 300 lbf at opening on a valve with seat area 0.785 in.², inlet pressure 40 psig. The set pressure is about:",
+  "stem_vi": "Thiết bị lift assist ghi lực phụ 300 lbf lúc mở, diện tích đế 0.785 in.², áp vào 40 psig. Áp đặt khoảng:",
+  "options": [
+   "382 psig",
+   "342 psig",
+   "64 psig",
+   "422 psig"
+  ],
+  "options_vi": [
+   "382 psig",
+   "342 psig",
+   "64 psig",
+   "422 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.3.3: 300/0.785 + 40 = 422 psig.",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q073",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 2,
+  "stem": "Lift assist testing is NOT possible when:",
+  "stem_vi": "Không thể thử lift assist khi:",
+  "options": [
+   "a rupture disk/valve combination exists",
+   "the local jurisdiction accepts the test method",
+   "the valve is a direct spring valve",
+   "the service is clean"
+  ],
+  "options_vi": [
+   "có tổ hợp đĩa nổ/van",
+   "cơ quan quản lý địa phương chấp nhận phương pháp",
+   "van lò xo trực tiếp",
+   "dịch vụ sạch"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.3.3 a).",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q074",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lift",
+  "diff": 2,
+  "stem": "Which does lift assist testing verify?",
+  "stem_vi": "Thử lift assist xác minh được điều gì?",
+  "options": [
+   "blowdown and seat tightness at 90 %",
+   "the opening (set) pressure only",
+   "the condition of all internal parts",
+   "inlet and outlet line fouling"
+  ],
+  "options_vi": [
+   "blowdown và độ kín ở 90 %",
+   "chỉ áp mở (áp đặt)",
+   "tình trạng mọi chi tiết bên trong",
+   "ống vào/ra bị bẩn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.3.3: cảnh báo.",
+  "ref": "API RP 576-2024 6.4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q075",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rem",
+  "diff": 2,
+  "stem": "When a PRV with a set pressure above its outlet flange rating has inlet and outlet block valves, the correct sequence is to:",
+  "stem_vi": "PRV có áp đặt cao hơn định mức bích đầu ra và có van chặn vào, ra: trình tự đúng là:",
+  "options": [
+   "close only the outlet block valve",
+   "close the outlet block first, then the inlet, then vent",
+   "close the inlet block first, then the outlet, then vent the body",
+   "close both at the same time without venting"
+  ],
+  "options_vi": [
+   "chỉ đóng van ra",
+   "đóng van ra trước, rồi van vào, rồi xả",
+   "đóng van vào trước, rồi van ra, rồi xả thân van",
+   "đóng cả hai cùng lúc, không xả"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.2.1.",
+  "ref": "API RP 576-2024 6.4.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q076",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "rem",
+  "diff": 1,
+  "stem": "Who should isolate a relief device by closing adjacent block valves?",
+  "stem_vi": "Ai được cô lập thiết bị xả áp bằng cách đóng van chặn?",
+  "options": [
+   "the valve manufacturer",
+   "any operator on shift",
+   "the shop mechanic only",
+   "only a qualified person"
+  ],
+  "options_vi": [
+   "the valve manufacturer",
+   "any operator on shift",
+   "the shop mechanic only",
+   "only a qualified person"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.2.2 a); Section XIII Appendix B-4.",
+  "ref": "API RP 576-2024 6.4.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q077",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rem",
+  "diff": 2,
+  "stem": "Where installed spare PRVs exist, the spare valve inlet block valve should be:",
+  "stem_vi": "Khi có PRV dự phòng lắp sẵn, van chặn đầu vào của van dự phòng phải:",
+  "options": [
+   "closed",
+   "throttled",
+   "removed",
+   "locked open"
+  ],
+  "options_vi": [
+   "closed",
+   "throttled",
+   "removed",
+   "locked open"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.2.2 h).",
+  "ref": "API RP 576-2024 6.4.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q078",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rem",
+  "diff": 2,
+  "stem": "Isolation block valves for maintenance are NOT permitted for:",
+  "stem_vi": "Van chặn cô lập để bảo dưỡng KHÔNG được phép cho:",
+  "options": [
+   "Section VIII PRDs",
+   "Section I steam safety valves (except per PG-71.3.1)",
+   "tank vents on API 650 tanks",
+   "pilot-operated PRVs installed on Section VIII pressure vessels"
+  ],
+  "options_vi": [
+   "PRD Section VIII",
+   "van an toàn hơi Section I (trừ theo PG-71.3.1)",
+   "van thở bể API 650",
+   "van phụ lắp trên bình chịu áp Section VIII"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.2.2.",
+  "ref": "API RP 576-2024 6.4.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q079",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rem",
+  "diff": 1,
+  "stem": "Block valves used with relief devices should be verified to have:",
+  "stem_vi": "Van chặn dùng với thiết bị xả áp phải được xác nhận có:",
+  "options": [
+   "a reduced port to limit the relieving flow",
+   "a soft seat",
+   "sufficient flow area, e.g. full port",
+   "a check valve function"
+  ],
+  "options_vi": [
+   "cửa thu nhỏ để hạn chế lưu lượng xả",
+   "đế mềm",
+   "đủ tiết diện, vd full port",
+   "chức năng van một chiều"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.2.2 h).",
+  "ref": "API RP 576-2024 6.4.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q080",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "tran",
+  "diff": 1,
+  "stem": "Rupture disks should be handled:",
+  "stem_vi": "Đĩa nổ nên được cầm:",
+  "options": [
+   "with bare hands only",
+   "with a magnet",
+   "by the center dome",
+   "by the disk edges"
+  ],
+  "options_vi": [
+   "with bare hands only",
+   "with a magnet",
+   "by the center dome",
+   "by the disk edges"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.3 e).",
+  "ref": "API RP 576-2024 6.4.4.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q081",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tran",
+  "diff": 1,
+  "stem": "Flanged PRVs being transported to the shop should be:",
+  "stem_vi": "PRV có bích khi chở về xưởng nên:",
+  "options": [
+   "bolted to pallets in the vertical position",
+   "laid flat on padding",
+   "shipped with flanges uncovered",
+   "carried by the lifting lever to keep it upright"
+  ],
+  "options_vi": [
+   "bắt bu lông lên pallet ở tư thế đứng",
+   "đặt nằm trên đệm",
+   "chở với bích không bịt",
+   "xách bằng cần nâng để giữ đứng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.3 a).",
+  "ref": "API RP 576-2024 6.4.4.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q082",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "init",
+  "diff": 1,
+  "stem": "Why should a visual inspection be made as soon as the valve has been removed from the system?",
+  "stem_vi": "Vì sao phải kiểm bằng mắt ngay khi tháo van khỏi hệ?",
+  "options": [
+   "the nameplate may fall off",
+   "deposits may drop out during transportation to the shop",
+   "regulations require it within 10 minutes of removal from service",
+   "the spring relaxes within one hour"
+  ],
+  "options_vi": [
+   "biển tên có thể rơi",
+   "cặn có thể rơi mất khi vận chuyển về xưởng",
+   "luật yêu cầu trong 10 phút sau khi tháo khỏi vận hành",
+   "lò xo giãn trong một giờ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.5.",
+  "ref": "API RP 576-2024 6.4.4.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q083",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "init",
+  "diff": 2,
+  "stem": "PRVs in acid or caustic service should be neutralized:",
+  "stem_vi": "PRV dịch vụ axit hoặc xút nên được trung hoà:",
+  "options": [
+   "never, to preserve evidence",
+   "only after reassembly",
+   "immediately after the as-received pop test",
+   "before the as-received pop test to protect the shop"
+  ],
+  "options_vi": [
+   "không bao giờ, để giữ chứng cứ",
+   "chỉ sau khi lắp lại",
+   "ngay sau thử pop \"như nhận\"",
+   "trước thử pop như nhận để bảo vệ xưởng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.5 b).",
+  "ref": "API RP 576-2024 6.4.4.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q084",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 1,
+  "stem": "As-received set pressure testing should be performed:",
+  "stem_vi": "Thử áp đặt \"như nhận\" nên làm:",
+  "options": [
+   "after replacing the spring",
+   "only after reassembly",
+   "after cleaning and lapping the seats",
+   "before cleaning the valve"
+  ],
+  "options_vi": [
+   "sau khi thay lò xo",
+   "chỉ sau khi lắp lại",
+   "sau khi làm sạch và rà đế",
+   "trước khi làm sạch van"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q085",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 1,
+  "stem": "If a valve first opens above the CDTP, RP 576 says the valve should:",
+  "stem_vi": "Nếu van mở lần đầu cao hơn CDTP, RP 576 nói:",
+  "options": [
+   "be tested a second time",
+   "be scrapped immediately",
+   "pass if within 20 %",
+   "be reset without retest"
+  ],
+  "options_vi": [
+   "be tested a second time",
+   "be scrapped immediately",
+   "pass if within 20 %",
+   "be reset without retest"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q086",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 1,
+  "stem": "Which test result is recorded as the as-received set pressure?",
+  "stem_vi": "Kết quả nào được ghi là áp đặt \"như nhận\"?",
+  "options": [
+   "the second test",
+   "the first test",
+   "the lowest of three tests",
+   "the average of three tests"
+  ],
+  "options_vi": [
+   "the second test",
+   "the first test",
+   "the lowest of three tests",
+   "the average of three tests"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q087",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 1,
+  "stem": "Per RP 576, PRVs that do not relieve at inlet pressures of what percentage of CDTP should be considered stuck shut?",
+  "stem_vi": "Theo RP 576, PRV không xả ở áp vào bằng bao nhiêu % CDTP coi là kẹt đóng?",
+  "options": [
+   "200 %",
+   "110 %",
+   "150 %",
+   "121 %"
+  ],
+  "options_vi": [
+   "200 %",
+   "110 %",
+   "150 %",
+   "121 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.7; 6.4.4.8 (thực hành của nhiều chủ sở hữu).",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q088",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 2,
+  "stem": "According to API 581 as cited in RP 576, a relief valve that does not relieve at what percentage of set pressure is a failure to open?",
+  "stem_vi": "Theo API 581 (RP 576 dẫn), van không xả ở bao nhiêu % áp đặt là không mở khi có yêu cầu?",
+  "options": [
+   "110 %",
+   "150 %",
+   "116 %",
+   "130 %"
+  ],
+  "options_vi": [
+   "110 %",
+   "150 %",
+   "116 %",
+   "130 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.8.",
+  "ref": "API RP 576-2024 6.4.4.8",
+  "verify": false
+ },
+ {
+  "id": "M11-Q089",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 2,
+  "stem": "A valve that \"leaks too badly to lift\" so the test is terminated before set pressure is:",
+  "stem_vi": "Van \"rò quá nên không nâng được\", dừng thử trước áp đặt, được coi là:",
+  "options": [
+   "a failed test",
+   "an incomplete test to be ignored",
+   "a pass if leakage is water",
+   "a passed test"
+  ],
+  "options_vi": [
+   "a failed test",
+   "an incomplete test to be ignored",
+   "a pass if leakage is water",
+   "a passed test"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q090",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 2,
+  "stem": "An as-received pop pressure below the CDTP may indicate:",
+  "stem_vi": "Áp pop \"như nhận\" thấp hơn CDTP có thể cho thấy:",
+  "options": [
+   "a blocked outlet header",
+   "a weakened spring, improper previous setting or damaged seat",
+   "a correctly functioning valve",
+   "deposits holding the valve disc shut against the spring force"
+  ],
+  "options_vi": [
+   "ống góp xả tắc",
+   "lò xo yếu, đặt sai lần trước hoặc đế hỏng",
+   "van hoạt động đúng",
+   "cặn giữ đĩa van đóng chống lại lực lò xo"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q091",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 2,
+  "stem": "If a valve is extremely fouled and the as-received test may damage the seats, the owner may:",
+  "stem_vi": "Nếu van quá bẩn, thử \"như nhận\" có thể hỏng đế, chủ sở hữu có thể:",
+  "options": [
+   "scrap the valve without review",
+   "waive the test and extend the interval to reduce handling",
+   "waive the as-received test and reduce the interval",
+   "return the valve to service untested"
+  ],
+  "options_vi": [
+   "loại bỏ van không xem xét",
+   "bỏ thử và kéo dài chu kỳ để bớt cầm nắm",
+   "bỏ thử \"như nhận\" và rút ngắn chu kỳ",
+   "đưa van vào vận hành không thử"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.7.",
+  "ref": "API RP 576-2024 6.4.4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q092",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pop",
+  "diff": 1,
+  "stem": "Who should define the criteria that constitute an as-received pop test failure?",
+  "stem_vi": "Ai định nghĩa tiêu chí trượt thử pop \"như nhận\"?",
+  "options": [
+   "the National Board",
+   "the valve manufacturer",
+   "the repair shop mechanic",
+   "the owner-operator"
+  ],
+  "options_vi": [
+   "the National Board",
+   "the valve manufacturer",
+   "the repair shop mechanic",
+   "the owner-operator"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.8.",
+  "ref": "API RP 576-2024 6.4.4.8",
+  "verify": false
+ },
+ {
+  "id": "M11-Q093",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "shop",
+  "diff": 2,
+  "stem": "Disassembly of a valve after the as-received test may not be required if:",
+  "stem_vi": "Có thể không cần tháo rời van sau thử \"như nhận\" nếu:",
+  "options": [
+   "it was tested at the proper interval and the as-received test was satisfactory",
+   "the shop is too busy",
+   "the valve is less than 5 years old",
+   "the valve is in clean steam service with no deposits found on removal"
+  ],
+  "options_vi": [
+   "van được thử đúng chu kỳ và thử \"như nhận\" đạt",
+   "xưởng quá bận",
+   "van dưới 5 năm tuổi",
+   "van ở dịch vụ hơi sạch, không thấy cặn khi tháo"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.9.",
+  "ref": "API RP 576-2024 6.4.4.9",
+  "verify": false
+ },
+ {
+  "id": "M11-Q094",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "shop",
+  "diff": 2,
+  "stem": "A collapsed bellows found during shop inspection probably indicates:",
+  "stem_vi": "Ống xếp bị bẹp khi kiểm ở xưởng có thể cho thấy:",
+  "options": [
+   "spring corrosion",
+   "backpressure greater than the bellows design pressure",
+   "low set pressure",
+   "normal wear"
+  ],
+  "options_vi": [
+   "ăn mòn lò xo",
+   "áp ngược lớn hơn áp thiết kế ống xếp",
+   "áp đặt thấp",
+   "mòn bình thường"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.10.",
+  "ref": "API RP 576-2024 6.4.4.10",
+  "verify": false
+ },
+ {
+  "id": "M11-Q095",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "shop",
+  "diff": 1,
+  "stem": "During reconditioning, which parts should always be replaced even if apparently undamaged?",
+  "stem_vi": "Khi phục hồi, chi tiết nào luôn phải thay dù trông còn tốt?",
+  "options": [
+   "the nameplate",
+   "the valve body, bonnet and flanges",
+   "all soft goods and single-use components",
+   "the nozzle and disc"
+  ],
+  "options_vi": [
+   "biển tên",
+   "thân, nắp và bích van",
+   "mọi chi tiết mềm và chi tiết dùng một lần",
+   "ống phun và đĩa"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.11.",
+  "ref": "API RP 576-2024 6.4.4.11",
+  "verify": false
+ },
+ {
+  "id": "M11-Q096",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "shop",
+  "diff": 1,
+  "stem": "During reassembly, the nozzle and disc seating surfaces should:",
+  "stem_vi": "Khi lắp lại, mặt tựa ống phun và đĩa:",
+  "options": [
+   "be coated with anti-seize",
+   "be painted",
+   "be lightly oiled",
+   "not be oiled"
+  ],
+  "options_vi": [
+   "be coated with anti-seize",
+   "be painted",
+   "be lightly oiled",
+   "not be oiled"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.12.",
+  "ref": "API RP 576-2024 6.4.4.12",
+  "verify": false
+ },
+ {
+  "id": "M11-Q097",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 1,
+  "stem": "For an ASME Section VIII PRV set at 50 psig, the allowable set pressure tolerance is:",
+  "stem_vi": "PRV Section VIII đặt 50 psig, dung sai áp đặt cho phép là:",
+  "options": [
+   "±2 psi",
+   "±5 psi",
+   "±3 %",
+   "0 to +10 %"
+  ],
+  "options_vi": [
+   "±2 psi",
+   "±5 psi",
+   "±3 %",
+   "0 to +10 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.13: ≤ 70 psi → ±2 psi.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q098",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 2,
+  "stem": "An ASME Section VIII PRV has a nameplate set pressure of 300 psig. What range of popping pressure is acceptable after setting?",
+  "stem_vi": "PRV Section VIII áp đặt biển tên 300 psig. Dải áp bật chấp nhận sau khi chỉnh là:",
+  "options": [
+   "285.0 to 315.0 psig",
+   "291.0 to 309.0 psig",
+   "298 to 302 psig",
+   "300.0 to 330.0 psig"
+  ],
+  "options_vi": [
+   "285.0 to 315.0 psig",
+   "291.0 to 309.0 psig",
+   "298 to 302 psig",
+   "300.0 to 330.0 psig"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.13: > 70 psi → ±3 % = 9.0 psi.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q099",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 2,
+  "stem": "An ASME Section VIII PRV has a nameplate set pressure of 150 psig. What range of popping pressure is acceptable after setting?",
+  "stem_vi": "PRV Section VIII áp đặt biển tên 150 psig. Dải áp bật chấp nhận sau khi chỉnh là:",
+  "options": [
+   "148 to 152 psig",
+   "142.5 to 157.5 psig",
+   "145.5 to 154.5 psig",
+   "150.0 to 165.0 psig"
+  ],
+  "options_vi": [
+   "148 to 152 psig",
+   "142.5 to 157.5 psig",
+   "145.5 to 154.5 psig",
+   "150.0 to 165.0 psig"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.13: > 70 psi → ±3 % = 4.5 psi.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q100",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 2,
+  "stem": "An ASME Section VIII PRV has a nameplate set pressure of 1200 psig. What range of popping pressure is acceptable after setting?",
+  "stem_vi": "PRV Section VIII áp đặt biển tên 1200 psig. Dải áp bật chấp nhận sau khi chỉnh là:",
+  "options": [
+   "1140.0 to 1260.0 psig",
+   "1200.0 to 1320.0 psig",
+   "1198 to 1202 psig",
+   "1164.0 to 1236.0 psig"
+  ],
+  "options_vi": [
+   "1140.0 to 1260.0 psig",
+   "1200.0 to 1320.0 psig",
+   "1198 to 1202 psig",
+   "1164.0 to 1236.0 psig"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.13: > 70 psi → ±3 % = 36.0 psi.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q101",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 3,
+  "stem": "For PRVs complying with Section VIII Div. 1 UG-153(a)(3), the set pressure deviation shall be:",
+  "stem_vi": "PRV theo UG-153(a)(3), sai lệch áp đặt phải:",
+  "options": [
+   "0 % to +10 %",
+   "±3 %",
+   "±2 psi",
+   "−10 % to 0 %"
+  ],
+  "options_vi": [
+   "0 % to +10 %",
+   "±3 %",
+   "±2 psi",
+   "−10 % to 0 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.13.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q102",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tol",
+  "diff": 1,
+  "stem": "After adjustment, a valve should be actuated to prove the setting at least:",
+  "stem_vi": "Sau khi chỉnh, van phải được bật để xác nhận ít nhất:",
+  "options": [
+   "not at all",
+   "once (some manufacturers recommend three times)",
+   "ten times",
+   "five times"
+  ],
+  "options_vi": [
+   "không cần bật",
+   "một lần (có nhà sản xuất khuyên ba lần)",
+   "mười lần",
+   "năm lần"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.4.4.13.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q103",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "tight",
+  "diff": 1,
+  "stem": "Seat tightness on the test block is typically checked by raising the pressure to the manufacturer simmer pressure, often:",
+  "stem_vi": "Độ kín đế trên khối thử thường kiểm bằng cách tăng áp tới áp rỉ của nhà sản xuất, thường là:",
+  "options": [
+   "100 % of the CDTP",
+   "75 % of the CDTP",
+   "90 % of the CDTP",
+   "110 % of the CDTP"
+  ],
+  "options_vi": [
+   "100 % of the CDTP",
+   "75 % of the CDTP",
+   "90 % of the CDTP",
+   "110 % of the CDTP"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.4.4.14; API 527.",
+  "ref": "API RP 576-2024 6.4.4.14",
+  "verify": false
+ },
+ {
+  "id": "M11-Q104",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tight",
+  "diff": 2,
+  "stem": "Allowable seat leakage rates for PRVs are found in:",
+  "stem_vi": "Mức rò đế cho phép của PRV nằm trong:",
+  "options": [
+   "API 2000",
+   "API 520 Part I",
+   "API 526",
+   "API 527"
+  ],
+  "options_vi": [
+   "API 2000",
+   "API 520 Part I",
+   "API 526",
+   "API 527"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.4.4.14.",
+  "ref": "API RP 576-2024 6.4.4.14",
+  "verify": false
+ },
+ {
+  "id": "M11-Q105",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "water",
+  "diff": 2,
+  "stem": "Pilot-operated valves tested with water should:",
+  "stem_vi": "Van phụ đã thử bằng nước nên:",
+  "options": [
+   "not be exposed to freezing temperatures",
+   "be retested with steam",
+   "be stored filled with water to protect the seats",
+   "have the pilot removed"
+  ],
+  "options_vi": [
+   "không để ở nhiệt độ có thể đóng băng",
+   "được thử lại bằng hơi",
+   "cất với nước bên trong để bảo vệ đế",
+   "tháo van phụ ra"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "6.4.4.13.",
+  "ref": "API RP 576-2024 6.4.4.13",
+  "verify": false
+ },
+ {
+  "id": "M11-Q106",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "boiler",
+  "diff": 2,
+  "stem": "ASME Section I requires boiler safety valves to have a lifting device usable when the boiler pressure is at least:",
+  "stem_vi": "ASME Section I yêu cầu van an toàn nồi hơi có cơ cấu nâng dùng được khi áp nồi hơi ít nhất:",
+  "options": [
+   "50 % of set pressure",
+   "75 % of set pressure",
+   "100 % of set pressure",
+   "90 % of set pressure"
+  ],
+  "options_vi": [
+   "50 % of set pressure",
+   "75 % of set pressure",
+   "100 % of set pressure",
+   "90 % of set pressure"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "6.5.",
+  "ref": "API RP 576-2024 6.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q107",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "boiler",
+  "diff": 1,
+  "stem": "Boiler safety valves welded to the boiler are typically tested by:",
+  "stem_vi": "Van an toàn nồi hơi hàn liền thường được thử bằng:",
+  "options": [
+   "radiography of the disc",
+   "hydrotesting the boiler at 1.5 × MAWP",
+   "raising the steam pressure until the valve actuates",
+   "removing them to the shop annually for a bench test"
+  ],
+  "options_vi": [
+   "chụp RT đĩa van",
+   "thử thuỷ lực nồi hơi 1,5 × MAWP",
+   "nâng áp hơi tới khi van tác động",
+   "tháo về xưởng hằng năm để thử trên bàn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.5.",
+  "ref": "API RP 576-2024 6.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q108",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 2,
+  "stem": "Per RP 576 §7, records are considered tools of the program, while reports are:",
+  "stem_vi": "Theo §7, hồ sơ là công cụ của chương trình, còn báo cáo là:",
+  "options": [
+   "only for the jurisdiction",
+   "optional summaries for management",
+   "temporary documents that should be discarded after use",
+   "the means to distribute those tools to participants"
+  ],
+  "options_vi": [
+   "chỉ cho cơ quan quản lý",
+   "tóm tắt tuỳ chọn cho lãnh đạo",
+   "tài liệu tạm, huỷ sau khi dùng",
+   "phương tiện phân phối công cụ đó tới các bên"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.1.",
+  "ref": "API RP 576-2024 7.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q109",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "The permanent record of each PRD should include:",
+  "stem_vi": "Hồ sơ lâu dài của mỗi PRD nên gồm:",
+  "options": [
+   "specification data including sizing calculations and a cumulative test history",
+   "only the last test result and the current nameplate set pressure",
+   "only the manufacturer catalog",
+   "only the purchase order"
+  ],
+  "options_vi": [
+   "dữ liệu thông số gồm tính chọn cỡ và lịch sử thử tích luỹ",
+   "chỉ kết quả thử gần nhất và áp đặt biển tên hiện tại",
+   "chỉ catalog nhà sản xuất",
+   "chỉ đơn mua hàng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.2.",
+  "ref": "API RP 576-2024 7.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q110",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "Historical service records of PRDs are especially important because they:",
+  "stem_vi": "Hồ sơ lịch sử PRD đặc biệt quan trọng vì:",
+  "options": [
+   "replace the need for periodic set pressure tests on the test block",
+   "provide a realistic basis for safe, economical inspection intervals",
+   "are required to buy spare parts",
+   "determine the valve purchase price"
+  ],
+  "options_vi": [
+   "thay cho việc thử áp đặt định kỳ trên khối thử",
+   "là cơ sở thực tế để đặt chu kỳ kiểm an toàn, kinh tế",
+   "bắt buộc để mua phụ tùng",
+   "quyết định giá mua van"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.2.",
+  "ref": "API RP 576-2024 7.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q111",
+  "lesson": "M11.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "The format of PRD records and reports in RP 576 is:",
+  "stem_vi": "Định dạng hồ sơ, báo cáo PRD trong RP 576 là:",
+  "options": [
+   "set by the National Board",
+   "fixed by ASME Section XIII",
+   "a matter of individual company choice (Annex B gives samples)",
+   "mandated by the forms in Annex B for all companies"
+  ],
+  "options_vi": [
+   "do National Board quy định",
+   "do ASME Section XIII cố định",
+   "tuỳ công ty chọn (Annex B là mẫu)",
+   "bắt buộc theo biểu mẫu Annex B cho mọi công ty"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.3.",
+  "ref": "API RP 576-2024 7.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q112",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "The purpose of an MVP per RP 578 is to verify that:",
+  "stem_vi": "Mục đích MVP theo RP 578 là xác minh:",
+  "options": [
+   "the mechanical strength of each heat meets the ASTM specification",
+   "all welds are free of porosity",
+   "wall thickness meets the design",
+   "the nominal composition of components and welds matches the specified materials"
+  ],
+  "options_vi": [
+   "độ bền cơ học từng mẻ đạt tiêu chuẩn ASTM",
+   "mọi mối hàn không rỗ khí",
+   "chiều dày đạt thiết kế",
+   "thành phần danh định của chi tiết, mối hàn khớp vật liệu chỉ định"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§1.1.",
+  "ref": "API RP 578-2023 §1.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q113",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "For the purposes of RP 578, carbon steel is:",
+  "stem_vi": "Theo RP 578, thép cacbon:",
+  "options": [
+   "not considered an alloy material",
+   "considered a low-alloy material if killed",
+   "excluded from all MVPs",
+   "considered an alloy if Mn > 1 %"
+  ],
+  "options_vi": [
+   "không được coi là vật liệu hợp kim",
+   "được coi là hợp kim thấp",
+   "bị loại khỏi mọi MVP",
+   "là hợp kim nếu Mn > 1 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§3.1.1, Note 2.",
+  "ref": "API RP 578-2023 §3.1.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q114",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 2,
+  "stem": "An inspection lot in RP 578 does not include items from:",
+  "stem_vi": "Lô kiểm trong RP 578 không gồm chi tiết từ:",
+  "options": [
+   "more than one supplier shipment",
+   "more than one heat",
+   "more than one size",
+   "more than one purchase order"
+  ],
+  "options_vi": [
+   "more than one supplier shipment",
+   "more than one heat",
+   "more than one size",
+   "more than one purchase order"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§3.1.7.",
+  "ref": "API RP 578-2023 §3.1.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q115",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "Extent of examination is defined as:",
+  "stem_vi": "Mức độ kiểm (extent of examination) được định nghĩa là:",
+  "options": [
+   "the time the analyst spends on each test location",
+   "the depth of surface grinding",
+   "the percentage of items in an inspection lot to be examined",
+   "the number of chemical elements analyzed at each test location"
+  ],
+  "options_vi": [
+   "thời gian người đo dành cho mỗi vị trí thử",
+   "độ sâu mài bề mặt",
+   "% số chi tiết trong lô kiểm được kiểm",
+   "số nguyên tố hoá học phân tích tại mỗi vị trí thử"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§3.1.4.",
+  "ref": "API RP 578-2023 §3.1.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q116",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "Retroactive PMI refers to PMI performed on:",
+  "stem_vi": "PMI hồi tố là PMI thực hiện trên:",
+  "options": [
+   "welding consumables before purchase",
+   "spare parts held in the warehouse before they are issued",
+   "material at the steel mill",
+   "existing material or equipment already in service"
+  ],
+  "options_vi": [
+   "vật liệu hàn trước khi mua",
+   "phụ tùng trong kho trước khi được xuất",
+   "vật liệu tại nhà máy thép",
+   "vật liệu, thiết bị hiện có đang vận hành"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§3.1.22.",
+  "ref": "API RP 578-2023 §3.1.22",
+  "verify": false
+ },
+ {
+  "id": "M11-Q117",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "A weld button is:",
+  "stem_vi": "Nút hàn (weld button) là:",
+  "options": [
+   "a sample of filler metal deposited on relevant base metal for PMI",
+   "a ground spot on the base metal prepared for XRF testing",
+   "a stamped marker on a weld cap",
+   "a small weld repair made in a pressure boundary"
+  ],
+  "options_vi": [
+   "mẫu kim loại hàn đắp lên kim loại cơ bản phù hợp để PMI",
+   "chỗ mài trên kim loại cơ bản chuẩn bị cho XRF",
+   "dấu đóng trên lớp hàn phủ",
+   "mối hàn sửa nhỏ trên biên chịu áp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§3.1.24.",
+  "ref": "API RP 578-2023 §3.1.24",
+  "verify": false
+ },
+ {
+  "id": "M11-Q118",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "where",
+  "diff": 1,
+  "stem": "Historically, the greatest number of material nonconformances with serious consequences involved:",
+  "stem_vi": "Trong lịch sử, nhiều sai khác vật liệu hậu quả nghiêm trọng nhất là:",
+  "options": [
+   "316 stainless steel placed in 304 systems",
+   "carbon steel placed in low-alloy steel piping systems",
+   "aluminum placed in copper systems",
+   "Alloy 625 components placed in carbon steel piping systems"
+  ],
+  "options_vi": [
+   "inox 316 lắp vào hệ 304",
+   "thép cacbon lắp vào hệ ống thép hợp kim thấp",
+   "nhôm lắp vào hệ đồng",
+   "chi tiết Alloy 625 lắp vào hệ ống thép cacbon"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.1.",
+  "ref": "API RP 578-2023 §4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q119",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "Substituting hardenable alloy materials for carbon steel has caused failures (e.g. stress cracking) in services such as:",
+  "stem_vi": "Thay hợp kim dễ tôi cho thép cacbon đã gây hỏng (nứt do ứng suất) ở dịch vụ như:",
+  "options": [
+   "dry air and nitrogen",
+   "cooling water and low-pressure steam",
+   "wet H2S, HF and sulfuric acid",
+   "lube oil and fuel gas"
+  ],
+  "options_vi": [
+   "không khí khô và nitơ",
+   "nước làm mát và hơi áp thấp",
+   "H2S ướt, HF và axit sunfuric",
+   "dầu bôi trơn và khí nhiên liệu"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.2.",
+  "ref": "API RP 578-2023 §4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q120",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "Which substitution within high-alloy systems is cited by RP 578 as a concern?",
+  "stem_vi": "Sự thay thế nào trong hệ hợp kim cao được RP 578 nêu là đáng lo?",
+  "options": [
+   "Type 316 for Type 304 in cooling water service",
+   "duplex for carbon steel in air",
+   "Alloy 400 for stainless in HF",
+   "Type 304 for Type 316 where Mo is needed"
+  ],
+  "options_vi": [
+   "316 thay 304 trong dịch vụ nước làm mát",
+   "duplex thay thép cacbon trong không khí",
+   "Alloy 400 thay inox ở HF",
+   "304 thay 316 khi cần Mo"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.3.",
+  "ref": "API RP 578-2023 §4.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q121",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "Residual elements in carbon steel that can increase corrosion in HF alkylation units include:",
+  "stem_vi": "Nguyên tố dư trong thép cacbon làm tăng ăn mòn ở đơn vị HF alkyl hoá gồm:",
+  "options": [
+   "Cr, Ni and Cu",
+   "C, Mn and Si",
+   "Al, Ti and Nb",
+   "S, P and N"
+  ],
+  "options_vi": [
+   "Cr, Ni and Cu",
+   "C, Mn and Si",
+   "Al, Ti and Nb",
+   "S, P and N"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.4; API 751.",
+  "ref": "API RP 578-2023 §4.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q122",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "where",
+  "diff": 1,
+  "stem": "Carbon steels with silicon content below what value can corrode faster in hydrogen-free sulfidation?",
+  "stem_vi": "Thép cacbon có Si dưới mức nào ăn mòn nhanh hơn khi lưu hoá không có hydro?",
+  "options": [
+   "1.0 %",
+   "0.10 %",
+   "0.50 %",
+   "0.01 %"
+  ],
+  "options_vi": [
+   "1.0 %",
+   "0.10 %",
+   "0.50 %",
+   "0.01 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§4.5; API 939-C.",
+  "ref": "API RP 578-2023 §4.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q123",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "As an alternative to PMI for low-silicon carbon steel in sulfidation service, RP 578 suggests:",
+  "stem_vi": "Thay cho PMI thép cacbon Si thấp ở dịch vụ lưu hoá, RP 578 gợi ý:",
+  "options": [
+   "replacing all carbon steel with 9Cr",
+   "hardness testing of all welds",
+   "thickness measurements on all potentially susceptible carbon steel components",
+   "raising the operating temperature above the sulfidation range"
+  ],
+  "options_vi": [
+   "thay toàn bộ thép cacbon bằng 9Cr",
+   "đo độ cứng mọi mối hàn",
+   "đo dày mọi chi tiết thép cacbon có thể bị ảnh hưởng",
+   "nâng nhiệt độ vận hành lên trên dải lưu hoá"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§4.5.",
+  "ref": "API RP 578-2023 §4.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q124",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "Material specifications and maximum design temperatures for refractory anchors are given in:",
+  "stem_vi": "Vật liệu và nhiệt độ thiết kế tối đa của neo chịu lửa nêu trong:",
+  "options": [
+   "API 571",
+   "API 936",
+   "API 751",
+   "API 560"
+  ],
+  "options_vi": [
+   "API 571",
+   "API 936",
+   "API 751",
+   "API 560"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§4.7.",
+  "ref": "API RP 578-2023 §4.7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q125",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "where",
+  "diff": 2,
+  "stem": "Validation that B7M studs were actually received may include:",
+  "stem_vi": "Xác nhận đã nhận đúng bu lông B7M có thể gồm:",
+  "options": [
+   "certifications, markings, receiving paperwork and hardness testing",
+   "only visual color checks",
+   "tensile testing of every stud before installation",
+   "radiography of each stud"
+  ],
+  "options_vi": [
+   "chứng chỉ, ký hiệu, giấy nhận hàng và đo độ cứng",
+   "chỉ kiểm màu bằng mắt",
+   "thử kéo từng bu lông trước khi lắp",
+   "chụp RT từng bu lông"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§4.8.",
+  "ref": "API RP 578-2023 §4.8",
+  "verify": false
+ },
+ {
+  "id": "M11-Q126",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "prog",
+  "diff": 1,
+  "stem": "According to RP 578, the owner/operator shall:",
+  "stem_vi": "Theo RP 578, chủ sở hữu phải:",
+  "options": [
+   "perform 100 % PMI on all carbon steel",
+   "establish a written MVP",
+   "use only laboratory analysis",
+   "rely on MTRs instead of PMI"
+  ],
+  "options_vi": [
+   "PMI 100 % mọi thép cacbon",
+   "lập MVP bằng văn bản",
+   "chỉ dùng phân tích phòng thí nghiệm",
+   "dựa vào MTR thay PMI"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§5.1.",
+  "ref": "API RP 578-2023 §5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q127",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "prog",
+  "diff": 1,
+  "stem": "For higher-risk systems, RP 578 suggests the extent of examination may be:",
+  "stem_vi": "Với hệ rủi ro cao, RP 578 gợi ý mức độ kiểm có thể:",
+  "options": [
+   "reduced if MTRs are available",
+   "limited to 10 % random sampling in all cases",
+   "up to 100 % rather than random sampling",
+   "only at final installation"
+  ],
+  "options_vi": [
+   "giảm nếu có MTR",
+   "giới hạn 10 % ngẫu nhiên trong mọi trường hợp",
+   "tới 100 % thay vì lấy mẫu ngẫu nhiên",
+   "chỉ khi lắp đặt cuối"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.1.",
+  "ref": "API RP 578-2023 §5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q128",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "mtr",
+  "diff": 1,
+  "stem": "Why are MTRs not considered a substitute for PMI?",
+  "stem_vi": "Vì sao MTR không được coi là thay thế PMI?",
+  "options": [
+   "they are issued only after installation",
+   "they do not list the chemical composition of the heat",
+   "API prohibits their use",
+   "they have historically not always been accurate"
+  ],
+  "options_vi": [
+   "chúng chỉ phát hành sau khi lắp",
+   "không ghi thành phần hoá học của mẻ",
+   "API cấm dùng chúng",
+   "trong lịch sử chúng không luôn chính xác"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.3.",
+  "ref": "API RP 578-2023 §5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q129",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "prog",
+  "diff": 2,
+  "stem": "Which is NOT listed as something the owner/operator should specify for an MVP?",
+  "stem_vi": "Điều nào KHÔNG thuộc nội dung chủ sở hữu quy định trong MVP?",
+  "options": [
+   "the steel mill melting practice",
+   "acceptable examination methods",
+   "acceptance criteria",
+   "qualification requirements for PMI personnel"
+  ],
+  "options_vi": [
+   "phương pháp luyện thép của nhà máy",
+   "phương pháp kiểm chấp nhận được",
+   "tiêu chí chấp nhận",
+   "năng lực người làm PMI"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.4.",
+  "ref": "API RP 578-2023 §5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q130",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "prog",
+  "diff": 2,
+  "stem": "Materials supplied by stocking distributors should receive:",
+  "stem_vi": "Vật liệu từ nhà phân phối có kho nên được:",
+  "options": [
+   "PMI only if visibly damaged",
+   "a higher degree of MVP activities including PMI",
+   "the same PMI extent as material bought directly from a mill",
+   "no PMI if MTRs are attached"
+  ],
+  "options_vi": [
+   "PMI chỉ khi thấy hư hỏng",
+   "mức hoạt động MVP cao hơn, gồm PMI",
+   "mức PMI như vật liệu mua trực tiếp từ nhà máy",
+   "không PMI nếu có MTR"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§5.5.4: nhiều bên cầm nắm.",
+  "ref": "API RP 578-2023 §5.5.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q131",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "prog",
+  "diff": 1,
+  "stem": "The owner/operator should review and approve the MVP testing procedures of fabricators and suppliers:",
+  "stem_vi": "Chủ sở hữu nên xem xét, duyệt quy trình thử MVP của nhà chế tạo, cung cấp:",
+  "options": [
+   "after the first failure",
+   "after installation",
+   "prior to fabrication",
+   "only during turnarounds"
+  ],
+  "options_vi": [
+   "after the first failure",
+   "after installation",
+   "prior to fabrication",
+   "only during turnarounds"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.5.2.",
+  "ref": "API RP 578-2023 §5.5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q132",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "retro",
+  "diff": 2,
+  "stem": "A retro-PMI may NOT be necessary for:",
+  "stem_vi": "PMI hồi tố có thể KHÔNG cần cho:",
+  "options": [
+   "Alloy 400 piping in HF service",
+   "9Cr-1Mo piping in hot, hydrogen-rich reactor service",
+   "low-alloy piping in sulfidation service",
+   "stainless steel used only to keep lube oil clean"
+  ],
+  "options_vi": [
+   "ống Alloy 400 dịch vụ HF",
+   "ống 9Cr-1Mo trong dịch vụ lò phản ứng nóng giàu hydro",
+   "ống hợp kim thấp dịch vụ lưu hoá",
+   "inox chỉ dùng để giữ dầu bôi trơn sạch"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.6.2.2.",
+  "ref": "API RP 578-2023 §5.6.2.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q133",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "retro",
+  "diff": 1,
+  "stem": "Which component type has a higher likelihood of unapproved material substitution per RP 578?",
+  "stem_vi": "Loại chi tiết nào dễ bị thay vật liệu sai hơn theo RP 578?",
+  "options": [
+   "small-bore piping NPS 2 and below",
+   "large-diameter seamless pipe in the main header",
+   "vessel shell plates",
+   "heat exchanger shells"
+  ],
+  "options_vi": [
+   "ống nhánh nhỏ NPS 2 trở xuống",
+   "ống liền đường kính lớn ở ống góp chính",
+   "tấm vỏ bình",
+   "vỏ thiết bị trao đổi nhiệt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.6.2.2.",
+  "ref": "API RP 578-2023 §5.6.2.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q134",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "retro",
+  "diff": 2,
+  "stem": "Risk-based approaches for prioritizing retro-PMI are discussed in:",
+  "stem_vi": "Cách tiếp cận dựa trên rủi ro để ưu tiên PMI hồi tố nêu trong:",
+  "options": [
+   "API 571",
+   "API 580",
+   "API 560",
+   "API 751"
+  ],
+  "options_vi": [
+   "API 571",
+   "API 580",
+   "API 560",
+   "API 751"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§5.6.2.1.",
+  "ref": "API RP 578-2023 §5.6.2.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q135",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "maint",
+  "diff": 2,
+  "stem": "Material identification checks at the warehouse are regarded as:",
+  "stem_vi": "Nhận dạng vật liệu tại kho được coi là:",
+  "options": [
+   "a full substitute for the certified PMI performed by the supplier",
+   "the final acceptance test",
+   "a QA practice, not a substitute for specified supplier PMI",
+   "unnecessary if MTRs exist"
+  ],
+  "options_vi": [
+   "thay thế hoàn toàn PMI có chứng nhận do nhà cung cấp làm",
+   "thử nghiệm chấp nhận cuối cùng",
+   "biện pháp QA, không thay PMI nhà cung cấp đã chỉ định",
+   "không cần nếu có MTR"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.7.3.",
+  "ref": "API RP 578-2023 §5.7.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q136",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "Why is PMI of the weld cap alone not sufficient to verify an alloy weld?",
+  "stem_vi": "Vì sao chỉ PMI lớp hàn phủ không đủ xác minh mối hàn hợp kim?",
+  "options": [
+   "the cap is always heavily diluted by the base metal",
+   "the cap is ground flush later and is no longer available",
+   "XRF cannot read weld metal",
+   "it does not ensure the root and fill passes have the specified chemistry"
+  ],
+  "options_vi": [
+   "lớp phủ luôn bị kim loại cơ bản pha loãng nhiều",
+   "lớp phủ sẽ bị mài phẳng, không còn để đo",
+   "XRF không đọc được kim loại hàn",
+   "không đảm bảo lớp chân và lớp giữa đúng thành phần"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.7.4.1.",
+  "ref": "API RP 578-2023 §5.7.4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q137",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "Weld buttons should be made and tested for:",
+  "stem_vi": "Nút hàn nên được làm và thử cho:",
+  "options": [
+   "each heat of bare wire or each lot of covered or flux-cored electrodes",
+   "one per project",
+   "each welder, only at the time of welder qualification",
+   "only stainless steel and nickel-based filler metals"
+  ],
+  "options_vi": [
+   "mỗi mẻ dây trần hoặc mỗi lô que bọc, que lõi thuốc",
+   "một nút mỗi dự án",
+   "mỗi thợ hàn, chỉ lúc sát hạch thợ",
+   "chỉ vật liệu hàn inox và hợp kim niken"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.7.4.1.",
+  "ref": "API RP 578-2023 §5.7.4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q138",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "For autogenous-welded alloy pipe with no repairs, material verification testing should be conducted on:",
+  "stem_vi": "Ống hợp kim hàn không que bù, không sửa, thử xác minh vật liệu trên:",
+  "options": [
+   "both base and weld metal",
+   "the base metal only",
+   "the weld metal only",
+   "the heat-affected zone only"
+  ],
+  "options_vi": [
+   "both base and weld metal",
+   "the base metal only",
+   "the weld metal only",
+   "the heat-affected zone only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§5.7.4.3.",
+  "ref": "API RP 578-2023 §5.7.4.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q139",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "weld",
+  "diff": 2,
+  "stem": "When evaluating PMI results on dissimilar metal welds and overlays, the inspector should account for:",
+  "stem_vi": "Khi đánh giá PMI mối hàn khác loại và lớp đắp, cần tính tới:",
+  "options": [
+   "weld reinforcement height",
+   "preheat temperature",
+   "dilution",
+   "residual stress"
+  ],
+  "options_vi": [
+   "weld reinforcement height",
+   "preheat temperature",
+   "dilution",
+   "residual stress"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§5.7.4.4.",
+  "ref": "API RP 578-2023 §5.7.4.4",
+  "verify": false
+ },
+ {
+  "id": "M11-Q140",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "maint",
+  "diff": 2,
+  "stem": "Incidents have occurred when same-size piping spool pieces were:",
+  "stem_vi": "Sự cố đã xảy ra khi các đoạn ống (spool) cùng cỡ bị:",
+  "options": [
+   "hydrotested twice",
+   "painted the wrong color",
+   "insulated before PMI could be performed",
+   "removed and reinstalled in the wrong locations"
+  ],
+  "options_vi": [
+   "thử thuỷ lực hai lần",
+   "sơn sai màu",
+   "bọc bảo ôn trước khi kịp PMI",
+   "tháo ra rồi lắp lại sai vị trí"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§5.7.5 a).",
+  "ref": "API RP 578-2023 §5.7.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q141",
+  "lesson": "M11.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "maint",
+  "diff": 2,
+  "stem": "When a low-alloy valve is substituted for a carbon steel welded-in valve without notice, a likely result is:",
+  "stem_vi": "Khi van hàn thép cacbon bị thay bằng van hợp kim thấp mà không báo, hậu quả có thể là:",
+  "options": [
+   "use of the wrong welding procedure leading to cracks",
+   "galvanic corrosion of the adjacent flange bolts and gaskets",
+   "higher flow capacity",
+   "lower pressure rating of the line"
+  ],
+  "options_vi": [
+   "dùng sai quy trình hàn dẫn tới nứt",
+   "ăn mòn galvanic bu lông, gioăng bích kề bên",
+   "tăng lưu lượng",
+   "giảm định mức áp của tuyến"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§5.7.5 c).",
+  "ref": "API RP 578-2023 §5.7.5",
+  "verify": false
+ },
+ {
+  "id": "M11-Q142",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "xrf",
+  "diff": 1,
+  "stem": "Which important elements in carbon steel cannot be detected by XRF analyzers?",
+  "stem_vi": "Nguyên tố quan trọng nào trong thép cacbon XRF không đo được?",
+  "options": [
+   "chromium and nickel",
+   "carbon and boron",
+   "manganese and silicon",
+   "molybdenum and copper"
+  ],
+  "options_vi": [
+   "chromium and nickel",
+   "carbon and boron",
+   "manganese and silicon",
+   "molybdenum and copper"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.5.1: XRF đo từ Mg tới U.",
+  "ref": "API RP 578-2023 §6.5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q143",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "xrf",
+  "diff": 2,
+  "stem": "Typical surface preparation before XRF analysis uses a grinding disk of about:",
+  "stem_vi": "Chuẩn bị bề mặt trước XRF thường dùng đĩa mài khoảng:",
+  "options": [
+   "1200 grit polishing",
+   "400 to 600 grit",
+   "60 to 80 grit",
+   "8 to 12 grit"
+  ],
+  "options_vi": [
+   "1200 grit polishing",
+   "400 to 600 grit",
+   "60 to 80 grit",
+   "8 to 12 grit"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.5.1.",
+  "ref": "API RP 578-2023 §6.5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q144",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "xrf",
+  "diff": 1,
+  "stem": "XRF results can be reported as:",
+  "stem_vi": "Kết quả XRF có thể báo dưới dạng:",
+  "options": [
+   "a ferrite number only",
+   "Brinell hardness values",
+   "yield and tensile strength of the material",
+   "a match to stored reference spectra and/or element percentages"
+  ],
+  "options_vi": [
+   "chỉ số ferit",
+   "giá trị độ cứng Brinell",
+   "giới hạn chảy và bền kéo",
+   "khớp phổ tham chiếu lưu sẵn và/hoặc % nguyên tố"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.5.1.",
+  "ref": "API RP 578-2023 §6.5.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q145",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "oes",
+  "diff": 2,
+  "stem": "A key advantage of field-portable laboratory-grade OES analyzers is the ability to analyze:",
+  "stem_vi": "Ưu điểm chính của OES cấp phòng thí nghiệm mang hiện trường là phân tích được:",
+  "options": [
+   "more elements, including carbon",
+   "coatings without surface preparation",
+   "only stainless steels",
+   "wall thickness at the same time"
+  ],
+  "options_vi": [
+   "nhiều nguyên tố hơn, kể cả cacbon",
+   "lớp phủ không cần chuẩn bị bề mặt",
+   "chỉ inox",
+   "đồng thời chiều dày"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§6.5.2.",
+  "ref": "API RP 578-2023 §6.5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q146",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "oes",
+  "diff": 1,
+  "stem": "Before using OES or LIBS in the field, a review shall be conducted because these techniques:",
+  "stem_vi": "Trước khi dùng OES hoặc LIBS hiện trường phải xem xét vì các kỹ thuật này:",
+  "options": [
+   "need the line depressurized",
+   "are potential ignition sources (gas testing, hot work permits)",
+   "require a confined space entry permit for the analyst in all cases",
+   "emit gamma radiation"
+  ],
+  "options_vi": [
+   "cần xả áp đường ống",
+   "là nguồn đánh lửa (đo khí, giấy phép làm việc nóng)",
+   "luôn cần giấy phép vào không gian kín cho người đo",
+   "phát tia gamma"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.5.2.",
+  "ref": "API RP 578-2023 §6.5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q147",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "oes",
+  "diff": 3,
+  "stem": "The lightweight OES device evaluated by the operator can typically identify up to how many elements?",
+  "stem_vi": "Máy OES nhẹ do người vận hành đánh giá thường nhận biết tối đa bao nhiêu nguyên tố?",
+  "options": [
+   "4",
+   "92",
+   "16",
+   "40"
+  ],
+  "options_vi": [
+   "4",
+   "92",
+   "16",
+   "40"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.5.2 1).",
+  "ref": "API RP 578-2023 §6.5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q148",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "oes",
+  "diff": 2,
+  "stem": "A significant advantage of LIBS technology is:",
+  "stem_vi": "Ưu điểm lớn của công nghệ LIBS là:",
+  "options": [
+   "no ignition hazard at all",
+   "no need for calibration",
+   "measurement through thick paint without grinding",
+   "a wide element range, including low-level carbon"
+  ],
+  "options_vi": [
+   "hoàn toàn không có nguy cơ đánh lửa",
+   "không cần hiệu chuẩn",
+   "đo xuyên lớp sơn dày không cần mài",
+   "dải nguyên tố rộng, kể cả cacbon thấp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.5.2 3).",
+  "ref": "API RP 578-2023 §6.5.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q149",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sort",
+  "diff": 3,
+  "stem": "Thermoelectric (Seebeck) alloy sorters use a heated probe at about:",
+  "stem_vi": "Máy phân loại nhiệt điện (Seebeck) dùng đầu dò nung khoảng:",
+  "options": [
+   "300 °F (150 °C)",
+   "1000 °F (540 °C)",
+   "100 °F (38 °C)",
+   "600 °F (315 °C)"
+  ],
+  "options_vi": [
+   "300 °F (150 °C)",
+   "1000 °F (540 °C)",
+   "100 °F (38 °C)",
+   "600 °F (315 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§6.4.1.",
+  "ref": "API RP 578-2023 §6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q150",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sort",
+  "diff": 3,
+  "stem": "Thermoelectric alloy sorters have not proved consistently capable of sorting:",
+  "stem_vi": "Máy phân loại nhiệt điện không ổn định khi phân loại:",
+  "options": [
+   "copper and aluminum alloys",
+   "low-alloy steels (< 5 % Cr) and austenitic stainless steels",
+   "nickel alloys and titanium",
+   "cast iron and plain carbon steel castings"
+  ],
+  "options_vi": [
+   "hợp kim đồng và nhôm",
+   "thép hợp kim thấp (< 5 % Cr) và inox austenit",
+   "hợp kim niken và titan",
+   "gang và thép cacbon đúc"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.4.1.",
+  "ref": "API RP 578-2023 §6.4.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q151",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sort",
+  "diff": 1,
+  "stem": "Eddy current sorting and ferrite meters are considered:",
+  "stem_vi": "Phân loại dòng xoáy và máy đo ferit được coi là:",
+  "options": [
+   "the preferred PMI method",
+   "equal to laboratory analysis",
+   "qualitative, for limited sorting only",
+   "fully quantitative for all grades and elements"
+  ],
+  "options_vi": [
+   "phương pháp PMI ưu tiên",
+   "ngang phân tích phòng thí nghiệm",
+   "định tính, chỉ để phân loại hạn chế",
+   "định lượng đầy đủ cho mọi mác, mọi nguyên tố"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.4.2.",
+  "ref": "API RP 578-2023 §6.4.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q152",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "lab",
+  "diff": 1,
+  "stem": "The most accurate analytical results for all elements are provided by:",
+  "stem_vi": "Kết quả phân tích chính xác nhất cho mọi nguyên tố do:",
+  "options": [
+   "portable XRF",
+   "thermoelectric sorting",
+   "chemical spot testing on filter paper",
+   "laboratory chemical analysis"
+  ],
+  "options_vi": [
+   "portable XRF",
+   "thermoelectric sorting",
+   "chemical spot testing on filter paper",
+   "laboratory chemical analysis"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§6.6.1.",
+  "ref": "API RP 578-2023 §6.6.1",
+  "verify": false
+ },
+ {
+  "id": "M11-Q153",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lab",
+  "diff": 2,
+  "stem": "Chemical spot testing is sometimes used to verify that an austenitic stainless steel contains:",
+  "stem_vi": "Thử điểm hoá học đôi khi dùng xác nhận inox austenit có chứa:",
+  "options": [
+   "molybdenum (likely Type 316 rather than 304)",
+   "niobium (likely 347)",
+   "carbon (likely 304H)",
+   "titanium (likely stabilized Type 321)"
+  ],
+  "options_vi": [
+   "molypden (khả năng là 316 chứ không phải 304)",
+   "niobi (khả năng 347)",
+   "cacbon (khả năng 304H)",
+   "titan (khả năng là 321 ổn định hoá)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§6.6.2.",
+  "ref": "API RP 578-2023 §6.6.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q154",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cal",
+  "diff": 2,
+  "stem": "RP 578 suggests the owner may require routine verification checks of PMI equipment, for example:",
+  "stem_vi": "RP 578 gợi ý chủ sở hữu có thể yêu cầu kiểm định kỳ máy PMI, ví dụ:",
+  "options": [
+   "only when results are rejected",
+   "once per shift with certified standards of the same alloy family",
+   "once per project",
+   "once per year at the instrument manufacturer service center"
+  ],
+  "options_vi": [
+   "chỉ khi kết quả bị loại",
+   "mỗi ca với mẫu chuẩn có chứng nhận cùng họ hợp kim",
+   "mỗi dự án một lần",
+   "mỗi năm tại trung tâm dịch vụ của hãng sản xuất máy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§6.5.3.",
+  "ref": "API RP 578-2023 §6.5.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q155",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 1,
+  "stem": "Regarding intrinsic safety, XRF analyzers:",
+  "stem_vi": "Về an toàn nội tại, máy XRF:",
+  "options": [
+   "need no hot work permit anywhere",
+   "are intrinsically safe in Zone 0",
+   "are not intrinsically safe",
+   "are rated explosion-proof by API"
+  ],
+  "options_vi": [
+   "không cần giấy phép làm việc nóng ở đâu",
+   "an toàn nội tại ở Zone 0",
+   "không an toàn nội tại",
+   "được API chứng nhận phòng nổ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§6.7.2.1.",
+  "ref": "API RP 578-2023 §6.7.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q156",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 1,
+  "stem": "If any one item of a representative sample is rejected:",
+  "stem_vi": "Nếu một chi tiết bất kỳ trong mẫu đại diện bị loại:",
+  "options": [
+   "the lot is accepted anyway if the MTR for the heat agrees",
+   "the test is repeated on the same item until it passes",
+   "only that item is replaced",
+   "all items of that inspection lot should be considered suspect"
+  ],
+  "options_vi": [
+   "lô vẫn được chấp nhận nếu MTR của mẻ khớp",
+   "thử lại trên cùng chi tiết tới khi đạt",
+   "chỉ thay chi tiết đó",
+   "mọi chi tiết của lô kiểm đó bị coi là đáng ngờ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§7.",
+  "ref": "API RP 578-2023 §7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q157",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 2,
+  "stem": "When PMI shows alloying elements outside the specification ranges, the owner may still allow use if:",
+  "stem_vi": "Khi PMI cho thấy nguyên tố ngoài dải tiêu chuẩn, chủ sở hữu vẫn có thể cho dùng nếu:",
+  "options": [
+   "a person knowledgeable of damage mechanisms confirms satisfactory performance",
+   "the supplier offers a discount",
+   "the MTR for that heat shows the correct grade and chemistry",
+   "the item is small-bore"
+  ],
+  "options_vi": [
+   "người am hiểu cơ chế hư hỏng xác nhận vẫn làm việc tốt",
+   "nhà cung cấp giảm giá",
+   "MTR của mẻ đó ghi đúng mác và thành phần",
+   "chi tiết là ống nhánh nhỏ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§7 c).",
+  "ref": "API RP 578-2023 §7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q158",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 2,
+  "stem": "If a portable PMI method leads to potential rejection of a component, RP 578 allows:",
+  "stem_vi": "Nếu PMI cầm tay dẫn tới khả năng loại chi tiết, RP 578 cho phép:",
+  "options": [
+   "ignoring the result if within 50 % of the specified range",
+   "a more accurate analysis to determine acceptance",
+   "averaging with the MTR values",
+   "accepting it after a hydrotest"
+  ],
+  "options_vi": [
+   "bỏ qua nếu sai trong 50 % dải quy định",
+   "phân tích chính xác hơn để quyết định chấp nhận",
+   "lấy trung bình với giá trị MTR",
+   "chấp nhận sau thử thuỷ lực"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§7 d).",
+  "ref": "API RP 578-2023 §7",
+  "verify": false
+ },
+ {
+  "id": "M11-Q159",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "ident",
+  "diff": 1,
+  "stem": "Persons responsible for reading color-coded materials should:",
+  "stem_vi": "Người đọc mã màu vật liệu phải:",
+  "options": [
+   "be the material supplier",
+   "be API 570 certified",
+   "have their eyesight tested for color blindness",
+   "hold an ASNT Level III certificate in visual testing"
+  ],
+  "options_vi": [
+   "là nhà cung cấp vật liệu",
+   "có chứng chỉ API 570",
+   "được kiểm tra thị lực, không mù màu",
+   "có chứng chỉ ASNT Level III kiểm bằng mắt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8.2.2.",
+  "ref": "API RP 578-2023 §8.2.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q160",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ident",
+  "diff": 2,
+  "stem": "Markers used for temporary identification of alloy components should not contain:",
+  "stem_vi": "Bút đánh dấu tạm chi tiết hợp kim không được chứa:",
+  "options": [
+   "fluorescent dyes",
+   "any paint color other than white or yellow on stainless steel",
+   "water-based solvents",
+   "metallic pigments (Al, Pb, Zn), sulfur or chlorides"
+  ],
+  "options_vi": [
+   "thuốc nhuộm huỳnh quang",
+   "màu sơn khác trắng hoặc vàng trên inox",
+   "dung môi gốc nước",
+   "bột kim loại (Al, Pb, Zn), lưu huỳnh hoặc clorua"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8.3.",
+  "ref": "API RP 578-2023 §8.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q161",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ident",
+  "diff": 2,
+  "stem": "Color coding of alloy materials:",
+  "stem_vi": "Mã màu vật liệu hợp kim:",
+  "options": [
+   "is not a substitute for permanent manufacturer markings",
+   "is mandatory per ASTM",
+   "replaces the manufacturer markings once PMI has been done",
+   "replaces PMI records"
+  ],
+  "options_vi": [
+   "không thay ký hiệu cố định của nhà sản xuất",
+   "bắt buộc theo ASTM",
+   "thay ký hiệu nhà sản xuất khi đã làm PMI",
+   "thay hồ sơ PMI"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8.2.1; vd PFI ES-22.",
+  "ref": "API RP 578-2023 §8.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q162",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "PMI records for new or existing equipment should be kept:",
+  "stem_vi": "Hồ sơ PMI thiết bị mới hoặc hiện có nên lưu:",
+  "options": [
+   "until the warranty expires",
+   "as long as the equipment exists in its original location",
+   "for 5 years",
+   "until the next turnaround inspection of the unit is completed"
+  ],
+  "options_vi": [
+   "tới khi hết bảo hành",
+   "chừng nào thiết bị còn ở vị trí ban đầu",
+   "5 năm",
+   "tới khi xong đợt kiểm dừng máy kế tiếp của đơn vị"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9.2.",
+  "ref": "API RP 578-2023 §9.2",
+  "verify": false
+ },
+ {
+  "id": "M11-Q163",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 2,
+  "stem": "Which is NOT listed as typical content of PMI records?",
+  "stem_vi": "Điều nào KHÔNG thuộc nội dung điển hình hồ sơ PMI?",
+  "options": [
+   "instrument identification number",
+   "name of each person performing tests",
+   "the purchase price of the material",
+   "date of testing"
+  ],
+  "options_vi": [
+   "số nhận dạng máy",
+   "tên người thử",
+   "giá mua vật liệu",
+   "ngày thử"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9.3.",
+  "ref": "API RP 578-2023 §9.3",
+  "verify": false
+ },
+ {
+  "id": "M11-Q164",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "The limit of quantitation (LOQ) is typically defined as:",
+  "stem_vi": "Giới hạn định lượng (LOQ) thường được định nghĩa là:",
+  "options": [
+   "twice the instrument detection limit",
+   "1 sigma above the mean",
+   "3 sigma, equal to the LOD",
+   "10 sigma, or 3.33 times the LOD"
+  ],
+  "options_vi": [
+   "gấp đôi giới hạn phát hiện của máy",
+   "1 sigma trên trung bình",
+   "3 sigma, bằng LOD",
+   "10 sigma, hay 3,33 lần LOD"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q165",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "The limit of detection (LOD) is based on what confidence level?",
+  "stem_vi": "Giới hạn phát hiện (LOD) dựa trên độ tin cậy nào?",
+  "options": [
+   "99 % (3-sigma)",
+   "68 % (1-sigma)",
+   "95 % (2-sigma)",
+   "50 % (median)"
+  ],
+  "options_vi": [
+   "99 % (3 sigma)",
+   "68 % (1 sigma)",
+   "95 % (2 sigma)",
+   "50 % (trung vị)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q166",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "Bias in PMI measurement is:",
+  "stem_vi": "Độ lệch (bias) trong đo PMI là:",
+  "options": [
+   "a random error between repeat readings",
+   "a systematic error relative to the reference value",
+   "the closeness of repeat results",
+   "the lowest concentration that can be detected"
+  ],
+  "options_vi": [
+   "sai số ngẫu nhiên giữa các lần đo lặp",
+   "sai số hệ thống so với giá trị tham chiếu",
+   "mức gần nhau của kết quả lặp",
+   "nồng độ thấp nhất phát hiện được"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q167",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "Precision describes:",
+  "stem_vi": "Độ chụm (precision) mô tả:",
+  "options": [
+   "the systematic error",
+   "closeness of a single result to the accepted reference value",
+   "closeness of agreement between independent test results",
+   "the detection limit"
+  ],
+  "options_vi": [
+   "sai số hệ thống",
+   "mức gần của một kết quả với giá trị tham chiếu",
+   "mức gần nhau giữa các kết quả thử độc lập",
+   "giới hạn phát hiện"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q168",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "Reproducibility refers to duplicate analyses performed:",
+  "stem_vi": "Độ tái lập là phép phân tích lặp được thực hiện:",
+  "options": [
+   "on a blank sample",
+   "by the same person using the same method within the shortest possible time",
+   "by the manufacturer only",
+   "by a different person, preferably with a different method or instrument"
+  ],
+  "options_vi": [
+   "trên mẫu trắng",
+   "bởi cùng người, cùng phương pháp, trong thời gian ngắn nhất",
+   "chỉ bởi nhà sản xuất",
+   "bởi người khác, tốt nhất bằng phương pháp hoặc máy khác"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q169",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 3,
+  "stem": "A PMI analyzer shows a standard deviation of 0.01 % on a blank for an element. Using RP 578 Annex A, the LOD and LOQ are about:",
+  "stem_vi": "Máy PMI có độ lệch chuẩn 0.01 % trên mẫu trắng cho một nguyên tố. Theo Annex A, LOD và LOQ khoảng:",
+  "options": [
+   "LOD 0.030 %, LOQ 0.100 %",
+   "LOD 0.010 %, LOQ 0.030 %",
+   "LOD 0.030 %, LOQ 0.060 %",
+   "LOD 0.020 %, LOQ 0.060 %"
+  ],
+  "options_vi": [
+   "LOD 0.030 %, LOQ 0.100 %",
+   "LOD 0.010 %, LOQ 0.030 %",
+   "LOD 0.030 %, LOQ 0.060 %",
+   "LOD 0.020 %, LOQ 0.060 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Annex A: LOD = 3σ = 0.030 %; LOQ = 10σ = 0.100 %.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q170",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 3,
+  "stem": "A PMI analyzer shows a standard deviation of 0.004 % on a blank for an element. Using RP 578 Annex A, the LOD and LOQ are about:",
+  "stem_vi": "Máy PMI có độ lệch chuẩn 0.004 % trên mẫu trắng cho một nguyên tố. Theo Annex A, LOD và LOQ khoảng:",
+  "options": [
+   "LOD 0.012 %, LOQ 0.024 %",
+   "LOD 0.012 %, LOQ 0.040 %",
+   "LOD 0.004 %, LOQ 0.012 %",
+   "LOD 0.008 %, LOQ 0.024 %"
+  ],
+  "options_vi": [
+   "LOD 0.012 %, LOQ 0.024 %",
+   "LOD 0.012 %, LOQ 0.040 %",
+   "LOD 0.004 %, LOQ 0.012 %",
+   "LOD 0.008 %, LOQ 0.024 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex A: LOD = 3σ = 0.012 %; LOQ = 10σ = 0.040 %.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q171",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 3,
+  "stem": "A PMI analyzer shows a standard deviation of 0.02 % on a blank for an element. Using RP 578 Annex A, the LOD and LOQ are about:",
+  "stem_vi": "Máy PMI có độ lệch chuẩn 0.02 % trên mẫu trắng cho một nguyên tố. Theo Annex A, LOD và LOQ khoảng:",
+  "options": [
+   "LOD 0.060 %, LOQ 0.120 %",
+   "LOD 0.020 %, LOQ 0.060 %",
+   "LOD 0.060 %, LOQ 0.200 %",
+   "LOD 0.040 %, LOQ 0.120 %"
+  ],
+  "options_vi": [
+   "LOD 0.060 %, LOQ 0.120 %",
+   "LOD 0.020 %, LOQ 0.060 %",
+   "LOD 0.060 %, LOQ 0.200 %",
+   "LOD 0.040 %, LOQ 0.120 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Annex A: LOD = 3σ = 0.060 %; LOQ = 10σ = 0.200 %.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ },
+ {
+  "id": "M11-Q172",
+  "lesson": "M11.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 1,
+  "stem": "For a normal distribution, about what percentage of data lies within two standard deviations of the mean?",
+  "stem_vi": "Với phân bố chuẩn, khoảng bao nhiêu % dữ liệu nằm trong ±2 độ lệch chuẩn?",
+  "options": [
+   "50 %",
+   "99.7 %",
+   "68 %",
+   "95 %"
+  ],
+  "options_vi": [
+   "50 %",
+   "99.7 %",
+   "68 %",
+   "95 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Annex A.",
+  "ref": "API RP 578-2023 Annex A",
+  "verify": false
+ }
+]

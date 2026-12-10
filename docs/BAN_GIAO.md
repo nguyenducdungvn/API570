@@ -77,7 +77,12 @@
 | M10.5 | Tần suất §8, an toàn §9, kiểm ngoài/trong/bộ phận §10.1–10.3, Table 4 | V | Đã kiểm tra |
 | M10.6 | Đo dày, tmin, phương pháp khác §10.4–10.7, Annex D | V | Đã kiểm tra |
 | M10.7 | Kết quả, sửa chữa, thử áp, hồ sơ §11–14, Annex A, C | V | Đã kiểm tra |
-| M11 | API RP 576, RP 578 | V | Kế hoạch |
+| **M11** | **API RP 576-2024 (§5, 6.1–6.5, §7) và RP 578-2023** | **V** | **Đã kiểm tra 5/5 bài, 172 câu** |
+| M11.1 | RP 576 §5 nguyên nhân PRD hoạt động sai (bối cảnh §4) | V | Đã kiểm tra |
+| M11.2 | RP 576 6.1–6.4.2 trách nhiệm, lịch sử, kiểm đang chạy | V | Đã kiểm tra |
+| M11.3 | RP 576 6.4.3–6.5, §7 thử tại chỗ, đại tu, "như nhận", hồ sơ; máy tính `rp576-calc` | V | Đã kiểm tra |
+| M11.4 | RP 578 §1–5 chương trình MVP, retro-PMI, bảo dưỡng | V | Đã kiểm tra |
+| M11.5 | RP 578 §6–9, Annex A phương pháp PMI, đánh giá, hồ sơ, thống kê | V | Đã kiểm tra |
 | M12 | ASME PCC-2 | V | Kế hoạch |
 | M13 | Ôn tổng hợp và thi thử | Toàn bộ | Kế hoạch |
 
@@ -115,3 +120,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12 (M9):** xong M9 (API RP 571-2020: 5 bài, 122 câu, máy tính `rp571-calc` gợi ý cơ chế theo vật liệu, nhiệt độ, môi trường; xem `BAO_CAO_KIEM_TRA_M9.md`). Chỉ dạy Section 2 và 15 cơ chế BOK liệt kê. Tiếp theo: M10 (RP 574), M11 (RP 576, RP 578), M12 (PCC-2), M0.
 
 **Cập nhật 10/12 (M10):** xong M10 (API RP 574-2024 kèm Addendum 1/2025: 7 bài, 192 câu, máy tính `rp574-calc` 6 chế độ: tmin ống theo Annex D, tmin van, điện trở suất đất Wenner, điểm trộn Table 2, phạm vi CUI Table 4, hiệu chỉnh UT nhiệt độ/doubling; xem `BAO_CAO_KIEM_TRA_M10.md`). Tiếp theo: M11 (RP 576, RP 578), M12 (PCC-2), M0.
+
+**Cập nhật 10/12 (M11):** xong M11 (RP 576-2024 phần thi §5, 6.1–6.5, §7 và RP 578-2023: 5 bài, 172 câu, máy tính `rp576-calc`; xem `BAO_CAO_KIEM_TRA_M11.md`). Tiếp theo: M12 (PCC-2), M0.

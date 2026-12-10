@@ -481,6 +481,65 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+  // ---- RP 576 / RP 578: áp đặt, đồng hồ, lift assist, PMI ----
+  SIMS['rp576-calc'] = function (el) {
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m">' +
+      '<option value="pop">Kết quả thử áp đặt "như nhận" và sau chỉnh (RP 576 6.4.4.7, 6.4.4.13)</option>' +
+      '<option value="gauge">Chọn dải đồng hồ thử (5.4) và áp thử kín (6.4.4.14)</option>' +
+      '<option value="lift">Thử có lực nâng hỗ trợ: áp đặt (6.4.3.3)</option>' +
+      '<option value="pmi">PMI: LOD, LOQ, độ lệch chuẩn tương đối (RP 578 Annex A)</option></select></label>' +
+      '<div class="g pop" style="display:contents">' + field('sp', 'Áp đặt trên biển tên / CDTP (psig)', '150') + field('p1', 'Áp mở lần thử đầu (psig)', '162') + field('p2', 'Áp mở lần thử hai, nếu có (psig)', '153') +
+      '<label><span>Loại van</span><select name="ug"><option value="13">Section VIII (Section XIII 3.6/3.8)</option><option value="153">UG-153(a)(3): 0 tới +10 %</option></select></label></div>' +
+      '<div class="g gauge" style="display:contents">' + field('sg', 'Áp đặt cần thử (psig)', '150') + field('gr', 'Dải đồng hồ định dùng, giá trị lớn nhất (psig)', '300') + field('sim', 'Áp rỉ nhà sản xuất quy định (% CDTP)', '90') + '</div>' +
+      '<div class="g lift" style="display:contents">' + field('F', 'Lực phụ tại lúc van mở (lbf)', '850') + field('A', 'Diện tích đế van (in.²)', '1.287') + field('pin', 'Áp đầu vào lúc thử (psig)', '95') + field('spl', 'Áp đặt yêu cầu (psig)', '750') + '</div>' +
+      '<div class="g pmi" style="display:contents">' + field('xs', 'Các số đo lặp của một nguyên tố (%), cách nhau dấu chấm phẩy', '0.42; 0.45; 0.40; 0.44; 0.43') + field('sd0', 'Độ lệch chuẩn đo trên mẫu trắng (%)', '0.010') + '</div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function tol(sp, ug) {
+      if (ug === '153') return [sp, sp * 1.10, '0 tới +10 %'];
+      if (sp <= 70) return [sp - 2, sp + 2, '±2 psi (áp đặt ≤ 70 psi)'];
+      return [sp * 0.97, sp * 1.03, '±3 % (áp đặt > 70 psi)'];
+    }
+    function go() {
+      var m = f.m.value, h = '', src = 'API RP 576 5th Ed. 2024';
+      el.querySelectorAll('.g').forEach(function (g) { g.style.display = g.classList.contains(m) ? 'contents' : 'none'; });
+      if (m === 'pop') {
+        var sp = num(f, 'sp'), p1 = num(f, 'p1'), p2 = num(f, 'p2'), t = tol(sp, f.ug.value), in1 = p1 >= t[0] - 1e-9 && p1 <= t[1] + 1e-9;
+        h = '<ol><li>Dung sai ' + t[2] + ': chấp nhận từ <b>' + r(t[0], 1) + '</b> tới <b>' + r(t[1], 1) + ' psig</b>' + (sp < 15 ? ' <span class="warn">(áp đặt dưới 15 psig: chủ sở hữu tự quy định dung sai và độ chính xác đồng hồ)</span>' : '') + '.</li>' +
+          '<li>Lần thử đầu ' + r(p1, 1) + ' psig = ' + r(p1 / sp * 100, 1) + ' % CDTP. Đây là kết quả <b>"như nhận"</b> được ghi và dùng để xác định chu kỳ.</li>';
+        if (p1 >= 1.5 * sp) h += '<li class="warn">≥ 150 % CDTP mà không mở: nhiều chủ sở hữu coi là <b>kẹt đóng</b>, dừng thử. (API 581: không mở ở 130 % là không mở khi có yêu cầu.)</li>';
+        else if (p1 >= 1.3 * sp) h += '<li class="warn">Van chưa mở khi áp đã tới 130 % CDTP: theo API 581 là <b>không mở khi có yêu cầu</b>. Điều tra nguyên nhân gốc, xem xét rút ngắn chu kỳ.</li>';
+        if (in1) h += '<li><b>Đạt</b> ngay lần đầu: không cần thử thêm để xác định áp "như nhận".</li>';
+        else if (p1 >= 1.5 * sp) h += '';
+        else if (p1 > t[1]) h += '<li>Mở <b>cao hơn</b> dung sai: thử lần hai. Lần hai ' + r(p2, 1) + ' psig → ' + (p2 >= t[0] && p2 <= t[1] ? 'gần CDTP: lần đầu có thể bị <b>cặn</b> cản; xem xét tình trạng bẩn và chu kỳ.' : 'vẫn ngoài dung sai: áp đặt <b>sai từ đầu</b> hoặc <b>thay đổi khi vận hành</b>.') + '</li>';
+        else h += '<li>Mở <b>thấp hơn</b> dung sai: lò xo yếu, đặt sai lần trước, mặt tựa hỏng hoặc áp đặt thay đổi khi vận hành.</li>';
+        h += '<li>Sau đại tu: cho van bật ít nhất một lần (có nhà sản xuất khuyên ba lần), kết quả phải nằm trong dải trên; rồi thử kín ở áp rỉ (thường 90 % CDTP = ' + r(0.9 * sp, 1) + ' psig).</li></ol>';
+      } else if (m === 'gauge') {
+        var sg = num(f, 'sg'), gr = num(f, 'gr'), smp = num(f, 'sim'), lo = gr / 3, hi = 2 * gr / 3;
+        h = '<ol><li>Áp đặt phải nằm trong <b>một phần ba giữa</b> dải đồng hồ: với đồng hồ 0–' + r(gr, 0) + ' psig là ' + r(lo, 1) + '–' + r(hi, 1) + ' psig → ' + (sg >= lo && sg <= hi ? '<b>đạt</b>' : '<b class="warn">không đạt</b>') + '.</li>' +
+          '<li>Dải đồng hồ phù hợp cho áp đặt ' + r(sg, 1) + ' psig: giá trị lớn nhất từ <b>' + r(1.5 * sg, 0) + '</b> tới <b>' + r(3 * sg, 0) + ' psig</b>.</li>' +
+          '<li>Đồng hồ hiệu chuẩn <b>ít nhất hằng năm</b> trên máy chuẩn quả cân; không nên dùng bộ giảm chấn (snubber); có thể dùng hai đồng hồ.</li>' +
+          '<li>Áp thử kín (áp rỉ) = ' + r(smp, 0) + ' % × ' + r(sg, 1) + ' = <b>' + r(smp / 100 * sg, 1) + ' psig</b>; mức rò cho phép theo API 527.</li></ol>';
+      } else if (m === 'lift') {
+        var F = num(f, 'F'), A = num(f, 'A'), pin = num(f, 'pin'), spl = num(f, 'spl'), ps = F / A + pin, tl = tol(spl, '13');
+        h = '<ol><li>Áp đặt = lực tại lúc mở ÷ diện tích đế + áp đầu vào = ' + r(F, 1) + ' / ' + r(A, 4) + ' + ' + r(pin, 1) + ' = <b>' + r(ps, 1) + ' psig</b>.</li>' +
+          '<li>So với áp đặt yêu cầu ' + r(spl, 1) + ' psig (dung sai ' + tl[2] + ': ' + r(tl[0], 1) + '–' + r(tl[1], 1) + ') → ' + (ps >= tl[0] && ps <= tl[1] ? '<b>trong dung sai</b>' : '<b class="warn">ngoài dung sai</b>') + '.</li>' +
+          '<li>Lift assist chỉ xác định áp mở: không kiểm ống vào/ra bẩn, không xác minh blowdown và độ kín ở 90 %, không thay việc tháo kiểm. Không dùng khi có tổ hợp đĩa nổ/van; cơ quan quản lý phải chấp nhận.</li></ol>';
+      } else {
+        src = 'API RP 578 4th Ed. 2023, Annex A';
+        var xs = String(f.xs.value).split(/[;\s]+/).map(function (s) { return parseFloat(s.replace(',', '.')); }).filter(isFinite), n = xs.length;
+        var mean = xs.reduce(function (a, b) { return a + b; }, 0) / n, sd = Math.sqrt(xs.reduce(function (a, b) { return a + (b - mean) * (b - mean); }, 0) / (n - 1)), sd0 = num(f, 'sd0');
+        h = '<ol><li>n = ' + n + ', trung bình = <b>' + r(mean, 4) + ' %</b>, độ lệch chuẩn SD = <b>' + r(sd, 4) + ' %</b>.</li>' +
+          '<li>Độ lệch chuẩn tương đối = SD / trung bình × 100 = <b>' + r(sd / mean * 100, 2) + ' %</b> (càng lớn càng nhiễu, càng ít tin cậy).</li>' +
+          '<li>Khoảng chứa ~95 % số đo (±2 SD): ' + r(mean - 2 * sd, 3) + ' tới ' + r(mean + 2 * sd, 3) + ' %; ~99,7 % (±3 SD): ' + r(mean - 3 * sd, 3) + ' tới ' + r(mean + 3 * sd, 3) + ' %.</li>' +
+          '<li>Từ SD mẫu trắng ' + r(sd0, 4) + ' %: LOD = 3σ = <b>' + r(3 * sd0, 4) + ' %</b>; LOQ = 10σ = 3,33 × LOD = <b>' + r(10 * sd0, 4) + ' %</b>.</li>' +
+          '<li>' + (mean < 10 * sd0 ? '<span class="warn">Trung bình dưới LOQ: chỉ coi là phát hiện có mặt, không dùng như giá trị định lượng.</span>' : 'Trung bình trên LOQ: có thể dùng như giá trị định lượng (vẫn phải so với dung sai tiêu chuẩn vật liệu).') + '</li></ol>';
+      }
+      out.innerHTML = h + '<p class="small">Theo ' + src + '. Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';
