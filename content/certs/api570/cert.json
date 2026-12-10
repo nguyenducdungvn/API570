@@ -14,7 +14,8 @@
     "API RP 578, 4th Ed. (2023)",
     "ASME B31.3-2024",
     "ASME B16.5-2020 (đối chiếu thêm bản 2025)",
-    "ASME BPVC Section V và IX (bản 2025 có trong kho)",
+    "ASME BPVC Section IX-2025 (đề 2027 quy định bản 2023; bài ghi rõ điểm cần đối chiếu)",
+    "ASME BPVC Section V (bản 2025 có trong kho)",
     "ASME PCC-2 (2022)"
   ],
   "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, RP 577 2020. Website dùng B16.5 đúng bản 2020; các code khác dùng bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
@@ -73,7 +74,7 @@
       "title_en": "ASME IX: WPS / PQR / WPQ review",
       "bok": "II",
       "docs": "ASME IX",
-      "status": "planned"
+      "status": "reviewed"
     },
     {
       "id": "M7",

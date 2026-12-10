@@ -193,6 +193,66 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+
+  // ---- ASME IX: phạm vi PQR (QW-451.1) và WPQ (QW-452, QW-461.9) ----
+  var POS = {
+    'p1G': ['Tấm 1G', 'F', 'F (ống ≥ 2⅞ in.)', 'F, H'], 'p2G': ['Tấm 2G', 'F, H', 'F, H (ống ≥ 2⅞ in.)', 'F, H'],
+    'p3G': ['Tấm 3G', 'F, V', 'F (ống ≥ 2⅞ in.)', 'F, H, V'], 'p4G': ['Tấm 4G', 'F, O', 'F (ống ≥ 2⅞ in.)', 'F, H, O'],
+    'p34G': ['Tấm 3G + 4G', 'F, V, O', 'F (ống ≥ 2⅞ in.)', 'Tất cả'], 'p234G': ['Tấm 2G + 3G + 4G', 'Tất cả', 'F, H (ống ≥ 2⅞ in.)', 'Tất cả'],
+    't1G': ['Ống 1G', 'F', 'F', 'F, H'], 't2G': ['Ống 2G', 'F, H', 'F, H', 'F, H'], 't5G': ['Ống 5G', 'F, V, O', 'F, V, O', 'Tất cả'],
+    't6G': ['Ống 6G', 'Tất cả', 'Tất cả', 'Tất cả'], 't25G': ['Ống 2G + 5G', 'Tất cả', 'Tất cả', 'Tất cả']
+  };
+  SIMS['ix-calc'] = function (el) {
+    var po = Object.keys(POS).map(function (k) { return '<option value="' + k + '"' + (k === 't6G' ? ' selected' : '') + '>' + POS[k][0] + '</option>'; }).join('');
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m"><option value="pqr">Quy trình: PQR → phạm vi WPS (QW-451.1)</option><option value="wpq">Thợ hàn: mẫu thi → phạm vi WPQ (QW-452, QW-461.9)</option></select></label>' +
+      '<div class="pq" style="display:contents">' + field('T', 'T mẫu PQR (in.)', '0.5') + field('t', 't kim loại hàn đắp (in.)', '0.5') +
+      '<label><span>Có lớp hàn dày > ½ in.? (SMAW/SAW/GMAW)</span><select name="big"><option value="0">Không</option><option value="1">Có</option></select></label></div>' +
+      '<div class="wq" style="display:contents">' + field('tw', 't thợ đắp (in.)', '0.218') + field('ly', 'Số lớp', '3') + field('od', 'OD ống thi (in.; tấm nhập 0)', '2.375') +
+      '<label><span>Tư thế thi</span><select name="ps">' + po + '</select></label></div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function frac(x) { return r(x, 4) + ' in. (' + r(x * 25.4, 1) + ' mm)'; }
+    function go() {
+      var pqr = f.m.value === 'pqr';
+      el.querySelector('.pq').style.display = pqr ? 'contents' : 'none';
+      el.querySelector('.wq').style.display = pqr ? 'none' : 'contents';
+      var h = '';
+      if (pqr) {
+        var T = num(f, 'T'), t = num(f, 't'), mn, mx, tx, row, bend;
+        if (!(T > 0) || !(t > 0)) { out.innerHTML = '<p class="warn">Nhập T và t dương.</p>'; return; }
+        if (T < 1 / 16) { row = 'T < 1/16'; mn = T; mx = 2 * T; tx = 2 * t; bend = '2 uốn mặt + 2 uốn chân'; }
+        else if (T <= 0.375) { row = '1/16 ≤ T ≤ 3/8'; mn = 1 / 16; mx = 2 * T; tx = 2 * t; bend = '2 uốn mặt + 2 uốn chân' + (T >= 0.375 ? ' (hoặc 4 uốn cạnh)' : ''); }
+        else if (T < 0.75) { row = '3/8 < T < 3/4'; mn = 3 / 16; mx = 2 * T; tx = 2 * t; bend = '2 uốn mặt + 2 uốn chân (hoặc 4 uốn cạnh)'; }
+        else if (T < 1.5) { row = '3/4 ≤ T < 1½'; mn = 3 / 16; mx = 2 * T; tx = t < 0.75 ? 2 * t : 2 * T; bend = '4 uốn cạnh'; }
+        else if (T <= 6) { row = '1½ ≤ T ≤ 6'; mn = 3 / 16; mx = 8; tx = t < 0.75 ? 2 * t : 8; bend = '4 uốn cạnh'; }
+        else { row = 'T > 6'; mn = 3 / 16; mx = 1.33 * T; tx = t < 0.75 ? 2 * t : 1.33 * T; bend = '4 uốn cạnh'; }
+        var big = f.big.value === '1', mx2 = big ? Math.min(mx, 1.1 * T) : mx;
+        h = '<ol><li>Dòng Table QW-451.1: <b>' + row + '</b></li>' +
+          '<li>Chiều dày vật liệu cơ bản đạt: <b>' + frac(mn) + ' đến ' + frac(mx2) + '</b>' + (big ? ' (QW-403.9: lớp > ½ in. → tối đa 1,1T = ' + r(1.1 * T, 4) + ' in.)' : '') + '</li>' +
+          '<li>Chiều dày kim loại mối hàn tối đa: <b>' + frac(tx) + '</b>' + (T >= 0.75 ? ' (' + (t < 0.75 ? 't < 3/4 → 2t' : 't ≥ 3/4 → theo cột T max') + ')' : '') + '</li>' +
+          '<li>Mẫu thử cần có: <b>2 mẫu kéo</b> (QW-150' + (T > 1 ? ', T > 1 in. được dùng mẫu nhiều mảnh theo QW-151' : '') + ') + <b>' + bend + '</b></li></ol>' +
+          '<p class="small">Đạt kéo: ≥ SMTS, hoặc ≥ 95 % SMTS nếu đứt ở vật liệu cơ bản (QW-153.1). Đạt uốn: không khuyết tật hở > 1/8 in. (QW-163).</p>';
+      } else {
+        var tw = num(f, 'tw'), ly = num(f, 'ly'), od = num(f, 'od'), p = POS[f.ps.value];
+        if (!(tw > 0)) { out.innerHTML = '<p class="warn">Nhập t dương.</p>'; return; }
+        var unl = tw >= 0.5 && ly >= 3, pipe = od > 0, odq;
+        if (!pipe) odq = 'Thi trên tấm: ống theo cột tư thế bên dưới (thường cần OD ≥ 2⅞ in.)';
+        else if (od < 1) odq = 'Từ ' + od + ' in. trở lên';
+        else if (od <= 2.875) odq = 'Từ 1 in. trở lên';
+        else odq = 'Từ 2⅞ in. (73 mm) trở lên';
+        var nb = (f.ps.value === 't5G' || f.ps.value === 't6G') ? '4 mẫu uốn' : (f.ps.value === 't25G' ? '6 mẫu uốn' : '2 mẫu uốn');
+        var kind = tw < 0.375 ? 'uốn mặt và uốn chân (chia đều)' : 'uốn cạnh (được thay bằng mặt + chân khi t < 3/4 in.)';
+        h = '<ol><li>Chiều dày kim loại hàn được hàn: <b>' + (unl ? 'không giới hạn (t ≥ ½ in. và ≥ 3 lớp)' : 'tối đa ' + frac(2 * tw) + ' (2t)') + '</b> (QW-452.1(b))</li>' +
+          '<li>Đường kính: <b>' + odq + '</b> (QW-452.3)</li>' +
+          '<li>Tư thế rãnh (QW-461.9): tấm và ống > 24 in.: <b>' + p[1] + '</b>; ống ≤ 24 in.: <b>' + p[2] + '</b>; hàn góc: <b>' + p[3] + '</b></li>' +
+          '<li>Thử cơ tính (QW-452.1(a)): <b>' + nb + '</b>, loại ' + kind + '; hoặc RT/UT ≥ 6 in. theo QW-191 (không dùng RT cho GMAW ngắn mạch)</li></ol>' +
+          '<p class="small">Còn phải soát: bỏ tấm lót, F-No. (QW-433), hướng hàn đứng, và hiệu lực 6 tháng (QW-322.1).</p>';
+      }
+      out.innerHTML = h + '<p class="small">Theo ASME IX-2025 (đề 2027 dùng bản 2023). Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

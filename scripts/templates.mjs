@@ -240,6 +240,7 @@ export function toolsPage(site, cert) {
  <section class="card pad"><h2>MAWP của ống đã ăn mòn tới kỳ kiểm tra sau</h2><div class="sim" data-sim="mawp-calc"></div></section>
  <section class="card pad"><h2>ASME B31.3: chiều dày ống, tấm bịt, áp suất thử</h2><div class="sim" data-sim="b313-calc"></div></section>
  <section class="card pad"><h2>ASME B16.5: định mức áp suất–nhiệt độ mặt bích</h2><div class="sim" data-sim="b165-calc"></div></section>
+ <section class="card pad"><h2>ASME IX: phạm vi PQR và chứng chỉ thợ hàn</h2><div class="sim" data-sim="ix-calc"></div></section>
  <section class="card pad"><h2>Mạch ống 3D: CML, điểm phun, vùng cần chú ý</h2><div class="sim" data-sim="circuit-3d"></div></section>
 </div>`;
   return layout(site, { title: 'Tính toán & mô phỏng', body, cert: cert.id, extraHead: `<script src="/assets/calc.js" defer></script>` });

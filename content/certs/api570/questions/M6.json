@@ -1,0 +1,2844 @@
+[
+ {
+  "id": "M6-Q001",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 1,
+  "stem": "Which document records the actual variables used to weld a test coupon and the results of the tests?",
+  "stem_vi": "Tài liệu nào ghi các biến thực tế khi hàn mẫu thử và kết quả thử?",
+  "options": [
+   "PQR",
+   "Welding map",
+   "WPS",
+   "WPQ"
+  ],
+  "options_vi": [
+   "PQR",
+   "Sơ đồ mối hàn",
+   "WPS",
+   "WPQ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-200.2(a): PQR là biên bản các biến đã dùng khi hàn mẫu và kết quả thử.",
+  "ref": "ASME IX-2025 QW-200.2(a)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q002",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 1,
+  "stem": "A WPS must reference:",
+  "stem_vi": "WPS phải dẫn chiếu:",
+  "options": [
+   "the inspector's approval stamp",
+   "the supporting PQR(s)",
+   "the WPQ of every welder using it",
+   "the radiographic reports of production welds"
+  ],
+  "options_vi": [
+   "dấu duyệt của inspector",
+   "PQR hỗ trợ",
+   "WPQ của mọi thợ dùng nó",
+   "báo cáo RT của mối hàn sản phẩm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-200.1(b): WPS phải dẫn chiếu PQR hỗ trợ.",
+  "ref": "ASME IX-2025 QW-200.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q003",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 1,
+  "stem": "A change to a nonessential variable of a WPS:",
+  "stem_vi": "Thay đổi một biến không cốt yếu của WPS:",
+  "options": [
+   "requires approval of the jurisdiction and the Authorized Inspector",
+   "requires a new PQR",
+   "may be made by revising the WPS without requalification",
+   "requires the welders to be requalified"
+  ],
+  "options_vi": [
+   "cần cơ quan quản lý và thanh tra uỷ quyền duyệt",
+   "cần PQR mới",
+   "được làm bằng sửa WPS, không cần đánh giá lại",
+   "cần sát hạch lại thợ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-200.1(c).",
+  "ref": "ASME IX-2025 QW-200.1(c)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q004",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 1,
+  "stem": "A change in an essential variable of a WPS requires:",
+  "stem_vi": "Thay đổi biến cốt yếu của WPS đòi hỏi:",
+  "options": [
+   "100 % RT of the next production weld",
+   "only a revision number on the WPS",
+   "a note on the existing PQR",
+   "requalification by a new or additional PQR"
+  ],
+  "options_vi": [
+   "RT 100 % mối hàn sản phẩm kế tiếp",
+   "chỉ tăng số sửa đổi WPS",
+   "ghi chú lên PQR hiện có",
+   "đánh giá lại bằng PQR mới hoặc bổ sung"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-200.1(c).",
+  "ref": "ASME IX-2025 QW-200.1(c)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q005",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 2,
+  "stem": "Which change to a PQR is permitted?",
+  "stem_vi": "Thay đổi nào trên PQR được phép?",
+  "options": [
+   "Correcting an incorrect F-Number assigned to the filler metal",
+   "Changing the base metal thickness to cover thicker work",
+   "Adding a wider preheat range than was used",
+   "Replacing a failed tension result with a retest from another coupon"
+  ],
+  "options_vi": [
+   "Sửa F-No. ghi nhầm cho kim loại điền đầy",
+   "Sửa chiều dày vật liệu để phủ việc dày hơn",
+   "Thêm dải gia nhiệt rộng hơn đã dùng",
+   "Thay kết quả kéo hỏng bằng mẫu từ coupon khác"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-200.2(c): chỉ được sửa lỗi biên tập (vd. P-No., F-No., A-No. sai) hoặc phụ lục.",
+  "ref": "ASME IX-2025 QW-200.2(c)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q006",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 2,
+  "stem": "Who certifies that a PQR is accurate?",
+  "stem_vi": "Ai xác nhận PQR là chính xác?",
+  "options": [
+   "The Authorized Inspector of the jurisdiction",
+   "The organization; this function may not be subcontracted",
+   "The testing laboratory that tested the specimens",
+   "The welder who welded the coupon"
+  ],
+  "options_vi": [
+   "Thanh tra được uỷ quyền của nhà nước",
+   "Chính tổ chức; không được thuê ngoài việc này",
+   "Phòng thí nghiệm thử mẫu",
+   "Thợ đã hàn mẫu"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-200.2(b).",
+  "ref": "ASME IX-2025 QW-200.2(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q007",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "docs",
+  "diff": 2,
+  "stem": "Nonessential variables on a PQR:",
+  "stem_vi": "Biến không cốt yếu trên PQR:",
+  "options": [
+   "must never appear",
+   "must be recorded as the full production range",
+   "may be recorded at the organization's option",
+   "must always be recorded"
+  ],
+  "options_vi": [
+   "không bao giờ được xuất hiện",
+   "phải ghi bằng toàn dải sản xuất",
+   "được ghi tuỳ đơn vị",
+   "luôn phải ghi"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-200.2(b).",
+  "ref": "ASME IX-2025 QW-200.2(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q008",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "var",
+  "diff": 1,
+  "stem": "Supplementary essential variables apply when:",
+  "stem_vi": "Biến cốt yếu bổ sung áp dụng khi:",
+  "options": [
+   "the base metal is P-No. 8",
+   "the welder works on pipe over NPS 24",
+   "more than one welding process is used",
+   "notch toughness testing is required by the referencing code"
+  ],
+  "options_vi": [
+   "vật liệu là P-No. 8",
+   "thợ hàn ống trên NPS 24",
+   "dùng nhiều hơn một quá trình hàn",
+   "Code tham chiếu yêu cầu thử độ dai va đập"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-401; BOK: không có trong WPS/PQR đề thi.",
+  "ref": "ASME IX-2025 QW-401",
+  "verify": false
+ },
+ {
+  "id": "M6-Q009",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "For the API 570 exam, the upper transformation temperature of P-No. 1, 3, 4 and 5 materials is taken as:",
+  "stem_vi": "Trong đề API 570, nhiệt độ chuyển biến trên của P-No. 1, 3, 4, 5 được lấy là:",
+  "options": [
+   "1600 °F (871 °C)",
+   "1800 °F (982 °C)",
+   "1100 °F (593 °C)",
+   "1330 °F (720 °C)"
+  ],
+  "options_vi": [
+   "1600 °F (871 °C)",
+   "1800 °F (982 °C)",
+   "1100 °F (593 °C)",
+   "1330 °F (720 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "BOK 2027: dưới 1330 °F, trên 1600 °F.",
+  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "verify": false
+ },
+ {
+  "id": "M6-Q010",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "For the API 570 exam, the lower transformation temperature is taken as:",
+  "stem_vi": "Trong đề API 570, nhiệt độ chuyển biến dưới được lấy là:",
+  "options": [
+   "1200 °F (649 °C)",
+   "1330 °F (720 °C)",
+   "1600 °F (871 °C)",
+   "1100 °F (593 °C)"
+  ],
+  "options_vi": [
+   "1200 °F (649 °C)",
+   "1330 °F (720 °C)",
+   "1600 °F (871 °C)",
+   "1100 °F (593 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "BOK 2027.",
+  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "verify": false
+ },
+ {
+  "id": "M6-Q011",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Which base metals may appear in the API 570 WPS/PQR review questions?",
+  "stem_vi": "Vật liệu cơ bản nào có thể xuất hiện trong đề soát WPS/PQR API 570?",
+  "options": [
+   "P-No. 1, 8, 21 and 41",
+   "P-No. 1 and 8 only",
+   "P-No. 1, 3, 4, 5 and 8",
+   "P-No. 1 through P-No. 15F"
+  ],
+  "options_vi": [
+   "P-No. 1, 8, 21 và 41",
+   "chỉ P-No. 1 và 8",
+   "P-No. 1, 3, 4, 5 và 8",
+   "P-No. 1 đến P-No. 15F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "BOK 2027.",
+  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "verify": false
+ },
+ {
+  "id": "M6-Q012",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pno",
+  "diff": 1,
+  "stem": "SA-335 P11 (1¼Cr–½Mo) pipe is assigned:",
+  "stem_vi": "Ống SA-335 P11 (1¼Cr–½Mo) thuộc:",
+  "options": [
+   "P-No. 5B, Group 1",
+   "P-No. 3, Group 1",
+   "P-No. 5A, Group 1",
+   "P-No. 4, Group 1"
+  ],
+  "options_vi": [
+   "P-No. 5B, Group 1",
+   "P-No. 3, Group 1",
+   "P-No. 5A, Group 1",
+   "P-No. 4, Group 1"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW/QB-422.",
+  "ref": "ASME IX-2025 Table QW/QB-422",
+  "verify": false
+ },
+ {
+  "id": "M6-Q013",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pno",
+  "diff": 1,
+  "stem": "SA-335 P22 (2¼Cr–1Mo) pipe is assigned:",
+  "stem_vi": "Ống SA-335 P22 (2¼Cr–1Mo) thuộc:",
+  "options": [
+   "P-No. 5A",
+   "P-No. 5B",
+   "P-No. 4",
+   "P-No. 15E"
+  ],
+  "options_vi": [
+   "P-No. 5A",
+   "P-No. 5B",
+   "P-No. 4",
+   "P-No. 15E"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW/QB-422.",
+  "ref": "ASME IX-2025 Table QW/QB-422",
+  "verify": false
+ },
+ {
+  "id": "M6-Q014",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pno",
+  "diff": 1,
+  "stem": "SA-106 Grade B is P-No. 1 with a minimum specified tensile strength of:",
+  "stem_vi": "SA-106 Gr B là P-No. 1, bền kéo tối thiểu quy định:",
+  "options": [
+   "55 ksi",
+   "60 ksi",
+   "48 ksi",
+   "70 ksi"
+  ],
+  "options_vi": [
+   "55 ksi",
+   "60 ksi",
+   "48 ksi",
+   "70 ksi"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW/QB-422: SA-106 B, 60 ksi, P-1 Gr 1.",
+  "ref": "ASME IX-2025 Table QW/QB-422",
+  "verify": false
+ },
+ {
+  "id": "M6-Q015",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "fno",
+  "diff": 1,
+  "stem": "An E7018 electrode is assigned:",
+  "stem_vi": "Que E7018 thuộc:",
+  "options": [
+   "F-No. 6",
+   "F-No. 3",
+   "F-No. 4",
+   "F-No. 1"
+  ],
+  "options_vi": [
+   "F-No. 6",
+   "F-No. 3",
+   "F-No. 4",
+   "F-No. 1"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-432: EXX18 → F-4.",
+  "ref": "ASME IX-2025 Table QW-432",
+  "verify": false
+ },
+ {
+  "id": "M6-Q016",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "fno",
+  "diff": 1,
+  "stem": "An E6010 electrode is assigned:",
+  "stem_vi": "Que E6010 thuộc:",
+  "options": [
+   "F-No. 4",
+   "F-No. 2",
+   "F-No. 1",
+   "F-No. 3"
+  ],
+  "options_vi": [
+   "F-No. 4",
+   "F-No. 2",
+   "F-No. 1",
+   "F-No. 3"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-432: EXX10, EXX11 → F-3.",
+  "ref": "ASME IX-2025 Table QW-432",
+  "verify": false
+ },
+ {
+  "id": "M6-Q017",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "fno",
+  "diff": 2,
+  "stem": "A bare ER70S-6 wire used for GTAW or GMAW is assigned:",
+  "stem_vi": "Dây trần ER70S-6 dùng cho GTAW hay GMAW thuộc:",
+  "options": [
+   "F-No. 6",
+   "F-No. 1",
+   "F-No. 5",
+   "F-No. 4"
+  ],
+  "options_vi": [
+   "F-No. 6",
+   "F-No. 1",
+   "F-No. 5",
+   "F-No. 4"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-432: F-6 = dây và que trần.",
+  "ref": "ASME IX-2025 Table QW-432",
+  "verify": false
+ },
+ {
+  "id": "M6-Q018",
+  "lesson": "M6.1",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "ano",
+  "diff": 2,
+  "stem": "Regarding A-Numbers, a procedure qualified with A-No. 1:",
+  "stem_vi": "Về A-No., quy trình đánh giá với A-No. 1:",
+  "options": [
+   "qualifies A-No. 8 when the base metal is P-No. 8",
+   "also qualifies A-No. 2",
+   "qualifies only A-No. 1",
+   "qualifies all A-Numbers"
+  ],
+  "options_vi": [
+   "đạt A-No. 8 khi vật liệu là P-8",
+   "cũng đạt cho A-No. 2",
+   "chỉ đạt A-No. 1",
+   "đạt cho mọi A-No."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-404.5.",
+  "ref": "ASME IX-2025 QW-404.5",
+  "verify": false
+ },
+ {
+  "id": "M6-Q019",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 1,
+  "stem": "For SMAW procedure qualification, which is an essential variable?",
+  "stem_vi": "Với quy trình SMAW, biến nào là cốt yếu?",
+  "options": [
+   "A change from stringer to weave bead",
+   "The addition of a welding position",
+   "A change in F-Number",
+   "A change in electrode diameter"
+  ],
+  "options_vi": [
+   "Đổi hàn thẳng sang dao động",
+   "Thêm tư thế hàn",
+   "Đổi F-No.",
+   "Đổi đường kính que"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-253: 404.4 cốt yếu; 404.6, 405.1, 410.1 không cốt yếu.",
+  "ref": "ASME IX-2025 Table QW-253",
+  "verify": false
+ },
+ {
+  "id": "M6-Q020",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "For an SMAW WPS, the deletion of backing is:",
+  "stem_vi": "Với WPS SMAW, bỏ tấm lót là:",
+  "options": [
+   "an essential variable",
+   "not permitted under any condition",
+   "a supplementary essential variable",
+   "a nonessential variable"
+  ],
+  "options_vi": [
+   "biến cốt yếu",
+   "không bao giờ được phép",
+   "biến cốt yếu bổ sung",
+   "biến không cốt yếu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-253: QW-402.4 không cốt yếu với quy trình.",
+  "ref": "ASME IX-2025 Table QW-253",
+  "verify": false
+ },
+ {
+  "id": "M6-Q021",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "For a welder qualified with SMAW, the deletion of backing is:",
+  "stem_vi": "Với thợ hàn SMAW, bỏ tấm lót là:",
+  "options": [
+   "an essential variable",
+   "a nonessential variable",
+   "a supplementary essential variable",
+   "only a concern for P-No. 8 metals"
+  ],
+  "options_vi": [
+   "biến cốt yếu",
+   "biến không cốt yếu",
+   "biến cốt yếu bổ sung",
+   "chỉ đáng lo với P-8"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-353: QW-402.4.",
+  "ref": "ASME IX-2025 Table QW-353",
+  "verify": false
+ },
+ {
+  "id": "M6-Q022",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "A change in shielding gas from 100 % argon to 75 % Ar / 25 % CO2 on a GMAW WPS is:",
+  "stem_vi": "Đổi khí bảo vệ GMAW từ 100 % Ar sang 75 % Ar / 25 % CO2 là:",
+  "options": [
+   "acceptable if flow rate is unchanged",
+   "an essential variable (QW-408.2)",
+   "a nonessential variable (QW-408.3)",
+   "a supplementary essential variable only"
+  ],
+  "options_vi": [
+   "chấp nhận nếu lưu lượng giữ nguyên",
+   "biến cốt yếu (QW-408.2)",
+   "biến không cốt yếu (QW-408.3)",
+   "chỉ là biến cốt yếu bổ sung"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-255: QW-408.2 cốt yếu.",
+  "ref": "ASME IX-2025 Table QW-255",
+  "verify": false
+ },
+ {
+  "id": "M6-Q023",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "For GTAW procedures, the addition or deletion of filler metal is:",
+  "stem_vi": "Với quy trình GTAW, thêm hoặc bớt kim loại điền đầy là:",
+  "options": [
+   "not addressed by Section IX",
+   "a supplementary essential variable",
+   "an essential variable",
+   "a nonessential variable"
+  ],
+  "options_vi": [
+   "không được Section IX đề cập",
+   "biến cốt yếu bổ sung",
+   "biến cốt yếu",
+   "biến không cốt yếu"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-256: QW-404.14.",
+  "ref": "ASME IX-2025 Table QW-256",
+  "verify": false
+ },
+ {
+  "id": "M6-Q024",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 3,
+  "stem": "Which variable is essential for SMAW, SAW and GMAW procedures but is not listed for GTAW?",
+  "stem_vi": "Biến nào cốt yếu với SMAW, SAW, GMAW nhưng không có trong bảng GTAW?",
+  "options": [
+   "QW-406.1, preheat decrease",
+   "QW-407.1, PWHT",
+   "QW-404.4, F-Number",
+   "QW-403.9, any pass greater than ½ in."
+  ],
+  "options_vi": [
+   "QW-406.1, giảm gia nhiệt",
+   "QW-407.1, PWHT",
+   "QW-404.4, F-No.",
+   "QW-403.9, lớp hàn dày hơn ½ in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Tables QW-253 đến QW-256.",
+  "ref": "ASME IX-2025 Tables QW-253–QW-256",
+  "verify": false
+ },
+ {
+  "id": "M6-Q025",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "Heat input (QW-409.1) for SMAW is classified as:",
+  "stem_vi": "Năng lượng đường (QW-409.1) với SMAW được xếp là:",
+  "options": [
+   "supplementary essential",
+   "nonessential",
+   "essential only for P-No. 8",
+   "essential"
+  ],
+  "options_vi": [
+   "cốt yếu bổ sung",
+   "không cốt yếu",
+   "cốt yếu chỉ với P-8",
+   "cốt yếu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-253.",
+  "ref": "ASME IX-2025 Table QW-253",
+  "verify": false
+ },
+ {
+  "id": "M6-Q026",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The PQR shows a preheat of 200 °F. The WPS specifies a minimum preheat of 100 °F. This is:",
+  "stem_vi": "PQR ghi gia nhiệt 200 °F. WPS ghi gia nhiệt tối thiểu 100 °F. Điều này:",
+  "options": [
+   "Acceptable only if PWHT is added",
+   "Acceptable",
+   "Acceptable only for P-No. 1 Group 1 base metals of any thickness",
+   "Not acceptable; requalification required"
+  ],
+  "options_vi": [
+   "Chỉ chấp nhận nếu thêm PWHT",
+   "Chấp nhận",
+   "Chỉ chấp nhận cho vật liệu P-1 Gr 1 mọi chiều dày",
+   "Không chấp nhận; phải đánh giá lại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 100 °F.",
+  "ref": "ASME IX-2025 QW-406.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q027",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The PQR shows a preheat of 200 °F. The WPS specifies a minimum preheat of 90 °F. This is:",
+  "stem_vi": "PQR ghi gia nhiệt 200 °F. WPS ghi gia nhiệt tối thiểu 90 °F. Điều này:",
+  "options": [
+   "Acceptable only for P-No. 1 Group 1 base metals of any thickness",
+   "Acceptable",
+   "Not acceptable; requalification required",
+   "Acceptable only if PWHT is added"
+  ],
+  "options_vi": [
+   "Chỉ chấp nhận cho vật liệu P-1 Gr 1 mọi chiều dày",
+   "Chấp nhận",
+   "Không chấp nhận; phải đánh giá lại",
+   "Chỉ chấp nhận nếu thêm PWHT"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 100 °F.",
+  "ref": "ASME IX-2025 QW-406.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q028",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The PQR shows a preheat of 250 °F. The WPS specifies a minimum preheat of 125 °F. This is:",
+  "stem_vi": "PQR ghi gia nhiệt 250 °F. WPS ghi gia nhiệt tối thiểu 125 °F. Điều này:",
+  "options": [
+   "Acceptable only for P-No. 1 Group 1 base metals of any thickness",
+   "Acceptable",
+   "Acceptable only if PWHT is added",
+   "Not acceptable; requalification required"
+  ],
+  "options_vi": [
+   "Chỉ chấp nhận cho vật liệu P-1 Gr 1 mọi chiều dày",
+   "Chấp nhận",
+   "Chỉ chấp nhận nếu thêm PWHT",
+   "Không chấp nhận; phải đánh giá lại"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 150 °F.",
+  "ref": "ASME IX-2025 QW-406.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q029",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The PQR shows a preheat of 150 °F. The WPS specifies a minimum preheat of 60 °F. This is:",
+  "stem_vi": "PQR ghi gia nhiệt 150 °F. WPS ghi gia nhiệt tối thiểu 60 °F. Điều này:",
+  "options": [
+   "Not acceptable; requalification required",
+   "Acceptable only for P-No. 1 Group 1 base metals of any thickness",
+   "Acceptable",
+   "Acceptable only if PWHT is added"
+  ],
+  "options_vi": [
+   "Không chấp nhận; phải đánh giá lại",
+   "Chỉ chấp nhận cho vật liệu P-1 Gr 1 mọi chiều dày",
+   "Chấp nhận",
+   "Chỉ chấp nhận nếu thêm PWHT"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 50 °F.",
+  "ref": "ASME IX-2025 QW-406.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q030",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "preheat",
+  "diff": 2,
+  "stem": "The PQR shows a preheat of 300 °F. The WPS specifies a minimum preheat of 200 °F. This is:",
+  "stem_vi": "PQR ghi gia nhiệt 300 °F. WPS ghi gia nhiệt tối thiểu 200 °F. Điều này:",
+  "options": [
+   "Acceptable only for P-No. 1 Group 1 base metals of any thickness",
+   "Acceptable",
+   "Acceptable only if PWHT is added",
+   "Not acceptable; requalification required"
+  ],
+  "options_vi": [
+   "Chỉ chấp nhận cho vật liệu P-1 Gr 1 mọi chiều dày",
+   "Chấp nhận",
+   "Chỉ chấp nhận nếu thêm PWHT",
+   "Không chấp nhận; phải đánh giá lại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 200 °F.",
+  "ref": "ASME IX-2025 QW-406.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q031",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "A PQR was PWHT at 1150 °F. Which WPS PWHT condition is supported?",
+  "stem_vi": "PQR được PWHT ở 1150 °F. WPS ghi PWHT nào thì được hỗ trợ?",
+  "options": [
+   "PWHT at 1450 °F",
+   "Normalizing at 1650 °F followed by tempering at 1150 °F",
+   "PWHT at 1100 °F to 1200 °F",
+   "No PWHT"
+  ],
+  "options_vi": [
+   "PWHT 1450 °F",
+   "Thường hoá 1650 °F rồi ram 1150 °F",
+   "PWHT 1100 đến 1200 °F",
+   "Không PWHT"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-407.1: cùng ô \"dưới nhiệt độ chuyển biến dưới\" (dưới 1330 °F).",
+  "ref": "ASME IX-2025 QW-407.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q032",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "A PQR was welded with no PWHT. The WPS requires PWHT at 1125 °F. This WPS is:",
+  "stem_vi": "PQR không PWHT. WPS yêu cầu PWHT 1125 °F. WPS này:",
+  "options": [
+   "supported if hardness is checked",
+   "supported for thickness under ¾ in.",
+   "supported because PWHT only improves properties",
+   "not supported; a PQR with PWHT below 1330 °F is required"
+  ],
+  "options_vi": [
+   "được hỗ trợ nếu đo độ cứng",
+   "được hỗ trợ với chiều dày dưới ¾ in.",
+   "được hỗ trợ vì PWHT chỉ cải thiện cơ tính",
+   "không được hỗ trợ; cần PQR có PWHT dưới 1330 °F"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-407.1: mỗi điều kiện PWHT cần PQR riêng.",
+  "ref": "ASME IX-2025 QW-407.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q033",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "PWHT at 1450 °F on P-No. 4 material falls in which QW-407.1 condition for the exam?",
+  "stem_vi": "PWHT 1450 °F trên P-4 thuộc điều kiện nào của QW-407.1 trong đề?",
+  "options": [
+   "Between the lower and upper transformation temperatures",
+   "Above the upper transformation temperature, followed by tempering below the lower",
+   "Above the upper transformation temperature",
+   "Below the lower transformation temperature"
+  ],
+  "options_vi": [
+   "Giữa nhiệt độ chuyển biến dưới và trên",
+   "Trên nhiệt độ chuyển biến trên rồi ram dưới nhiệt độ chuyển biến dưới",
+   "Trên nhiệt độ chuyển biến trên",
+   "Dưới nhiệt độ chuyển biến dưới"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "1330 < 1450 < 1600 °F.",
+  "ref": "ASME IX-2025 QW-407.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q034",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pwht",
+  "diff": 2,
+  "stem": "How many separate PQRs are needed to cover \"no PWHT\" and \"PWHT at 1150 °F\" for P-No. 1?",
+  "stem_vi": "Cần bao nhiêu PQR riêng để phủ \"không PWHT\" và \"PWHT 1150 °F\" cho P-1?",
+  "options": [
+   "Three",
+   "Two",
+   "One",
+   "None; PWHT is nonessential"
+  ],
+  "options_vi": [
+   "Three",
+   "Two",
+   "One",
+   "None; PWHT is nonessential"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-407.1.",
+  "ref": "ASME IX-2025 QW-407.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q035",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pno",
+  "diff": 2,
+  "stem": "A PQR made with SA-106 B qualifies the WPS for:",
+  "stem_vi": "PQR hàn bằng SA-106 B đạt cho WPS dùng:",
+  "options": [
+   "only SA-106 B to SA-106 B of the same heat and schedule",
+   "P-No. 1 welded to P-No. 8",
+   "any P-No. 1 base metal welded to P-No. 1",
+   "any P-No. 1 through P-No. 5 metal"
+  ],
+  "options_vi": [
+   "chỉ SA-106 B với SA-106 B cùng mẻ, cùng schedule",
+   "P-1 hàn với P-8",
+   "mọi vật liệu P-1 hàn với P-1",
+   "mọi vật liệu P-1 đến P-5"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-403.11, QW-424.1.",
+  "ref": "ASME IX-2025 QW-424.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q036",
+  "lesson": "M6.2",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "A change from E7018 (F-4) to E6010 (F-3) on an SMAW WPS:",
+  "stem_vi": "Đổi từ E7018 (F-4) sang E6010 (F-3) trên WPS SMAW:",
+  "options": [
+   "is a nonessential change",
+   "is permitted because F-3 is a lower F-Number",
+   "is permitted if the A-Number is unchanged",
+   "requires requalification of the procedure"
+  ],
+  "options_vi": [
+   "là thay đổi không cốt yếu",
+   "được vì F-3 là nhóm thấp hơn",
+   "được nếu A-No. không đổi",
+   "phải đánh giá lại quy trình"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-404.4 (cốt yếu). Quy tắc \"F cao phủ F thấp\" chỉ dành cho thợ (QW-433).",
+  "ref": "ASME IX-2025 QW-404.4",
+  "verify": false
+ },
+ {
+  "id": "M6-Q037",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "A PQR groove-weld coupon is 0.25 in. thick. The base metal thickness range qualified (QW-451.1) is:",
+  "stem_vi": "Mẫu PQR mối hàn rãnh dày 0.25 in.. Phạm vi chiều dày vật liệu cơ bản đạt (QW-451.1) là:",
+  "options": [
+   "1/16 to 0.5 in.",
+   "3/16 to 0.5 in.",
+   "1/16 to 0.75 in.",
+   "1/16 to 0.375 in."
+  ],
+  "options_vi": [
+   "1/16 to 0.5 in.",
+   "3/16 to 0.5 in.",
+   "1/16 to 0.75 in.",
+   "1/16 to 0.375 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-451.1: T = 0.25 in. → 1/16 to 0.5 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q038",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "A PQR groove-weld coupon is 0.5 in. thick. The base metal thickness range qualified (QW-451.1) is:",
+  "stem_vi": "Mẫu PQR mối hàn rãnh dày 0.5 in.. Phạm vi chiều dày vật liệu cơ bản đạt (QW-451.1) là:",
+  "options": [
+   "3/16 to 0.75 in.",
+   "3/16 to 1 in.",
+   "1/16 to 1 in.",
+   "3/16 to 1.25 in."
+  ],
+  "options_vi": [
+   "3/16 to 0.75 in.",
+   "3/16 to 1 in.",
+   "1/16 to 1 in.",
+   "3/16 to 1.25 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-451.1: T = 0.5 in. → 3/16 to 1 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q039",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "A PQR groove-weld coupon is 1 in. thick. The base metal thickness range qualified (QW-451.1) is:",
+  "stem_vi": "Mẫu PQR mối hàn rãnh dày 1 in.. Phạm vi chiều dày vật liệu cơ bản đạt (QW-451.1) là:",
+  "options": [
+   "3/16 to 1.5 in.",
+   "3/16 to 2.25 in.",
+   "3/16 to 2 in.",
+   "1/16 to 2 in."
+  ],
+  "options_vi": [
+   "3/16 to 1.5 in.",
+   "3/16 to 2.25 in.",
+   "3/16 to 2 in.",
+   "1/16 to 2 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-451.1: T = 1.0 in. → 3/16 to 2 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q040",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "A PQR groove-weld coupon is 2 in. thick. The base metal thickness range qualified (QW-451.1) is:",
+  "stem_vi": "Mẫu PQR mối hàn rãnh dày 2 in.. Phạm vi chiều dày vật liệu cơ bản đạt (QW-451.1) là:",
+  "options": [
+   "3/16 to 3 in.",
+   "3/16 to 4 in.",
+   "1/16 to 8 in.",
+   "3/16 to 8 in."
+  ],
+  "options_vi": [
+   "3/16 to 3 in.",
+   "3/16 to 4 in.",
+   "1/16 to 8 in.",
+   "3/16 to 8 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-451.1: T = 2.0 in. → 3/16 to 8 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q041",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "A PQR groove-weld coupon is 0.375 in. thick. The base metal thickness range qualified (QW-451.1) is:",
+  "stem_vi": "Mẫu PQR mối hàn rãnh dày 0.375 in.. Phạm vi chiều dày vật liệu cơ bản đạt (QW-451.1) là:",
+  "options": [
+   "1/16 to 0.75 in.",
+   "3/16 to 0.75 in.",
+   "1/16 to 1 in.",
+   "1/16 to 0.562 in."
+  ],
+  "options_vi": [
+   "1/16 to 0.75 in.",
+   "3/16 to 0.75 in.",
+   "1/16 to 1 in.",
+   "1/16 to 0.562 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-451.1: T = 0.375 in. → 1/16 to 0.75 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q042",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "PQR coupon T = 0.5 in., deposited weld metal t = 0.25 in. (SMAW, all passes under ½ in.). Maximum deposited weld metal thickness qualified:",
+  "stem_vi": "Mẫu PQR T = 0.5 in., kim loại đắp t = 0.25 in. (SMAW, mọi lớp dưới ½ in.). Chiều dày kim loại mối hàn tối đa đạt:",
+  "options": [
+   "8 in.",
+   "0.5 in.",
+   "1 in.",
+   "0.55 in."
+  ],
+  "options_vi": [
+   "8 in.",
+   "0.5 in.",
+   "1 in.",
+   "0.55 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 0.5 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q043",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "PQR coupon T = 1 in., deposited weld metal t = 0.5 in. (SMAW, all passes under ½ in.). Maximum deposited weld metal thickness qualified:",
+  "stem_vi": "Mẫu PQR T = 1 in., kim loại đắp t = 0.5 in. (SMAW, mọi lớp dưới ½ in.). Chiều dày kim loại mối hàn tối đa đạt:",
+  "options": [
+   "8 in.",
+   "2 in.",
+   "1 in.",
+   "1.1 in."
+  ],
+  "options_vi": [
+   "8 in.",
+   "2 in.",
+   "1 in.",
+   "1.1 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 1 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q044",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "PQR coupon T = 1 in., deposited weld metal t = 1 in. (SMAW, all passes under ½ in.). Maximum deposited weld metal thickness qualified:",
+  "stem_vi": "Mẫu PQR T = 1 in., kim loại đắp t = 1 in. (SMAW, mọi lớp dưới ½ in.). Chiều dày kim loại mối hàn tối đa đạt:",
+  "options": [
+   "1.1 in.",
+   "1 in.",
+   "8 in.",
+   "2 in."
+  ],
+  "options_vi": [
+   "1.1 in.",
+   "1 in.",
+   "8 in.",
+   "2 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-451.1: t ≥ 3/4 → theo T max = 2 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q045",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "PQR coupon T = 2 in., deposited weld metal t = 0.6 in. (SMAW, all passes under ½ in.). Maximum deposited weld metal thickness qualified:",
+  "stem_vi": "Mẫu PQR T = 2 in., kim loại đắp t = 0.6 in. (SMAW, mọi lớp dưới ½ in.). Chiều dày kim loại mối hàn tối đa đạt:",
+  "options": [
+   "1.2 in.",
+   "2.2 in.",
+   "8 in.",
+   "4 in."
+  ],
+  "options_vi": [
+   "1.2 in.",
+   "2.2 in.",
+   "8 in.",
+   "4 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 1.2 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q046",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "PQR coupon T = 2 in., deposited weld metal t = 2 in. (SMAW, all passes under ½ in.). Maximum deposited weld metal thickness qualified:",
+  "stem_vi": "Mẫu PQR T = 2 in., kim loại đắp t = 2 in. (SMAW, mọi lớp dưới ½ in.). Chiều dày kim loại mối hàn tối đa đạt:",
+  "options": [
+   "4 in.",
+   "8 in.",
+   "2.2 in.",
+   "2 in."
+  ],
+  "options_vi": [
+   "4 in.",
+   "8 in.",
+   "2.2 in.",
+   "2 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-451.1: t ≥ 3/4 → theo T max = 8 in..",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q047",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 3,
+  "stem": "An SMAW PQR coupon is 1 in. thick and one pass was 0.6 in. thick. Maximum base metal thickness qualified:",
+  "stem_vi": "Mẫu PQR SMAW dày 1 in., có một lớp dày 0,6 in. Chiều dày vật liệu tối đa đạt:",
+  "options": [
+   "2 in.",
+   "1.33 in.",
+   "1.1 in.",
+   "8 in."
+  ],
+  "options_vi": [
+   "2 in.",
+   "1.33 in.",
+   "1.1 in.",
+   "8 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-403.9: lớp > ½ in. → 1,1T.",
+  "ref": "ASME IX-2025 QW-403.9",
+  "verify": false
+ },
+ {
+  "id": "M6-Q048",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "range",
+  "diff": 2,
+  "stem": "For a PQR coupon over 3/8 in. thick, the minimum base metal thickness qualified is:",
+  "stem_vi": "Với mẫu PQR dày hơn 3/8 in., chiều dày vật liệu tối thiểu đạt là:",
+  "options": [
+   "the coupon thickness T",
+   "1/16 in. (1.5 mm)",
+   "1/2 T",
+   "3/16 in. (5 mm)"
+  ],
+  "options_vi": [
+   "the coupon thickness T",
+   "1/16 in. (1.5 mm)",
+   "1/2 T",
+   "3/16 in. (5 mm)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-451.1.",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q049",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tests",
+  "diff": 2,
+  "stem": "A PQR coupon 1 in. thick requires which tests?",
+  "stem_vi": "Mẫu PQR dày 1 in. cần thử gì?",
+  "options": [
+   "2 tension and 4 side bends",
+   "2 tension, 2 face and 2 root bends only",
+   "2 tension, 4 side bends and RT",
+   "1 tension and 2 side bends"
+  ],
+  "options_vi": [
+   "2 kéo và 4 uốn cạnh",
+   "chỉ 2 kéo, 2 uốn mặt, 2 uốn chân",
+   "2 kéo, 4 uốn cạnh và RT",
+   "1 kéo và 2 uốn cạnh"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-451.1: T ≥ 3/4 in. → 4 uốn cạnh.",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q050",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tests",
+  "diff": 2,
+  "stem": "Four side bends may replace the face and root bends on a PQR when the coupon thickness is at least:",
+  "stem_vi": "Được thay uốn mặt và chân trên PQR bằng 4 uốn cạnh khi mẫu dày ít nhất:",
+  "options": [
+   "3/4 in. (19 mm)",
+   "3/8 in. (10 mm)",
+   "1 in. (25 mm)",
+   "1/2 in. (13 mm)"
+  ],
+  "options_vi": [
+   "3/4 in. (19 mm)",
+   "3/8 in. (10 mm)",
+   "1 in. (25 mm)",
+   "1/2 in. (13 mm)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-451.1 ghi chú 5.",
+  "ref": "ASME IX-2025 Table QW-451.1 Note (5)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q051",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tests",
+  "diff": 2,
+  "stem": "Full-thickness tension specimens must be used for PQR coupons up to and including:",
+  "stem_vi": "Mẫu kéo toàn chiều dày bắt buộc với mẫu PQR dày tới:",
+  "options": [
+   "1½ in. (38 mm)",
+   "2 in. (50 mm)",
+   "1 in. (25 mm)",
+   "3/4 in. (19 mm)"
+  ],
+  "options_vi": [
+   "1½ in. (38 mm)",
+   "2 in. (50 mm)",
+   "1 in. (25 mm)",
+   "3/4 in. (19 mm)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-151.1(a), QW-151.2(a).",
+  "ref": "ASME IX-2025 QW-151.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q052",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "Base metal SMTS is 60 ksi. A PQR tension specimen fails at 61.5 ksi, breaking in the weld. The result is:",
+  "stem_vi": "SMTS vật liệu là 60 ksi. Mẫu kéo PQR đứt ở 61,5 ksi, đứt ở mối hàn. Kết quả:",
+  "options": [
+   "Retest two more specimens before deciding",
+   "Acceptable only if the bend tests pass",
+   "Not acceptable",
+   "Acceptable"
+  ],
+  "options_vi": [
+   "Thử thêm hai mẫu rồi mới quyết",
+   "Chỉ đạt nếu thử uốn đạt",
+   "Không đạt",
+   "Đạt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
+  "ref": "ASME IX-2025 QW-153.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q053",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "Base metal SMTS is 60 ksi. A PQR tension specimen fails at 58.2 ksi, breaking in the weld. The result is:",
+  "stem_vi": "SMTS vật liệu là 60 ksi. Mẫu kéo PQR đứt ở 58,2 ksi, đứt ở mối hàn. Kết quả:",
+  "options": [
+   "Not acceptable",
+   "Acceptable",
+   "Acceptable only if the bend tests pass",
+   "Retest two more specimens before deciding"
+  ],
+  "options_vi": [
+   "Không đạt",
+   "Đạt",
+   "Chỉ đạt nếu thử uốn đạt",
+   "Thử thêm hai mẫu rồi mới quyết"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
+  "ref": "ASME IX-2025 QW-153.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q054",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "Base metal SMTS is 60 ksi. A PQR tension specimen fails at 57.4 ksi, breaking in the base metal outside the weld. The result is:",
+  "stem_vi": "SMTS vật liệu là 60 ksi. Mẫu kéo PQR đứt ở 57,4 ksi, đứt ở vật liệu cơ bản ngoài mối hàn. Kết quả:",
+  "options": [
+   "Acceptable only if the bend tests pass",
+   "Acceptable",
+   "Retest two more specimens before deciding",
+   "Not acceptable"
+  ],
+  "options_vi": [
+   "Chỉ đạt nếu thử uốn đạt",
+   "Đạt",
+   "Thử thêm hai mẫu rồi mới quyết",
+   "Không đạt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
+  "ref": "ASME IX-2025 QW-153.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q055",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "Base metal SMTS is 70 ksi. A PQR tension specimen fails at 66.0 ksi, breaking in the base metal outside the weld. The result is:",
+  "stem_vi": "SMTS vật liệu là 70 ksi. Mẫu kéo PQR đứt ở 66,0 ksi, đứt ở vật liệu cơ bản ngoài mối hàn. Kết quả:",
+  "options": [
+   "Retest two more specimens before deciding",
+   "Acceptable only if the bend tests pass",
+   "Not acceptable",
+   "Acceptable"
+  ],
+  "options_vi": [
+   "Thử thêm hai mẫu rồi mới quyết",
+   "Chỉ đạt nếu thử uốn đạt",
+   "Không đạt",
+   "Đạt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 70 = 66.5 ksi.",
+  "ref": "ASME IX-2025 QW-153.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q056",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "Base metal SMTS is 70 ksi. A PQR tension specimen fails at 67.0 ksi, breaking in the base metal outside the weld. The result is:",
+  "stem_vi": "SMTS vật liệu là 70 ksi. Mẫu kéo PQR đứt ở 67,0 ksi, đứt ở vật liệu cơ bản ngoài mối hàn. Kết quả:",
+  "options": [
+   "Retest two more specimens before deciding",
+   "Not acceptable",
+   "Acceptable only if the bend tests pass",
+   "Acceptable"
+  ],
+  "options_vi": [
+   "Thử thêm hai mẫu rồi mới quyết",
+   "Không đạt",
+   "Chỉ đạt nếu thử uốn đạt",
+   "Đạt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 70 = 66.5 ksi.",
+  "ref": "ASME IX-2025 QW-153.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q057",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "A reduced-section tension specimen measures 0.75 in. × 0.5 in. and breaks at 24,000 lbf. The tensile strength is:",
+  "stem_vi": "Mẫu kéo tiết diện giảm 0.75 × 0.5 in. đứt ở 24,000 lbf. Bền kéo là:",
+  "options": [
+   "64,000 psi",
+   "9,000 psi",
+   "19,200 psi",
+   "32,000 psi"
+  ],
+  "options_vi": [
+   "64,000 psi",
+   "9,000 psi",
+   "19,200 psi",
+   "32,000 psi"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Bền kéo = tải / diện tích = 24000 / 0.3750 = 64,000 psi.",
+  "ref": "ASME IX-2025 QW-152",
+  "verify": false
+ },
+ {
+  "id": "M6-Q058",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "A reduced-section tension specimen measures 0.75 in. × 0.375 in. and breaks at 18,500 lbf. The tensile strength is:",
+  "stem_vi": "Mẫu kéo tiết diện giảm 0.75 × 0.375 in. đứt ở 18,500 lbf. Bền kéo là:",
+  "options": [
+   "24,667 psi",
+   "65,778 psi",
+   "5,203 psi",
+   "16,444 psi"
+  ],
+  "options_vi": [
+   "24,667 psi",
+   "65,778 psi",
+   "5,203 psi",
+   "16,444 psi"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Bền kéo = tải / diện tích = 18500 / 0.2812 = 65,778 psi.",
+  "ref": "ASME IX-2025 QW-152",
+  "verify": false
+ },
+ {
+  "id": "M6-Q059",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tension",
+  "diff": 2,
+  "stem": "A reduced-section tension specimen measures 1.0 in. × 0.25 in. and breaks at 15,600 lbf. The tensile strength is:",
+  "stem_vi": "Mẫu kéo tiết diện giảm 1.0 × 0.25 in. đứt ở 15,600 lbf. Bền kéo là:",
+  "options": [
+   "15,600 psi",
+   "12,480 psi",
+   "62,400 psi",
+   "3,900 psi"
+  ],
+  "options_vi": [
+   "15,600 psi",
+   "12,480 psi",
+   "62,400 psi",
+   "3,900 psi"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Bền kéo = tải / diện tích = 15600 / 0.2500 = 62,400 psi.",
+  "ref": "ASME IX-2025 QW-152",
+  "verify": false
+ },
+ {
+  "id": "M6-Q060",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bend",
+  "diff": 2,
+  "stem": "A transverse face bend shows a 3/32 in. open discontinuity in the weld on the convex surface. The specimen:",
+  "stem_vi": "Mẫu uốn mặt có khuyết tật hở 3/32 in. trong mối hàn ở mặt lồi. Mẫu:",
+  "options": [
+   "is acceptable only for P-No. 1",
+   "is rejected",
+   "must be retested by RT",
+   "is acceptable"
+  ],
+  "options_vi": [
+   "is acceptable only for P-No. 1",
+   "is rejected",
+   "must be retested by RT",
+   "is acceptable"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-163: tối đa 1/8 in.",
+  "ref": "ASME IX-2025 QW-163",
+  "verify": false
+ },
+ {
+  "id": "M6-Q061",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bend",
+  "diff": 2,
+  "stem": "A side bend shows a 5/32 in. open discontinuity in the HAZ on the convex surface. The specimen:",
+  "stem_vi": "Mẫu uốn cạnh có khuyết tật hở 5/32 in. ở HAZ trên mặt lồi. Mẫu:",
+  "options": [
+   "is rejected",
+   "is acceptable if under 3/16 in.",
+   "is acceptable",
+   "is acceptable because HAZ is not evaluated"
+  ],
+  "options_vi": [
+   "is rejected",
+   "is acceptable if under 3/16 in.",
+   "is acceptable",
+   "is acceptable because HAZ is not evaluated"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-163: 5/32 > 1/8 in.",
+  "ref": "ASME IX-2025 QW-163",
+  "verify": false
+ },
+ {
+  "id": "M6-Q062",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bend",
+  "diff": 2,
+  "stem": "An opening on the corner of a bend specimen is disregarded unless:",
+  "stem_vi": "Vết hở ở góc mẫu uốn không xét, trừ khi:",
+  "options": [
+   "the coupon was welded in 6G",
+   "it results from lack of fusion, slag or another internal discontinuity",
+   "it exceeds 1/16 in.",
+   "the base metal is P-No. 8"
+  ],
+  "options_vi": [
+   "mẫu hàn ở tư thế 6G",
+   "do không ngấu, ngậm xỉ hay khuyết tật bên trong",
+   "dài hơn 1/16 in.",
+   "vật liệu là P-8"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-163(a).",
+  "ref": "ASME IX-2025 QW-163",
+  "verify": false
+ },
+ {
+  "id": "M6-Q063",
+  "lesson": "M6.3",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "tests",
+  "diff": 2,
+  "stem": "A PQR shows acceptable radiography but no bend tests. The PQR is:",
+  "stem_vi": "PQR có RT đạt nhưng không có thử uốn. PQR này:",
+  "options": [
+   "acceptable because RT may replace bends",
+   "acceptable if tension tests pass",
+   "incomplete; bend tests are required for procedure qualification",
+   "acceptable for SMAW only"
+  ],
+  "options_vi": [
+   "đạt vì RT thay được uốn",
+   "đạt nếu thử kéo đạt",
+   "thiếu; quy trình phải thử uốn",
+   "đạt chỉ với SMAW"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-202.2(a); RT chỉ là phương án cho thợ (QW-304).",
+  "ref": "ASME IX-2025 QW-202.2(a)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q064",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wthk",
+  "diff": 2,
+  "stem": "A welder deposits 0.25 in. of weld metal in 3 layers in a groove coupon. Thickness of weld metal qualified:",
+  "stem_vi": "Thợ đắp 0.25 in. kim loại hàn bằng 3 lớp trong mẫu rãnh. Chiều dày kim loại hàn được hàn:",
+  "options": [
+   "0.75 in.",
+   "Unlimited (maximum to be welded)",
+   "1.2 in.",
+   "0.5 in."
+  ],
+  "options_vi": [
+   "0,75 in.",
+   "Không giới hạn",
+   "1,2 in.",
+   "0,5 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q065",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wthk",
+  "diff": 2,
+  "stem": "A welder deposits 0.6 in. of weld metal in 4 layers in a groove coupon. Thickness of weld metal qualified:",
+  "stem_vi": "Thợ đắp 0.6 in. kim loại hàn bằng 4 lớp trong mẫu rãnh. Chiều dày kim loại hàn được hàn:",
+  "options": [
+   "Unlimited (maximum to be welded)",
+   "1.2 in.",
+   "0.5 in.",
+   "0.75 in."
+  ],
+  "options_vi": [
+   "Không giới hạn",
+   "1,2 in.",
+   "0,5 in.",
+   "0,75 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q066",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wthk",
+  "diff": 2,
+  "stem": "A welder deposits 0.6 in. of weld metal in 2 layers in a groove coupon. Thickness of weld metal qualified:",
+  "stem_vi": "Thợ đắp 0.6 in. kim loại hàn bằng 2 lớp trong mẫu rãnh. Chiều dày kim loại hàn được hàn:",
+  "options": [
+   "Unlimited (maximum to be welded)",
+   "1.2 in.",
+   "0.5 in.",
+   "0.75 in."
+  ],
+  "options_vi": [
+   "Không giới hạn",
+   "1,2 in.",
+   "0,5 in.",
+   "0,75 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q067",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wthk",
+  "diff": 2,
+  "stem": "A welder deposits 0.5 in. of weld metal in 3 layers in a groove coupon. Thickness of weld metal qualified:",
+  "stem_vi": "Thợ đắp 0.5 in. kim loại hàn bằng 3 lớp trong mẫu rãnh. Chiều dày kim loại hàn được hàn:",
+  "options": [
+   "1.2 in.",
+   "0.5 in.",
+   "Unlimited (maximum to be welded)",
+   "0.75 in."
+  ],
+  "options_vi": [
+   "1,2 in.",
+   "0,5 in.",
+   "Không giới hạn",
+   "0,75 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q068",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "wthk",
+  "diff": 2,
+  "stem": "A welder deposits 0.375 in. of weld metal in 3 layers in a groove coupon. Thickness of weld metal qualified:",
+  "stem_vi": "Thợ đắp 0.375 in. kim loại hàn bằng 3 lớp trong mẫu rãnh. Chiều dày kim loại hàn được hàn:",
+  "options": [
+   "1.2 in.",
+   "Unlimited (maximum to be welded)",
+   "0.5 in.",
+   "0.75 in."
+  ],
+  "options_vi": [
+   "1,2 in.",
+   "Không giới hạn",
+   "0,5 in.",
+   "0,75 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q069",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "dia",
+  "diff": 2,
+  "stem": "A welder qualifies on a groove weld in pipe of 0.84 in. O.D. The diameter range qualified is:",
+  "stem_vi": "Thợ thi mối hàn rãnh trên ống OD 0.84 in. Phạm vi đường kính được hàn:",
+  "options": [
+   "0.84 in. O.D. and over",
+   "All diameters",
+   "1 in. O.D. and over",
+   "2⅞ in. O.D. and over"
+  ],
+  "options_vi": [
+   "0.84 in. O.D. and over",
+   "All diameters",
+   "1 in. O.D. and over",
+   "2⅞ in. O.D. and over"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-452.3.",
+  "ref": "ASME IX-2025 Table QW-452.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q070",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "dia",
+  "diff": 2,
+  "stem": "A welder qualifies on a groove weld in pipe of 2.375 in. O.D. The diameter range qualified is:",
+  "stem_vi": "Thợ thi mối hàn rãnh trên ống OD 2.375 in. Phạm vi đường kính được hàn:",
+  "options": [
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over",
+   "2.375 in. O.D. and over",
+   "2⅞ in. O.D. and over"
+  ],
+  "options_vi": [
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over",
+   "2.375 in. O.D. and over",
+   "2⅞ in. O.D. and over"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-452.3.",
+  "ref": "ASME IX-2025 Table QW-452.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q071",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "dia",
+  "diff": 2,
+  "stem": "A welder qualifies on a groove weld in pipe of 6.625 in. O.D. The diameter range qualified is:",
+  "stem_vi": "Thợ thi mối hàn rãnh trên ống OD 6.625 in. Phạm vi đường kính được hàn:",
+  "options": [
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over",
+   "2⅞ in. O.D. and over",
+   "6.625 in. O.D. and over"
+  ],
+  "options_vi": [
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over",
+   "2⅞ in. O.D. and over",
+   "6.625 in. O.D. and over"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-452.3.",
+  "ref": "ASME IX-2025 Table QW-452.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q072",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "dia",
+  "diff": 2,
+  "stem": "A welder qualifies on a groove weld in pipe of 1.9 in. O.D. The diameter range qualified is:",
+  "stem_vi": "Thợ thi mối hàn rãnh trên ống OD 1.9 in. Phạm vi đường kính được hàn:",
+  "options": [
+   "1.9 in. O.D. and over",
+   "2⅞ in. O.D. and over",
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over"
+  ],
+  "options_vi": [
+   "1.9 in. O.D. and over",
+   "2⅞ in. O.D. and over",
+   "0.84 in. O.D. and over",
+   "1 in. O.D. and over"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-452.3.",
+  "ref": "ASME IX-2025 Table QW-452.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q073",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pos",
+  "diff": 1,
+  "stem": "A welder passes a 6G pipe groove test. Positions qualified for groove welds in pipe:",
+  "stem_vi": "Thợ đạt bài thi ống 6G. Tư thế hàn rãnh trên ống được công nhận:",
+  "options": [
+   "All positions",
+   "Flat and horizontal",
+   "Flat, vertical and overhead",
+   "Vertical and overhead only"
+  ],
+  "options_vi": [
+   "All positions",
+   "Flat and horizontal",
+   "Flat, vertical and overhead",
+   "Vertical and overhead only"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-461.9.",
+  "ref": "ASME IX-2025 Table QW-461.9",
+  "verify": false
+ },
+ {
+  "id": "M6-Q074",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pos",
+  "diff": 2,
+  "stem": "A welder passes a 5G pipe groove test. Positions qualified for pipe groove welds:",
+  "stem_vi": "Thợ đạt bài thi ống 5G. Tư thế hàn rãnh ống được công nhận:",
+  "options": [
+   "Vertical and overhead only",
+   "F, V, O",
+   "All positions",
+   "Flat and horizontal only"
+  ],
+  "options_vi": [
+   "Vertical and overhead only",
+   "F, V, O",
+   "All positions",
+   "Flat and horizontal only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-461.9.",
+  "ref": "ASME IX-2025 Table QW-461.9",
+  "verify": false
+ },
+ {
+  "id": "M6-Q075",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pos",
+  "diff": 3,
+  "stem": "A welder qualified on plate in 3G and 4G may weld groove welds in NPS 6 pipe in:",
+  "stem_vi": "Thợ thi tấm 3G và 4G được hàn rãnh trên ống NPS 6 ở tư thế:",
+  "options": [
+   "all positions",
+   "flat, vertical and overhead",
+   "the flat position only",
+   "vertical and overhead only"
+  ],
+  "options_vi": [
+   "mọi tư thế",
+   "bằng, đứng và trần",
+   "chỉ tư thế bằng",
+   "chỉ đứng và trần"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-461.9: tấm 3G + 4G → ống ≤ 24 in.: F (ống ≥ 2⅞ in.).",
+  "ref": "ASME IX-2025 Table QW-461.9",
+  "verify": false
+ },
+ {
+  "id": "M6-Q076",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pos",
+  "diff": 1,
+  "stem": "Which single test qualifies a welder for all positions of groove welds in pipe?",
+  "stem_vi": "Bài thi đơn nào cho thợ được hàn rãnh ống ở mọi tư thế?",
+  "options": [
+   "Plate 3G + 4G",
+   "2G",
+   "5G",
+   "6G"
+  ],
+  "options_vi": [
+   "Plate 3G + 4G",
+   "2G",
+   "5G",
+   "6G"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-461.9.",
+  "ref": "ASME IX-2025 Table QW-461.9",
+  "verify": false
+ },
+ {
+  "id": "M6-Q077",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bends",
+  "diff": 2,
+  "stem": "A welder tested in pipe in the 6G position by mechanical testing requires how many bend specimens?",
+  "stem_vi": "Thợ thi ống 6G bằng thử cơ tính cần bao nhiêu mẫu uốn?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "6"
+  ],
+  "options_vi": [
+   "4",
+   "3",
+   "2",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-452.1(a) ghi chú 1, QW-302.3.",
+  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q078",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bends",
+  "diff": 2,
+  "stem": "For a welder test coupon with 0.25 in. of weld metal welded in 1G plate, the required bend tests are:",
+  "stem_vi": "Mẫu thi thợ có 0,25 in. kim loại hàn, tấm 1G, cần thử uốn:",
+  "options": [
+   "4 side bends",
+   "1 face and 1 root bend",
+   "2 side bends",
+   "2 face and 2 root bends"
+  ],
+  "options_vi": [
+   "4 uốn cạnh",
+   "1 uốn mặt và 1 uốn chân",
+   "2 uốn cạnh",
+   "2 uốn mặt và 2 uốn chân"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-452.1(a): t < 3/8 in.",
+  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q079",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "bends",
+  "diff": 2,
+  "stem": "For a welder test coupon with 3/4 in. or more of weld metal, the required bends are:",
+  "stem_vi": "Mẫu thi thợ có kim loại hàn từ 3/4 in. trở lên cần:",
+  "options": [
+   "4 root bends",
+   "2 face bends",
+   "2 side bends",
+   "1 face and 1 root bend"
+  ],
+  "options_vi": [
+   "4 uốn chân",
+   "2 uốn mặt",
+   "2 uốn cạnh",
+   "1 uốn mặt và 1 uốn chân"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-452.1(a).",
+  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q080",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "Welder qualification by radiography is NOT permitted for:",
+  "stem_vi": "Sát hạch thợ bằng chụp phim KHÔNG được dùng cho:",
+  "options": [
+   "SMAW",
+   "GTAW",
+   "SAW",
+   "GMAW short-circuiting transfer"
+  ],
+  "options_vi": [
+   "SMAW",
+   "GTAW",
+   "SAW",
+   "GMAW chuyển dịch ngắn mạch"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-304.",
+  "ref": "ASME IX-2025 QW-304",
+  "verify": false
+ },
+ {
+  "id": "M6-Q081",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "When a welder is qualified by volumetric NDE on a plate coupon, the minimum length examined is:",
+  "stem_vi": "Khi sát hạch thợ bằng kiểm tra thể tích trên tấm, chiều dài tối thiểu kiểm tra:",
+  "options": [
+   "6 in. (150 mm)",
+   "the full coupon length plus 2 in.",
+   "12 in. (300 mm)",
+   "3 in. (75 mm)"
+  ],
+  "options_vi": [
+   "6 in. (150 mm)",
+   "the full coupon length plus 2 in.",
+   "12 in. (300 mm)",
+   "3 in. (75 mm)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-302.2.",
+  "ref": "ASME IX-2025 QW-302.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q082",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 3,
+  "stem": "On a welder qualification radiograph (t = 0.5 in.), the maximum acceptable elongated slag indication length is:",
+  "stem_vi": "Trên phim sát hạch thợ (t = 0,5 in.), chỉ thị xỉ dài tối đa chấp nhận:",
+  "options": [
+   "3/4 in.",
+   "1/6 in. (t/3)",
+   "1/4 in. (t/2)",
+   "1/8 in."
+  ],
+  "options_vi": [
+   "3/4 in.",
+   "1/6 in. (t/3)",
+   "1/4 in. (t/2)",
+   "1/8 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-191.1.2.2(a)(2): t/3 khi 3/8 < t ≤ 2¼ in.",
+  "ref": "ASME IX-2025 QW-191.1.2.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q083",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "rt",
+  "diff": 2,
+  "stem": "On a welder qualification radiograph, an indication of incomplete penetration is:",
+  "stem_vi": "Trên phim sát hạch thợ, chỉ thị không thấu là:",
+  "options": [
+   "acceptable if no cracks are present",
+   "acceptable up to t/3",
+   "rejectable regardless of length",
+   "acceptable up to 1/8 in."
+  ],
+  "options_vi": [
+   "chấp nhận nếu không có nứt",
+   "chấp nhận tới t/3",
+   "loại bất kể chiều dài",
+   "chấp nhận tới 1/8 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-191.1.2.2(a)(1).",
+  "ref": "ASME IX-2025 QW-191.1.2.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q084",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "II",
+  "topic": "exp",
+  "diff": 1,
+  "stem": "A welder's qualification for a process expires when the welder has not used that process for more than:",
+  "stem_vi": "Chứng chỉ thợ cho một quá trình hết hạn khi không dùng quá trình đó quá:",
+  "options": [
+   "12 months",
+   "3 months",
+   "2 years",
+   "6 months"
+  ],
+  "options_vi": [
+   "12 months",
+   "3 months",
+   "2 years",
+   "6 months"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-322.1.",
+  "ref": "ASME IX-2025 QW-322.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q085",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "exp",
+  "diff": 2,
+  "stem": "A welder whose SMAW qualification expired may renew it by:",
+  "stem_vi": "Thợ hết hạn SMAW được gia hạn bằng cách:",
+  "options": [
+   "welding one test coupon of any material, thickness, diameter or position and passing the tests",
+   "showing 6 months of production records with another process",
+   "repeating every original test coupon",
+   "passing a written test only"
+  ],
+  "options_vi": [
+   "hàn một mẫu bất kỳ vật liệu, chiều dày, đường kính, tư thế và đạt",
+   "trình 6 tháng hồ sơ sản xuất bằng quá trình khác",
+   "làm lại tất cả mẫu ban đầu",
+   "chỉ thi viết"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-322.3(a).",
+  "ref": "ASME IX-2025 QW-322.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q086",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "exp",
+  "diff": 2,
+  "stem": "When a specific reason exists to question a welder's ability, the organization shall:",
+  "stem_vi": "Khi có lý do cụ thể nghi ngờ tay nghề thợ, tổ chức phải:",
+  "options": [
+   "wait until the 6-month expiration",
+   "revoke the qualifications that support the welding being questioned",
+   "revoke all of the welder's qualifications for all processes",
+   "request the jurisdiction to suspend the welder"
+  ],
+  "options_vi": [
+   "chờ hết hạn 6 tháng",
+   "thu hồi các chứng chỉ liên quan tới mối hàn bị nghi ngờ",
+   "thu hồi mọi chứng chỉ mọi quá trình",
+   "đề nghị nhà nước đình chỉ thợ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-322.2.",
+  "ref": "ASME IX-2025 QW-322.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q087",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "retest",
+  "diff": 2,
+  "stem": "For an immediate retest after failing a mechanical test, the welder shall weld:",
+  "stem_vi": "Thi lại ngay sau khi trượt thử cơ tính, thợ phải hàn:",
+  "options": [
+   "one coupon in the 6G position",
+   "three coupons, two of which must pass",
+   "two consecutive coupons for each failed position, all of which must pass",
+   "one coupon in the same position"
+  ],
+  "options_vi": [
+   "một mẫu tư thế 6G",
+   "ba mẫu, hai mẫu phải đạt",
+   "hai mẫu liên tiếp mỗi tư thế trượt, tất cả phải đạt",
+   "một mẫu cùng tư thế"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "QW-321.2.",
+  "ref": "ASME IX-2025 QW-321.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q088",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "fno",
+  "diff": 2,
+  "stem": "A welder qualified with F-No. 4 electrodes with backing is qualified for:",
+  "stem_vi": "Thợ thi bằng que F-4 có lót được hàn:",
+  "options": [
+   "F-No. 4 and F-No. 5 with backing",
+   "F-No. 1 through F-No. 4 with and without backing",
+   "F-No. 4 only",
+   "F-No. 1 through F-No. 4 with backing"
+  ],
+  "options_vi": [
+   "F-4 và F-5 có lót",
+   "F-1 đến F-4 có và không lót",
+   "chỉ F-4",
+   "F-1 đến F-4 có lót"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table QW-433.",
+  "ref": "ASME IX-2025 Table QW-433",
+  "verify": false
+ },
+ {
+  "id": "M6-Q089",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "fno",
+  "diff": 3,
+  "stem": "A welder qualified with F-No. 4 without backing is NOT qualified for:",
+  "stem_vi": "Thợ thi F-4 không lót KHÔNG được hàn:",
+  "options": [
+   "F-No. 3 without backing",
+   "F-No. 4 without backing",
+   "F-No. 3 with backing",
+   "F-No. 1 with backing"
+  ],
+  "options_vi": [
+   "F-3 không lót",
+   "F-4 không lót",
+   "F-3 có lót",
+   "F-1 có lót"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-433.",
+  "ref": "ASME IX-2025 Table QW-433",
+  "verify": false
+ },
+ {
+  "id": "M6-Q090",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "pno",
+  "diff": 3,
+  "stem": "A welder qualified on P-No. 1 pipe using an F-No. 5 electrode may weld P-No. 8 base metal because:",
+  "stem_vi": "Thợ thi trên ống P-1 bằng que F-5 được hàn vật liệu P-8 vì:",
+  "options": [
+   "F-No. 5 is the highest F-Number",
+   "QW-423.1 groups P-No. 1 through P-No. 15F together for welders",
+   "P-No. 8 is easier to weld than P-No. 1",
+   "P-No. is a nonessential variable for welders"
+  ],
+  "options_vi": [
+   "F-5 là F-No. cao nhất",
+   "QW-423.1 gộp P-1 đến P-15F cho thợ",
+   "P-8 dễ hàn hơn P-1",
+   "P-No. là biến không cốt yếu với thợ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-423.1.",
+  "ref": "ASME IX-2025 QW-423.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q091",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 3,
+  "stem": "Which is an essential variable for a GMAW welder but not for an SMAW welder?",
+  "stem_vi": "Biến nào cốt yếu với thợ GMAW nhưng không với thợ SMAW?",
+  "options": [
+   "Deletion of backing",
+   "Change in vertical progression",
+   "A change in mode of metal transfer",
+   "Addition of positions"
+  ],
+  "options_vi": [
+   "Bỏ tấm lót",
+   "Đổi hướng hàn đứng",
+   "Đổi dạng chuyển dịch kim loại",
+   "Thêm tư thế"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Tables QW-353, QW-355: QW-409.2.",
+  "ref": "ASME IX-2025 Table QW-355",
+  "verify": false
+ },
+ {
+  "id": "M6-Q092",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "var",
+  "diff": 2,
+  "stem": "A welder qualified with vertical-up progression on 5G pipe wants to weld vertical-down. This:",
+  "stem_vi": "Thợ thi ống 5G hàn đứng lên muốn hàn đứng xuống. Việc này:",
+  "options": [
+   "is permitted without a new test",
+   "only requires a WPS revision",
+   "is permitted for cover passes and root pass alike",
+   "requires requalification"
+  ],
+  "options_vi": [
+   "được, không cần thi",
+   "chỉ cần sửa WPS",
+   "được cho cả lớp phủ lẫn lớp chân",
+   "phải thi lại"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-405.3 trong Table QW-353.",
+  "ref": "ASME IX-2025 QW-405.3",
+  "verify": false
+ },
+ {
+  "id": "M6-Q093",
+  "lesson": "M6.4",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "prep",
+  "diff": 2,
+  "stem": "During welder qualification to a WPS requiring 200 °F preheat and PWHT:",
+  "stem_vi": "Khi thi thợ theo WPS yêu cầu gia nhiệt 200 °F và PWHT:",
+  "options": [
+   "preheat and PWHT may be omitted",
+   "PWHT must be applied but preheat may be omitted",
+   "both must be applied",
+   "preheat must be increased by 100 °F"
+  ],
+  "options_vi": [
+   "được bỏ gia nhiệt và PWHT",
+   "phải PWHT nhưng được bỏ gia nhiệt",
+   "phải làm cả hai",
+   "gia nhiệt phải tăng 100 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "QW-301.2.",
+  "ref": "ASME IX-2025 QW-301.2",
+  "verify": false
+ },
+ {
+  "id": "M6-Q094",
+  "lesson": "M6.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "review",
+  "diff": 2,
+  "stem": "WPS lists T range 3/16 to 1.5 in.; supporting PQR coupon is 0.5 in. thick. The correct finding is:",
+  "stem_vi": "WPS ghi T 3/16 đến 1,5 in.; mẫu PQR dày 0,5 in. Phát hiện đúng:",
+  "options": [
+   "The range is correct",
+   "Maximum T must be 1.0 in.",
+   "Minimum T must be 1/16 in.",
+   "Maximum T must be 0.55 in."
+  ],
+  "options_vi": [
+   "Phạm vi đúng",
+   "T tối đa phải là 1,0 in.",
+   "T tối thiểu phải là 1/16 in.",
+   "T tối đa phải là 0,55 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table QW-451.1.",
+  "ref": "ASME IX-2025 Table QW-451.1",
+  "verify": false
+ },
+ {
+  "id": "M6-Q095",
+  "lesson": "M6.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "review",
+  "diff": 3,
+  "stem": "Which WPS entry is NOT a finding when compared with an SMAW PQR welded in 6G with backing?",
+  "stem_vi": "Mục WPS nào KHÔNG phải lỗi khi so với PQR SMAW hàn 6G có lót?",
+  "options": [
+   "Minimum preheat 100 °F lower than the PQR minus 100 °F",
+   "F-No. 3 electrodes",
+   "All positions, without backing",
+   "No PWHT when the PQR had PWHT"
+  ],
+  "options_vi": [
+   "Gia nhiệt thấp hơn PQR quá 100 °F",
+   "Que F-3",
+   "Mọi tư thế, không lót",
+   "Không PWHT khi PQR có PWHT"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table QW-253: tư thế và tấm lót không cốt yếu.",
+  "ref": "ASME IX-2025 Table QW-253",
+  "verify": false
+ },
+ {
+  "id": "M6-Q096",
+  "lesson": "M6.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "review",
+  "diff": 2,
+  "stem": "A PQR is signed only by the outside laboratory that tested the specimens. This is:",
+  "stem_vi": "PQR chỉ có chữ ký của phòng thí nghiệm thuê ngoài. Điều này:",
+  "options": [
+   "acceptable; laboratories may certify PQRs",
+   "acceptable if the laboratory is accredited",
+   "acceptable when the inspector countersigns",
+   "a finding; the organization must certify the PQR"
+  ],
+  "options_vi": [
+   "chấp nhận; phòng thí nghiệm được xác nhận",
+   "chấp nhận nếu phòng thí nghiệm được công nhận",
+   "chấp nhận khi inspector ký thêm",
+   "là lỗi; tổ chức phải xác nhận PQR"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "QW-200.2(b).",
+  "ref": "ASME IX-2025 QW-200.2(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q097",
+  "lesson": "M6.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "review",
+  "diff": 2,
+  "stem": "A welder qualified with t = 0.218 in. is assigned a production butt weld in 0.719 in. wall pipe. The welder is:",
+  "stem_vi": "Thợ có t = 0,218 in. được giao hàn ống dày 0,719 in. Thợ:",
+  "options": [
+   "not qualified; maximum is 0.436 in.",
+   "qualified if the WPS covers 0.719 in.",
+   "qualified; thickness is unlimited for pipe",
+   "qualified up to 0.719 in. by the 1.1T rule"
+  ],
+  "options_vi": [
+   "không đủ; tối đa 0,436 in.",
+   "đủ nếu WPS phủ 0,719 in.",
+   "đủ; ống không giới hạn chiều dày",
+   "đủ tới 0,719 in. theo quy tắc 1,1T"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table QW-452.1(b).",
+  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "verify": false
+ },
+ {
+  "id": "M6-Q098",
+  "lesson": "M6.5",
+  "type": "single",
+  "book": "open",
+  "bok": "II",
+  "topic": "review",
+  "diff": 1,
+  "stem": "In a WPS/PQR review, the first check is that:",
+  "stem_vi": "Khi soát WPS/PQR, việc đầu tiên là kiểm tra:",
+  "options": [
+   "the WPS uses Form QW-482",
+   "the WPS references a supporting PQR for the same process",
+   "the production weld has been radiographed",
+   "the welder's card is current"
+  ],
+  "options_vi": [
+   "WPS dùng Form QW-482",
+   "WPS dẫn chiếu PQR hỗ trợ cùng quá trình",
+   "mối hàn sản phẩm đã chụp phim",
+   "thẻ thợ còn hạn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "QW-200.1(b).",
+  "ref": "ASME IX-2025 QW-200.1",
+  "verify": false
+ }
+]

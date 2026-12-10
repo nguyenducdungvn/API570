@@ -43,7 +43,12 @@
 | M5.1 | Phạm vi, vật liệu, ghi nhãn (§1, §4, §5, Table 1.1-1) | V | Đã kiểm tra |
 | M5.2 | Định mức áp suất–nhiệt độ, class kinh tế, nhiệt độ tối đa (§2, Table 2-1.1C) | I | Đã kiểm tra |
 | M5.3 | Kích thước, mặt làm kín, bu lông, thử áp (§6, §8, Tables 3C, 7C–11C) | I · V | Đã kiểm tra |
-| M6 | ASME IX: WPS/PQR/WPQ | II | Kế hoạch |
+| **M6** | **ASME IX: soát WPS / PQR / WPQ** | **II** | **Đã kiểm tra (5/5 bài, 98 câu)** |
+| M6.1 | Bộ ba WPS – PQR – WPQ, phạm vi đề, P-No./F-No./A-No. (QW-200, QW-422, QW-432) | II | Đã kiểm tra |
+| M6.2 | Biến số WPS theo quá trình (QW-253–256, QW-406.1, QW-407.1) | II | Đã kiểm tra |
+| M6.3 | PQR: phạm vi chiều dày, thử kéo, thử uốn (QW-451.1, QW-153, QW-163) | II | Đã kiểm tra |
+| M6.4 | WPQ: biến của thợ, phạm vi, RT/UT, hạn 6 tháng (QW-300, QW-452, QW-461.9) | II | Đã kiểm tra |
+| M6.5 | Bài tập soát một bộ WPS – PQR – WPQ có lỗi | II | Đã kiểm tra |
 | M7 | API RP 577 | II · V | Kế hoạch |
 | M8 | ASME V | III | Kế hoạch |
 | M9 | API RP 571 | V | Kế hoạch |
@@ -53,7 +58,7 @@
 | M13 | Ôn tổng hợp và thi thử | Toàn bộ | Kế hoạch |
 
 ## 3. Phiên bản tiêu chuẩn đã dùng
-Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn đang có trong thư mục (API 570 kèm Addendum 1 10/2025; ASME V/IX 2025; B16.5 2025; RP 577 2025) thay cho bản Effectivity Sheet 2027 yêu cầu. Mỗi bài ghi phiên bản đã dùng.
+Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn đang có trong thư mục (API 570 kèm Addendum 1 10/2025; ASME V/IX 2025; B16.5 2020 (đúng bản thi); RP 577 2025) thay cho bản Effectivity Sheet 2027 yêu cầu. Mỗi bài ghi phiên bản đã dùng.
 
 ## 4. Xuất bản
 - **GitHub Pages (đang dùng):** đẩy lên `main` là tự dựng và xuất bản.
@@ -75,3 +80,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 - Dựng: `npm ci && npm run build`; kiểm: `npm run check`.
 - Dữ liệu học viên chỉ lưu trên trình duyệt (localStorage: `profile`, `done`, `last`, `examdate`, `qstats`, `pv`). Không có máy chủ, không thu thập dữ liệu.
 - Tài liệu tiêu chuẩn và bản trích chỉ nằm trên máy anh (D:\Cong-viec\02_Dao-tao-API\_md), không bao giờ đưa vào kho.
+
+**Cập nhật 10/12:** xong M6 (ASME IX-2025: 5 bài, 98 câu, máy tính `ix-calc` phạm vi PQR/WPQ; xem `BAO_CAO_KIEM_TRA_M6.md`). Đề 2027 dùng ASME IX 2023, bài ghi rõ điểm cần đối chiếu. Tiếp theo: M7 (RP 577), M8 (ASME V), M9–M12, M0.
