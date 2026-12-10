@@ -5,7 +5,7 @@ title_en: The WPS – PQR – WPQ trio and the exam scope
 bok: II (ASME IX)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section IX-2025 (đề thi 2027 dùng bản 2023), QW-100, QW-200.1, QW-200.2, QW-201, QW-301.2, QW-301.4, QW-401, Table QW/QB-422, Table QW-432, Table QW-442 | API 570 BOK 2027 (Welding procedure and qualification evaluation)
+refs: ASME BPVC Section IX-2023 (bản thi 2027; đã đối chiếu bản 2025), QW-100, QW-200.1, QW-200.2, QW-201, QW-301.2, QW-301.4, QW-401, Table QW/QB-422, Table QW-432, Table QW-442 | API 570 BOK 2027 (Welding procedure and qualification evaluation)
 objectives_vi: Phân biệt WPS, PQR và WPQ: ai lập, ghi gì, sửa được gì | Phân biệt biến cốt yếu, biến cốt yếu bổ sung và biến không cốt yếu | Nắm các giới hạn của đề thi API 570 về ASME IX | Tra P-No., F-No., A-No. cho vật liệu đường ống thông dụng
 objectives_en: Tell WPS, PQR and WPQ apart: who prepares them, what they record, what may be changed | Distinguish essential, supplementary essential and nonessential variables | Know the API 570 exam limits for ASME IX | Look up P-No., F-No. and A-No. for common piping materials
 terms: quy trình hàn = welding procedure specification (WPS) | biên bản đánh giá quy trình = procedure qualification record (PQR) | biên bản sát hạch thợ hàn = welder performance qualification (WPQ) | biến cốt yếu = essential variable | biến cốt yếu bổ sung = supplementary essential variable | biến không cốt yếu = nonessential variable | mẫu thử hàn = test coupon | nhóm vật liệu cơ bản = P-Number | nhóm que/dây hàn = F-Number | nhóm thành phần kim loại mối hàn = A-Number | tổ chức (đơn vị sử dụng) = organization
@@ -91,7 +91,7 @@ Theo BOK 2027, phần soát quy trình hàn chỉ gồm:
 
 <div class="tip"><b>Tóm tắt:</b> WPS = công thức, PQR = biên bản nấu thử (không sửa, tổ chức tự ký), WPQ = chứng chỉ thợ. Đổi biến cốt yếu → PQR mới; đổi biến không cốt yếu → sửa WPS. Đề chỉ có 1 quá trình, P-1/3/4/5/8, 1330/1600 °F.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> bài viết theo ASME IX-2025 có sẵn trong thư mục; đề 2027 dùng bản 2023. Các đoạn trích ở đây không thuộc nhóm thay đổi lớn của 2025 (bản 2025 chủ yếu thêm biến cốt yếu bổ sung QW-409.30, QW-410.87, QW-410.92 và viết lại QW-163, QW-191.4), nhưng nên đối chiếu khi có bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME IX-2023 (bản đề thi 2027) và bản 2025: QW-200, Table QW/QB-422, QW-432 và nội dung bài giống nhau giữa hai bản.</div>
 :::
 
 ::: cm
@@ -152,7 +152,6 @@ A-No. (Table QW-442) áp dụng cho kim loại mối hàn thép; đánh giá v�
 
 <div class="tip"><b>Tóm tắt:</b> WPS ghi đủ biến và dẫn chiếu PQR; PQR ghi giá trị thực tế và kết quả, tổ chức tự xác nhận, không sửa trừ lỗi biên tập. Biến cốt yếu → đánh giá lại; biến không cốt yếu → sửa WPS.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> nguồn là ASME IX-2025; đề 2027 quy định bản 2023. Đối chiếu QW-200 và các bảng P-No./F-No. với bản 2023 khi có.</div>
 :::
 
 ::: en
@@ -206,5 +205,5 @@ F-Numbers: F-1 EXX20/22/24/27/28; F-2 EXX12/13/14/19; F-3 EXX10/11; F-4 EXX15/16
 
 <div class="tip"><b>Summary:</b> WPS = recipe, PQR = test record (no edits, certified by the organization), WPQ = welder record. Essential change → new PQR; nonessential change → revise WPS.</div>
 
-<div class="verify"><b>To verify:</b> written from ASME IX-2025; the 2027 exam uses the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME IX-2023 (the 2027 exam edition) and 2025: QW-200, QW/QB-422 and QW-432 content is the same.</div>
 :::

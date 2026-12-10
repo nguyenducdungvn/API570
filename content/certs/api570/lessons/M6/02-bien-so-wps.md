@@ -5,7 +5,7 @@ title_en: WPS variables by welding process
 bok: II (ASME IX)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section IX-2025, Tables QW-253, QW-254, QW-255, QW-256, QW-402.4, QW-403.8, QW-403.9, QW-403.11, QW-403.12, QW-404.4, QW-404.5, QW-404.30, QW-406.1, QW-406.3, QW-407.1, QW-408.2, QW-409.1, QW-410.64, QW-424.1 | API 570 BOK 2027
+refs: ASME BPVC Section IX-2023 (bản thi 2027; đã đối chiếu bản 2025), Tables QW-253, QW-254, QW-255, QW-256, QW-402.4, QW-403.8, QW-403.9, QW-403.11, QW-403.12, QW-404.4, QW-404.5, QW-404.30, QW-406.1, QW-406.3, QW-407.1, QW-408.2, QW-409.1, QW-410.64, QW-424.1 | API 570 BOK 2027
 objectives_vi: Nhận ra biến cốt yếu của SMAW, GTAW, GMAW, SAW | Giải nghĩa các biến hay gặp: chiều dày, P-No., F-No., A-No., gia nhiệt, PWHT, khí | Xếp đúng điều kiện PWHT theo QW-407.1 với nhiệt độ quy ước của đề | Biết biến nào chỉ cần sửa WPS
 objectives_en: Identify essential variables for SMAW, GTAW, GMAW and SAW | Interpret common variables: thickness, P-No., F-No., A-No., preheat, PWHT, gas | Classify PWHT conditions under QW-407.1 using the exam transformation temperatures | Recognize variables that need only a WPS revision
 terms: rãnh hàn = groove design | tấm lót = backing | gia nhiệt trước = preheat | nhiệt độ giữa các lớp = interpass temperature | xử lý nhiệt sau hàn = postweld heat treatment (PWHT) | năng lượng đường = heat input | khí bảo vệ = shielding gas | khí lót mặt sau = backing gas | dạng chuyển dịch kim loại = transfer mode | đường kính que = electrode diameter | phân loại que hàn = AWS classification
@@ -65,7 +65,7 @@ Là biến **cốt yếu bổ sung** (chỉ khi có yêu cầu va đập), nên 
 
 <div class="tip"><b>Tóm tắt:</b> cốt yếu chung: 403.8, 403.11, 404.4, 404.5, 404.30, 406.1, 407.1. SMAW/SAW/GMAW thêm 403.9 (lớp > ½ in. → 1,1T). GMAW/GTAW thêm khí 408.2, 408.9, 408.10. Gia nhiệt chỉ được giảm tối đa 100 °F. PWHT có năm ô, mỗi ô một PQR.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> bảng biến trích từ ASME IX-2025; bản 2025 thêm biến cốt yếu bổ sung QW-409.30, QW-410.87, QW-410.92 (không ảnh hưởng đề thi). Biến cốt yếu liệt kê ở trên giống bản 2023 theo hiểu biết hiện có, nên đối chiếu lại khi có bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME IX-2023 (bản đề thi 2027) và bản 2025: các biến cốt yếu trong bài giống nhau. Biến cốt yếu bổ sung QW-409.30, QW-410.87 đã có từ bản 2023; bản 2025 thêm QW-410.92. BOK nói đề không hỏi biến cốt yếu bổ sung.</div>
 :::
 
 ::: cm
@@ -116,7 +116,6 @@ QW-402.1 thiết kế rãnh; 402.4 bỏ tấm lót; 402.10 khe hở chân; 404.6
 
 <div class="tip"><b>Tóm tắt:</b> soát WPS theo bảng QW-25x của đúng quá trình; mọi biến cốt yếu trên WPS phải nằm trong phạm vi PQR cho phép.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu các bảng QW-253 đến QW-256 với ASME IX-2023.</div>
 :::
 
 ::: en
@@ -152,5 +151,5 @@ Supplementary essentials (not on the exam) include 403.5, 403.6, 406.3, 407.2 an
 
 <div class="tip"><b>Summary:</b> core essentials 403.8, 403.11, 404.4, 404.5, 404.30, 406.1, 407.1; plus 403.9 for SMAW/SAW/GMAW and gas variables for GMAW/GTAW.</div>
 
-<div class="verify"><b>To verify:</b> tables taken from ASME IX-2025; compare with the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME IX-2023 (the 2027 exam edition) and 2025: essential variables are the same; QW-409.30 and QW-410.87 already exist in 2023, 2025 adds QW-410.92.</div>
 :::

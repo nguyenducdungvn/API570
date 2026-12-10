@@ -5,7 +5,7 @@ title_en: Open-book lookup map, taking the mock exams and the recovery plan
 bok: Toàn bộ
 status: reviewed
 updated: 2026-12-10
-refs: Tổng hợp từ các bài M2–M12 (vị trí bảng, điều khoản đã dùng trong bài học và câu hỏi) | Cấu trúc đề do anh Dũng xác nhận 10/12/2026 (170 câu: 110 đóng sách 2,75 giờ, nghỉ trưa 45 phút, 60 mở sách 3,75 giờ) | API 570 BOK 2027
+refs: Tổng hợp từ các bài M2–M12 (vị trí bảng, điều khoản đã dùng trong bài học và câu hỏi) | Cấu trúc đề thi (170 câu: 110 đóng sách 2,75 giờ, nghỉ trưa 45 phút, 60 mở sách 3,75 giờ) | API 570 BOK 2027
 objectives_vi: Biết tra ở đâu cho từng dạng câu mở sách | Làm đề thi thử đúng điều kiện phòng thi | Đọc kết quả theo chương và lập kế hoạch ôn lại | Quản lý thời gian trong ngày thi
 objectives_en: Know where to look for each kind of open-book question | Take the mock exams under exam conditions | Read the results by chapter and plan the review | Manage time on exam day
 terms: bản đồ tra cứu = lookup map | đề thi thử = mock exam | điều kiện phòng thi = exam conditions | ôn lại có trọng tâm = targeted review | ngưỡng mục tiêu = target score
@@ -53,9 +53,9 @@ Trong phòng thi, bộ luật là **PDF trên máy**. Bạn không cần thuộc
 
 ## Đề thi thử trên website
 
-Trang **Luyện thi** có mục **Thi thử đầy đủ**, làm giống ngày thi thật (cấu trúc anh Dũng xác nhận, dùng chung cho API 570, 510, 653):
+Trang **Luyện thi** có mục **Thi thử đầy đủ**, làm giống ngày thi thật (cấu trúc dùng chung cho API 570, 510, 653):
 
-- **Đề đầy đủ 170 câu**: phần hướng dẫn → **phần 1 đóng sách 110 câu, 2 giờ 45 phút** → **nghỉ trưa tối đa 45 phút**, tính từ lúc bấm nộp phần 1 → **phần 2 mở sách 60 câu, 3 giờ 45 phút**. **Đề rút gọn 50 câu** cùng tỷ lệ, thời gian thu nhỏ theo số câu.
+- **Đề đầy đủ 170 câu**: phần hướng dẫn → **phần 1 đóng sách 110 câu, 2 giờ 45 phút** → **nghỉ trưa tối đa 45 phút**, tính từ lúc bấm nộp phần 1; sẵn sàng sớm thì vào phần 2 ngay, giờ nghỉ còn thừa **không cộng** vào giờ làm bài → **phần 2 mở sách 60 câu, 3 giờ 45 phút**. **Đề rút gọn 50 câu** cùng tỷ lệ, thời gian thu nhỏ theo số câu.
 - **Hai chế độ**: **Luyện tập** (nghỉ giữa hai phần thoải mái, bấm giờ tuỳ chọn) và **Thi thật** (giữ đúng giờ từng phần và giờ nghỉ, **đồng hồ đếm ngược** luôn hiện ở góc màn hình; hết giờ nghỉ thì phần 2 tự bắt đầu; đóng trang rồi mở lại vẫn làm tiếp).
 - **Mỗi màn hình một câu**: câu khó **bỏ qua** sang câu sau; câu còn lăn tăn **cắm cờ**; nút **Danh sách câu** lọc **câu chưa làm** và **câu cắm cờ**, bấm số để quay lại.
 - **Nộp bài**: phải **làm hết tất cả các câu**; khi nộp, máy báo còn bao nhiêu câu chưa làm và bao nhiêu câu cắm cờ để xác nhận lần cuối. Hết giờ thì tự nộp, câu chưa làm tính là sai.
@@ -88,7 +88,7 @@ Tìm theo số bảng, điều khoản; đọc chú thích bảng; kiểm tra đ
 
 ## Thi thử và ôn lại
 
-Đề đầy đủ 170 câu: đóng sách 110 câu 2,75 giờ, nghỉ trưa tối đa 45 phút, mở sách 60 câu 3,75 giờ; hoặc đề rút gọn 50 câu. Chế độ luyện tập (nghỉ thoải mái) hoặc thi thật (đúng giờ, đồng hồ đếm ngược). Được bỏ qua, cắm cờ, lọc câu chưa làm và cắm cờ; phải làm hết mới nộp; đề cố định số 1–3 hoặc ngẫu nhiên; không hiện đáp án trong khi làm; kết quả theo phần, theo chương, có lời giải. Ngưỡng luyện tập ≥ 75 % mỗi phần (không phải điểm đỗ chính thức). Chương dưới 70 %: học lại bài và luyện câu sai. Phân loại lỗi: thiếu kiến thức, đọc nhầm đề, tra chậm.
+Đề đầy đủ 170 câu: đóng sách 110 câu 2,75 giờ, nghỉ trưa tối đa 45 phút (vào sớm được, giờ nghỉ thừa không cộng vào giờ làm bài), mở sách 60 câu 3,75 giờ; hoặc đề rút gọn 50 câu. Chế độ luyện tập (nghỉ thoải mái) hoặc thi thật (đúng giờ, đồng hồ đếm ngược). Được bỏ qua, cắm cờ, lọc câu chưa làm và cắm cờ; phải làm hết mới nộp; đề cố định số 1–3 hoặc ngẫu nhiên; không hiện đáp án trong khi làm; kết quả theo phần, theo chương, có lời giải. Ngưỡng luyện tập ≥ 75 % mỗi phần (không phải điểm đỗ chính thức). Chương dưới 70 %: học lại bài và luyện câu sai. Phân loại lỗi: thiếu kiến thức, đọc nhầm đề, tra chậm.
 
 <div class="trap"><b>Bẫy:</b> luyện có đáp án hiện ngay làm điểm cao giả; thuộc đáp án đề cố định không phải hiểu; xem nhẹ phần mở sách.</div>
 :::
@@ -104,7 +104,7 @@ Search by table or paragraph number, read the table notes, check units (B16.5 ta
 
 ## Mock exams and review
 
-Full 170-question mock: 110 closed-book questions in 2.75 h, a lunch break of up to 45 min, then 60 open-book questions in 3.75 h; or a 50-question short form. Practice mode (relaxed break) or strict mode (exact times with a countdown). Skip, flag and filter unanswered or flagged questions; every question must be answered before submitting; fixed forms 1–3 or random; no answers shown while you work; results by part and chapter with explanations. PHATECO practice target: 75 % or more in each part (not the official pass mark). Below 70 % in a chapter: revisit its lessons and redo the missed questions. Classify each miss as knowledge, misreading or slow lookup.
+Full 170-question mock: 110 closed-book questions in 2.75 h, a lunch break of up to 45 min (you may start part 2 early; unused break time is not added to the exam time), then 60 open-book questions in 3.75 h; or a 50-question short form. Practice mode (relaxed break) or strict mode (exact times with a countdown). Skip, flag and filter unanswered or flagged questions; every question must be answered before submitting; fixed forms 1–3 or random; no answers shown while you work; results by part and chapter with explanations. PHATECO practice target: 75 % or more in each part (not the official pass mark). Below 70 % in a chapter: revisit its lessons and redo the missed questions. Classify each miss as knowledge, misreading or slow lookup.
 
 <div class="trap"><b>Traps:</b> instant-feedback practice inflates scores; memorizing a fixed form is not understanding; the open-book part is where time runs out.</div>
 :::

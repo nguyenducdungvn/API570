@@ -27,7 +27,7 @@ terms: chương trình chứng nhận cá nhân = Individual Certification Progr
 
 - Kinh nghiệm phải trong **10 năm gần nhất**. Học viên của khoá này đã có nền NDT và giám sát nên thường đủ điều kiện; giữ sẵn giấy xác nhận công việc.
 
-## Cấu trúc đề (anh Dũng xác nhận 10/12/2026; giống cho API 510 và 653)
+## Cấu trúc đề (giống cho API 510 và 653)
 
 - **170 câu** trắc nghiệm một đáp án đúng nhất: **110 câu đóng sách** và **60 câu mở sách**. Trong 170 câu có câu **pretest** không tính điểm (không biết câu nào).
 - Ngày thi dài **7,5 giờ**, theo thứ tự: **phần hướng dẫn ngắn** → **đóng sách 2,75 giờ** (2 giờ 45 phút) → **nghỉ trưa 45 phút** → **mở sách 3,75 giờ** (3 giờ 45 phút).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh ngân hàng câu hỏi chương M6 (ASME BPVC Section IX-2025) -> content/certs/api570/questions/M6.json
+"""Sinh ngân hàng câu hỏi chương M6 (ASME BPVC Section IX-2023, đã đối chiếu 2025) -> content/certs/api570/questions/M6.json
 Câu PHATECO tự soạn; câu tính toán tính bằng Python. Đáp án đúng xoay vòng A–D.
 Chạy: python3 scripts/gen_m6.py
 """
@@ -8,7 +8,7 @@ import json, os, random
 random.seed(5706)
 OUT = os.path.join(os.path.dirname(__file__), '..', 'content', 'certs', 'api570', 'questions', 'M6.json')
 Q = []
-R = 'ASME IX-2025'
+R = 'ASME IX-2023'
 
 
 def add(lesson, topic, stem, stem_vi, correct, distract, explain, ref, book='open', diff=1, bok='II'):
@@ -223,7 +223,7 @@ q('M6.3', 'bend', 'A side bend shows a 5/32 in. open discontinuity in the HAZ on
   same('is rejected'), [same('is acceptable'), same('is acceptable because HAZ is not evaluated'), same('is acceptable if under 3/16 in.')], 'QW-163: 5/32 > 1/8 in.', 'QW-163', diff=2)
 q('M6.3', 'bend', 'An opening on the corner of a bend specimen is disregarded unless:', 'Vết hở ở góc mẫu uốn không xét, trừ khi:',
   ('it results from lack of fusion, slag or another internal discontinuity', 'do không ngấu, ngậm xỉ hay khuyết tật bên trong'),
-  [('it exceeds 1/16 in.', 'dài hơn 1/16 in.'), ('the coupon was welded in 6G', 'mẫu hàn ở tư thế 6G'), ('the base metal is P-No. 8', 'vật liệu là P-8')], 'QW-163(a).', 'QW-163', diff=2)
+  [('it exceeds 1/16 in.', 'dài hơn 1/16 in.'), ('the coupon was welded in 6G', 'mẫu hàn ở tư thế 6G'), ('the base metal is P-No. 8', 'vật liệu là P-8')], 'QW-163.', 'QW-163', diff=2)
 q('M6.3', 'tests', 'A PQR shows acceptable radiography but no bend tests. The PQR is:', 'PQR có RT đạt nhưng không có thử uốn. PQR này:',
   ('incomplete; bend tests are required for procedure qualification', 'thiếu; quy trình phải thử uốn'),
   [('acceptable because RT may replace bends', 'đạt vì RT thay được uốn'), ('acceptable for SMAW only', 'đạt chỉ với SMAW'), ('acceptable if tension tests pass', 'đạt nếu thử kéo đạt')],

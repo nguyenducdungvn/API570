@@ -5,7 +5,7 @@ title_en: Exercise: reviewing a WPS – PQR – WPQ package
 bok: II (ASME IX)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section IX-2025, QW-200.1, QW-200.2, QW-153.1, QW-163, QW-322.1, QW-403.8, QW-404.30, QW-406.1, QW-407.1, Tables QW-253, QW-353, QW-433, QW-451.1, QW-452.1(a), QW-452.1(b), QW-452.3, QW-461.9 | API 570 BOK 2027
+refs: ASME BPVC Section IX-2023 (bản thi 2027; đã đối chiếu bản 2025), QW-200.1, QW-200.2, QW-153.1, QW-163, QW-322.1, QW-403.8, QW-404.30, QW-406.1, QW-407.1, Tables QW-253, QW-353, QW-433, QW-451.1, QW-452.1(a), QW-452.1(b), QW-452.3, QW-461.9 | API 570 BOK 2027
 objectives_vi: Soát một WPS theo PQR hỗ trợ theo trình tự cố định | Phát hiện lỗi thử cơ tính và lỗi xác nhận trên PQR | Soát WPQ và quyết định thợ có được hàn mối hàn sản phẩm không
 objectives_en: Review a WPS against its supporting PQR in a fixed sequence | Find mechanical test and certification errors on a PQR | Review a WPQ and decide whether the welder may make a production weld
 terms: hồ sơ hàn = welding documentation package | mối hàn sản phẩm = production weld | lỗi soát = review finding | phạm vi ghi trên WPS = range stated on the WPS | còn hiệu lực = continuity of qualification

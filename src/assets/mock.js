@@ -87,7 +87,7 @@
       S = {
         v: 2, mode: mode, lang: form.lang.value, timed: mode === 'strict' || form.timed.checked,
         label: (size === 'short' ? 'Rút gọn ' : 'Đầy đủ ') + total + ' câu · ' + (formNo ? 'Đề số ' + formNo : 'Ngẫu nhiên') + ' · ' + (mode === 'strict' ? 'Thi thật' : 'Luyện tập'),
-        breakSec: size === 'short' ? Math.max(10 * 60, Math.round(BP.break_min * 60 * total / full)) : BP.break_min * 60,
+        breakSec: size === 'short' ? Math.max(10 * 60, Math.round(BP.break_min * total / full) * 60) : BP.break_min * 60,
         parts: [
           { key: 'closed', name: 'Phần 1 · Đóng sách', ids: pick(all, 'closed', scale(BP.closed, nC), formNo, r), sec: Math.round(BP.closed_min * 60 * nC / BP.closed_n) },
           { key: 'open', name: 'Phần 2 · Mở sách', ids: pick(all, 'open', scale(BP.open, nO), formNo, r), sec: Math.round(BP.open_min * 60 * nO / BP.open_n) }
@@ -112,7 +112,7 @@
     var P0 = S.parts[0], P1 = S.parts[1], strict = S.mode === 'strict';
     run.innerHTML = '<div class="card pad stack mock-intro"><h3>Hướng dẫn trước khi thi · ' + esc(S.label) + '</h3><ol>' +
       '<li><b>' + esc(P0.name) + '</b>: ' + P0.ids.length + ' câu' + (S.timed ? ' trong ' + fmtT(P0.sec) : '') + '. Không dùng tài liệu.</li>' +
-      '<li><b>Nghỉ trưa</b>: ' + (strict ? 'tối đa ' + Math.round(S.breakSec / 60) + ' phút, tính từ lúc bấm nộp phần đóng sách. Hết giờ nghỉ, phần mở sách tự bắt đầu; có thể vào sớm hơn.' : 'thoải mái, bấm "Vào phần 2" khi sẵn sàng.') + '</li>' +
+      '<li><b>Nghỉ trưa</b>: ' + (strict ? 'tối đa ' + Math.round(S.breakSec / 60) + ' phút, tính từ lúc bấm nộp phần đóng sách. Hết giờ nghỉ, phần mở sách tự bắt đầu; có thể vào sớm hơn, giờ nghỉ thừa không cộng vào giờ làm bài.' : 'thoải mái, bấm "Vào phần 2" khi sẵn sàng.') + '</li>' +
       '<li><b>' + esc(P1.name) + '</b>: ' + P1.ids.length + ' câu' + (S.timed ? ' trong ' + fmtT(P1.sec) : '') + '. Mở PDF tiêu chuẩn để tra.</li></ol>' +
       '<p>Mỗi màn hình một câu. Câu khó có thể <b>bỏ qua</b> sang câu sau; câu đã chọn mà còn lăn tăn thì <b>cắm cờ</b> để xem lại. Nút <b>Danh sách câu</b> cho xem riêng câu chưa làm và câu cắm cờ. Muốn nộp phải <b>làm hết tất cả các câu</b>; khi nộp sẽ báo còn bao nhiêu câu cắm cờ để xác nhận. Hết giờ thì bài tự nộp, câu chưa làm tính là sai.</p>' +
       (strict ? '<p class="muted">Chế độ thi thật: đồng hồ đếm ngược chạy liên tục, kể cả khi đóng trang; mở lại trang này vẫn làm tiếp được.</p>' : '') +
@@ -121,10 +121,13 @@
     run.querySelector('[data-cancel]').addEventListener('click', function () { S = null; save(); render(); });
   }
 
-  function startPart(i) {
+  // from: thời điểm phần bắt đầu (mặc định là lúc bấm). Khi giờ nghỉ đã hết lúc trang đóng,
+  // phần 2 tính từ lúc hết nghỉ. Thời gian nghỉ không dùng hết KHÔNG được cộng vào giờ làm bài.
+  function startPart(i, from) {
+    var t = from && from < Date.now() ? from : Date.now();
     S.phase = i ? 'p1' : 'p0'; S.cur = 0;
-    S.parts[i].t0 = Date.now();
-    S.endAt = S.timed ? Date.now() + S.parts[i].sec * 1000 : null;
+    S.parts[i].t0 = t;
+    S.endAt = S.timed ? t + S.parts[i].sec * 1000 : null;
     save(); render();
     window.scrollTo({ top: run.offsetTop - 70, behavior: 'smooth' });
   }
@@ -133,10 +136,10 @@
     var strict = S.mode === 'strict';
     if (strict) startTick(); else stopClock();
     run.innerHTML = '<div class="card pad stack"><h3>Đã nộp phần 1 · Đóng sách</h3>' +
-      (strict ? '<p>Nghỉ trưa tối đa <b>' + Math.round(S.breakSec / 60) + ' phút</b>. Hết giờ nghỉ, phần mở sách tự bắt đầu. Xem đồng hồ ở góc màn hình.</p>' : '<p>Nghỉ thoải mái. Khi sẵn sàng thì vào phần 2' + (S.timed ? ' (đồng hồ phần 2 chỉ chạy khi bấm vào)' : '') + '.</p>') +
+      (strict ? '<p>Nghỉ trưa <b>tối đa ' + Math.round(S.breakSec / 60) + ' phút</b>. Sẵn sàng sớm thì bấm vào phần mở sách ngay. Hết giờ nghỉ, phần mở sách tự bắt đầu. Phần 2 luôn có đúng ' + Math.round(S.parts[1].sec / 60) + ' phút; thời gian nghỉ còn thừa <b>không</b> được cộng vào giờ làm bài.</p>' : '<p>Nghỉ thoải mái. Khi sẵn sàng thì vào phần 2' + (S.timed ? ' (đồng hồ phần 2 chỉ chạy khi bấm vào)' : '') + '.</p>') +
       '<p class="muted">Kết quả phần 1 chỉ hiện khi nộp xong cả bài.</p>' +
       '<p class="cta"><button type="button" class="btn pri" data-go>Vào phần 2 · Mở sách</button></p></div>';
-    run.querySelector('[data-go]').addEventListener('click', function () { if (!strict || confirm('Vào phần mở sách ngay, bỏ thời gian nghỉ còn lại?')) startPart(1); });
+    run.querySelector('[data-go]').addEventListener('click', function () { if (!strict || confirm('Vào phần mở sách ngay? Thời gian nghỉ còn lại sẽ bỏ, không cộng vào giờ làm bài.')) startPart(1); });
   }
 
   // ---------- Màn hình thi ----------
@@ -284,7 +287,7 @@
     load().then(function () {
       S = saved;
       if (S.endAt && Date.now() > S.endAt) {
-        if (S.phase === 'brk') { startPart(1); return; }
+        if (S.phase === 'brk') { startPart(1, S.endAt); if (S.endAt && Date.now() > S.endAt) submitPart(); return; }
         if (S.phase === 'p0' || S.phase === 'p1') { submitPart(); return; }
       }
       render();

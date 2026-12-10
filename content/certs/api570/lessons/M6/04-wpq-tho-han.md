@@ -5,7 +5,7 @@ title_en: WPQ: welder qualification and ranges
 bok: II (ASME IX)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section IX-2025, QW-301.2, QW-302.1–302.4, QW-303, QW-304, QW-191.1.2.2, QW-321, QW-322, QW-351, Tables QW-353, QW-354, QW-355, QW-356, QW-423.1, QW-433, QW-452.1(a), QW-452.1(b), QW-452.3, QW-461.9 | API 570 BOK 2027 (determine that the welder is qualified to make a production weld)
+refs: ASME BPVC Section IX-2023 (bản thi 2027; đã đối chiếu bản 2025), QW-301.2, QW-302.1–302.4, QW-303, QW-304, QW-191.1.2.2, QW-321, QW-322, QW-351, Tables QW-353, QW-354, QW-355, QW-356, QW-423.1, QW-433, QW-452.1(a), QW-452.1(b), QW-452.3, QW-461.9 | API 570 BOK 2027 (determine that the welder is qualified to make a production weld)
 objectives_vi: Nắm biến cốt yếu của thợ hàn cho bốn quá trình | Tính chiều dày kim loại mối hàn và đường kính ống thợ được hàn | Tra tư thế được công nhận theo QW-461.9 | Xác định số mẫu uốn, khi nào được thay bằng RT/UT | Áp dụng quy tắc hết hạn 6 tháng, thu hồi, gia hạn và thi lại
 objectives_en: Know welder essential variables for the four processes | Calculate weld metal thickness and pipe diameter qualified | Look up positions qualified in QW-461.9 | Determine bend specimens and when RT/UT may replace them | Apply the 6-month expiration, revocation, renewal and retest rules
 terms: thợ hàn = welder | thợ vận hành máy hàn = welding operator | tư thế hàn = welding position | hàn ống cố định ngang = 5G position | ống nghiêng 45° cố định = 6G position | kiểm tra thể tích = volumetric NDE | hết hạn = expiration | thu hồi = revocation | gia hạn = renewal | thi lại ngay = immediate retest | hướng hàn đứng = vertical progression
@@ -94,7 +94,7 @@ Tiêu chí RT nhanh (QW-191.1.2.2): **nứt, không ngấu, không thấu là lo
 
 <div class="tip"><b>Tóm tắt:</b> thợ = chỉ biến cốt yếu (lót, đường kính, P-No., F-No., t, tư thế, hướng đứng). t: 2t, hoặc không giới hạn khi t ≥ ½ in. và ≥ 3 lớp. OD: &lt; 1 / 1 / 2⅞. 6G = tất cả. 6 tháng không dùng là hết hạn.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> QW-304, QW-305, QW-322 và Table QW-461.9 có đánh dấu sửa đổi ở bản 2025 (chủ yếu UT và P-No. 54). Đối chiếu với bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME IX-2023 (bản đề thi 2027) và bản 2025: Table QW-452.1(b), QW-452.3, QW-461.9 giống nhau; bản 2025 chỉ đổi P-No. 53 thành 54 ở QW-304, QW-305.</div>
 :::
 
 ::: cm
@@ -152,7 +152,6 @@ Tiêu chí RT nhanh (QW-191.1.2.2): **nứt, không ngấu, không thấu là lo
 
 <div class="tip"><b>Tóm tắt:</b> soát WPQ: quá trình, lót, P-No., F-No., t, OD, tư thế, hướng đứng, kết quả thử và chứng nhận còn hạn.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu QW-304, QW-322, QW-433 và QW-461.9 với ASME IX-2023.</div>
 :::
 
 ::: en
@@ -180,5 +179,5 @@ Expires after 6 months without using the process (QW-322.1). Revocation for a sp
 
 <div class="tip"><b>Summary:</b> check process, backing, P-No., F-No., t, OD, position, progression, test results and continuity.</div>
 
-<div class="verify"><b>To verify:</b> compare with ASME IX-2023.</div>
+<div class="tip"><b>Edition:</b> checked against ASME IX-2023 (the 2027 exam edition) and 2025: Tables QW-452.1(b), QW-452.3 and QW-461.9 are the same; 2025 only renames P-No. 53 to 54 in QW-304/305.</div>
 :::

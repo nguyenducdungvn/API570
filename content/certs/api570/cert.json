@@ -134,7 +134,7 @@
     }
   ],
   "mock": {
-    "note": "Cấu trúc đề do anh Dũng xác nhận 10/12/2026 (áp dụng chung API 570, 510, 653): ngày thi 7,5 giờ = hướng dẫn ngắn + đóng sách 110 câu 2,75 giờ + nghỉ trưa tối đa 45 phút (tính từ lúc nộp phần đóng sách) + mở sách 60 câu 3,75 giờ. Hạn ngạch theo chương do PHATECO đặt theo trọng tâm BOK.",
+    "note": "Cấu trúc đề (áp dụng chung API 570, 510, 653): ngày thi 7,5 giờ = hướng dẫn ngắn + đóng sách 110 câu 2,75 giờ + nghỉ trưa tối đa 45 phút (tính từ lúc nộp phần đóng sách; vào sớm được, giờ nghỉ thừa không cộng vào giờ làm bài) + mở sách 60 câu 3,75 giờ. Hạn ngạch theo chương do PHATECO đặt theo trọng tâm BOK.",
     "closed_n": 110,
     "open_n": 60,
     "closed_min": 165,

@@ -1,6 +1,6 @@
 # Cấu trúc đề thi API dùng chung cho khung website (570, 510, 653)
 
-Anh Dũng xác nhận ngày 10/12/2026.
+Cập nhật 10/12/2026.
 
 | Mục | Giá trị |
 |---|---|
@@ -16,4 +16,4 @@ Anh Dũng xác nhận ngày 10/12/2026.
 - `cert.json` → `mock`: `closed_n` 110, `open_n` 60, `closed_min` 165, `open_min` 225, `break_min` 45, `short` 50, `target` 75, và hạn ngạch câu theo chương (`closed`, `open`). Chứng chỉ mới (510, 653) chỉ cần khai báo khối này với hạn ngạch theo chương của mình.
 - `src/assets/mock.js`: hai chế độ.
   - **Luyện tập**: nghỉ giữa hai phần thoải mái, bấm giờ tuỳ chọn.
-  - **Thi thật**: đúng giờ từng phần và giờ nghỉ, có đồng hồ đếm ngược nổi; trạng thái lưu localStorage (`mockrun_<cert>`), mở lại trang vẫn làm tiếp. Hết giờ phần thi thì tự nộp; hết giờ nghỉ thì phần mở sách tự bắt đầu.
+  - **Thi thật**: đúng giờ từng phần và giờ nghỉ, có đồng hồ đếm ngược nổi; trạng thái lưu localStorage (`mockrun_<cert>`), mở lại trang vẫn làm tiếp. Hết giờ phần thi thì tự nộp; hết giờ nghỉ thì phần mở sách tự bắt đầu. Vào phần mở sách sớm được; giờ nghỉ thừa không cộng vào giờ làm bài (phần 2 luôn đúng 3,75 giờ).

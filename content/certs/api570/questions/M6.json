@@ -25,7 +25,7 @@
    0
   ],
   "explain_vi": "QW-200.2(a): PQR là biên bản các biến đã dùng khi hàn mẫu và kết quả thử.",
-  "ref": "ASME IX-2025 QW-200.2(a)",
+  "ref": "ASME IX-2023 QW-200.2(a)",
   "verify": false
  },
  {
@@ -54,7 +54,7 @@
    1
   ],
   "explain_vi": "QW-200.1(b): WPS phải dẫn chiếu PQR hỗ trợ.",
-  "ref": "ASME IX-2025 QW-200.1(b)",
+  "ref": "ASME IX-2023 QW-200.1(b)",
   "verify": false
  },
  {
@@ -83,7 +83,7 @@
    2
   ],
   "explain_vi": "QW-200.1(c).",
-  "ref": "ASME IX-2025 QW-200.1(c)",
+  "ref": "ASME IX-2023 QW-200.1(c)",
   "verify": false
  },
  {
@@ -112,7 +112,7 @@
    3
   ],
   "explain_vi": "QW-200.1(c).",
-  "ref": "ASME IX-2025 QW-200.1(c)",
+  "ref": "ASME IX-2023 QW-200.1(c)",
   "verify": false
  },
  {
@@ -141,7 +141,7 @@
    0
   ],
   "explain_vi": "QW-200.2(c): chỉ được sửa lỗi biên tập (vd. P-No., F-No., A-No. sai) hoặc phụ lục.",
-  "ref": "ASME IX-2025 QW-200.2(c)",
+  "ref": "ASME IX-2023 QW-200.2(c)",
   "verify": false
  },
  {
@@ -170,7 +170,7 @@
    1
   ],
   "explain_vi": "QW-200.2(b).",
-  "ref": "ASME IX-2025 QW-200.2(b)",
+  "ref": "ASME IX-2023 QW-200.2(b)",
   "verify": false
  },
  {
@@ -199,7 +199,7 @@
    2
   ],
   "explain_vi": "QW-200.2(b).",
-  "ref": "ASME IX-2025 QW-200.2(b)",
+  "ref": "ASME IX-2023 QW-200.2(b)",
   "verify": false
  },
  {
@@ -228,7 +228,7 @@
    3
   ],
   "explain_vi": "QW-401; BOK: không có trong WPS/PQR đề thi.",
-  "ref": "ASME IX-2025 QW-401",
+  "ref": "ASME IX-2023 QW-401",
   "verify": false
  },
  {
@@ -257,7 +257,7 @@
    0
   ],
   "explain_vi": "BOK 2027: dưới 1330 °F, trên 1600 °F.",
-  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "ref": "ASME IX-2023 API 570 BOK 2027",
   "verify": false
  },
  {
@@ -286,7 +286,7 @@
    1
   ],
   "explain_vi": "BOK 2027.",
-  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "ref": "ASME IX-2023 API 570 BOK 2027",
   "verify": false
  },
  {
@@ -315,7 +315,7 @@
    2
   ],
   "explain_vi": "BOK 2027.",
-  "ref": "ASME IX-2025 API 570 BOK 2027",
+  "ref": "ASME IX-2023 API 570 BOK 2027",
   "verify": false
  },
  {
@@ -344,7 +344,7 @@
    3
   ],
   "explain_vi": "Table QW/QB-422.",
-  "ref": "ASME IX-2025 Table QW/QB-422",
+  "ref": "ASME IX-2023 Table QW/QB-422",
   "verify": false
  },
  {
@@ -373,7 +373,7 @@
    0
   ],
   "explain_vi": "Table QW/QB-422.",
-  "ref": "ASME IX-2025 Table QW/QB-422",
+  "ref": "ASME IX-2023 Table QW/QB-422",
   "verify": false
  },
  {
@@ -402,7 +402,7 @@
    1
   ],
   "explain_vi": "Table QW/QB-422: SA-106 B, 60 ksi, P-1 Gr 1.",
-  "ref": "ASME IX-2025 Table QW/QB-422",
+  "ref": "ASME IX-2023 Table QW/QB-422",
   "verify": false
  },
  {
@@ -431,7 +431,7 @@
    2
   ],
   "explain_vi": "Table QW-432: EXX18 → F-4.",
-  "ref": "ASME IX-2025 Table QW-432",
+  "ref": "ASME IX-2023 Table QW-432",
   "verify": false
  },
  {
@@ -460,7 +460,7 @@
    3
   ],
   "explain_vi": "Table QW-432: EXX10, EXX11 → F-3.",
-  "ref": "ASME IX-2025 Table QW-432",
+  "ref": "ASME IX-2023 Table QW-432",
   "verify": false
  },
  {
@@ -489,7 +489,7 @@
    0
   ],
   "explain_vi": "Table QW-432: F-6 = dây và que trần.",
-  "ref": "ASME IX-2025 Table QW-432",
+  "ref": "ASME IX-2023 Table QW-432",
   "verify": false
  },
  {
@@ -518,7 +518,7 @@
    1
   ],
   "explain_vi": "QW-404.5.",
-  "ref": "ASME IX-2025 QW-404.5",
+  "ref": "ASME IX-2023 QW-404.5",
   "verify": false
  },
  {
@@ -547,7 +547,7 @@
    2
   ],
   "explain_vi": "Table QW-253: 404.4 cốt yếu; 404.6, 405.1, 410.1 không cốt yếu.",
-  "ref": "ASME IX-2025 Table QW-253",
+  "ref": "ASME IX-2023 Table QW-253",
   "verify": false
  },
  {
@@ -576,7 +576,7 @@
    3
   ],
   "explain_vi": "Table QW-253: QW-402.4 không cốt yếu với quy trình.",
-  "ref": "ASME IX-2025 Table QW-253",
+  "ref": "ASME IX-2023 Table QW-253",
   "verify": false
  },
  {
@@ -605,7 +605,7 @@
    0
   ],
   "explain_vi": "Table QW-353: QW-402.4.",
-  "ref": "ASME IX-2025 Table QW-353",
+  "ref": "ASME IX-2023 Table QW-353",
   "verify": false
  },
  {
@@ -634,7 +634,7 @@
    1
   ],
   "explain_vi": "Table QW-255: QW-408.2 cốt yếu.",
-  "ref": "ASME IX-2025 Table QW-255",
+  "ref": "ASME IX-2023 Table QW-255",
   "verify": false
  },
  {
@@ -663,7 +663,7 @@
    2
   ],
   "explain_vi": "Table QW-256: QW-404.14.",
-  "ref": "ASME IX-2025 Table QW-256",
+  "ref": "ASME IX-2023 Table QW-256",
   "verify": false
  },
  {
@@ -692,7 +692,7 @@
    3
   ],
   "explain_vi": "Tables QW-253 đến QW-256.",
-  "ref": "ASME IX-2025 Tables QW-253–QW-256",
+  "ref": "ASME IX-2023 Tables QW-253–QW-256",
   "verify": false
  },
  {
@@ -721,7 +721,7 @@
    0
   ],
   "explain_vi": "Table QW-253.",
-  "ref": "ASME IX-2025 Table QW-253",
+  "ref": "ASME IX-2023 Table QW-253",
   "verify": false
  },
  {
@@ -750,7 +750,7 @@
    1
   ],
   "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 100 °F.",
-  "ref": "ASME IX-2025 QW-406.1",
+  "ref": "ASME IX-2023 QW-406.1",
   "verify": false
  },
  {
@@ -779,7 +779,7 @@
    2
   ],
   "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 100 °F.",
-  "ref": "ASME IX-2025 QW-406.1",
+  "ref": "ASME IX-2023 QW-406.1",
   "verify": false
  },
  {
@@ -808,7 +808,7 @@
    3
   ],
   "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 150 °F.",
-  "ref": "ASME IX-2025 QW-406.1",
+  "ref": "ASME IX-2023 QW-406.1",
   "verify": false
  },
  {
@@ -837,7 +837,7 @@
    0
   ],
   "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 50 °F.",
-  "ref": "ASME IX-2025 QW-406.1",
+  "ref": "ASME IX-2023 QW-406.1",
   "verify": false
  },
  {
@@ -866,7 +866,7 @@
    1
   ],
   "explain_vi": "QW-406.1: giảm tối đa 100 °F → tối thiểu 200 °F.",
-  "ref": "ASME IX-2025 QW-406.1",
+  "ref": "ASME IX-2023 QW-406.1",
   "verify": false
  },
  {
@@ -895,7 +895,7 @@
    2
   ],
   "explain_vi": "QW-407.1: cùng ô \"dưới nhiệt độ chuyển biến dưới\" (dưới 1330 °F).",
-  "ref": "ASME IX-2025 QW-407.1",
+  "ref": "ASME IX-2023 QW-407.1",
   "verify": false
  },
  {
@@ -924,7 +924,7 @@
    3
   ],
   "explain_vi": "QW-407.1: mỗi điều kiện PWHT cần PQR riêng.",
-  "ref": "ASME IX-2025 QW-407.1",
+  "ref": "ASME IX-2023 QW-407.1",
   "verify": false
  },
  {
@@ -953,7 +953,7 @@
    0
   ],
   "explain_vi": "1330 < 1450 < 1600 °F.",
-  "ref": "ASME IX-2025 QW-407.1",
+  "ref": "ASME IX-2023 QW-407.1",
   "verify": false
  },
  {
@@ -982,7 +982,7 @@
    1
   ],
   "explain_vi": "QW-407.1.",
-  "ref": "ASME IX-2025 QW-407.1",
+  "ref": "ASME IX-2023 QW-407.1",
   "verify": false
  },
  {
@@ -1011,7 +1011,7 @@
    2
   ],
   "explain_vi": "QW-403.11, QW-424.1.",
-  "ref": "ASME IX-2025 QW-424.1",
+  "ref": "ASME IX-2023 QW-424.1",
   "verify": false
  },
  {
@@ -1040,7 +1040,7 @@
    3
   ],
   "explain_vi": "QW-404.4 (cốt yếu). Quy tắc \"F cao phủ F thấp\" chỉ dành cho thợ (QW-433).",
-  "ref": "ASME IX-2025 QW-404.4",
+  "ref": "ASME IX-2023 QW-404.4",
   "verify": false
  },
  {
@@ -1069,7 +1069,7 @@
    0
   ],
   "explain_vi": "Table QW-451.1: T = 0.25 in. → 1/16 to 0.5 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1098,7 +1098,7 @@
    1
   ],
   "explain_vi": "Table QW-451.1: T = 0.5 in. → 3/16 to 1 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1127,7 +1127,7 @@
    2
   ],
   "explain_vi": "Table QW-451.1: T = 1.0 in. → 3/16 to 2 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1156,7 +1156,7 @@
    3
   ],
   "explain_vi": "Table QW-451.1: T = 2.0 in. → 3/16 to 8 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1185,7 +1185,7 @@
    0
   ],
   "explain_vi": "Table QW-451.1: T = 0.375 in. → 1/16 to 0.75 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1214,7 +1214,7 @@
    1
   ],
   "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 0.5 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1243,7 +1243,7 @@
    2
   ],
   "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 1 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1272,7 +1272,7 @@
    3
   ],
   "explain_vi": "Table QW-451.1: t ≥ 3/4 → theo T max = 2 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1301,7 +1301,7 @@
    0
   ],
   "explain_vi": "Table QW-451.1: t < 3/4 → 2t = 1.2 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1330,7 +1330,7 @@
    1
   ],
   "explain_vi": "Table QW-451.1: t ≥ 3/4 → theo T max = 8 in..",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1359,7 +1359,7 @@
    2
   ],
   "explain_vi": "QW-403.9: lớp > ½ in. → 1,1T.",
-  "ref": "ASME IX-2025 QW-403.9",
+  "ref": "ASME IX-2023 QW-403.9",
   "verify": false
  },
  {
@@ -1388,7 +1388,7 @@
    3
   ],
   "explain_vi": "Table QW-451.1.",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1417,7 +1417,7 @@
    0
   ],
   "explain_vi": "Table QW-451.1: T ≥ 3/4 in. → 4 uốn cạnh.",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -1446,7 +1446,7 @@
    1
   ],
   "explain_vi": "Table QW-451.1 ghi chú 5.",
-  "ref": "ASME IX-2025 Table QW-451.1 Note (5)",
+  "ref": "ASME IX-2023 Table QW-451.1 Note (5)",
   "verify": false
  },
  {
@@ -1475,7 +1475,7 @@
    2
   ],
   "explain_vi": "QW-151.1(a), QW-151.2(a).",
-  "ref": "ASME IX-2025 QW-151.1",
+  "ref": "ASME IX-2023 QW-151.1",
   "verify": false
  },
  {
@@ -1504,7 +1504,7 @@
    3
   ],
   "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
-  "ref": "ASME IX-2025 QW-153.1",
+  "ref": "ASME IX-2023 QW-153.1",
   "verify": false
  },
  {
@@ -1533,7 +1533,7 @@
    0
   ],
   "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
-  "ref": "ASME IX-2025 QW-153.1",
+  "ref": "ASME IX-2023 QW-153.1",
   "verify": false
  },
  {
@@ -1562,7 +1562,7 @@
    1
   ],
   "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 60 = 57.0 ksi.",
-  "ref": "ASME IX-2025 QW-153.1",
+  "ref": "ASME IX-2023 QW-153.1",
   "verify": false
  },
  {
@@ -1591,7 +1591,7 @@
    2
   ],
   "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 70 = 66.5 ksi.",
-  "ref": "ASME IX-2025 QW-153.1",
+  "ref": "ASME IX-2023 QW-153.1",
   "verify": false
  },
  {
@@ -1620,7 +1620,7 @@
    3
   ],
   "explain_vi": "QW-153.1: ≥ SMTS; nếu đứt ở vật liệu cơ bản thì ≥ 0,95 × 70 = 66.5 ksi.",
-  "ref": "ASME IX-2025 QW-153.1",
+  "ref": "ASME IX-2023 QW-153.1",
   "verify": false
  },
  {
@@ -1649,7 +1649,7 @@
    0
   ],
   "explain_vi": "Bền kéo = tải / diện tích = 24000 / 0.3750 = 64,000 psi.",
-  "ref": "ASME IX-2025 QW-152",
+  "ref": "ASME IX-2023 QW-152",
   "verify": false
  },
  {
@@ -1678,7 +1678,7 @@
    1
   ],
   "explain_vi": "Bền kéo = tải / diện tích = 18500 / 0.2812 = 65,778 psi.",
-  "ref": "ASME IX-2025 QW-152",
+  "ref": "ASME IX-2023 QW-152",
   "verify": false
  },
  {
@@ -1707,7 +1707,7 @@
    2
   ],
   "explain_vi": "Bền kéo = tải / diện tích = 15600 / 0.2500 = 62,400 psi.",
-  "ref": "ASME IX-2025 QW-152",
+  "ref": "ASME IX-2023 QW-152",
   "verify": false
  },
  {
@@ -1736,7 +1736,7 @@
    3
   ],
   "explain_vi": "QW-163: tối đa 1/8 in.",
-  "ref": "ASME IX-2025 QW-163",
+  "ref": "ASME IX-2023 QW-163",
   "verify": false
  },
  {
@@ -1765,7 +1765,7 @@
    0
   ],
   "explain_vi": "QW-163: 5/32 > 1/8 in.",
-  "ref": "ASME IX-2025 QW-163",
+  "ref": "ASME IX-2023 QW-163",
   "verify": false
  },
  {
@@ -1793,8 +1793,8 @@
   "answer": [
    1
   ],
-  "explain_vi": "QW-163(a).",
-  "ref": "ASME IX-2025 QW-163",
+  "explain_vi": "QW-163.",
+  "ref": "ASME IX-2023 QW-163",
   "verify": false
  },
  {
@@ -1823,7 +1823,7 @@
    2
   ],
   "explain_vi": "QW-202.2(a); RT chỉ là phương án cho thợ (QW-304).",
-  "ref": "ASME IX-2025 QW-202.2(a)",
+  "ref": "ASME IX-2023 QW-202.2(a)",
   "verify": false
  },
  {
@@ -1852,7 +1852,7 @@
    3
   ],
   "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -1881,7 +1881,7 @@
    0
   ],
   "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -1910,7 +1910,7 @@
    1
   ],
   "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -1939,7 +1939,7 @@
    2
   ],
   "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -1968,7 +1968,7 @@
    3
   ],
   "explain_vi": "QW-452.1(b): 2t; không giới hạn khi t ≥ ½ in. và ≥ 3 lớp.",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -1997,7 +1997,7 @@
    0
   ],
   "explain_vi": "Table QW-452.3.",
-  "ref": "ASME IX-2025 Table QW-452.3",
+  "ref": "ASME IX-2023 Table QW-452.3",
   "verify": false
  },
  {
@@ -2026,7 +2026,7 @@
    1
   ],
   "explain_vi": "Table QW-452.3.",
-  "ref": "ASME IX-2025 Table QW-452.3",
+  "ref": "ASME IX-2023 Table QW-452.3",
   "verify": false
  },
  {
@@ -2055,7 +2055,7 @@
    2
   ],
   "explain_vi": "Table QW-452.3.",
-  "ref": "ASME IX-2025 Table QW-452.3",
+  "ref": "ASME IX-2023 Table QW-452.3",
   "verify": false
  },
  {
@@ -2084,7 +2084,7 @@
    3
   ],
   "explain_vi": "Table QW-452.3.",
-  "ref": "ASME IX-2025 Table QW-452.3",
+  "ref": "ASME IX-2023 Table QW-452.3",
   "verify": false
  },
  {
@@ -2113,7 +2113,7 @@
    0
   ],
   "explain_vi": "Table QW-461.9.",
-  "ref": "ASME IX-2025 Table QW-461.9",
+  "ref": "ASME IX-2023 Table QW-461.9",
   "verify": false
  },
  {
@@ -2142,7 +2142,7 @@
    1
   ],
   "explain_vi": "Table QW-461.9.",
-  "ref": "ASME IX-2025 Table QW-461.9",
+  "ref": "ASME IX-2023 Table QW-461.9",
   "verify": false
  },
  {
@@ -2171,7 +2171,7 @@
    2
   ],
   "explain_vi": "Table QW-461.9: tấm 3G + 4G → ống ≤ 24 in.: F (ống ≥ 2⅞ in.).",
-  "ref": "ASME IX-2025 Table QW-461.9",
+  "ref": "ASME IX-2023 Table QW-461.9",
   "verify": false
  },
  {
@@ -2200,7 +2200,7 @@
    3
   ],
   "explain_vi": "Table QW-461.9.",
-  "ref": "ASME IX-2025 Table QW-461.9",
+  "ref": "ASME IX-2023 Table QW-461.9",
   "verify": false
  },
  {
@@ -2229,7 +2229,7 @@
    0
   ],
   "explain_vi": "QW-452.1(a) ghi chú 1, QW-302.3.",
-  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "ref": "ASME IX-2023 Table QW-452.1(a)",
   "verify": false
  },
  {
@@ -2258,7 +2258,7 @@
    1
   ],
   "explain_vi": "Table QW-452.1(a): t < 3/8 in.",
-  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "ref": "ASME IX-2023 Table QW-452.1(a)",
   "verify": false
  },
  {
@@ -2287,7 +2287,7 @@
    2
   ],
   "explain_vi": "Table QW-452.1(a).",
-  "ref": "ASME IX-2025 Table QW-452.1(a)",
+  "ref": "ASME IX-2023 Table QW-452.1(a)",
   "verify": false
  },
  {
@@ -2316,7 +2316,7 @@
    3
   ],
   "explain_vi": "QW-304.",
-  "ref": "ASME IX-2025 QW-304",
+  "ref": "ASME IX-2023 QW-304",
   "verify": false
  },
  {
@@ -2345,7 +2345,7 @@
    0
   ],
   "explain_vi": "QW-302.2.",
-  "ref": "ASME IX-2025 QW-302.2",
+  "ref": "ASME IX-2023 QW-302.2",
   "verify": false
  },
  {
@@ -2374,7 +2374,7 @@
    1
   ],
   "explain_vi": "QW-191.1.2.2(a)(2): t/3 khi 3/8 < t ≤ 2¼ in.",
-  "ref": "ASME IX-2025 QW-191.1.2.2",
+  "ref": "ASME IX-2023 QW-191.1.2.2",
   "verify": false
  },
  {
@@ -2403,7 +2403,7 @@
    2
   ],
   "explain_vi": "QW-191.1.2.2(a)(1).",
-  "ref": "ASME IX-2025 QW-191.1.2.2",
+  "ref": "ASME IX-2023 QW-191.1.2.2",
   "verify": false
  },
  {
@@ -2432,7 +2432,7 @@
    3
   ],
   "explain_vi": "QW-322.1.",
-  "ref": "ASME IX-2025 QW-322.1",
+  "ref": "ASME IX-2023 QW-322.1",
   "verify": false
  },
  {
@@ -2461,7 +2461,7 @@
    0
   ],
   "explain_vi": "QW-322.3(a).",
-  "ref": "ASME IX-2025 QW-322.3",
+  "ref": "ASME IX-2023 QW-322.3",
   "verify": false
  },
  {
@@ -2490,7 +2490,7 @@
    1
   ],
   "explain_vi": "QW-322.2.",
-  "ref": "ASME IX-2025 QW-322.2",
+  "ref": "ASME IX-2023 QW-322.2",
   "verify": false
  },
  {
@@ -2519,7 +2519,7 @@
    2
   ],
   "explain_vi": "QW-321.2.",
-  "ref": "ASME IX-2025 QW-321.2",
+  "ref": "ASME IX-2023 QW-321.2",
   "verify": false
  },
  {
@@ -2548,7 +2548,7 @@
    3
   ],
   "explain_vi": "Table QW-433.",
-  "ref": "ASME IX-2025 Table QW-433",
+  "ref": "ASME IX-2023 Table QW-433",
   "verify": false
  },
  {
@@ -2577,7 +2577,7 @@
    0
   ],
   "explain_vi": "Table QW-433.",
-  "ref": "ASME IX-2025 Table QW-433",
+  "ref": "ASME IX-2023 Table QW-433",
   "verify": false
  },
  {
@@ -2606,7 +2606,7 @@
    1
   ],
   "explain_vi": "QW-423.1.",
-  "ref": "ASME IX-2025 QW-423.1",
+  "ref": "ASME IX-2023 QW-423.1",
   "verify": false
  },
  {
@@ -2635,7 +2635,7 @@
    2
   ],
   "explain_vi": "Tables QW-353, QW-355: QW-409.2.",
-  "ref": "ASME IX-2025 Table QW-355",
+  "ref": "ASME IX-2023 Table QW-355",
   "verify": false
  },
  {
@@ -2664,7 +2664,7 @@
    3
   ],
   "explain_vi": "QW-405.3 trong Table QW-353.",
-  "ref": "ASME IX-2025 QW-405.3",
+  "ref": "ASME IX-2023 QW-405.3",
   "verify": false
  },
  {
@@ -2693,7 +2693,7 @@
    0
   ],
   "explain_vi": "QW-301.2.",
-  "ref": "ASME IX-2025 QW-301.2",
+  "ref": "ASME IX-2023 QW-301.2",
   "verify": false
  },
  {
@@ -2722,7 +2722,7 @@
    1
   ],
   "explain_vi": "Table QW-451.1.",
-  "ref": "ASME IX-2025 Table QW-451.1",
+  "ref": "ASME IX-2023 Table QW-451.1",
   "verify": false
  },
  {
@@ -2751,7 +2751,7 @@
    2
   ],
   "explain_vi": "Table QW-253: tư thế và tấm lót không cốt yếu.",
-  "ref": "ASME IX-2025 Table QW-253",
+  "ref": "ASME IX-2023 Table QW-253",
   "verify": false
  },
  {
@@ -2780,7 +2780,7 @@
    3
   ],
   "explain_vi": "QW-200.2(b).",
-  "ref": "ASME IX-2025 QW-200.2(b)",
+  "ref": "ASME IX-2023 QW-200.2(b)",
   "verify": false
  },
  {
@@ -2809,7 +2809,7 @@
    0
   ],
   "explain_vi": "Table QW-452.1(b).",
-  "ref": "ASME IX-2025 Table QW-452.1(b)",
+  "ref": "ASME IX-2023 Table QW-452.1(b)",
   "verify": false
  },
  {
@@ -2838,7 +2838,7 @@
    1
   ],
   "explain_vi": "QW-200.1(b).",
-  "ref": "ASME IX-2025 QW-200.1",
+  "ref": "ASME IX-2023 QW-200.1",
   "verify": false
  }
 ]

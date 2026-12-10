@@ -5,7 +5,7 @@ title_en: PQR: thickness ranges and mechanical tests
 bok: II (ASME IX)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section IX-2025, QW-150, QW-151.1, QW-151.2, QW-153.1, QW-160, QW-161, QW-163, QW-202.2, QW-403.9, Table QW-451.1 | API 570 BOK 2027 (number and type of mechanical tests, acceptance of results)
+refs: ASME BPVC Section IX-2023 (bản thi 2027; đã đối chiếu bản 2025), QW-150, QW-151.1, QW-151.2, QW-153.1, QW-160, QW-161, QW-163, QW-202.2, QW-403.9, Table QW-451.1 | API 570 BOK 2027 (number and type of mechanical tests, acceptance of results)
 objectives_vi: Tính phạm vi chiều dày vật liệu cơ bản T và kim loại mối hàn t mà PQR cho phép | Xác định số và loại mẫu kéo, mẫu uốn PQR cần có | Đánh giá kết quả kéo theo QW-153 và uốn theo QW-163 | Áp dụng giới hạn 1,1T của QW-403.9
 objectives_en: Calculate the base metal (T) and weld metal (t) ranges qualified by a PQR | Determine the number and type of tension and bend specimens | Judge tension results to QW-153 and bend results to QW-163 | Apply the 1.1T limit of QW-403.9
 terms: mẫu kéo tiết diện giảm = reduced-section tension specimen | uốn mặt = face bend | uốn chân = root bend | uốn cạnh = side bend | bề mặt lồi = convex surface | khuyết tật hở = open discontinuity | giới hạn bền kéo tối thiểu = minimum specified tensile strength | đứt ở kim loại cơ bản = break in base metal | phạm vi đánh giá = range qualified
@@ -59,7 +59,7 @@ Bền kéo = tải đứt / diện tích. Ví dụ mẫu 0,750 × 0,500 in. (0,3
 
 <div class="tip"><b>Tóm tắt:</b> T &lt; 3/8 → 2T tối đa, uốn mặt + chân; 3/4 trở lên → 4 uốn cạnh. Tối thiểu 3/16 in. khi T > 3/8. Kéo ≥ SMTS (hoặc ≥ 95 % nếu đứt ở vật liệu cơ bản). Uốn: không khuyết tật hở > 1/8 in.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> QW-163 được viết lại trong bản 2025; tiêu chí 1/8 in. cho mối hàn rãnh giống bản 2023 theo hiểu biết hiện có, nên đối chiếu khi có bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME IX-2023 (bản đề thi 2027) và bản 2025: Table QW-451.1, QW-153.1 và tiêu chí uốn QW-163 (1/8 in., góc mẫu không tính) giống nhau; bản 2025 chỉ viết lại cách trình bày QW-163.</div>
 :::
 
 ::: cm
@@ -99,7 +99,6 @@ Ghi chú (tóm tắt): (1) QW-403.9 hạn chế thêm; QW-202.2, 202.3, 202.4 c�
 
 <div class="tip"><b>Tóm tắt:</b> phạm vi T và t theo QW-451.1; 2 kéo + 4 uốn; kéo ≥ SMTS, hoặc ≥ 0,95 SMTS khi đứt ở vật liệu cơ bản; uốn ≤ 1/8 in.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu Table QW-451.1, QW-153 và QW-163 với ASME IX-2023.</div>
 :::
 
 ::: en
@@ -128,5 +127,5 @@ No open discontinuity in the weld or HAZ exceeding 1/8 in. (3 mm) in any directi
 
 <div class="tip"><b>Summary:</b> T and t ranges from QW-451.1; two tension plus four bends; tension ≥ SMTS (or ≥ 95 % with a base metal break); bend openings ≤ 1/8 in.</div>
 
-<div class="verify"><b>To verify:</b> compare Table QW-451.1, QW-153 and QW-163 with the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME IX-2023 (the 2027 exam edition) and 2025: Table QW-451.1, QW-153.1 and the QW-163 bend criteria are the same; 2025 only rewrote the wording of QW-163.</div>
 :::
