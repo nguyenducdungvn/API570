@@ -540,6 +540,90 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+  SIMS['pcc2-calc'] = function (el) {
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m">' +
+      '<option value="patch">Miếng vá hàn góc: tải, Lmin, mối hàn, uốn lệch tâm (Art. 212)</option>' +
+      '<option value="sleeve">Ống bọc Type A/B: chiều dày, chiều dài, mối hàn đầu (Art. 206)</option>' +
+      '<option value="insert">Tấm chèn: bán kính góc, kích thước tối thiểu, khoảng cách mối hàn (Art. 201)</option>' +
+      '<option value="ce">Đương lượng cacbon khi hàn đang vận hành (Art. 210)</option>' +
+      '<option value="test">Áp thử thủy lực/khí khi không có bộ luật gốc, van an toàn (Art. 501)</option>' +
+      '<option value="energy">Thử khí: năng lượng tích trữ, TNT, khoảng cách an toàn (Phụ lục 501-II, 501-III)</option></select></label>' +
+      '<div class="g patch" style="display:contents">' + field('P', 'Áp thiết kế P (psi)', '300') + field('Do', 'Đường kính ngoài ống/vỏ (in.)', '16') + field('t', 'Chiều dày vỏ t (in.)', '0.375') + field('T', 'Chiều dày miếng vá T (in.)', '0.5') + field('Sa', 'Ứng suất cho phép Sa (psi)', '20000') + field('w', 'Kích thước chân hàn góc w (in.)', '0.375') + '</div>' +
+      '<div class="g sleeve" style="display:contents">' + field('sP', 'Áp thiết kế (psi)', '600') + field('sD', 'Đường kính ngoài ống mang (in.)', '12.75') + field('sTp', 'Chiều dày danh định ống mang Tp (in.)', '0.375') + field('sS', 'Ứng suất cho phép vật liệu ống bọc (psi)', '20000') + field('sL', 'Chiều dài dọc trục khuyết tật (in.)', '3') +
+      '<label><span>Mối hàn dọc ống bọc</span><select name="ut"><option value="0.8">Không 100 % UT (E = 0,8)</option><option value="1">100 % UT (E = 1,0)</option></select></label>' + field('sTs', 'Chiều dày ống bọc định dùng (in.)', '0.5') + '</div>' +
+      '<div class="g insert" style="display:contents">' + field('it', 'Chiều dày vật liệu gốc t (in.)', '0.75') + field('itw', 'Chiều dày mối hàn dày hơn tw (in.)', '0.75') +
+      '<label><span>Tình trạng</span><select name="sr"><option value="no">Không PWHT, NDE thông thường</option><option value="nde">Không PWHT, mài nhẵn + 100 % RT/UT + MT/PT</option><option value="yes">Đã khử ứng suất</option></select></label></div>' +
+      '<div class="g ce" style="display:contents">' + field('C', 'C (%)', '0.22') + field('Mn', 'Mn (%)', '1.10') + field('Cr', 'Cr (%)', '0.05') + field('Mo', 'Mo (%)', '0.02') + field('V', 'V (%)', '0.01') + field('Ni', 'Ni (%)', '0.05') + field('Cu', 'Cu (%)', '0.10') + '</div>' +
+      '<div class="g test" style="display:contents"><label><span>Đối tượng</span><select name="eq"><option value="pipe">Đường ống (P = áp thiết kế)</option><option value="vessel">Bình áp lực (P = MAWP)</option></select></label>' + field('tP', 'P (psig)', '400') + field('Sat', 'Ứng suất cho phép ở nhiệt độ thử Sat (psi)', '20000') + field('Sdt', 'Ứng suất cho phép ở nhiệt độ thiết kế Sdt (psi)', '16600') + '</div>' +
+      '<div class="g energy" style="display:contents">' + field('eP', 'Áp thử khí (psig)', '150') + field('eV', 'Thể tích tính toán (ft³)', '400') + field('eD', 'Nếu là ống: đường kính trong (in.), để 0 nếu là bình', '0') + '</div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function ok(b) { return b ? '<b>đạt</b>' : '<b class="warn">không đạt</b>'; }
+    function go() {
+      var m = f.m.value, h = '', src = 'ASME PCC-2–2022';
+      el.querySelectorAll('.g').forEach(function (g) { g.style.display = g.classList.contains(m) ? 'contents' : 'none'; });
+      if (m === 'patch') {
+        var P = num(f, 'P'), Do = num(f, 'Do'), t = num(f, 't'), T = num(f, 'T'), Sa = num(f, 'Sa'), w = num(f, 'w');
+        var Dm = Do - t, Rm = Dm / 2, Fcp = P * Dm / 2, FLp = P * Dm / 4, Lmin = 2 * Math.sqrt(Rm * t), FA = w * 0.55 * Sa, wmax = Math.min(t, T, 1.5), e = (T + t) / 2, Sw = P * Dm / (2 * T) + 3 * P * Dm * e / (T * T);
+        h = '<ol><li>Đường kính trung bình Dm = Do − t = ' + r(Dm, 3) + ' in.; Rm = ' + r(Rm, 3) + ' in.</li>' +
+          '<li>Tải theo chu vi trên mối hàn Fcp = P·Dm/2 = <b>' + r(Fcp, 0) + ' lb/in.</b>; tải dọc FLp = P·Dm/4 = <b>' + r(FLp, 0) + ' lb/in.</b></li>' +
+          '<li>Khoảng lùi tối thiểu tới gián đoạn kết cấu (và giữa hai miếng vá) Lmin = 2√(Rm·t) = <b>' + r(Lmin, 2) + ' in.</b></li>' +
+          '<li>Tải cho phép mối hàn góc FA = w·E·Sa với E = 0,55: ' + r(w, 3) + ' × 0,55 × ' + r(Sa, 0) + ' = <b>' + r(FA, 0) + ' lb/in.</b> → so với Fcp: ' + ok(FA >= Fcp) + '.</li>' +
+          '<li>Chân hàn không vượt chiều dày phần mỏng hơn và 1,5 in.: tối đa ' + r(wmax, 3) + ' in. → ' + ok(w <= wmax + 1e-9) + '.</li>' +
+          '<li>Ứng suất do tải vòng lệch tâm, e = (T + t)/2 = ' + r(e, 3) + ' in.: Sw = P·Dm/(2T) + 3·P·Dm·e/T² = <b>' + r(Sw, 0) + ' psi</b>; giới hạn 1,5·Sa = ' + r(1.5 * Sa, 0) + ' psi → ' + ok(Sw <= 1.5 * Sa) + '.</li>' +
+          '<li>Nhắc: nhiệt độ tối đa 650 °F; chồng lên kim loại lành ≥ 1 in.; khe lắp ≤ 3/16 in., khe ≥ 1/16 in. thì cộng khe vào tính mối hàn.</li></ol>';
+        src += ', Article 212';
+      } else if (m === 'sleeve') {
+        var sP = num(f, 'sP'), sD = num(f, 'sD'), Tp = num(f, 'sTp'), sS = num(f, 'sS'), sL = num(f, 'sL'), E = parseFloat(f.ut.value), Ts = num(f, 'sTs');
+        var tB = sP * sD / (2 * sS * E), tA = 2 / 3 * Tp, Lmin2 = Math.max(4, sL + 4);
+        h = '<ol><li><b>Type A</b> (không hàn đầu, không chứa áp): dày ≥ 2/3 × Tp = <b>' + r(tA, 3) + ' in.</b> → ống bọc ' + r(Ts, 3) + ' in. ' + ok(Ts >= tA - 1e-9) + '.</li>' +
+          '<li><b>Type B</b> (hàn đầu, chứa áp): chiều dày yêu cầu ước theo công thức màng mỏng P·D/(2·S·E), E = ' + r(E, 1) + ': <b>' + r(tB, 3) + ' in.</b> → ' + ok(Ts >= tB - 1e-9) + '. <span class="small">(Thiết kế thật theo bộ luật áp dụng; công thức ở đây chỉ để minh hoạ, cần kiểm chứng.)</span></li>' +
+          '<li>Chiều dài: ≥ 4 in. và vượt mỗi phía khuyết tật ≥ 2 in. → tối thiểu <b>' + r(Lmin2, 2) + ' in.</b></li>' +
+          '<li>Mối hàn góc đầu Type B: ống bọc ' + (Ts <= 1.4 * Tp + 1e-9 ? '≤ 1,4 × Tp (' + r(1.4 * Tp, 3) + ' in.) → hàn góc <b>đầy đủ chiều dày ống bọc</b>.' : '> 1,4 × Tp (' + r(1.4 * Tp, 3) + ' in.) → <b>vát đầu ống bọc</b>, chân hàn khoảng 1,4·Tp + khe G.') + '</li>' +
+          '<li>Lắp: khe hướng kính ≤ 3/32 in.; áp khi hàn 50–80 % áp vận hành; NDE sau 24 h (48 h với hàn khi vận hành, nguy cơ hydro cao).</li></ol>';
+        src += ', Article 206';
+      } else if (m === 'insert') {
+        var it = num(f, 'it'), tw = num(f, 'itw'), sr = f.sr.value, rad, sp, mins = Math.min(12 * it, 15);
+        rad = it > 1 ? '≥ 6 in.' : (it >= 0.5 ? '≥ 3 in.' : 'có thể nhỏ hơn 3 in. (tấm < 1/2 in.)');
+        if (sr === 'yes') sp = 2 * tw;
+        else if (sr === 'nde' && tw <= 1.5) sp = tw <= 0.5 ? 6 : Math.min(8 * tw, 8);
+        else sp = tw <= 0.5 ? 6 : Math.max(10, 8 * tw);
+        h = '<ol><li>Bán kính góc tấm chữ nhật: <b>' + rad + '</b></li>' +
+          '<li>Kích thước tối thiểu (thép cacbon, hợp kim thấp, không PWHT): nhỏ hơn của 12t và 15 in. = <b>' + r(mins, 2) + ' in.</b></li>' +
+          '<li>Khoảng cách tối thiểu giữa mối hàn tấm chèn và mối hàn khác: <b>' + r(sp, 2) + ' in.</b> ' + (sr === 'nde' && tw > 1.5 ? '<span class="warn">(tw > 1-1/2 in.: không được giảm, dùng quy tắc thường)</span>' : '') + '</li>' +
+          '<li>Mài sau hàn không làm mất quá nhỏ hơn của 1/32 in. và 10 % t = ' + r(Math.min(1 / 32, 0.1 * it), 4) + ' in.; tạo hình nguội > 5 % thì nhiệt luyện.</li></ol>';
+        src += ', Article 201';
+      } else if (m === 'ce') {
+        var ce = num(f, 'C') + num(f, 'Mn') / 6 + (num(f, 'Cr') + num(f, 'Mo') + num(f, 'V')) / 5 + (num(f, 'Ni') + num(f, 'Cu')) / 15;
+        h = '<ol><li>CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15 = <b>' + r(ce, 3) + '</b>.</li>' +
+          '<li>' + (ce > 0.45 ? '<span class="warn">CE > 0,45: vật liệu dễ tạo tổ chức cứng, cần biện pháp đặc biệt (lớp ủ, gia nhiệt), quy trình chứng nhận trên CE ≥ giá trị này.</span>' : 'CE ≤ 0,45: vẫn phải dùng quy trình hydro thấp và nhiệt đầu vào đủ, vì môi chất làm nguội nhanh.') + '</li>' +
+          '<li>Quy trình chứng nhận ở CE cao dùng được cho CE thấp hơn (cùng khả năng làm nguội); ngược lại chỉ khi khả năng làm nguội thực tế thấp hơn lúc chứng nhận.</li></ol>';
+        src += ', Article 210';
+      } else if (m === 'test') {
+        var tP = num(f, 'tP'), Sat = num(f, 'Sat'), Sdt = num(f, 'Sdt'), rt = Sat / Sdt, ves = f.eq.value === 'vessel';
+        var ph = (ves ? 1.3 : 1.5) * tP * rt, pp = ves ? 1.1 * tP * rt : 1.1 * tP;
+        h = '<ol><li>Tỉ số Sat/Sdt = ' + r(rt, 3) + ' (nhiều vật liệu: lấy tỉ số <b>nhỏ nhất</b>).</li>' +
+          '<li>Thủy lực: Pt = ' + (ves ? '1,3 × MAWP' : '1,5 × P') + ' × Sat/Sdt = <b>' + r(ph, 0) + ' psig</b>' + (ves ? ' (lấy nhỏ hơn với áp gây ứng suất màng 90 % SMYS thép cacbon; đo ở đỉnh bình)' : ' (tối thiểu; ứng suất màng ≤ 100 % SMYS; đo ở điểm cao nhất)') + '.</li>' +
+          '<li>Van an toàn khi thử thủy lực: đặt ≤ nhỏ hơn của Pt + 50 psi và 110 % Pt = <b>' + r(Math.min(ph + 50, 1.1 * ph), 0) + ' psig</b>.</li>' +
+          '<li>Sau giữ ≥ 10 phút, giảm về nhỏ hơn của 70 % Pt và áp thiết kế = <b>' + r(Math.min(0.7 * ph, tP), 0) + ' psig</b> để kiểm rò.</li>' +
+          '<li>Khí: Pt = ' + (ves ? '1,1 × MAWP × Sat/Sdt' : '1,1 × P') + ' = <b>' + r(pp, 0) + ' psig</b>; van an toàn ≤ lớn hơn của Pt + 10 psi và 110 % Pt = <b>' + r(Math.max(pp + 10, 1.1 * pp), 0) + ' psig</b>. Bước 1: ' + r(Math.min(25, 0.25 * pp), 0) + ' psig giữ 10 phút; kiểm rò ở ' + (ves ? 'Pt/1,1 = ' + r(pp / 1.1, 0) : 'áp thiết kế ' + r(tP, 0)) + ' psig.</li>' +
+          '<li>Thử kín: không quá 35 % áp thiết kế = <b>' + r(0.35 * tP, 0) + ' psig</b>, không dưới nhỏ hơn của 15 psi và 25 % = ' + r(Math.min(15, 0.25 * tP), 0) + ' psig.</li></ol>';
+        src += ', Article 501';
+      } else {
+        var eP = num(f, 'eP'), eV = num(f, 'eV'), eD = num(f, 'eD'), V = eV, note = '';
+        if (eD > 0) { V = Math.PI / 4 * Math.pow(eD / 12, 2) * 8 * eD / 12; note = '<li>Ống: thể tích tính cho một lần vỡ = 8 lần đường kính = <b>' + r(V, 2) + ' ft³</b> (có thể chưa đủ nếu gãy giòn, mối dọc kém, ống không giữ chặn).</li>'; }
+        var Pat = eP + 14.7, E = 360 * Pat * V * (1 - Math.pow(14.7 / Pat, 0.286)), TNT = E / 1488617, R = E <= 6e6 ? 100 : 50 * Math.pow(2 * TNT, 1 / 3);
+        h = '<ol>' + note + '<li>Pat = ' + r(Pat, 1) + ' psia. E = 360 × Pat × V × [1 − (14,7/Pat)^0,286] = <b>' + r(E, 0) + ' ft-lb</b> ' + (E > 2e8 ? '<span class="warn">vượt 200 000 000 ft-lb: chia nhỏ hệ, giữ khoảng cách, hoặc tường chắn; phân tích mối nguy</span>' : '(≤ 200 000 000 ft-lb)') + '.</li>' +
+          '<li>Đương lượng TNT = E / 1 488 617 = <b>' + r(TNT, 2) + ' lb</b>.</li>' +
+          '<li>Khoảng cách sóng nổ: ' + (E <= 6e6 ? 'E ≤ 6 000 000 ft-lb → <b>100 ft</b>.' : 'R = 50 × (2 × TNT)^(1/3) = <b>' + r(R, 0) + ' ft</b> (Rscaled = 50 ft/lb^1/3).') + '</li>' +
+          '<li>Nếu có nguy cơ văng mảnh: tra Table 501-III-2-1 (ví dụ TNT 0–5 lb → 140 ft).</li></ol>';
+        src += ', Mandatory Appendix 501-II, 501-III';
+      }
+      out.innerHTML = h + '<p class="small">Theo ' + src + '. Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

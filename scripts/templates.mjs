@@ -246,6 +246,7 @@ export function toolsPage(site, cert) {
  <section class="card pad"><h2>API RP 571: gợi ý cơ chế hư hỏng (15 cơ chế của đề 570)</h2><div class="sim" data-sim="rp571-calc"></div></section>
  <section class="card pad"><h2>API RP 574: tmin ống và van, điện trở suất đất, điểm trộn, phạm vi CUI, UT nhiệt độ cao</h2><div class="sim" data-sim="rp574-calc"></div></section>
  <section class="card pad"><h2>API RP 576 và RP 578: thử áp đặt van an toàn, đồng hồ thử, lift assist, thống kê PMI</h2><div class="sim" data-sim="rp576-calc"></div></section>
+ <section class="card pad"><h2>ASME PCC-2: miếng vá, ống bọc, tấm chèn, CE hàn khi vận hành, áp thử, năng lượng thử khí</h2><div class="sim" data-sim="pcc2-calc"></div></section>
  <section class="card pad"><h2>Mạch ống 3D: CML, điểm phun, vùng cần chú ý</h2><div class="sim" data-sim="circuit-3d"></div></section>
 </div>`;
   return layout(site, { title: 'Tính toán & mô phỏng', body, cert: cert.id, extraHead: `<script src="/assets/calc.js" defer></script>` });

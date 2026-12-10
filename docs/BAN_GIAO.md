@@ -83,7 +83,13 @@
 | M11.3 | RP 576 6.4.3–6.5, §7 thử tại chỗ, đại tu, "như nhận", hồ sơ; máy tính `rp576-calc` | V | Đã kiểm tra |
 | M11.4 | RP 578 §1–5 chương trình MVP, retro-PMI, bảo dưỡng | V | Đã kiểm tra |
 | M11.5 | RP 578 §6–9, Annex A phương pháp PMI, đánh giá, hồ sơ, thống kê | V | Đã kiểm tra |
-| M12 | ASME PCC-2 | V | Kế hoạch |
+| **M12** | **ASME PCC-2–2022 (12 Article thuộc BOK)** | **V** | **Đã kiểm tra 6/6 bài, 149 câu** |
+| M12.1 | Art. 101 giới thiệu, Art. 201 tấm chèn | V | Đã kiểm tra |
+| M12.2 | Art. 206 ống bọc, Art. 212 miếng vá hàn góc; máy tính `pcc2-calc` | V | Đã kiểm tra |
+| M12.3 | Art. 209 thay PWHT, Art. 211 đắp hàn/lớp phủ, Art. 304 đào bỏ khuyết tật | V | Đã kiểm tra |
+| M12.4 | Art. 210 hàn khi đang vận hành | V | Đã kiểm tra |
+| M12.5 | Art. 305 sửa mặt bích, Art. 306 kẹp cơ khí | V | Đã kiểm tra |
+| M12.6 | Art. 501 thử áp, thử kín; Art. 502 NDE thay thử áp | V | Đã kiểm tra |
 | M13 | Ôn tổng hợp và thi thử | Toàn bộ | Kế hoạch |
 
 ## 3. Phiên bản tiêu chuẩn đã dùng
@@ -122,3 +128,5 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12 (M10):** xong M10 (API RP 574-2024 kèm Addendum 1/2025: 7 bài, 192 câu, máy tính `rp574-calc` 6 chế độ: tmin ống theo Annex D, tmin van, điện trở suất đất Wenner, điểm trộn Table 2, phạm vi CUI Table 4, hiệu chỉnh UT nhiệt độ/doubling; xem `BAO_CAO_KIEM_TRA_M10.md`). Tiếp theo: M11 (RP 576, RP 578), M12 (PCC-2), M0.
 
 **Cập nhật 10/12 (M11):** xong M11 (RP 576-2024 phần thi §5, 6.1–6.5, §7 và RP 578-2023: 5 bài, 172 câu, máy tính `rp576-calc`; xem `BAO_CAO_KIEM_TRA_M11.md`). Tiếp theo: M12 (PCC-2), M0.
+
+**Cập nhật 10/12 (M12):** xong M12 (ASME PCC-2–2022: 6 bài phủ 12 Article BOK, 149 câu, máy tính `pcc2-calc` 6 chế độ; xem `BAO_CAO_KIEM_TRA_M12.md`). Bản PCC-2 trong thư mục đúng bản Effectivity 2027. Tiếp theo: M0 (định hướng kỳ thi), M13 (thi thử).
