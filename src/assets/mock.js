@@ -44,10 +44,10 @@
     var h = A.get('mocks', []), box = document.querySelector('[data-mock-hist]');
     if (!box) return;
     if (!h.length) { box.innerHTML = '<p class="muted">Chưa làm đề thi thử nào.</p>'; return; }
-    box.innerHTML = '<div class="tbl"><table><thead><tr><th>Ngày</th><th>Đề</th><th>Đóng sách</th><th>Mở sách</th><th>Tổng</th></tr></thead><tbody>' +
+    box.innerHTML = '<div class="tbl"><table><thead><tr><th>Ngày</th><th>Đề</th><th>Đóng sách</th><th>Mở sách</th><th>Tổng</th><th>Điểm quy đổi</th></tr></thead><tbody>' +
       h.slice().reverse().map(function (x) {
         function c(p) { var pc = p[1] ? Math.round(100 * p[0] / p[1]) : 0; return p[0] + '/' + p[1] + ' (' + pc + '%)'; }
-        return '<tr><td>' + new Date(x.at).toLocaleDateString('vi-VN') + '</td><td>' + esc(x.label) + '</td><td>' + c(x.closed) + '</td><td>' + c(x.open) + '</td><td><b>' + c([x.closed[0] + x.open[0], x.closed[1] + x.open[1]]) + '</b></td></tr>';
+        return '<tr><td>' + new Date(x.at).toLocaleDateString('vi-VN') + '</td><td>' + esc(x.label) + '</td><td>' + c(x.closed) + '</td><td>' + c(x.open) + '</td><td><b>' + c([x.closed[0] + x.open[0], x.closed[1] + x.open[1]]) + '</b></td><td>' + (x.scaled ? x.scaled + (x.scaled >= SC.pass ? ' · đạt' : '') : '—') + '</td></tr>';
       }).join('') + '</tbody></table></div>';
   }
 
@@ -218,11 +218,25 @@
     } else finish();
   }
 
+  // ---------- Chấm điểm quy đổi ----------
+  var SC = BP.scale || { min: 200, pass: 400, max: 500, cut_pct: 70 };
+  function toScaled(p) {
+    var x = p[1] ? 100 * p[0] / p[1] : 0, c = SC.cut_pct;
+    var v = x <= c ? SC.min + (SC.pass - SC.min) * x / c : SC.pass + (SC.max - SC.pass) * (x - c) / (100 - c);
+    return Math.round(v);
+  }
+  function domainOf(q) {
+    var D = BP.domains || [], k;
+    for (k = 0; k < D.length; k++) if (D[k].from.indexOf(q.lesson) >= 0) return k;
+    for (k = 0; k < D.length; k++) if (D[k].from.indexOf(q.chapter) >= 0) return k;
+    return -1;
+  }
+
   // ---------- Kết quả ----------
   function finish() {
     stopClock();
     var byId = {}; BANK.forEach(function (q) { byId[q.id] = q; });
-    var st = A.get('qstats', {}), byCh = {}, res = {}, R = S;
+    var st = A.get('qstats', {}), byCh = {}, byDom = {}, res = {}, R = S;
     R.parts.forEach(function (P) {
       var ok = 0;
       P.ids.forEach(function (id, i) {
@@ -230,26 +244,44 @@
         var good = q.answer.indexOf(P.ans[i]) >= 0;
         if (good) ok++;
         var c = byCh[q.chapter] = byCh[q.chapter] || { n: 0, ok: 0 }; c.n++; if (good) c.ok++;
+        var dm = domainOf(q); if (dm >= 0) { var d = byDom[dm] = byDom[dm] || { n: 0, ok: 0 }; d.n++; if (good) d.ok++; }
         var s = st[q.id] || { n: 0, ok: 0, topic: q.topic, ch: q.chapter, lesson: q.lesson };
         s.n++; if (good) s.ok++; s.last = good; s.at = Date.now(); st[q.id] = s;
       });
       res[P.key] = [ok, P.ids.length];
     });
     A.set('qstats', st);
-    var h = A.get('mocks', []); h.push({ at: Date.now(), label: R.label, closed: res.closed, open: res.open }); A.set('mocks', h.slice(-30));
+    var tot = [res.closed[0] + res.open[0], res.closed[1] + res.open[1]];
+    var scaled = toScaled(tot), passed = scaled >= SC.pass, code = 'PT-' + Date.now().toString(36).toUpperCase().slice(-6);
+    var h = A.get('mocks', []); h.push({ at: Date.now(), label: R.label, closed: res.closed, open: res.open, scaled: scaled }); A.set('mocks', h.slice(-30));
     S = null; save(); hist();
     function pc(p) { return p[1] ? Math.round(100 * p[0] / p[1]) : 0; }
-    function verdict(p) { return pc(p) >= BP.target ? '<span class="st st-approved">đạt mục tiêu</span>' : '<span class="st st-draft">chưa đạt mục tiêu</span>'; }
-    var tot = [res.closed[0] + res.open[0], res.closed[1] + res.open[1]];
     var chRows = Object.keys(byCh).sort(function (a, b) { return byCh[a].ok / byCh[a].n - byCh[b].ok / byCh[b].n; }).map(function (ch) {
       var c = byCh[ch], p = Math.round(100 * c.ok / c.n);
       return '<tr><td><a href="' + ROOT + CERT + '/' + ch.toLowerCase() + '/">' + esc(ch) + '</a> ' + esc(BP.titles[ch] || '') + '</td><td>' + c.ok + '/' + c.n + '</td><td><div class="bar" title="' + p + '%"><i style="width:' + p + '%"></i></div> ' + p + '%' + (p < 70 ? ' · <b>ôn lại</b>' : '') + '</td></tr>';
     }).join('');
-    run.innerHTML = '<div class="card pad stack"><h3>Kết quả: ' + esc(R.label) + '</h3>' +
-      '<p class="score">Tổng ' + tot[0] + '/' + tot[1] + ' (' + pc(tot) + '%)</p>' +
-      '<p>Phần 1 đóng sách: <b>' + res.closed[0] + '/' + res.closed[1] + ' (' + pc(res.closed) + '%)</b> ' + verdict(res.closed) + (R.parts[0].used ? ' · làm trong ' + fmtT(R.parts[0].used) : '') + '<br>' +
-      'Phần 2 mở sách: <b>' + res.open[0] + '/' + res.open[1] + ' (' + pc(res.open) + '%)</b> ' + verdict(res.open) + (R.parts[1].used ? ' · làm trong ' + fmtT(R.parts[1].used) : '') + '</p>' +
-      '<p class="muted small">Mục tiêu luyện tập PHATECO: ≥ ' + BP.target + ' % mỗi phần. Không phải điểm đỗ chính thức (API dùng điểm quy đổi, có câu pretest không tính điểm).</p>' +
+    var domRows = (BP.domains || []).map(function (D, k) {
+      var d = byDom[k]; if (!d) return '';
+      var p = Math.round(100 * d.ok / d.n);
+      return '<div class="sr-dom"><div class="sr-name">' + esc(D.vi) + '<small lang="en">' + esc(D.en) + '</small></div>' +
+        '<div class="sr-track" title="' + d.ok + '/' + d.n + ' câu đúng (' + p + '%)"><i style="left:' + Math.max(2, Math.min(98, p)) + '%"></i></div>' +
+        '<div class="sr-pct">' + d.ok + '/' + d.n + '</div></div>';
+    }).join('');
+    var nm = A.get('mockname', '');
+    run.innerHTML = '<div class="card pad stack score-report' + (passed ? ' pass' : ' fail') + '">' +
+      '<div class="sr-head"><div><label class="sr-cand">Thí sinh: <input type="text" data-cand placeholder="Nhập họ tên để in" value="' + esc(nm) + '"></label>' +
+      '<h3>API 570 · Piping Inspector · Thi thử PHATECO</h3>' +
+      '<dl class="sr-meta"><dt>Ngày thi</dt><dd>' + new Date().toLocaleDateString('vi-VN') + '</dd><dt>Đề</dt><dd>' + esc(R.label) + '</dd><dt>Chế độ</dt><dd>' + (R.mode === 'strict' ? 'Thi thật (đúng giờ)' : 'Luyện tập') + '</dd><dt>Mã kết quả</dt><dd>' + code + '</dd></dl></div>' +
+      '<div class="sr-badge"><span>' + (passed ? 'ĐẠT' : 'CHƯA ĐẠT') + '</span><b>' + scaled + '</b><small>thang ' + SC.min + '–' + SC.max + ', đạt từ ' + SC.pass + '</small></div></div>' +
+      '<p>' + (passed ? 'Chúc mừng, điểm quy đổi của bạn đạt hoặc vượt mức đỗ ' + SC.pass + '.' : 'Điểm quy đổi của bạn chưa đạt mức đỗ ' + SC.pass + '.') + ' Bảng dưới đây cho biết bạn làm tốt đến đâu ở từng mảng kiến thức; điểm càng lệch sang trái (cam) là mảng cần ôn thêm.</p>' +
+      '<div class="sr-doms"><div class="sr-scale"><span></span><span>Yếu</span><span>Khá</span><span>Tốt</span><span></span></div>' + domRows + '</div>' +
+      '<div class="tbl"><table><thead><tr><th>Phần thi</th><th>Đúng / tổng</th><th>Tỷ lệ</th><th>Thời gian</th></tr></thead><tbody>' +
+      '<tr><td>Phần 1 · Đóng sách</td><td>' + res.closed[0] + '/' + res.closed[1] + '</td><td>' + pc(res.closed) + '%</td><td>' + (R.parts[0].used ? fmtT(R.parts[0].used) : '—') + '</td></tr>' +
+      '<tr><td>Phần 2 · Mở sách</td><td>' + res.open[0] + '/' + res.open[1] + '</td><td>' + pc(res.open) + '%</td><td>' + (R.parts[1].used ? fmtT(R.parts[1].used) : '—') + '</td></tr>' +
+      '<tr><th>Toàn đề</th><th>' + tot[0] + '/' + tot[1] + '</th><th>' + pc(tot) + '%</th><th>Điểm quy đổi ' + scaled + '</th></tr></tbody></table></div>' +
+      '<details class="muted small"><summary>Cách tính điểm quy đổi</summary><p>Tỷ lệ câu đúng trên toàn đề được đổi sang thang ' + SC.min + '–' + SC.max + ': 0 % → ' + SC.min + ', ' + SC.cut_pct + ' % → ' + SC.pass + ' (mức đỗ), 100 % → ' + SC.max + ', ở giữa nội suy thẳng. Ví dụ ' + BP.target + ' % đúng ≈ ' + toScaled([BP.target, 100]) + ' điểm. API ICP cũng báo điểm theo thang 200–500, đỗ 400, nhưng số câu đúng ứng với 400 thay đổi theo từng đề và không công bố, nên ngưỡng ' + SC.cut_pct + ' % ở đây là giả định để luyện tập. Mục tiêu an toàn của PHATECO: ≥ ' + BP.target + ' % ở mỗi phần.</p></details>' +
+      '<p class="cta noprint"><button type="button" class="btn" data-print>In / lưu PDF kết quả</button></p></div>' +
+      '<div class="card pad stack">' +
       '<h3>Theo chương (thấp nhất trước)</h3><div class="tbl"><table><thead><tr><th>Chương</th><th>Đúng</th><th>Tỷ lệ</th></tr></thead><tbody>' + chRows + '</tbody></table></div>' +
       '<p>Câu sai đã ghi vào thống kê: dùng <b>"Ưu tiên câu tôi hay sai"</b> ở phần luyện theo chương để làm lại.</p>' +
       '<p class="cta"><label class="chk"><input type="checkbox" data-only-wrong checked> Chỉ xem câu sai hoặc bỏ trống</label></p></div><div data-review></div>';
@@ -275,6 +307,8 @@
       rv.innerHTML = html || '<p>Không có câu sai. Rất tốt!</p>';
     }
     run.querySelector('[data-only-wrong]').addEventListener('change', review);
+    run.querySelector('[data-cand]').addEventListener('input', function (e) { A.set('mockname', e.target.value); });
+    run.querySelector('[data-print]').addEventListener('click', function () { document.body.classList.add('print-score'); window.print(); setTimeout(function () { document.body.classList.remove('print-score'); }, 500); });
     review();
     run.scrollIntoView({ behavior: 'smooth' });
   }

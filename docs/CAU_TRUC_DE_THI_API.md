@@ -17,3 +17,11 @@ Cập nhật 10/12/2026.
 - `src/assets/mock.js`: hai chế độ.
   - **Luyện tập**: nghỉ giữa hai phần thoải mái, bấm giờ tuỳ chọn.
   - **Thi thật**: đúng giờ từng phần và giờ nghỉ, có đồng hồ đếm ngược nổi; trạng thái lưu localStorage (`mockrun_<cert>`), mở lại trang vẫn làm tiếp. Hết giờ phần thi thì tự nộp; hết giờ nghỉ thì phần mở sách tự bắt đầu. Vào phần mở sách sớm được; giờ nghỉ thừa không cộng vào giờ làm bài (phần 2 luôn đúng 3,75 giờ).
+
+## Chấm điểm thi thử (thang quy đổi 200–500)
+
+- Cấu hình trong `cert.json` → `mock.scale` = `{min 200, pass 400, max 500, cut_pct 70}`.
+- Tỷ lệ đúng x (%) trên toàn đề (đóng sách + mở sách): x ≤ 70 → 200 + 200·x/70; x > 70 → 400 + 100·(x − 70)/30; làm tròn. Đạt khi ≥ 400. Ví dụ 75 % ≈ 417, 60 % ≈ 371.
+- Lý do: API ICP báo điểm quy đổi 200–500, đỗ 400 cho mọi kỳ thi, số câu đúng ứng với 400 thay đổi theo từng đề và không công bố. 70 % là giả định luyện tập; đổi `cut_pct` nếu muốn khắt khe hơn.
+- Phiếu kết quả: ô tròn ĐẠT/CHƯA ĐẠT + điểm, thông tin thí sinh (họ tên tự nhập), ngày, đề, chế độ, mã kết quả; 11 mảng kiến thức (`mock.domains`, gán theo bài học hoặc chương) dạng thanh cam → xanh; bảng điểm từng phần (đúng/tổng, %, thời gian); nút in/lưu PDF. Không dùng logo hay nhãn hiệu của API hoặc Prometric.
+- Khi làm web 510/653: khai báo `mock.domains` theo các mảng trong BOK của từng chứng chỉ.

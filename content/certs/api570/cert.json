@@ -168,6 +168,115 @@
       "M11": 3,
       "M12": 4
     },
-    "break_min": 45
+    "break_min": 45,
+    "scale": {
+      "min": 200,
+      "pass": 400,
+      "max": 500,
+      "cut_pct": 70,
+      "note": "Quy tắc PHATECO mô phỏng thang điểm quy đổi 200–500 của ICP: tỷ lệ đúng trên toàn đề (đóng sách + mở sách) đổi tuyến tính từng đoạn, 0 % → 200, ngưỡng cut_pct → 400 (đỗ), 100 % → 500. Ngưỡng thật của API thay đổi theo từng đề và không công bố; 70 % là giả định luyện tập."
+    },
+    "domains": [
+      {
+        "vi": "Phạm vi và áp dụng chung API 570",
+        "en": "Scope and General Application of 570",
+        "from": [
+          "M1.1",
+          "M1.2"
+        ]
+      },
+      {
+        "vi": "Vai trò và trách nhiệm",
+        "en": "Roles and Responsibilities",
+        "from": [
+          "M1.3"
+        ]
+      },
+      {
+        "vi": "Lập kế hoạch kiểm tra",
+        "en": "Inspection Planning",
+        "from": [
+          "M1.4",
+          "M2.4",
+          "M2.5",
+          "M10.2",
+          "M10.5"
+        ]
+      },
+      {
+        "vi": "Đánh giá dữ liệu",
+        "en": "Data Evaluation",
+        "from": [
+          "M2.1",
+          "M2.2",
+          "M2.3",
+          "M2.6",
+          "M2.7",
+          "M10.6"
+        ]
+      },
+      {
+        "vi": "Thực hành kiểm tra và thử nghiệm",
+        "en": "Inspection and Testing Practices",
+        "from": [
+          "M3.4",
+          "M4.3",
+          "M10.1",
+          "M10.3",
+          "M10.7",
+          "M11.4",
+          "M11.5"
+        ]
+      },
+      {
+        "vi": "Cơ chế hư hỏng",
+        "en": "Damage Mechanisms",
+        "from": [
+          "M9",
+          "M10.4"
+        ]
+      },
+      {
+        "vi": "NDE (quy trình, giới hạn, ưu điểm, kỹ thuật, trách nhiệm, ứng dụng)",
+        "en": "NDE",
+        "from": [
+          "M8",
+          "M4.7"
+        ]
+      },
+      {
+        "vi": "Thiết kế đường ống",
+        "en": "Piping Design Issues",
+        "from": [
+          "M4",
+          "M5"
+        ]
+      },
+      {
+        "vi": "Thiết bị giảm áp",
+        "en": "Pressure-Relief Devices",
+        "from": [
+          "M11.1",
+          "M11.2",
+          "M11.3"
+        ]
+      },
+      {
+        "vi": "Sửa chữa và cải tạo",
+        "en": "Repairs and Alterations",
+        "from": [
+          "M3",
+          "M12"
+        ]
+      },
+      {
+        "vi": "Hàn",
+        "en": "Welding",
+        "from": [
+          "M6",
+          "M7"
+        ]
+      }
+    ]
   }
 }
