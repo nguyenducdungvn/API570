@@ -86,7 +86,7 @@ terms: chương trình chứng nhận cá nhân = Individual Certification Progr
 ::: cm
 ## Chứng chỉ và kỳ thi
 
-API 570 thuộc chương trình ICP của API, công nhận thanh tra viên đường ống kim loại đang vận hành. Điều kiện dự thi tuỳ học vấn: kỹ sư 1 năm, cao đẳng 2 năm, THPT 3 năm, không bằng cấp 5 năm kinh nghiệm (≥ 1 năm kiểm tra), trong 10 năm gần nhất. Đề 170 câu (140 tính điểm, 30 pretest), khoảng 110 câu đóng sách và 60 câu mở sách (PDF trên máy), thi CBT tại Prometric, dùng cả đơn vị Mỹ và SI (số liệu đề và điều kiện cần kiểm chứng trên api.org/ICP).
+API 570 thuộc chương trình ICP của API, công nhận thanh tra viên đường ống kim loại đang vận hành. Điều kiện dự thi tuỳ học vấn: kỹ sư 1 năm, cao đẳng 2 năm, THPT 3 năm, không bằng cấp 5 năm kinh nghiệm (≥ 1 năm kiểm tra), trong 10 năm gần nhất. Đề 170 câu (140 tính điểm, 30 pretest), 110 câu đóng sách (2,75 giờ) và 60 câu mở sách (3,75 giờ, PDF trên máy), giữa hai phần nghỉ trưa tối đa 45 phút; cả ngày thi 7,5 giờ, thi CBT tại Prometric, dùng cả đơn vị Mỹ và SI (điều kiện dự thi nên kiểm tra lại trên api.org/ICP).
 
 ## BOK và Effectivity Sheet
 
@@ -96,7 +96,7 @@ Chỉ dùng tài liệu và phiên bản trong Effectivity Sheet; câu hỏi l�
 ::: en
 ## Certification and exam
 
-API 570 is part of API's Individual Certification Program and recognizes inspectors of in-service metallic piping. Eligibility depends on education and experience (degree: 1 year; two-year technical: 2 years; high school: 3 years; none: 5 years, with at least one year of inspection, within the last 10 years). The exam has 170 questions (140 scored, 30 pretest), split into a closed-book part (about 110) and an open-book part (about 60) with PDFs provided, delivered by computer at Prometric centres; both US customary and SI units are used. Verify current details on api.org/ICP.
+API 570 is part of API's Individual Certification Program and recognizes inspectors of in-service metallic piping. Eligibility depends on education and experience (degree: 1 year; two-year technical: 2 years; high school: 3 years; none: 5 years, with at least one year of inspection, within the last 10 years). The exam has 170 questions (140 scored, 30 pretest), split into 110 closed-book questions (2.75 h) and 60 open-book questions (3.75 h, PDFs provided), with a lunch break of up to 45 minutes between them; the exam day is 7.5 hours, delivered by computer at Prometric centres; both US customary and SI units are used. Check eligibility details on api.org/ICP.
 
 ## Body of Knowledge and Effectivity Sheet
 

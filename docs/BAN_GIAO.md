@@ -142,3 +142,13 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 - Sửa lỗi thống kê câu sai không lưu (quiz.js).
 - Tổng: 69 bài, 1 425 câu, 14 chương đều `reviewed`.
 - **Tài liệu còn thiếu so với Effectivity Sheet 2027:** ASME IX bản 2023 (đang dùng 2025, M6 còn hộp kiểm chứng), API RP 577 3rd Ed. 2020 (đang dùng 2025, M7 còn hộp kiểm chứng), API Candidate Handbook mới nhất (để chốt cấu trúc đề, điểm, thời gian). Các hộp kiểm chứng còn lại khác: M3.1 (ký hiệu căn bị mất khi chuyển MD), M4 (tên bảng E theo BOK), M9 (đối chiếu bảng dạng ảnh RP 571).
+
+## Phiên 10/12/2026 (chiều)
+
+- **Cấu trúc đề chung API 570/510/653** (xem `CAU_TRUC_DE_THI_API.md`): 170 câu = 110 đóng sách 2,75 giờ + nghỉ trưa tối đa 45 phút (tính từ lúc nộp phần 1; vào sớm được, giờ nghỉ thừa không cộng vào giờ làm bài) + 60 mở sách 3,75 giờ. Cập nhật M0, M13 và `cert.json` → `mock`.
+- **Thi thử viết lại** (`src/assets/mock.js`): chế độ Luyện tập (nghỉ thoải mái, bấm giờ tuỳ chọn) và Thi thật (đúng giờ, đồng hồ đếm ngược nổi); mỗi màn một câu, bỏ qua, cắm cờ, danh sách lọc câu chưa làm/cắm cờ; phải làm đủ mới nộp, xác nhận cuối nêu số câu cắm cờ; hết giờ tự nộp; lưu trạng thái để mở lại trang làm tiếp.
+- **M6 → ASME IX-2023, M7 → API RP 577 3rd Ed. 2020** (anh đã bổ sung đúng bản thi). Hết hộp kiểm chứng ở M6, M7; xem lần soát 2 trong `BAO_CAO_KIEM_TRA_M6.md`, `BAO_CAO_KIEM_TRA_M7.md`.
+- Văn phong: không ghi "anh Dũng đã xác nhận" trong nội dung.
+- **Kho tri thức:** chuyển IX 2023, RP 577 2020, API 570 Course Notes và toàn bộ tài liệu API 936 (khoảng 1 650 file) sang `_md`; `_MUC_LUC.md` 1 634 file; Thu-vien-API thêm 4 dòng code API 936.
+- **Còn thiếu:** API Candidate Handbook (cấu trúc đề đã chốt theo thông tin anh đưa, nên không còn gấp); MSTS 570.
+- **Việc tiếp:** dựng web API 936 hoặc 510/653 trên cùng khung khi anh chọn.

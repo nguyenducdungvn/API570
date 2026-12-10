@@ -10,15 +10,15 @@
     "API RP 571, 3rd Ed. (2020) — Mục 2 và 15 cơ chế",
     "API RP 574, 5th Ed. (2024) + Addendum 1 (2025)",
     "API RP 576, 5th Ed. (2024) — Mục 5, 6.1–6.5, 7",
-    "API RP 577 (bản 2025 có trong kho; đề 2027 quy định 3rd Ed. 2020)",
+    "API RP 577, 3rd Ed. (2020) — bản thi; đã đối chiếu bản 2025",
     "API RP 578, 4th Ed. (2023)",
     "ASME B31.3-2024",
     "ASME B16.5-2020 (đối chiếu thêm bản 2025)",
-    "ASME BPVC Section IX-2025 (đề 2027 quy định bản 2023; bài ghi rõ điểm cần đối chiếu)",
+    "ASME BPVC Section IX-2023 (bản thi; đã đối chiếu bản 2025)",
     "ASME BPVC Section V-2023 (bản thi; đã đối chiếu bản 2025)",
     "ASME PCC-2 (2022)"
   ],
-  "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, RP 577 2020. Website dùng B16.5 đúng bản 2020; các code khác dùng bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
+  "editionNote_vi": "Effectivity Sheet đợt 2/2027 và 6/2027 nêu ASME V/IX 2023, RP 577 2020. Website dùng đúng bản thi cho ASME V-2023, ASME IX-2023, RP 577-2020 và B16.5-2020; các code khác dùng bản mới hơn đang có (khác biệt nhỏ); mỗi bài ghi rõ phiên bản đã dùng.",
   "chapters": [
     {
       "id": "M0",
