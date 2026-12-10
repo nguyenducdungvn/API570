@@ -407,6 +407,80 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+  SIMS['rp574-calc'] = function (el) {
+    el.innerHTML = '<form class="calc"><label style="grid-column:span 2"><span>Tính cho</span><select name="m">' +
+      '<option value="tmin">tmin ống = lớn hơn (chịu áp, kết cấu Table D.2a/D.2c)</option><option value="valve">tmin van, bích phụ kiện (10.5.2)</option>' +
+      '<option value="soil">Điện trở suất đất, Wenner bốn cọc (7.4.8.4)</option><option value="mix">Sàng lọc mỏi nhiệt điểm trộn (Table 2)</option>' +
+      '<option value="cui">Phạm vi kiểm CUI (Table 4 = API 570 Table 2)</option><option value="ut">UT: nhiệt độ cao và doubling (10.4.1)</option></select></label>' +
+      '<div class="g tmin valve" style="display:contents">' + field('P', 'Áp thiết kế P (psig)', '600') + field('D', 'Đường kính ngoài D (in.)', '14') + field('S', 'Ứng suất cho phép S (psi)', '20000') + field('E', 'Hệ số E', '1') + '</div>' +
+      '<div class="g tmin" style="display:contents">' + field('W', 'Hệ số W', '1') + field('Y', 'Hệ số Y', '0.4') +
+      '<label><span>NPS (bảng D.2)</span><select name="nps"></select></label><label><span>Class</span><select name="cls"><option>150</option><option selected>300</option><option>600</option><option>900</option><option>1500</option><option>2500</option></select></label>' +
+      '<label><span>Bảng thép cacbon</span><select name="tb"><option value="a">D.2a: 400 °F</option><option value="c">D.2c: 750 °F</option></select></label></div>' +
+      '<div class="g soil" style="display:contents">' + field('d', 'Khoảng cách cọc d (ft)', '5') + field('R', 'Điện trở R = sụt áp cọc trong / dòng cọc ngoài (Ω)', '10') + field('dep', 'Độ sâu cắm cọc (in.)', '2') + '</div>' +
+      '<div class="g mix" style="display:contents"><label><span>Ống chính</span><select name="mm"><option value="g">Khí</option><option value="l">Lỏng</option></select></label><label><span>Ống phụ (dòng nhập)</span><select name="ms"><option value="g">Khí</option><option value="l" selected>Lỏng</option></select></label>' +
+      '<label><span>Vật liệu</span><select name="mt"><option value="f">Ferit</option><option value="a">Austenit</option></select></label>' + field('dT', 'Chênh nhiệt độ hai dòng (°F)', '300') + '</div>' +
+      '<div class="g cui" style="display:contents"><label><span>Class ống</span><select name="pc"><option>1</option><option selected>2</option><option>3</option></select></label>' + field('nd', 'Số vị trí bảo ôn hỏng tìm thấy', '12') + field('nu', 'Số vị trí trong dải nhạy, không thấy hỏng', '30') + '</div>' +
+      '<div class="g ut" style="display:contents">' + field('rd', 'Số đọc ở nhiệt độ cao, không bù (in.)', '0.400') + field('tm', 'Nhiệt độ bề mặt khi đo (°F)', '600') + field('tc', 'Nhiệt độ khối chuẩn khi hiệu chuẩn (°F)', '70') + field('db', 'Chiều dày lá căn bắt đầu doubling (in.)', '0.040') + '</div>' +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    var NPS = ['0.5', '0.75', '1', '1.5', '2', '3', '4', '6', '8', '10', '12', '14', '16', '18', '20', '24'];
+    var OD = { '0.5': 0.84, '0.75': 1.05, '1': 1.315, '1.5': 1.9, '2': 2.375, '3': 3.5, '4': 4.5, '6': 6.625, '8': 8.625, '10': 10.75, '12': 12.75, '14': 14, '16': 16, '18': 18, '20': 20, '24': 24 };
+    var CL = ['150', '300', '600', '900', '1500', '2500'];
+    var D2a = [[.050, .050, .050, .050, .055, .080], [.050, .050, .050, .050, .060, .090], [.050, .050, .055, .055, .070, .105], [.050, .050, .070, .070, .090, .145], [.050, .055, .080, .080, .115, .180], [.065, .095, .135, .135, .195, .295], [.060, .095, .155, .155, .225, .350], [.050, .100, .175, .190, .295, .475], [.060, .115, .215, .240, .375, .605], [.080, .130, .245, .290, .455, .745], [.090, .145, .270, .335, .530, .865], [.090, .155, .300, .365, .585, .885], [.100, .175, .330, .410, .655, 1.005], [.110, .185, .355, .455, .730, 1.125], [.120, .210, .385, .500, .805, 1.245], [.140, .245, .450, .595, .960, 1.485]];
+    var D2c = [[.050, .050, .050, .055, .070, .100], [.050, .050, .055, .055, .075, .110], [.050, .050, .075, .075, .085, .130], [.050, .050, .090, .090, .110, .175], [.050, .070, .100, .100, .135, .215], [.090, .130, .180, .180, .245, .365], [.080, .125, .200, .200, .270, .420], [.060, .125, .225, .230, .350, .565], [.065, .145, .270, .290, .445, .710], [.085, .160, .305, .345, .535, .875], [.090, .175, .330, .395, .620, 1.010], [.100, .190, .365, .430, .680, 1.015], [.110, .210, .400, .480, .765, 1.150], [.110, .225, .430, .530, .850, 1.285], [.130, .250, .460, .585, .935, 1.420], [.140, .290, .535, .690, 1.110, 1.690]];
+    f.nps.innerHTML = NPS.map(function (n) { return '<option' + (n === '14' ? ' selected' : '') + '>' + n + '</option>'; }).join('');
+    var lastNps = f.nps.value;
+    var T2 = { gg: [450, 300], ll: [450, 300], lg: [450, 300], gl: [275, 125] };
+    var T4 = { '1': [75, 50], '2': [50, 33], '3': [25, 10] };
+    function go(ev) {
+      var m = f.m.value, h = '';
+      el.querySelectorAll('.g').forEach(function (g) { g.style.display = g.classList.contains(m) ? 'contents' : 'none'; });
+      if (ev && ev.target === f.nps && f.nps.value !== lastNps) { f.D.value = OD[f.nps.value]; }
+      lastNps = f.nps.value;
+      if (m === 'tmin') {
+        var P = num(f, 'P'), D = num(f, 'D'), S = num(f, 'S'), E = num(f, 'E'), W = num(f, 'W'), Y = num(f, 'Y');
+        var tb = P * D / (2 * S * E), t3 = P * D / (2 * (S * E * W + P * Y));
+        var i = NPS.indexOf(f.nps.value), j = CL.indexOf(f.cls.value), ts = (f.tb.value === 'a' ? D2a : D2c)[i][j];
+        var tm = Math.max(t3, ts);
+        h = '<ol><li>Barlow (API 570 cho phép): t = PD/(2SE) = ' + r(P, 1) + ' × ' + r(D, 3) + ' / (2 × ' + r(S, 0) + ' × ' + r(E, 2) + ') = <b>' + r(tb, 3) + ' in.</b></li>' +
+          '<li>ASME B31.3: t = PD/[2(SEW + PY)] = <b>' + r(t3, 3) + ' in.</b>' + (t3 >= D / 6 || P / (S * E) > 0.385 ? ' <span class="warn">t ≥ D/6 hoặc P/SE > 0,385: cần xem xét đặc biệt.</span>' : '') + '</li>' +
+          '<li>Chiều dày kết cấu tối thiểu, Table D.2' + f.tb.value + ' (thép cacbon ' + (f.tb.value === 'a' ? '400' : '750') + ' °F), NPS ' + f.nps.value + ' Class ' + f.cls.value + ': <b>' + ts.toFixed(3) + ' in.</b></li>' +
+          '<li>tmin = lớn hơn (' + r(t3, 3) + '; ' + ts.toFixed(3) + ') = <b>' + r(tm, 3) + ' in.</b> → ' + (t3 >= ts ? 'áp suất quyết định' : 'kết cấu quyết định') + '.</li>' +
+          (Math.abs(D - OD[f.nps.value]) > 0.01 ? '<li class="warn">D đang khác OD chuẩn của NPS ' + f.nps.value + ' (' + OD[f.nps.value] + ' in.).</li>' : '') +
+          '<li>Bảng Annex D chỉ đúng với giả thiết của nó (5 nhịp, nhịp ≤ Table D.1 và ≤ 20 ft, ống đầy nước, bảo ôn theo API 593, không giá lò xo, NPS ≤ 24); chủ sở hữu quy định chiều dày kết cấu thực tế.</li></ol>';
+      } else if (m === 'valve') {
+        var Pv = num(f, 'P'), Dv = num(f, 'D'), Sv = num(f, 'S'), Ev = num(f, 'E'), tv = 1.5 * Pv * Dv / (2 * Sv * Ev);
+        h = '<ol><li>t = 1,5 × PD/(2SE) = 1,5 × ' + r(Pv, 1) + ' × ' + r(Dv, 3) + ' / (2 × ' + r(Sv, 0) + ' × ' + r(Ev, 2) + ') = <b>' + r(tv, 3) + ' in.</b></li>' +
+          '<li>Giá trị này thường quá mỏng cho tải kết cấu: đặt tmin theo nhu cầu kết cấu. Không dùng cho phụ kiện hàn.</li>' +
+          '<li>Nhắc: ASME B16.34 lấy 1,5 lần (1,35 lần cho Class 4500) chiều dày trụ đơn giản tính với 7000 psi và áp bằng số class; Table 3 của B16.34 dày hơn tính toán khoảng 0,1 in.</li></ol>';
+      } else if (m === 'soil') {
+        var d = num(f, 'd'), R = num(f, 'R'), dep = num(f, 'dep'), rho = 191.5 * d * R, lim = 0.04 * d * 12;
+        h = '<ol><li>ρ = 191,5 × d × R = 191,5 × ' + r(d, 2) + ' × ' + r(R, 3) + ' = <b>' + r(rho, 0) + ' Ω·cm</b></li>' +
+          '<li>Điện trở suất càng thấp thì đất càng ăn mòn (so sánh tương đối giữa các vị trí).</li>' +
+          '<li>Độ sâu cọc phải nhỏ hơn 4 % khoảng cách = ' + r(lim, 2) + ' in. → ' + (dep < lim ? '<b>đạt</b>' : '<b class="warn">quá sâu</b>') + '. Cọc thẳng hàng, cách đều; không có kết cấu ngầm, ống song song trong vùng đo.</li></ol>';
+      } else if (m === 'mix') {
+        var k = f.mm.value + f.ms.value, lim2 = T2[k][f.mt.value === 'f' ? 0 : 1], dT = num(f, 'dT');
+        h = '<ol><li>Table 2: ống chính ' + (f.mm.value === 'g' ? 'khí' : 'lỏng') + ', ống phụ ' + (f.ms.value === 'g' ? 'khí' : 'lỏng') + ', ' + (f.mt.value === 'f' ? 'ferit' : 'austenit') + ' → ngưỡng ΔT = <b>' + lim2 + ' °F</b>.</li>' +
+          '<li>ΔT = ' + r(dT, 0) + ' °F → ' + (dT > lim2 ? '<b class="warn">vượt ngưỡng</b>: có thể cần ống bọc nhiệt (thermal sleeve), đánh giá mỏi nhiệt; kiểm bằng UT góc, PT.' : '<b>dưới ngưỡng</b> mỏi nhiệt theo bảng sàng lọc.') + '</li>' +
+          '<li>Table 2 không xét ăn mòn ở điểm trộn (có thể xảy ra ở chênh nhiệt nhỏ hơn); chủ sở hữu nên có tiêu chí riêng.</li></ol>';
+      } else if (m === 'cui') {
+        var pc = T4[f.pc.value], nd = num(f, 'nd'), nu = num(f, 'nu');
+        h = '<ol><li>Class ' + f.pc.value + ': chỗ bảo ôn hỏng khoảng <b>' + pc[0] + ' %</b>, chỗ không thấy hỏng (trong dải nhạy) khoảng <b>' + pc[1] + ' %</b>.</li>' +
+          '<li>Số vị trí kiểm bằng NDE hoặc bóc bảo ôn: hỏng ' + r(nd, 0) + ' × ' + pc[0] + ' % ≈ <b>' + Math.ceil(nd * pc[0] / 100) + '</b>; không hỏng ' + r(nu, 0) + ' × ' + pc[1] + ' % ≈ <b>' + Math.ceil(nu * pc[1] / 100) + '</b>.</li>' +
+          '<li>Ngoài dải nhạy CUI và không thấy hỏng: không cần kiểm thêm. Thấy CUI thì có thể mở rộng tới 100 %. Bóc xong phải lắp lại, làm kín.</li></ol>';
+      } else if (m === 'ut') {
+        var rd = num(f, 'rd'), tmu = num(f, 'tm'), tcu = num(f, 'tc'), db = num(f, 'db');
+        var corr = rd / (1 + 0.01 * (tmu - tcu) / 100);
+        h = '<ol><li>Vận tốc giảm khi nóng, số đọc tăng khoảng 1 % mỗi 100 °F: chênh ' + r(tmu - tcu, 0) + ' °F → +' + r((tmu - tcu) / 100, 2) + ' %.</li>' +
+          '<li>Chiều dày ước tính ở nhiệt độ thường ≈ ' + r(rd, 3) + ' / ' + r(1 + 0.01 * (tmu - tcu) / 100, 4) + ' = <b>' + r(corr, 3) + ' in.</b> (nếu máy chưa bù; tránh bù hai lần với IDMS).</li>' +
+          (tmu > 1000 ? '<li class="warn">Trên 1000 °F: cần đường trễ đặc biệt hoặc đầu dò làm mát nước (tới khoảng 1100 °F).</li>' : '<li>Để đầu dò nguội giữa các lần đo (cầm được bằng tay trần); chất tiếp âm bám mặt đứng ≥ 10 s.</li>') +
+          '<li>Doubling bắt đầu ở ' + r(db, 3) + ' in. → chiều dày nhỏ nhất đo được của đầu dò = 1,5 × ' + r(db, 3) + ' = <b>' + r(1.5 * db, 3) + ' in.</b></li></ol>';
+      }
+      out.innerHTML = h + '<p class="small">Theo API RP 574 5th Ed. 2024 (Addendum 1, 2025). Công cụ chỉ để học.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

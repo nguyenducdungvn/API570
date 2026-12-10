@@ -244,6 +244,7 @@ export function toolsPage(site, cert) {
  <section class="card pad"><h2>API RP 577: đương lượng cacbon, IQI, hot tap, độ cứng</h2><div class="sim" data-sim="rp577-calc"></div></section>
  <section class="card pad"><h2>ASME V: IQI, Ug, độ đen, dòng que MT, PT, đồng hồ thử kín, đo dày UT</h2><div class="sim" data-sim="asmev-calc"></div></section>
  <section class="card pad"><h2>API RP 571: gợi ý cơ chế hư hỏng (15 cơ chế của đề 570)</h2><div class="sim" data-sim="rp571-calc"></div></section>
+ <section class="card pad"><h2>API RP 574: tmin ống và van, điện trở suất đất, điểm trộn, phạm vi CUI, UT nhiệt độ cao</h2><div class="sim" data-sim="rp574-calc"></div></section>
  <section class="card pad"><h2>Mạch ống 3D: CML, điểm phun, vùng cần chú ý</h2><div class="sim" data-sim="circuit-3d"></div></section>
 </div>`;
   return layout(site, { title: 'Tính toán & mô phỏng', body, cert: cert.id, extraHead: `<script src="/assets/calc.js" defer></script>` });

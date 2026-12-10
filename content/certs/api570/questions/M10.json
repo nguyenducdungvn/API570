@@ -1,0 +1,5570 @@
+[
+ {
+  "id": "M10-Q001",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "scope",
+  "diff": 1,
+  "stem": "Which items are NOT covered by RP 574?",
+  "stem_vi": "RP 574 KHÔNG bao gồm hạng mục nào?",
+  "options": [
+   "instrumentation, furnace tubulars and control valves",
+   "buried process piping, pipe supports and their foundations",
+   "valves, fittings and small-bore piping",
+   "tubing, flanges and expansion joints"
+  ],
+  "options_vi": [
+   "thiết bị đo, ống lò và van điều khiển",
+   "ống công nghệ chôn, giá đỡ ống và móng của chúng",
+   "van, phụ kiện và ống nhánh nhỏ",
+   "tubing, bích và khe co giãn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§1.",
+  "ref": "API RP 574-2024 §1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q002",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pipe",
+  "diff": 1,
+  "stem": "For NPS 14 and larger, the NPS number denotes:",
+  "stem_vi": "Với NPS 14 trở lên, số NPS chỉ:",
+  "options": [
+   "the approximate inside diameter",
+   "the actual outside diameter",
+   "the inside diameter of XS pipe",
+   "the nominal wall thickness"
+  ],
+  "options_vi": [
+   "đường kính trong gần đúng",
+   "đường kính ngoài thực",
+   "đường kính trong ống XS",
+   "chiều dày thành danh định"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "4.1.1.",
+  "ref": "API RP 574-2024 4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q003",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pipe",
+  "diff": 2,
+  "stem": "Pipe schedules are used for NPS up to:",
+  "stem_vi": "Schedule ống dùng cho NPS tới:",
+  "options": [
+   "48 in.",
+   "24 in.",
+   "36 in.",
+   "12 in."
+  ],
+  "options_vi": [
+   "48 in.",
+   "24 in.",
+   "36 in.",
+   "12 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "4.1.1: STD, XS, XXS tới NPS 48.",
+  "ref": "API RP 574-2024 4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q004",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pipe",
+  "diff": 1,
+  "stem": "The actual thickness of seamless pipe can be less than nominal by a manufacturing tolerance of up to:",
+  "stem_vi": "Ống đúc liền có thể mỏng hơn danh định do dung sai chế tạo tới:",
+  "options": [
+   "0.01 in.",
+   "10 %",
+   "1/16 in.",
+   "12.5 %"
+  ],
+  "options_vi": [
+   "0.01 in.",
+   "10 %",
+   "1/16 in.",
+   "12.5 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "4.1.1.",
+  "ref": "API RP 574-2024 4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q005",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pipe",
+  "diff": 2,
+  "stem": "The under-tolerance for welded pipe per RP 574 is:",
+  "stem_vi": "Dung sai âm của ống hàn theo RP 574:",
+  "options": [
+   "0.01 in. (0.25 mm)",
+   "0.03 in. (0.8 mm)",
+   "12.5 % of the nominal wall thickness",
+   "1/16 in. (1.6 mm)"
+  ],
+  "options_vi": [
+   "0.01 in. (0.25 mm)",
+   "0.03 in. (0.8 mm)",
+   "12.5 % of the nominal wall thickness",
+   "1/16 in. (1.6 mm)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "4.1.1.",
+  "ref": "API RP 574-2024 4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q006",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pipe",
+  "diff": 1,
+  "stem": "Cast iron piping is generally not recommended for pressurized hydrocarbon service because it is:",
+  "stem_vi": "Ống gang không khuyên dùng cho hydrocacbon có áp vì:",
+  "options": [
+   "too heavy",
+   "brittle",
+   "too expensive",
+   "magnetic"
+  ],
+  "options_vi": [
+   "quá nặng",
+   "giòn",
+   "quá đắt",
+   "có từ tính"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "4.1.1.",
+  "ref": "API RP 574-2024 4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q007",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sbp",
+  "diff": 2,
+  "stem": "SBP vent and drain valves are normally connected to nipples with a length of:",
+  "stem_vi": "Van xả, thông SBP thường nối vào nipple dài:",
+  "options": [
+   "3 in. (76 mm) or less",
+   "at least 8 in. (203 mm)",
+   "6 in. (152 mm) or less",
+   "12 in. (305 mm) or less"
+  ],
+  "options_vi": [
+   "3 in. (76 mm) or less",
+   "at least 8 in. (203 mm)",
+   "6 in. (152 mm) or less",
+   "12 in. (305 mm) or less"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "4.1.2.",
+  "ref": "API RP 574-2024 4.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q008",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sbp",
+  "diff": 2,
+  "stem": "Secondary piping (e.g., sample taps) is normally:",
+  "stem_vi": "Ống phụ (vd lấy mẫu) thường:",
+  "options": [
+   "larger than NPS 2 in all cases",
+   "welded directly to rotating equipment",
+   "open to the process but isolable by a single block valve",
+   "isolated from the main process by closed valves"
+  ],
+  "options_vi": [
+   "lớn hơn NPS 2 mọi trường hợp",
+   "hàn thẳng vào máy quay",
+   "thông với quá trình nhưng cô lập được bằng một van chặn",
+   "cách ly khỏi ống chính bằng van đóng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "4.1.2.",
+  "ref": "API RP 574-2024 4.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q009",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sbp",
+  "diff": 2,
+  "stem": "Which is listed as an SBP failure cause?",
+  "stem_vi": "Điều nào là nguyên nhân hỏng SBP?",
+  "options": [
+   "upgrading to stainless steel in a wet chloride environment",
+   "using forged tees on branch connections",
+   "bracing SBP in two planes with gussets",
+   "including all alloy small-bore piping in the PMI program"
+  ],
+  "options_vi": [
+   "nâng lên inox trong môi trường clorua ướt",
+   "dùng tê rèn cho nhánh",
+   "gân tăng cứng SBP ở hai mặt phẳng",
+   "đưa mọi ống nhánh nhỏ hợp kim vào chương trình PMI"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "4.1.2.",
+  "ref": "API RP 574-2024 4.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q010",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tube",
+  "diff": 2,
+  "stem": "ASTM B88 tubing, often used for steam tracing, has a size designation that is:",
+  "stem_vi": "Tubing ASTM B88 (hay dùng sấy hơi) có cỡ ghi:",
+  "options": [
+   "equal to the actual ID",
+   "1/8 in. less than the actual OD",
+   "equal to the actual OD",
+   "1/8 in. more than the actual OD"
+  ],
+  "options_vi": [
+   "bằng ID thực",
+   "nhỏ hơn OD thực 1/8 in.",
+   "bằng OD thực",
+   "lớn hơn OD thực 1/8 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "4.2.",
+  "ref": "API RP 574-2024 4.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q011",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 1,
+  "stem": "A gate valve is normally used:",
+  "stem_vi": "Van cổng thường dùng:",
+  "options": [
+   "to prevent backflow automatically",
+   "for fine throttling of flow",
+   "fully open or fully closed as a block valve",
+   "for coarse control of flow at low pressure and low velocity"
+  ],
+  "options_vi": [
+   "tự động chống chảy ngược",
+   "điều tiết dòng tinh",
+   "mở hết hoặc đóng hết, làm van chặn",
+   "điều chỉnh thô lưu lượng ở áp và tốc độ thấp"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "4.3.2.",
+  "ref": "API RP 574-2024 4.3.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q012",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 1,
+  "stem": "Reduced port gate valves should NOT be used:",
+  "stem_vi": "Van cổng reduced port KHÔNG nên dùng:",
+  "options": [
+   "in cooling water service",
+   "on lines smaller than NPS 2",
+   "in steam condensate and boiler feedwater service",
+   "as block valves for pressure-relief devices"
+  ],
+  "options_vi": [
+   "trong nước làm mát",
+   "trên ống nhỏ hơn NPS 2",
+   "trong dịch vụ nước ngưng và nước cấp nồi hơi",
+   "làm van chặn cho thiết bị xả áp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "4.3.2: cũng không dùng cho bùn, ống chạy pig.",
+  "ref": "API RP 574-2024 4.3.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q013",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 1,
+  "stem": "A globe valve with a very steep tapered seat for fine throttling is called a:",
+  "stem_vi": "Van cầu có đế côn rất dốc để điều tiết tinh gọi là:",
+  "options": [
+   "needle valve",
+   "slide valve",
+   "diaphragm valve",
+   "plug valve"
+  ],
+  "options_vi": [
+   "needle valve",
+   "slide valve",
+   "diaphragm valve",
+   "plug valve"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "4.3.3.",
+  "ref": "API RP 574-2024 4.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q014",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Diaphragm valves have application in corrosive services below approximately:",
+  "stem_vi": "Van màng dùng cho chất ăn mòn dưới khoảng:",
+  "options": [
+   "400 °F (204 °C)",
+   "250 °F (121 °C)",
+   "500 °F (260 °C)",
+   "140 °F (60 °C)"
+  ],
+  "options_vi": [
+   "400 °F (204 °C)",
+   "250 °F (121 °C)",
+   "500 °F (260 °C)",
+   "140 °F (60 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "4.3.6.",
+  "ref": "API RP 574-2024 4.3.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q015",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Slide valves, used for fluidized catalyst flow in FCC units:",
+  "stem_vi": "Van trượt dùng cho dòng xúc tác FCC:",
+  "options": [
+   "are packless with a flexible diaphragm",
+   "prevent backflow automatically",
+   "do not make a gas-tight shutoff",
+   "are bubble-tight quarter-turn valves"
+  ],
+  "options_vi": [
+   "không túp, có màng mềm",
+   "tự động chống chảy ngược",
+   "không đóng kín khí",
+   "là van 1/4 vòng kín bọt khí"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "4.3.9.",
+  "ref": "API RP 574-2024 4.3.9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q016",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Per Table 1, API 608 covers:",
+  "stem_vi": "Theo Table 1, API 608 dành cho:",
+  "options": [
+   "butterfly valves",
+   "steel gate valves",
+   "metal plug valves",
+   "metal ball valves"
+  ],
+  "options_vi": [
+   "butterfly valves",
+   "steel gate valves",
+   "metal plug valves",
+   "metal ball valves"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 1: 600 cổng, 599 nút, 609 bướm.",
+  "ref": "API RP 574-2024 Table 1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q017",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Per Table 1, the fire test for quarter-turn valves and valves with nonmetallic seats is:",
+  "stem_vi": "Theo Table 1, thử cháy van 1/4 vòng và van đế phi kim là:",
+  "options": [
+   "API 607",
+   "API 598",
+   "API 594",
+   "API 602"
+  ],
+  "options_vi": [
+   "API 607",
+   "API 598",
+   "API 594",
+   "API 602"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 1.",
+  "ref": "API RP 574-2024 Table 1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q018",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "flange",
+  "diff": 1,
+  "stem": "ASME B16.47 covers steel flanges in the size range:",
+  "stem_vi": "ASME B16.47 cho bích thép cỡ:",
+  "options": [
+   "NPS 1/2 through NPS 24",
+   "NPS 26 through NPS 60",
+   "NPS 14 through NPS 48",
+   "NPS 24 through NPS 72"
+  ],
+  "options_vi": [
+   "NPS 1/2 through NPS 24",
+   "NPS 26 through NPS 60",
+   "NPS 14 through NPS 48",
+   "NPS 24 through NPS 72"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "4.5.1.",
+  "ref": "API RP 574-2024 4.5.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q019",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ej",
+  "diff": 2,
+  "stem": "Regarding expansion joints, RP 574 notes that they:",
+  "stem_vi": "Về khe co giãn, RP 574 lưu ý:",
+  "options": [
+   "are always rated higher than the attached piping",
+   "have no axial or angular movement limits",
+   "may limit the system rating below that of the piping",
+   "are of the fabric type for all high-temperature process services"
+  ],
+  "options_vi": [
+   "luôn có định mức cao hơn ống",
+   "không có giới hạn dịch chuyển dọc, góc",
+   "có thể hạ định mức hệ ống thấp hơn ống",
+   "là loại vải cho mọi dịch vụ công nghệ nhiệt độ cao"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "4.6.",
+  "ref": "API RP 574-2024 4.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q020",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sup",
+  "diff": 1,
+  "stem": "Minimum dummy leg design includes a drain hole of at least:",
+  "stem_vi": "Thiết kế chân giả tối thiểu có lỗ thoát ít nhất:",
+  "options": [
+   "1 in. (25 mm) at the weld, with a bolted cover plate",
+   "1/8 in. (3 mm) at the top, with the free end open",
+   "1/2 in. (13 mm) at mid-length of the pad, with no end cap fitted",
+   "1/4 in. (6 mm) at a low point, with the free end capped"
+  ],
+  "options_vi": [
+   "1 in. (25 mm) ở mối hàn, nắp bắt bu lông",
+   "1/8 in. (3 mm) ở đỉnh, đầu tự do để hở",
+   "1/2 in. (13 mm) ở giữa tấm, không có nắp bịt đầu",
+   "1/4 in. (6 mm) ở điểm thấp, đầu tự do bịt kín"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "4.7.3 e).",
+  "ref": "API RP 574-2024 4.7.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q021",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sup",
+  "diff": 2,
+  "stem": "Doubler plates at bearing surfaces should be fully welded to avoid crevice corrosion except:",
+  "stem_vi": "Tấm đệm ở mặt tựa nên hàn kín để tránh ăn mòn kẽ, trừ khi:",
+  "options": [
+   "in hydrogen-charging environments, where a weep hole is needed",
+   "in cooling water service, where stitch welds suffice",
+   "above 750 °F, where they must be bolted",
+   "on stainless steel pipe, where an adhesive bond is always required"
+  ],
+  "options_vi": [
+   "môi trường nạp hydro, cần lỗ thoát",
+   "nước làm mát, hàn đính là đủ",
+   "trên 750 °F, phải bắt bu lông",
+   "trên ống inox, nơi luôn phải dán keo"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "4.7.3 c).",
+  "ref": "API RP 574-2024 4.7.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q022",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "join",
+  "diff": 1,
+  "stem": "Threaded joints are generally limited to auxiliary piping in noncritical service of nominal size:",
+  "stem_vi": "Mối ren thường giới hạn cho ống phụ trợ không quan trọng cỡ:",
+  "options": [
+   "NPS 24 or smaller",
+   "NPS 2 or smaller",
+   "NPS 1 or smaller",
+   "NPS 4 or smaller"
+  ],
+  "options_vi": [
+   "NPS 24 or smaller",
+   "NPS 2 or smaller",
+   "NPS 1 or smaller",
+   "NPS 4 or smaller"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.2.1.2: ren tiêu chuẩn tới NPS 24 (B1.20.1).",
+  "ref": "API RP 574-2024 5.2.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q023",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "join",
+  "diff": 2,
+  "stem": "Where branch connections are prone to fatigue, better reliability is typically offered by:",
+  "stem_vi": "Nơi nhánh dễ mỏi, tin cậy hơn thường là:",
+  "options": [
+   "a pipe-to-pipe stub-in with a fillet weld cap",
+   "a smaller branch with no reinforcement pad",
+   "a forged tee, which moves the weld away from the peak stress",
+   "a threaded coupling that is seal welded on one side only"
+  ],
+  "options_vi": [
+   "nhánh cắm trực tiếp có mũ hàn góc",
+   "nhánh nhỏ hơn không có tấm gia cường",
+   "tê rèn, đưa mối hàn ra khỏi chỗ ứng suất cao",
+   "khớp nối ren chỉ hàn kín một phía"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "5.2.1.3.4.",
+  "ref": "API RP 574-2024 5.2.1.3.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q024",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "join",
+  "diff": 1,
+  "stem": "Cast iron pipe joints are rarely used in process piping because of:",
+  "stem_vi": "Mối nối ống gang hiếm dùng cho ống công nghệ vì:",
+  "options": [
+   "poor resistance to water corrosion",
+   "high cost and a lack of standard sizes and fittings",
+   "the need for PWHT at every joint",
+   "low toughness and a tendency toward brittle fracture"
+  ],
+  "options_vi": [
+   "chịu ăn mòn nước kém",
+   "giá cao, thiếu kích cỡ và phụ kiện tiêu chuẩn",
+   "phải PWHT mọi mối nối",
+   "dai thấp, dễ gãy giòn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "5.2.1.5.",
+  "ref": "API RP 574-2024 5.2.1.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q025",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "Piping larger than which nominal size is usually made by rolling plate and welding the seam?",
+  "stem_vi": "Ống lớn hơn cỡ nào thường làm bằng cuộn tấm và hàn?",
+  "options": [
+   "NPS 16",
+   "NPS 24",
+   "NPS 8",
+   "NPS 36"
+  ],
+  "options_vi": [
+   "NPS 16",
+   "NPS 24",
+   "NPS 8",
+   "NPS 36"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5.3.1.",
+  "ref": "API RP 574-2024 5.3.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q026",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mat",
+  "diff": 2,
+  "stem": "Regarding nonmetallic piping, which is correct?",
+  "stem_vi": "Về ống phi kim, điều nào đúng?",
+  "options": [
+   "its main drawbacks are corrosion and poor flow characteristics",
+   "it is not covered by API 570; UV and support needs are its main drawbacks",
+   "its assemblers need no qualification because NDE is easy",
+   "it is covered by API 570 Section 7 like metallic piping"
+  ],
+  "options_vi": [
+   "nhược điểm chính là ăn mòn và dòng kém",
+   "không thuộc API 570; nhược điểm chính là UV và giá đỡ",
+   "thợ nối không cần đánh giá vì NDE dễ",
+   "thuộc API 570 Section 7 như ống kim loại"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5.3.3.",
+  "ref": "API RP 574-2024 5.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q027",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "why",
+  "diff": 1,
+  "stem": "The most important result of inspection per RP 574 Section 6 is to:",
+  "stem_vi": "Kết quả quan trọng nhất của kiểm tra theo Section 6:",
+  "options": [
+   "extend turnaround intervals only",
+   "reduce insulation costs",
+   "prevent loss of containment",
+   "satisfy insurance audits"
+  ],
+  "options_vi": [
+   "chỉ để kéo dài chu kỳ dừng máy",
+   "giảm chi phí bảo ôn",
+   "chống mất chứa",
+   "đáp ứng audit bảo hiểm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "6.1.",
+  "ref": "API RP 574-2024 6.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q028",
+  "lesson": "M10.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "why",
+  "diff": 2,
+  "stem": "In the United States, the regulation that mandates inspection of piping handling significant quantities of hazardous chemicals is:",
+  "stem_vi": "Ở Mỹ, quy định bắt buộc kiểm tra ống chứa lượng lớn hoá chất nguy hiểm:",
+  "options": [
+   "EPA 40 CFR 68",
+   "OSHA 29 CFR 1926.62",
+   "DOT 49 CFR 195",
+   "OSHA 29 CFR 1910.119"
+  ],
+  "options_vi": [
+   "EPA 40 CFR 68",
+   "OSHA 29 CFR 1926.62",
+   "DOT 49 CFR 195",
+   "OSHA 29 CFR 1910.119"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "6.3.",
+  "ref": "API RP 574-2024 6.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q029",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "plan",
+  "diff": 1,
+  "stem": "The minimum contents of a piping inspection plan are defined by:",
+  "stem_vi": "Nội dung tối thiểu của kế hoạch kiểm tra ống do đâu quy định?",
+  "options": [
+   "API 570",
+   "API 574",
+   "ASME B31.3",
+   "API 580"
+  ],
+  "options_vi": [
+   "API 570",
+   "API 574",
+   "ASME B31.3",
+   "API 580"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.1.",
+  "ref": "API RP 574-2024 7.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q030",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "plan",
+  "diff": 1,
+  "stem": "If an inspection finds damage occurring in an area of piping, RP 574 recommends also inspecting:",
+  "stem_vi": "Nếu thấy hư hỏng ở một đoạn ống, RP 574 khuyên kiểm thêm:",
+  "options": [
+   "all piping in the unit at the next turnaround",
+   "the piping upstream and downstream and associated equipment",
+   "only the piping downstream of the damaged area",
+   "only other circuits of the same material"
+  ],
+  "options_vi": [
+   "mọi ống trong đơn vị ở đợt dừng tới",
+   "ống thượng lưu, hạ lưu và thiết bị liên quan",
+   "chỉ ống hạ lưu chỗ hỏng",
+   "chỉ các mạch khác cùng vật liệu"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.2.2.",
+  "ref": "API RP 574-2024 7.2.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q031",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "plan",
+  "diff": 2,
+  "stem": "Credible damage mechanisms for the inspection plan are identified by a corrosion specialist and/or the:",
+  "stem_vi": "Cơ chế đáng tin cậy cho kế hoạch do chuyên gia ăn mòn và/hoặc tài liệu nào xác định?",
+  "options": [
+   "process hazard analysis records (OSHA 29 CFR 1910)",
+   "relief valve register (API 576)",
+   "unit Corrosion Control Document (API 970)",
+   "piping material specification (API 5L)"
+  ],
+  "options_vi": [
+   "hồ sơ phân tích mối nguy quá trình (OSHA 29 CFR 1910)",
+   "sổ van an toàn (API 576)",
+   "tài liệu kiểm soát ăn mòn của đơn vị (API 970)",
+   "tiêu chuẩn vật liệu ống (API 5L)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.2.3.",
+  "ref": "API RP 574-2024 7.2.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q032",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "plan",
+  "diff": 2,
+  "stem": "Piping in a new process where it is uncertain whether the process will work as designed should:",
+  "stem_vi": "Ống trong quá trình mới chưa chắc vận hành như thiết kế thì:",
+  "options": [
+   "be inspected only after the first 10 years of operation",
+   "be designated noncorrosive until the first leak occurs",
+   "be assigned Class 4 automatically until a measured corrosion rate is available",
+   "not be designated noncorrosive until proven by operation and inspection"
+  ],
+  "options_vi": [
+   "chỉ kiểm sau 10 năm vận hành đầu tiên",
+   "được coi là không ăn mòn cho tới khi rò lần đầu",
+   "tự động xếp Class 4 cho tới khi có tốc độ ăn mòn đo được",
+   "chưa coi là không ăn mòn cho tới khi vận hành và kiểm tra chứng minh"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.2.3 item 3.",
+  "ref": "API RP 574-2024 7.2.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q033",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "plan",
+  "diff": 1,
+  "stem": "Which is an example of a system with no credible internal damage mechanism?",
+  "stem_vi": "Ví dụ hệ không có cơ chế hư hỏng bên trong đáng tin cậy:",
+  "options": [
+   "ethylene plant piping operating under cryogenic conditions",
+   "crude unit overhead piping upstream of the reflux drum",
+   "sour water stripper feed piping",
+   "hydroprocessing reactor effluent piping"
+  ],
+  "options_vi": [
+   "ống nhà máy ethylene vận hành lạnh sâu",
+   "ống đỉnh tháp chưng cất thô trước bình hồi lưu",
+   "ống cấp liệu tháp tách nước chua",
+   "ống dòng ra lò phản ứng xử lý bằng hydro"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.2.3.",
+  "ref": "API RP 574-2024 7.2.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q034",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cml",
+  "diff": 2,
+  "stem": "The number of CMLs selected depends on:",
+  "stem_vi": "Số CML được chọn phụ thuộc vào:",
+  "options": [
+   "the age of the unit and the number of welds only",
+   "POD of the technique, degree of localization and predictability",
+   "the number of available inspectors and the total scaffolding cost",
+   "pipe diameter and paint color code only"
+  ],
+  "options_vi": [
+   "chỉ tuổi đơn vị và số mối hàn",
+   "POD kỹ thuật, mức độ cục bộ và độ dự đoán được",
+   "số người kiểm sẵn có và tổng chi phí giàn giáo",
+   "chỉ đường kính ống và mã màu sơn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.2.4.",
+  "ref": "API RP 574-2024 7.2.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q035",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cml",
+  "diff": 1,
+  "stem": "Piping susceptible to uniform damage can be inspected:",
+  "stem_vi": "Ống bị hư hỏng đều có thể kiểm:",
+  "options": [
+   "only with 100 % scanning",
+   "only at elbows and tees",
+   "at any convenient location",
+   "only at grade-level supports"
+  ],
+  "options_vi": [
+   "chỉ bằng quét 100 %",
+   "chỉ ở co và tê",
+   "ở bất kỳ vị trí thuận tiện nào",
+   "chỉ ở giá đỡ mặt đất"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.2.4.",
+  "ref": "API RP 574-2024 7.2.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q036",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "class",
+  "diff": 1,
+  "stem": "Per API 570 as described in RP 574, Class 4 piping is for services that are:",
+  "stem_vi": "Theo API 570 (RP 574 mô tả), Class 4 dành cho dịch vụ:",
+  "options": [
+   "flammable but located off-site, away from the process unit",
+   "toxic but at low pressure",
+   "the highest consequence of failure",
+   "essentially nonflammable and nontoxic"
+  ],
+  "options_vi": [
+   "dễ cháy nhưng ở ngoài khu vực, xa đơn vị công nghệ",
+   "độc nhưng áp thấp",
+   "hậu quả hỏng cao nhất",
+   "về cơ bản không cháy, không độc"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.2.6.",
+  "ref": "API RP 574-2024 7.2.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q037",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "class",
+  "diff": 2,
+  "stem": "The governing factor in the inspection plan for many piping circuits is:",
+  "stem_vi": "Yếu tố quyết định trong kế hoạch của nhiều mạch ống:",
+  "options": [
+   "the piping service classification",
+   "the pipe schedule",
+   "the insulation thickness",
+   "the line number sequence"
+  ],
+  "options_vi": [
+   "the piping service classification",
+   "the pipe schedule",
+   "the insulation thickness",
+   "the line number sequence"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.2.5.",
+  "ref": "API RP 574-2024 7.2.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q038",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "mon",
+  "diff": 1,
+  "stem": "Per RP 574, the single most frequent damage mechanism leading to pipe replacement is:",
+  "stem_vi": "Theo RP 574, cơ chế đơn lẻ gây thay ống nhiều nhất:",
+  "options": [
+   "fatigue",
+   "corrosion",
+   "brittle fracture",
+   "creep"
+  ],
+  "options_vi": [
+   "fatigue",
+   "corrosion",
+   "brittle fracture",
+   "creep"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.3.1.",
+  "ref": "API RP 574-2024 7.3.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q039",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mon",
+  "diff": 2,
+  "stem": "Within an examination point, ultrasonic thickness readings:",
+  "stem_vi": "Trong một điểm đo, số đo UT:",
+  "options": [
+   "may only be taken once per lifetime",
+   "must all be discarded but the first",
+   "may be averaged",
+   "must never be averaged"
+  ],
+  "options_vi": [
+   "chỉ đo một lần trong đời",
+   "chỉ giữ số đầu, bỏ hết số sau",
+   "có thể lấy trung bình",
+   "không bao giờ được lấy trung bình"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.3.1.",
+  "ref": "API RP 574-2024 7.3.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q040",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "circ",
+  "diff": 1,
+  "stem": "Circuit breaks should be placed when there is a change in:",
+  "stem_vi": "Nên ngắt mạch khi thay đổi:",
+  "options": [
+   "the inspector assigned",
+   "the line number and drawing revision only",
+   "the paint color",
+   "the piping material of construction"
+  ],
+  "options_vi": [
+   "người kiểm tra được giao",
+   "chỉ số tuyến và phiên bản bản vẽ",
+   "màu sơn",
+   "vật liệu chế tạo ống"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.3.3.",
+  "ref": "API RP 574-2024 7.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q041",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "circ",
+  "diff": 2,
+  "stem": "Grouping like environments and damage mechanisms into a circuit:",
+  "stem_vi": "Gom môi trường và cơ chế giống nhau vào một mạch:",
+  "options": [
+   "reduces the spread of calculated CML corrosion rates",
+   "increases the number of CMLs needed in all cases",
+   "removes the need for statistical validation of data",
+   "allows any material change within the same circuit"
+  ],
+  "options_vi": [
+   "giảm độ tản mát tốc độ ăn mòn tính tại các CML",
+   "luôn làm tăng số CML cần đặt",
+   "bỏ được việc xác nhận dữ liệu thống kê",
+   "cho phép đổi vật liệu tuỳ ý trong mạch"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.3.3.",
+  "ref": "API RP 574-2024 7.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q042",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "circ",
+  "diff": 2,
+  "stem": "For risk-based programs, a pump discharge may be put in a separate circuit from the suction because:",
+  "stem_vi": "Với chương trình RBI, đầu đẩy bơm có thể tách khỏi đầu hút vì:",
+  "options": [
+   "the corrosion mechanism is always different",
+   "the risk is greater on the higher-pressure segment",
+   "suction piping needs no CMLs",
+   "discharge piping is always a different material"
+  ],
+  "options_vi": [
+   "cơ chế ăn mòn luôn khác",
+   "rủi ro ở đoạn áp cao lớn hơn",
+   "ống hút không cần CML",
+   "ống đẩy luôn khác vật liệu"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.3.3.",
+  "ref": "API RP 574-2024 7.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q043",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "circ",
+  "diff": 3,
+  "stem": "Short deadlegs that may be included within a circuit are those with a length less than:",
+  "stem_vi": "Deadleg ngắn có thể gộp vào mạch có chiều dài nhỏ hơn:",
+  "options": [
+   "the lesser of D or 4 in.",
+   "the lesser of 3D or 12 in.",
+   "the greater of 2D or 8 in.",
+   "the greater of 5D or 24 in."
+  ],
+  "options_vi": [
+   "nhỏ hơn của D hoặc 4 in.",
+   "nhỏ hơn của 3D hoặc 12 in.",
+   "lớn hơn của 2D hoặc 8 in.",
+   "lớn hơn của 5D hoặc 24 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.3.3.",
+  "ref": "API RP 574-2024 7.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q044",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "circ",
+  "diff": 1,
+  "stem": "When the actual corrosion rate of a circuit differs from what is expected, the first step is to:",
+  "stem_vi": "Khi tốc độ ăn mòn thực của mạch khác dự kiến, bước đầu tiên là:",
+  "options": [
+   "change the IOW limits",
+   "shorten the interval by half",
+   "replace the circuit",
+   "validate the reading"
+  ],
+  "options_vi": [
+   "đổi giới hạn IOW",
+   "rút chu kỳ còn một nửa",
+   "thay cả mạch",
+   "xác nhận lại số đo"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.3.3.",
+  "ref": "API RP 574-2024 7.3.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q045",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "Regarding statistical analysis of circuit CML data, RP 574 states that:",
+  "stem_vi": "Về phân tích thống kê dữ liệu CML của mạch, RP 574 nói:",
+  "options": [
+   "results may mislead unless the circuit is well defined",
+   "data validation is unnecessary when the sample size is large",
+   "one specific methodology is required for all owners",
+   "the method used need not be documented"
+  ],
+  "options_vi": [
+   "kết quả có thể gây hiểu nhầm nếu mạch không định nghĩa tốt",
+   "không cần xác nhận dữ liệu khi cỡ mẫu lớn",
+   "mọi chủ sở hữu phải dùng một phương pháp cụ thể",
+   "không cần ghi lại phương pháp đã dùng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.3.4.",
+  "ref": "API RP 574-2024 7.3.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q046",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cml",
+  "diff": 1,
+  "stem": "CMLs at which location normally provide the easiest accessibility?",
+  "stem_vi": "CML ở đâu thường dễ tiếp cận nhất?",
+  "options": [
+   "inside tank dikes",
+   "at grade level",
+   "on pipe racks",
+   "at tower tops"
+  ],
+  "options_vi": [
+   "inside tank dikes",
+   "at grade level",
+   "on pipe racks",
+   "at tower tops"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.3.6.",
+  "ref": "API RP 574-2024 7.3.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q047",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "upd",
+  "diff": 2,
+  "stem": "Which is a listed reason to review and update an inspection plan?",
+  "stem_vi": "Điều nào là lý do cập nhật kế hoạch kiểm tra?",
+  "options": [
+   "only at intervals of 10 years",
+   "only when a leak occurs in the circuit",
+   "periodically to evaluate the effects of process creep",
+   "whenever a new inspector joins the site inspection team"
+  ],
+  "options_vi": [
+   "chỉ mỗi 10 năm",
+   "chỉ khi mạch bị rò",
+   "định kỳ để xét ảnh hưởng của trôi dần quá trình",
+   "mỗi khi có người kiểm mới vào nhóm kiểm tra nhà máy"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.6.",
+  "ref": "API RP 574-2024 7.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q048",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "iow",
+  "diff": 1,
+  "stem": "IOWs established for key process parameters typically have:",
+  "stem_vi": "IOW cho thông số quá trình chủ chốt thường có:",
+  "options": [
+   "only an upper limit, set by operations alone without inspection input",
+   "limits that apply only during start-up",
+   "no limits but continuous trend recording",
+   "upper and lower limits reported to inspection when exceeded"
+  ],
+  "options_vi": [
+   "chỉ giới hạn trên do vận hành tự đặt, không có ý kiến bộ phận kiểm tra",
+   "giới hạn chỉ áp dụng lúc khởi động",
+   "không giới hạn, chỉ ghi xu hướng",
+   "giới hạn trên, dưới; vượt thì báo bộ phận kiểm tra"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.7; API 584.",
+  "ref": "API RP 574-2024 7.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q049",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "new",
+  "diff": 2,
+  "stem": "The extent of PMI for new fabrication, repairs or alterations should be determined by:",
+  "stem_vi": "Mức PMI cho chế tạo mới, sửa chữa, cải tạo nên dựa vào:",
+  "options": [
+   "the risk associated with substitution of wrong materials",
+   "the pipe diameter only",
+   "the paint system specified",
+   "the number of welders employed on the construction project"
+  ],
+  "options_vi": [
+   "rủi ro do lắp nhầm vật liệu",
+   "chỉ đường kính ống",
+   "hệ sơn quy định",
+   "số thợ hàn làm việc trên dự án xây lắp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.8.2.",
+  "ref": "API RP 574-2024 7.8.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q050",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "new",
+  "diff": 1,
+  "stem": "Exceptions to specifications that have been accepted for new piping should be:",
+  "stem_vi": "Ngoại lệ so với tiêu chuẩn đã được chấp nhận cho ống mới phải:",
+  "options": [
+   "removed at the first turnaround",
+   "properly recorded and identified for future reference",
+   "reported to the jurisdiction within 24 h of installation",
+   "ignored once the pressure test passes"
+  ],
+  "options_vi": [
+   "loại bỏ ở đợt dừng đầu",
+   "được ghi lại, nhận dạng để tham chiếu sau",
+   "báo cơ quan quản lý trong 24 giờ sau lắp đặt",
+   "bỏ qua khi thử áp đạt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.8.3.",
+  "ref": "API RP 574-2024 7.8.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q051",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "new",
+  "diff": 1,
+  "stem": "For newly commissioned piping, field inspection data and reports should be entered into the IDMS within:",
+  "stem_vi": "Với ống mới đưa vào vận hành, dữ liệu, báo cáo hiện trường phải nhập IDMS trong:",
+  "options": [
+   "30 days of commissioning",
+   "1 year of commissioning",
+   "90 days of commissioning",
+   "the first turnaround"
+  ],
+  "options_vi": [
+   "30 ngày kể từ khi vận hành",
+   "1 năm kể từ khi vận hành",
+   "90 ngày kể từ khi vận hành",
+   "đợt dừng máy đầu tiên"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.9.2.4.",
+  "ref": "API RP 574-2024 7.9.2.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q052",
+  "lesson": "M10.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "new",
+  "diff": 1,
+  "stem": "Taking baseline thickness readings at identified CMLs on new piping, rather than random readings:",
+  "stem_vi": "Đo dày nền tại CML đã định trên ống mới thay vì đo ngẫu nhiên:",
+  "options": [
+   "doubles the allowable corrosion rate",
+   "is required only for buried piping",
+   "eliminates the need for any first inspection after start-up",
+   "gives more accurate corrosion rates at the first inspection"
+  ],
+  "options_vi": [
+   "gấp đôi tốc độ ăn mòn cho phép",
+   "chỉ bắt buộc cho ống chôn",
+   "không cần bất kỳ lần kiểm đầu tiên nào sau khởi động",
+   "cho tốc độ ăn mòn chính xác hơn ở lần kiểm đầu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.9.1.",
+  "ref": "API RP 574-2024 7.9.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q053",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inj",
+  "diff": 2,
+  "stem": "Corrosion damage associated with injection points may produce corrosion rates:",
+  "stem_vi": "Ăn mòn ở điểm phun có thể cho tốc độ:",
+  "options": [
+   "one order of magnitude higher than the main stream",
+   "lower than the main stream due to dilution",
+   "about the same as the main process stream",
+   "at most twice the main stream rate in every case"
+  ],
+  "options_vi": [
+   "cao hơn dòng chính một bậc (gấp mười)",
+   "thấp hơn dòng chính do pha loãng",
+   "gần bằng dòng chính",
+   "tối đa gấp đôi dòng chính trong mọi trường hợp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.1.1.",
+  "ref": "API RP 574-2024 7.4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q054",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inj",
+  "diff": 1,
+  "stem": "Because injection point damage is most commonly localized, inspection should:",
+  "stem_vi": "Vì hư hỏng ở điểm phun thường cục bộ, việc kiểm nên:",
+  "options": [
+   "use hammer testing around the nozzle",
+   "scan areas of the piping rather than spot readings",
+   "rely on a single CML located at the injection quill",
+   "be limited to the injection pump"
+  ],
+  "options_vi": [
+   "thử búa quanh vòi phun",
+   "quét vùng ống thay vì đo điểm",
+   "dựa vào một CML duy nhất ở vòi phun",
+   "chỉ kiểm bơm phun"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.1.1.",
+  "ref": "API RP 574-2024 7.4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q055",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inj",
+  "diff": 2,
+  "stem": "During periodic audits of injection systems, quills subject to fatigue should be:",
+  "stem_vi": "Khi audit định kỳ hệ phun, ống phun dễ mỏi nên:",
+  "options": [
+   "hydrotested at 1.5 times",
+   "replaced every turnaround",
+   "liquid penetrant inspected",
+   "hammer tested on-stream"
+  ],
+  "options_vi": [
+   "hydrotested at 1.5 times",
+   "replaced every turnaround",
+   "liquid penetrant inspected",
+   "hammer tested on-stream"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.1.1 h).",
+  "ref": "API RP 574-2024 7.4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q056",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "inj",
+  "diff": 3,
+  "stem": "The NACE (AMPP) standard referenced for injection points is:",
+  "stem_vi": "Tiêu chuẩn NACE (AMPP) cho điểm phun:",
+  "options": [
+   "SP0169",
+   "SP0472",
+   "SP0198",
+   "SP0114"
+  ],
+  "options_vi": [
+   "SP0169",
+   "SP0472",
+   "SP0198",
+   "SP0114"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.1.1.",
+  "ref": "API RP 574-2024 7.4.1.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q057",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "Per Table 2, for a ferritic main pipe carrying gas with a liquid secondary stream, a thermal sleeve may be needed when the stream temperature difference exceeds:",
+  "stem_vi": "Theo Table 2, ống chính ferit chở khí, dòng phụ lỏng: có thể cần ống bọc nhiệt khi chênh nhiệt vượt:",
+  "options": [
+   "275 °F",
+   "300 °F",
+   "450 °F",
+   "125 °F"
+  ],
+  "options_vi": [
+   "275 °F",
+   "300 °F",
+   "450 °F",
+   "125 °F"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 2: 275 °F.",
+  "ref": "API RP 574-2024 Table 2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q058",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "Per Table 2, for a austenitic main pipe carrying gas with a liquid secondary stream, a thermal sleeve may be needed when the stream temperature difference exceeds:",
+  "stem_vi": "Theo Table 2, ống chính austenit chở khí, dòng phụ lỏng: có thể cần ống bọc nhiệt khi chênh nhiệt vượt:",
+  "options": [
+   "450 °F",
+   "125 °F",
+   "275 °F",
+   "300 °F"
+  ],
+  "options_vi": [
+   "450 °F",
+   "125 °F",
+   "275 °F",
+   "300 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 2: 125 °F.",
+  "ref": "API RP 574-2024 Table 2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q059",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "Per Table 2, for a austenitic main pipe carrying liquid with a liquid secondary stream, a thermal sleeve may be needed when the stream temperature difference exceeds:",
+  "stem_vi": "Theo Table 2, ống chính austenit chở lỏng, dòng phụ lỏng: có thể cần ống bọc nhiệt khi chênh nhiệt vượt:",
+  "options": [
+   "450 °F",
+   "275 °F",
+   "300 °F",
+   "125 °F"
+  ],
+  "options_vi": [
+   "450 °F",
+   "275 °F",
+   "300 °F",
+   "125 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 2: 300 °F.",
+  "ref": "API RP 574-2024 Table 2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q060",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "Per Table 2, for a ferritic main pipe carrying gas with a gas secondary stream, a thermal sleeve may be needed when the stream temperature difference exceeds:",
+  "stem_vi": "Theo Table 2, ống chính ferit chở khí, dòng phụ khí: có thể cần ống bọc nhiệt khi chênh nhiệt vượt:",
+  "options": [
+   "300 °F",
+   "125 °F",
+   "275 °F",
+   "450 °F"
+  ],
+  "options_vi": [
+   "300 °F",
+   "125 °F",
+   "275 °F",
+   "450 °F"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Table 2: 450 °F.",
+  "ref": "API RP 574-2024 Table 2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q061",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "Table 2 mix point screening criteria do NOT address:",
+  "stem_vi": "Tiêu chí sàng lọc Table 2 KHÔNG xét:",
+  "options": [
+   "corrosion at mix points with lower temperature differentials",
+   "ferritic and austenitic materials",
+   "thermal fatigue caused by the large temperature difference",
+   "gas and liquid flow media"
+  ],
+  "options_vi": [
+   "ăn mòn ở điểm trộn có chênh nhiệt thấp hơn",
+   "vật liệu ferit và austenit",
+   "mỏi nhiệt do chênh lệch nhiệt độ lớn",
+   "môi chất khí và lỏng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.1.3.",
+  "ref": "API RP 574-2024 7.4.1.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q062",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 2,
+  "stem": "When two miscible streams are combined, complete mixing may not develop until:",
+  "stem_vi": "Khi hai dòng hoà tan được trộn, trộn hoàn toàn có thể chỉ đạt sau:",
+  "options": [
+   "10 ft (3 m) downstream of the mix point in all cases",
+   "100 pipe diameters or more downstream",
+   "5 pipe diameters downstream",
+   "the first elbow downstream"
+  ],
+  "options_vi": [
+   "10 ft (3 m) sau điểm trộn trong mọi trường hợp",
+   "100 lần đường kính ống trở lên ở hạ lưu",
+   "5 lần đường kính ở hạ lưu",
+   "co đầu tiên ở hạ lưu"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.1.4.",
+  "ref": "API RP 574-2024 7.4.1.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q063",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mix",
+  "diff": 3,
+  "stem": "In two-phase streams, which flow regimes impede wetting of the pipe wall by an injected fluid?",
+  "stem_vi": "Trong dòng hai pha, chế độ dòng nào cản làm ướt thành ống?",
+  "options": [
+   "bubble and froth flow",
+   "froth and annular flow",
+   "stratified and wavy flow",
+   "annular and bubble flow"
+  ],
+  "options_vi": [
+   "bubble and froth flow",
+   "froth and annular flow",
+   "stratified and wavy flow",
+   "annular and bubble flow"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.1.5.",
+  "ref": "API RP 574-2024 7.4.1.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q064",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "dl",
+  "diff": 1,
+  "stem": "When monitoring deadlegs, the inspector should measure wall thickness at:",
+  "stem_vi": "Khi theo dõi deadleg, người kiểm đo chiều dày ở:",
+  "options": [
+   "only the stagnant far end of the deadleg, never the tie-in",
+   "only the active line upstream",
+   "only the valve body",
+   "both the stagnant end and the connection to the active line"
+  ],
+  "options_vi": [
+   "chỉ đầu tù xa của deadleg, không bao giờ chỗ nối",
+   "chỉ ống đang chảy ở thượng lưu",
+   "chỉ thân van",
+   "cả đầu đọng và chỗ nối với ống đang chảy"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.2.",
+  "ref": "API RP 574-2024 7.4.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q065",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "dl",
+  "diff": 2,
+  "stem": "In hot piping systems, deadleg corrosion can occur at the high point because of:",
+  "stem_vi": "Trong ống nóng, deadleg có thể ăn mòn ở điểm cao do:",
+  "options": [
+   "convective currents",
+   "UV degradation",
+   "cathodic protection",
+   "galvanic coupling"
+  ],
+  "options_vi": [
+   "convective currents",
+   "UV degradation",
+   "cathodic protection",
+   "galvanic coupling"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.2.",
+  "ref": "API RP 574-2024 7.4.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q066",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sai",
+  "diff": 1,
+  "stem": "At soil-to-air interfaces, corrosion typically extends from:",
+  "stem_vi": "Ở mặt phân cách đất–khí, ăn mòn thường kéo dài từ:",
+  "options": [
+   "24 in. below to 24 in. above the soil surface",
+   "12 in. below to 6 in. above the soil surface",
+   "6 in. below to 12 in. above the soil surface",
+   "3 in. below to 3 in. above the soil surface"
+  ],
+  "options_vi": [
+   "24 in. dưới tới 24 in. trên mặt đất",
+   "12 in. dưới tới 6 in. trên mặt đất",
+   "6 in. dưới tới 12 in. trên mặt đất",
+   "3 in. dưới tới 3 in. trên mặt đất"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.3.",
+  "ref": "API RP 574-2024 7.4.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q067",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sai",
+  "diff": 2,
+  "stem": "If buried piping has satisfactory cathodic protection, excavation at the SAI is required only if:",
+  "stem_vi": "Nếu ống chôn có CP đạt, chỉ phải đào ở SAI khi:",
+  "options": [
+   "the soil resistivity exceeds 10 000 Ω·cm along the route",
+   "the pipe is older than 5 years",
+   "there is evidence of coating or wrapping damage",
+   "the line carries a Class 1 fluid"
+  ],
+  "options_vi": [
+   "điện trở suất đất vượt 10 000 Ω·cm dọc tuyến",
+   "ống trên 5 năm tuổi",
+   "có dấu hiệu hư lớp phủ hoặc băng quấn",
+   "ống chở chất Class 1"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.3.",
+  "ref": "API RP 574-2024 7.4.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q068",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sai",
+  "diff": 2,
+  "stem": "For buried piping uncoated at grade, RP 574 suggests considering excavation to a depth of:",
+  "stem_vi": "Với ống chôn không phủ ở mặt đất, RP 574 gợi ý cân nhắc đào sâu:",
+  "options": [
+   "at least 48 in. (1.2 m)",
+   "24 in. to 36 in. (600 mm to 900 mm)",
+   "1 in. to 3 in. (25 mm to 75 mm)",
+   "6 in. to 12 in. (150 mm to 300 mm)"
+  ],
+  "options_vi": [
+   "at least 48 in. (1.2 m)",
+   "24 in. to 36 in. (600 mm to 900 mm)",
+   "1 in. to 3 in. (25 mm to 75 mm)",
+   "6 in. to 12 in. (150 mm to 300 mm)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.3.",
+  "ref": "API RP 574-2024 7.4.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q069",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "svc",
+  "diff": 2,
+  "stem": "Per RP 574, non-silicon-killed carbon steel pipe in hot oil service corrodes at higher rates than silicon-killed pipe. An example of silicon-killed pipe is:",
+  "stem_vi": "Theo RP 574, ống không khử Si ăn mòn nhanh hơn ống khử Si trong dầu nóng. Ví dụ ống khử Si là:",
+  "options": [
+   "ASTM A106",
+   "ASTM A134",
+   "ASTM A53",
+   "API 5L"
+  ],
+  "options_vi": [
+   "ASTM A106",
+   "ASTM A134",
+   "ASTM A53",
+   "API 5L"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.4 j) NOTE; API 939-C.",
+  "ref": "API RP 574-2024 7.4.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q070",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "svc",
+  "diff": 3,
+  "stem": "Mixed grades of carbon steel are a concern in hot corrosive oil service at 500 °F or higher with sulfur content greater than:",
+  "stem_vi": "Thép cacbon lẫn mác đáng lo ở dầu nóng ≥ 500 °F khi lưu huỳnh lớn hơn:",
+  "options": [
+   "0.1 % by weight",
+   "0.5 % by weight",
+   "5 % by weight",
+   "2 % by weight"
+  ],
+  "options_vi": [
+   "0.1 % by weight",
+   "0.5 % by weight",
+   "5 % by weight",
+   "2 % by weight"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.4 j).",
+  "ref": "API RP 574-2024 7.4.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q071",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "svc",
+  "diff": 2,
+  "stem": "A temporary piping spool left in place at start-up should be:",
+  "stem_vi": "Đoạn ống tạm chưa tháo khi khởi động phải:",
+  "options": [
+   "accepted for one full run without any engineering review",
+   "hydrotested weekly while in service",
+   "effectively isolated or adequate for the process conditions",
+   "painted to identify it as temporary"
+  ],
+  "options_vi": [
+   "chấp nhận cho một chu kỳ chạy mà không đánh giá kỹ thuật",
+   "thử thuỷ lực hằng tuần khi vận hành",
+   "được cách ly chắc hoặc đủ thiết kế cho điều kiện quá trình",
+   "sơn để nhận biết là ống tạm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.4.",
+  "ref": "API RP 574-2024 7.4.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q072",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "cpc",
+  "diff": 1,
+  "stem": "Contact point corrosion at pipe supports is a form of:",
+  "stem_vi": "Ăn mòn điểm tiếp xúc ở giá đỡ là dạng:",
+  "options": [
+   "microbiological attack",
+   "galvanic corrosion",
+   "erosion-corrosion",
+   "crevice corrosion"
+  ],
+  "options_vi": [
+   "microbiological attack",
+   "galvanic corrosion",
+   "erosion-corrosion",
+   "crevice corrosion"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.5.",
+  "ref": "API RP 574-2024 7.4.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q073",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cpc",
+  "diff": 2,
+  "stem": "Horizontal dummy legs should have drain holes:",
+  "stem_vi": "Chân giả nằm ngang nên có lỗ thoát:",
+  "options": [
+   "at both ends, and slope slightly away from the pipe",
+   "only at the end welded to the pipe",
+   "none at all, provided the end cap is fully seal welded",
+   "at mid-length, sloped toward the pipe"
+  ],
+  "options_vi": [
+   "ở hai đầu, dốc nhẹ ra xa ống",
+   "chỉ ở đầu hàn vào ống",
+   "không cần, miễn là nắp đầu được hàn kín hoàn toàn",
+   "giữa chiều dài, dốc về phía ống"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.6.1.",
+  "ref": "API RP 574-2024 7.4.6.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q074",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cpc",
+  "diff": 2,
+  "stem": "Carbon steel supports welded to stainless steel piping may suffer:",
+  "stem_vi": "Giá thép cacbon hàn vào ống inox có thể bị:",
+  "options": [
+   "sulfidation of the stainless pipe",
+   "galvanic corrosion of the carbon steel support",
+   "creep of the carbon steel support",
+   "galvanic corrosion of the stainless steel pipe wall"
+  ],
+  "options_vi": [
+   "lưu hoá ở ống inox",
+   "ăn mòn galvanic ở giá thép cacbon",
+   "rão ở giá thép cacbon",
+   "ăn mòn galvanic thành ống inox"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.6.3 b).",
+  "ref": "API RP 574-2024 7.4.6.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q075",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cpc",
+  "diff": 2,
+  "stem": "The cooling effect of a support on elevated temperature pipe can cause:",
+  "stem_vi": "Hiệu ứng làm mát của giá đỡ trên ống nóng có thể gây:",
+  "options": [
+   "creep cracking at the support",
+   "sulfidation of the support steel",
+   "internal condensation and accelerated internal corrosion",
+   "graphitization of the carbon steel pipe wall near the support"
+  ],
+  "options_vi": [
+   "nứt rão tại giá đỡ",
+   "lưu hoá thép giá đỡ",
+   "ngưng tụ bên trong và ăn mòn trong nhanh hơn",
+   "graphit hoá thành ống thép cacbon gần giá đỡ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.6.2.",
+  "ref": "API RP 574-2024 7.4.6.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q076",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tube",
+  "diff": 2,
+  "stem": "For stainless steel tubing in aggressive chloride environments, RP 574 suggests considering:",
+  "stem_vi": "Với tubing inox trong môi trường clorua mạnh, RP 574 gợi ý xét:",
+  "options": [
+   "copper tubing to ASTM B88",
+   "Type 304L or 316L with thicker walls",
+   "carbon steel tubing with PVC jacketing",
+   "Alloy 825, Alloy C-276 or Alloy 20Cb3"
+  ],
+  "options_vi": [
+   "tubing đồng theo ASTM B88",
+   "inox 304L hoặc 316L thành dày hơn",
+   "tubing thép cacbon có vỏ PVC",
+   "Alloy 825, C-276 hoặc 20Cb3"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.7.",
+  "ref": "API RP 574-2024 7.4.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q077",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "Close-interval pipe-to-soil potential surveys take measurements directly over the pipe usually at intervals of:",
+  "stem_vi": "Khảo sát điện thế cự ly gần đo ngay trên ống thường cách nhau:",
+  "options": [
+   "2.5, 5, 10 or 20 ft",
+   "1 ft only",
+   "50, 100 or 200 ft",
+   "every 500 ft"
+  ],
+  "options_vi": [
+   "2.5, 5, 10 or 20 ft",
+   "1 ft only",
+   "50, 100 or 200 ft",
+   "every 500 ft"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.8.2.2.",
+  "ref": "API RP 574-2024 7.4.8.2.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q078",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 1,
+  "stem": "Regarding soil resistivity, which is correct?",
+  "stem_vi": "Về điện trở suất đất, điều nào đúng?",
+  "options": [
+   "resistivity does not relate to corrosivity",
+   "lower resistivity soils are relatively more corrosive",
+   "only pH, not resistivity, matters",
+   "higher resistivity soils are relatively more corrosive"
+  ],
+  "options_vi": [
+   "điện trở suất không liên quan ăn mòn",
+   "đất điện trở suất thấp ăn mòn hơn",
+   "chỉ pH quan trọng",
+   "đất điện trở suất cao ăn mòn hơn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.8.4.",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q079",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "A Wenner four-pin survey uses a pin spacing of 5 ft and measures R = 10 Ω. The soil resistivity is about:",
+  "stem_vi": "Khảo sát Wenner bốn cọc, khoảng cách cọc 5 ft, R = 10 Ω. Điện trở suất đất khoảng:",
+  "options": [
+   "3,770 Ω·cm",
+   "383 Ω·cm",
+   "9,575 Ω·cm",
+   "19,150 Ω·cm"
+  ],
+  "options_vi": [
+   "3,770 Ω·cm",
+   "383 Ω·cm",
+   "9,575 Ω·cm",
+   "19,150 Ω·cm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "ρ = 191,5 × d × R = 191,5 × 5 × 10 = 9,575 Ω·cm.",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q080",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "A Wenner four-pin survey uses a pin spacing of 10 ft and measures R = 4 Ω. The soil resistivity is about:",
+  "stem_vi": "Khảo sát Wenner bốn cọc, khoảng cách cọc 10 ft, R = 4 Ω. Điện trở suất đất khoảng:",
+  "options": [
+   "77 Ω·cm",
+   "3,016 Ω·cm",
+   "15,320 Ω·cm",
+   "7,660 Ω·cm"
+  ],
+  "options_vi": [
+   "77 Ω·cm",
+   "3,016 Ω·cm",
+   "15,320 Ω·cm",
+   "7,660 Ω·cm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "ρ = 191,5 × d × R = 191,5 × 10 × 4 = 7,660 Ω·cm.",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q081",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "A Wenner four-pin survey uses a pin spacing of 20 ft and measures R = 2.5 Ω. The soil resistivity is about:",
+  "stem_vi": "Khảo sát Wenner bốn cọc, khoảng cách cọc 20 ft, R = 2.5 Ω. Điện trở suất đất khoảng:",
+  "options": [
+   "9,575 Ω·cm",
+   "19,150 Ω·cm",
+   "24 Ω·cm",
+   "3,770 Ω·cm"
+  ],
+  "options_vi": [
+   "9,575 Ω·cm",
+   "19,150 Ω·cm",
+   "24 Ω·cm",
+   "3,770 Ω·cm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "ρ = 191,5 × d × R = 191,5 × 20 × 2.5 = 9,575 Ω·cm.",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q082",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "In the Wenner four-pin method, the depth the pins are inserted should be less than:",
+  "stem_vi": "Trong phương pháp Wenner, độ sâu cắm cọc phải nhỏ hơn:",
+  "options": [
+   "25 % of the pin spacing",
+   "4 % of the pin spacing",
+   "10 % of the pin spacing",
+   "1 % of the pin spacing"
+  ],
+  "options_vi": [
+   "25 % of the pin spacing",
+   "4 % of the pin spacing",
+   "10 % of the pin spacing",
+   "1 % of the pin spacing"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.4.8.4 c).",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q083",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "When using a soil bar for resistivity measurement, the user should:",
+  "stem_vi": "Khi đo bằng soil bar, người đo nên:",
+  "options": [
+   "add water to improve contact",
+   "insert it at an angle of 45°",
+   "avoid adding water to the hole",
+   "use four bars in a straight line"
+  ],
+  "options_vi": [
+   "thêm nước để tiếp xúc tốt",
+   "cắm nghiêng 45°",
+   "tránh thêm nước vào lỗ",
+   "dùng bốn thanh thẳng hàng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.4.8.4.",
+  "ref": "API RP 574-2024 7.4.8.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q084",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "Which leak testing method for buried lines cannot detect a leak under static (no-flow) conditions?",
+  "stem_vi": "Phương pháp thử rò ống chôn nào không phát hiện rò khi không có dòng?",
+  "options": [
+   "pressure decay",
+   "chemical tracer",
+   "single-point volumetric",
+   "volume-in/volume-out"
+  ],
+  "options_vi": [
+   "pressure decay",
+   "chemical tracer",
+   "single-point volumetric",
+   "volume-in/volume-out"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.4.8.6.6 b).",
+  "ref": "API RP 574-2024 7.4.8.6.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q085",
+  "lesson": "M10.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bur",
+  "diff": 2,
+  "stem": "Inspection of the soil-to-air interface of buried piping:",
+  "stem_vi": "Kiểm SAI của ống chôn:",
+  "options": [
+   "is generally not considered an inspection of the buried piping",
+   "fully satisfies the inspection requirements for buried piping",
+   "is required only for DOT-regulated pipe",
+   "replaces cathodic protection surveys"
+  ],
+  "options_vi": [
+   "thường không được coi là kiểm ống chôn",
+   "đáp ứng đầy đủ yêu cầu kiểm ống chôn",
+   "chỉ bắt buộc cho ống thuộc DOT",
+   "thay khảo sát bảo vệ catốt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.4.8.1.",
+  "ref": "API RP 574-2024 7.4.8.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q086",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "Per RP 574, insulated carbon and low-alloy steel piping is susceptible to CUI when operating between:",
+  "stem_vi": "Theo RP 574, ống thép cacbon, hợp kim thấp có bảo ôn bị CUI khi vận hành trong dải:",
+  "options": [
+   "32 °F and 212 °F (0 °C and 100 °C)",
+   "10 °F and 350 °F (−12 °C and 175 °C)",
+   "140 °F and 350 °F (60 °C and 175 °C)",
+   "350 °F and 500 °F (175 °C and 260 °C)"
+  ],
+  "options_vi": [
+   "32 °F and 212 °F (0 °C and 100 °C)",
+   "10 °F and 350 °F (−12 °C and 175 °C)",
+   "140 °F and 350 °F (60 °C and 175 °C)",
+   "350 °F and 500 °F (175 °C and 260 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.1.2.",
+  "ref": "API RP 574-2024 7.5.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q087",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Carbon steel piping operating above 350 °F is generally not susceptible to CUI except:",
+  "stem_vi": "Ống thép cacbon trên 350 °F thường không bị CUI, trừ khi:",
+  "options": [
+   "when the jacketing is aluminum",
+   "only when the insulation is calcium silicate rather than mineral wool",
+   "in intermittent service or at protruding deadlegs and attachments",
+   "when the line is larger than NPS 12"
+  ],
+  "options_vi": [
+   "khi vỏ bọc bằng nhôm",
+   "chỉ khi bảo ôn là canxi silicat chứ không phải bông khoáng",
+   "vận hành gián đoạn hoặc ở deadleg, phụ kiện nhô ra",
+   "khi ống lớn hơn NPS 12"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.1.2.",
+  "ref": "API RP 574-2024 7.5.1.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q088",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Austenitic stainless steel piping that normally operates above 500 °F can still suffer ECSCC:",
+  "stem_vi": "Ống inox austenit thường vận hành trên 500 °F vẫn có thể bị ECSCC:",
+  "options": [
+   "only in dry inland climates",
+   "never, because it operates above the susceptible temperature range",
+   "only if the pipe is uninsulated",
+   "during start-up after the insulation is soaked during downtime"
+  ],
+  "options_vi": [
+   "chỉ ở khí hậu nội địa khô",
+   "không bao giờ, vì vận hành trên dải nhiệt độ dễ CUI",
+   "chỉ khi ống không bảo ôn",
+   "khi khởi động sau khi bảo ôn bị ngấm nước lúc dừng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.1.3.",
+  "ref": "API RP 574-2024 7.5.1.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q089",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 3,
+  "stem": "ECSCC of duplex stainless steels typically does not occur until about:",
+  "stem_vi": "ECSCC ở duplex thường không xảy ra cho tới khoảng:",
+  "options": [
+   "285 °F (140 °C)",
+   "500 °F (260 °C)",
+   "140 °F (60 °C)",
+   "200 °F (93 °C)"
+  ],
+  "options_vi": [
+   "285 °F (140 °C)",
+   "500 °F (260 °C)",
+   "140 °F (60 °C)",
+   "200 °F (93 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.5.1.3 NOTE.",
+  "ref": "API RP 574-2024 7.5.1.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q090",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "Bulges in insulation jacketing can indicate:",
+  "stem_vi": "Chỗ phồng trên vỏ bảo ôn có thể cho thấy:",
+  "options": [
+   "thermal expansion of the pipe",
+   "corrosion product buildup",
+   "excessive pipe vibration",
+   "a correctly sealed jacket"
+  ],
+  "options_vi": [
+   "giãn nở nhiệt của ống",
+   "sản phẩm ăn mòn tích tụ",
+   "ống rung quá mức",
+   "vỏ được làm kín đúng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.1.4 h) NOTE.",
+  "ref": "API RP 574-2024 7.5.1.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q091",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Which is a location more susceptible to CUI?",
+  "stem_vi": "Vị trí nào dễ bị CUI hơn?",
+  "options": [
+   "stainless steel above 500 °F in steady service",
+   "jacketing seams on the bottom of horizontal piping",
+   "jacketing seams on top of horizontal piping",
+   "uninsulated piping in a dry building"
+  ],
+  "options_vi": [
+   "inox trên 500 °F vận hành ổn định",
+   "mối nối vỏ ở đáy ống nằm ngang",
+   "mối nối vỏ ở đỉnh ống nằm ngang",
+   "ống không bảo ôn trong nhà khô"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.1.4 c).",
+  "ref": "API RP 574-2024 7.5.1.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q092",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 2,
+  "stem": "Which is NOT listed as a place to inspect for erosion-corrosion?",
+  "stem_vi": "Vị trí nào KHÔNG được nêu để kiểm xói mòn–ăn mòn?",
+  "options": [
+   "downstream of control valves where flashing occurs",
+   "outside radii of elbows",
+   "downstream of orifices",
+   "upstream of a pump suction strainer in stagnant flow"
+  ],
+  "options_vi": [
+   "sau van điều khiển nơi xảy ra hoá hơi",
+   "lưng ngoài co",
+   "sau lỗ tiết lưu",
+   "trước lưới lọc hút bơm khi dòng đọng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.2.",
+  "ref": "API RP 574-2024 7.5.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q093",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 1,
+  "stem": "Areas suspected of localized erosion-corrosion should be inspected using methods that yield data over a wide area, such as:",
+  "stem_vi": "Chỗ nghi xói mòn–ăn mòn cục bộ nên kiểm bằng phương pháp cho dữ liệu vùng rộng như:",
+  "options": [
+   "UT scanning and profile RT",
+   "spot UT and hammer testing",
+   "PT and MT",
+   "hardness and PMI"
+  ],
+  "options_vi": [
+   "UT scanning and profile RT",
+   "spot UT and hammer testing",
+   "PT and MT",
+   "hardness and PMI"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.5.2.",
+  "ref": "API RP 574-2024 7.5.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q094",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ec",
+  "diff": 3,
+  "stem": "Hydrogen blistering and HIC have been a problem in piping mainly for:",
+  "stem_vi": "Phồng rộp hydro và HIC là vấn đề ở ống chủ yếu với:",
+  "options": [
+   "austenitic stainless tubing",
+   "longitudinally welded pipe fabricated from plate",
+   "cast iron water lines",
+   "seamless carbon steel pipe to ASTM A106 Grade B"
+  ],
+  "options_vi": [
+   "tubing inox austenit",
+   "ống hàn dọc làm từ tấm",
+   "ống nước bằng gang",
+   "ống thép cacbon liền ASTM A106 Grade B"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.3 NOTE.",
+  "ref": "API RP 574-2024 7.5.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q095",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ec",
+  "diff": 1,
+  "stem": "If environmental cracking is found in a pressure vessel and the connected piping is equally susceptible, the inspector should:",
+  "stem_vi": "Nếu thấy nứt môi trường trong bình và ống nối nhạy tương tự, người kiểm nên:",
+  "options": [
+   "wait for a leak before inspecting piping",
+   "derate the vessel and leave the connected piping out of scope",
+   "designate piping spools upstream and downstream for inspection",
+   "only hydrotest the connected piping"
+  ],
+  "options_vi": [
+   "đợi rò mới kiểm ống",
+   "hạ định mức bình và bỏ ống nối ra ngoài phạm vi",
+   "chỉ định kiểm các đoạn ống thượng, hạ lưu",
+   "chỉ thử thuỷ lực ống nối"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.3.",
+  "ref": "API RP 574-2024 7.5.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q096",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "lin",
+  "diff": 1,
+  "stem": "If linings are in good condition and there is no reason to suspect deterioration behind them:",
+  "stem_vi": "Nếu lớp lót còn tốt, không có lý do nghi hư hỏng phía sau:",
+  "options": [
+   "they must be removed every 5 years for a full visual inspection",
+   "they must be removed at every inspection",
+   "the pipe must be hydrotested instead",
+   "it is usually not necessary to remove them for inspection"
+  ],
+  "options_vi": [
+   "phải bóc mỗi 5 năm để kiểm bằng mắt toàn bộ",
+   "phải bóc ở mọi lần kiểm",
+   "phải thử thuỷ lực thay thế",
+   "thường không cần bóc ra để kiểm"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.4.",
+  "ref": "API RP 574-2024 7.5.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q097",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "lin",
+  "diff": 2,
+  "stem": "Which technique can examine refractory linings for volumetric flaws and separation from the shell?",
+  "stem_vi": "Kỹ thuật nào kiểm khuyết tật thể tích và tách lớp của chịu lửa?",
+  "options": [
+   "microwave examination (MW)",
+   "hardness testing",
+   "magnetic particle (MT)",
+   "liquid penetrant (PT)"
+  ],
+  "options_vi": [
+   "kiểm tra vi sóng (MW)",
+   "đo độ cứng",
+   "từ tính (MT)",
+   "thẩm thấu (PT)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.5.4.",
+  "ref": "API RP 574-2024 7.5.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q098",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Trunnions extending beyond pipe insulation can cause thermal fatigue because they act as:",
+  "stem_vi": "Chân đỡ nhô ra ngoài bảo ôn gây mỏi nhiệt vì đóng vai trò:",
+  "options": [
+   "vibration dampers",
+   "cooling fins",
+   "galvanic anodes",
+   "drain points"
+  ],
+  "options_vi": [
+   "vibration dampers",
+   "cooling fins",
+   "galvanic anodes",
+   "drain points"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.5 a).",
+  "ref": "API RP 574-2024 7.5.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q099",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Suggested UT locations on elbows when inspecting for fatigue cracking are:",
+  "stem_vi": "Vị trí UT gợi ý trên co khi tìm nứt mỏi:",
+  "options": [
+   "the intrados only",
+   "the extrados only",
+   "3 and 9 o'clock",
+   "12 and 6 o'clock"
+  ],
+  "options_vi": [
+   "the intrados only",
+   "the extrados only",
+   "3 and 9 o'clock",
+   "12 and 6 o'clock"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.5.",
+  "ref": "API RP 574-2024 7.5.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q100",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Why is proper design and installation important for preventing fatigue failures?",
+  "stem_vi": "Vì sao thiết kế, lắp đặt đúng quan trọng để chống hỏng do mỏi?",
+  "options": [
+   "fatigue cracks are always easy to find with PT",
+   "fatigue only occurs during hydrotests",
+   "fatigue cracks always grow slowly over several decades",
+   "most cycles go to crack initiation, few to propagation"
+  ],
+  "options_vi": [
+   "vết nứt mỏi luôn dễ tìm bằng PT",
+   "mỏi chỉ xảy ra khi thử thuỷ lực",
+   "vết nứt mỏi luôn lan chậm qua nhiều thập kỷ",
+   "phần lớn chu kỳ dùng để khởi tạo, ít chu kỳ để lan"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.5.",
+  "ref": "API RP 574-2024 7.5.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q101",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "creep",
+  "diff": 2,
+  "stem": "RP 574 cites creep cracking experienced in the industry in 1-1/4Cr-1/2Mo steels above:",
+  "stem_vi": "RP 574 nêu nứt rão đã gặp ở thép 1-1/4Cr-1/2Mo trên:",
+  "options": [
+   "900 °F (482 °C)",
+   "650 °F (343 °C)",
+   "1100 °F (593 °C)",
+   "750 °F (400 °C)"
+  ],
+  "options_vi": [
+   "900 °F (482 °C)",
+   "650 °F (343 °C)",
+   "1100 °F (593 °C)",
+   "750 °F (400 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.5.6.",
+  "ref": "API RP 574-2024 7.5.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q102",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "creep",
+  "diff": 2,
+  "stem": "When AE is used to detect creep cracking on piping out of operation:",
+  "stem_vi": "Khi dùng AE tìm nứt rão trên ống đang dừng:",
+  "options": [
+   "no stimulus is needed at all",
+   "a pressure stimulus is required to activate the damage",
+   "only longitudinal cracks in the base metal can be found",
+   "the pipe must be heated above 900 °F"
+  ],
+  "options_vi": [
+   "không cần kích thích",
+   "cần kích thích bằng áp để hư hỏng hoạt động",
+   "chỉ tìm được nứt dọc trong kim loại cơ bản",
+   "phải nung ống trên 900 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.6.",
+  "ref": "API RP 574-2024 7.5.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q103",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "bf",
+  "diff": 1,
+  "stem": "Most brittle fractures have occurred:",
+  "stem_vi": "Đa số gãy giòn đã xảy ra:",
+  "options": [
+   "only in thin-wall piping",
+   "only above 650 °F",
+   "on the first application of a particular stress level",
+   "after decades of steady operation at constant load"
+  ],
+  "options_vi": [
+   "chỉ ở ống thành mỏng",
+   "chỉ trên 650 °F",
+   "ở lần đầu chịu một mức ứng suất",
+   "sau hàng chục năm vận hành ổn định với tải không đổi"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.7.",
+  "ref": "API RP 574-2024 7.5.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q104",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bf",
+  "diff": 2,
+  "stem": "Low-alloy steels needing special attention for brittle fracture because of temper embrittlement include:",
+  "stem_vi": "Thép hợp kim thấp cần chú ý gãy giòn do giòn ram, đặc biệt là:",
+  "options": [
+   "9Cr-1Mo",
+   "1-1/4Cr-1/2Mo",
+   "C-1/2Mo",
+   "2-1/4Cr-1Mo"
+  ],
+  "options_vi": [
+   "9Cr-1Mo",
+   "1-1/4Cr-1/2Mo",
+   "C-1/2Mo",
+   "2-1/4Cr-1Mo"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.7.",
+  "ref": "API RP 574-2024 7.5.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q105",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "bf",
+  "diff": 2,
+  "stem": "A through-wall crack from brittle fracture causing a leak can be detected with:",
+  "stem_vi": "Vết nứt xuyên thành do gãy giòn gây rò có thể phát hiện bằng:",
+  "options": [
+   "helium leak detection",
+   "profile radiography",
+   "field replication",
+   "hardness testing"
+  ],
+  "options_vi": [
+   "helium leak detection",
+   "profile radiography",
+   "field replication",
+   "hardness testing"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "7.5.7.",
+  "ref": "API RP 574-2024 7.5.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q106",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "frz",
+  "diff": 1,
+  "stem": "After unexpectedly severe freezing weather, exposed piping should be checked visually:",
+  "stem_vi": "Sau đợt lạnh bất thường, ống lộ thiên nên được kiểm bằng mắt:",
+  "options": [
+   "only if a leak is reported",
+   "before the system thaws",
+   "only after a full thaw",
+   "at the next turnaround"
+  ],
+  "options_vi": [
+   "chỉ khi có báo rò",
+   "trước khi hệ tan băng",
+   "chỉ sau khi tan hết",
+   "ở đợt dừng máy tới"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "7.5.8.",
+  "ref": "API RP 574-2024 7.5.8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q107",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "frz",
+  "diff": 1,
+  "stem": "Tailpipes on relief valves that discharge to atmosphere should always have:",
+  "stem_vi": "Ống xả van an toàn ra khí quyển phải luôn có:",
+  "options": [
+   "a closed block valve",
+   "an upward-facing rain cap with a weep hole",
+   "adequate drainage or heat tracing",
+   "a rupture disk at the outlet"
+  ],
+  "options_vi": [
+   "van chặn đóng",
+   "nắp che mưa hướng lên có lỗ thoát",
+   "thoát nước tốt hoặc sấy nhiệt",
+   "đĩa nổ ở đầu ra"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "7.5.8.",
+  "ref": "API RP 574-2024 7.5.8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q108",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 1,
+  "stem": "Chalking on FRP piping is an early sign of:",
+  "stem_vi": "Phấn hoá trên ống FRP là dấu hiệu sớm của:",
+  "options": [
+   "HCl permeation",
+   "erosion",
+   "creep",
+   "UV attack"
+  ],
+  "options_vi": [
+   "HCl permeation",
+   "erosion",
+   "creep",
+   "UV attack"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "7.5.9.",
+  "ref": "API RP 574-2024 7.5.9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q109",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 2,
+  "stem": "Per Table 3, \"star craze\" on FRP piping is caused by:",
+  "stem_vi": "Theo Table 3, nứt hình sao trên FRP do:",
+  "options": [
+   "sharp impact to the external surface",
+   "permeation of service fluid",
+   "incomplete resin fill",
+   "excessive bolt torque at the flanged joints"
+  ],
+  "options_vi": [
+   "va đập mạnh mặt ngoài",
+   "chất lỏng thấm vào lớp",
+   "nhựa điền không đầy",
+   "xiết bu lông quá mức ở các mối bích"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Table 3.",
+  "ref": "API RP 574-2024 Table 3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q110",
+  "lesson": "M10.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 2,
+  "stem": "Per Table 3, blisters in FRP laminate are common in which service?",
+  "stem_vi": "Theo Table 3, phồng rộp lớp FRP hay gặp trong dịch vụ nào?",
+  "options": [
+   "fresh water",
+   "hydrochloric acid",
+   "nitrogen gas",
+   "caustic soda"
+  ],
+  "options_vi": [
+   "fresh water",
+   "hydrochloric acid",
+   "nitrogen gas",
+   "caustic soda"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 3.",
+  "ref": "API RP 574-2024 Table 3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q111",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "freq",
+  "diff": 1,
+  "stem": "For uniform corrosion, a common way to set the next inspection interval is:",
+  "stem_vi": "Với ăn mòn đều, cách đặt chu kỳ kiểm tiếp theo phổ biến là:",
+  "options": [
+   "one-quarter of the original design life",
+   "a fixed 10 years regardless of rate",
+   "half of the calculated remaining life",
+   "the full remaining life"
+  ],
+  "options_vi": [
+   "một phần tư tuổi thọ thiết kế ban đầu",
+   "cố định 10 năm bất kể tốc độ",
+   "một nửa tuổi thọ còn lại tính được",
+   "toàn bộ tuổi thọ còn lại"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§8: chu kỳ theo nửa tuổi thọ còn lại (giới hạn tối đa theo API 570).",
+  "ref": "API RP 574-2024 §8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q112",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "freq",
+  "diff": 1,
+  "stem": "Which standard covers the methodology (not just the program) for quantitative RBI?",
+  "stem_vi": "Tiêu chuẩn nào nêu phương pháp (không chỉ chương trình) RBI định lượng?",
+  "options": [
+   "API RP 578",
+   "API RP 580",
+   "API RP 583",
+   "API RP 581"
+  ],
+  "options_vi": [
+   "API RP 578",
+   "API RP 580",
+   "API RP 583",
+   "API RP 581"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§8: API 580 là chương trình RBI, API 581 là phương pháp.",
+  "ref": "API RP 574-2024 §8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q113",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "freq",
+  "diff": 2,
+  "stem": "Thermal imaging performed on-stream can help find:",
+  "stem_vi": "Ảnh nhiệt khi đang vận hành giúp tìm:",
+  "options": [
+   "blocked flow, wet insulation and refractory damage",
+   "internal pitting depth to ±0.01 in.",
+   "weld hardness above 200 HB",
+   "the exact alloy grade of each fitting and flange"
+  ],
+  "options_vi": [
+   "tắc dòng, bảo ôn ướt và hỏng chịu lửa",
+   "chiều sâu rỗ bên trong ±0,01 in.",
+   "độ cứng mối hàn trên 200 HB",
+   "mác hợp kim chính xác của từng phụ kiện và bích"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§8: ảnh nhiệt khi chạy cho tắc dòng, bảo ôn ướt, chịu lửa, sấy hơi.",
+  "ref": "API RP 574-2024 §8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q114",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "freq",
+  "diff": 1,
+  "stem": "During a shutdown external inspection, which condition is worth recording for later CUI follow-up?",
+  "stem_vi": "Khi kiểm ngoài lúc dừng máy, điều gì nên ghi lại để theo dõi CUI?",
+  "options": [
+   "color of the jacketing paint",
+   "areas of wet insulation",
+   "the number of bolts per flange",
+   "ambient wind speed"
+  ],
+  "options_vi": [
+   "màu sơn vỏ bọc",
+   "vùng bảo ôn bị ướt",
+   "số bu lông mỗi bích",
+   "tốc độ gió"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§8: ghi lại chỗ bảo ôn ướt.",
+  "ref": "API RP 574-2024 §8",
+  "verify": false
+ },
+ {
+  "id": "M10-Q115",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 1,
+  "stem": "Why is hammer testing of piping under pressure hazardous?",
+  "stem_vi": "Vì sao gõ búa ống đang có áp là nguy hiểm?",
+  "options": [
+   "it removes the mill scale needed as couplant for UT readings",
+   "it invalidates the hydrotest record",
+   "a thin or brittle wall may rupture and release contents",
+   "the hammer may magnetize the pipe"
+  ],
+  "options_vi": [
+   "làm bong vảy cán cần cho tiếp âm khi đo UT",
+   "làm mất hiệu lực hồ sơ thử áp",
+   "thành mỏng hoặc giòn có thể vỡ, xì môi chất",
+   "búa có thể nhiễm từ ống"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9: thử búa ống có áp có thể gây mất chứa.",
+  "ref": "API RP 574-2024 §9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q116",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 2,
+  "stem": "Before scraping deposits off a pipe that is in service, the inspector should:",
+  "stem_vi": "Trước khi cạo cặn trên ống đang chạy, người kiểm nên:",
+  "options": [
+   "apply a soap solution to the area",
+   "remove all nearby supports",
+   "raise the operating pressure briefly to dislodge the deposit",
+   "check the wall by UT or RT and have a response plan"
+  ],
+  "options_vi": [
+   "bôi dung dịch xà phòng",
+   "tháo các giá đỡ gần đó",
+   "tăng áp vận hành chốc lát để đánh bật cặn",
+   "đo thành bằng UT/RT và có kế hoạch ứng cứu"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§9: cặn có thể đang bịt lỗ thủng; đo trước, có kế hoạch ứng cứu.",
+  "ref": "API RP 574-2024 §9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q117",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 2,
+  "stem": "Where cracking is suspected, which cleaning method should be avoided before PT or MT?",
+  "stem_vi": "Khi nghi nứt, cách làm sạch nào nên tránh trước PT/MT?",
+  "options": [
+   "power wire brushing or grinding that can smear the surface",
+   "low-pressure water washing",
+   "hand brushing with a brush of a compatible material",
+   "solvent wiping"
+  ],
+  "options_vi": [
+   "bàn chải quay hoặc mài làm nhoè bề mặt",
+   "rửa nước áp thấp",
+   "chải tay bằng bàn chải vật liệu tương thích",
+   "lau dung môi"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§9: bàn chải quay có thể bịt miệng nứt; cần tẩm thực nếu đã mài.",
+  "ref": "API RP 574-2024 §9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q118",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 1,
+  "stem": "Which API publication covers safe entry and work in confined spaces with inert atmospheres?",
+  "stem_vi": "Ấn phẩm API nào về vào không gian kín có khí trơ?",
+  "options": [
+   "API 751",
+   "API 2217A",
+   "API 2001",
+   "API 2201"
+  ],
+  "options_vi": [
+   "API 751",
+   "API 2217A",
+   "API 2001",
+   "API 2201"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§9: API 2217A.",
+  "ref": "API RP 574-2024 §9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q119",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "safe",
+  "diff": 2,
+  "stem": "When investigating a leak, RP 574 advises the inspector to:",
+  "stem_vi": "Khi điều tra một điểm rò, RP 574 khuyên người kiểm:",
+  "options": [
+   "wait until the next turnaround",
+   "state the cause immediately to save time for the operations team",
+   "hold a safety meeting and set a hot zone before approaching",
+   "tighten all nearby bolts first"
+  ],
+  "options_vi": [
+   "chờ tới đợt dừng máy",
+   "kết luận nguyên nhân ngay để tiết kiệm thời gian cho vận hành",
+   "họp an toàn, lập vùng nguy hiểm trước khi tiếp cận",
+   "xiết hết bu lông gần đó trước"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§9: họp an toàn, hot zone, khử nhiễm, không vội đoán nguyên nhân.",
+  "ref": "API RP 574-2024 §9",
+  "verify": false
+ },
+ {
+  "id": "M10-Q120",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 2,
+  "stem": "Tightening flange bolts on a leaking flange while in service is risky mainly because:",
+  "stem_vi": "Xiết bu lông bích đang rò khi vận hành rủi ro chủ yếu vì:",
+  "options": [
+   "the flange pressure rating automatically drops by one class",
+   "bolts expand and lock permanently",
+   "it always voids the gasket warranty",
+   "corroded bolts may fail and the leak may suddenly grow"
+  ],
+  "options_vi": [
+   "định mức áp của bích tự động giảm một cấp",
+   "bu lông giãn và kẹt vĩnh viễn",
+   "luôn mất bảo hành gioăng",
+   "bu lông ăn mòn có thể đứt, rò lớn đột ngột"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.1: xiết bích có áp có rủi ro; thay bu lông bị ăn mòn do rò.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q121",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 1,
+  "stem": "Spring hanger load readings should be recorded:",
+  "stem_vi": "Số đọc giá treo lò xo nên ghi khi:",
+  "options": [
+   "in both hot (operating) and cold positions",
+   "only at installation",
+   "only after a hydrotest",
+   "only when the pipe is cold"
+  ],
+  "options_vi": [
+   "cả trạng thái nóng (vận hành) và nguội",
+   "chỉ lúc lắp đặt",
+   "chỉ sau thử thuỷ lực",
+   "chỉ khi ống nguội"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.1: so vị trí nóng và nguội với thiết kế.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q122",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 2,
+  "stem": "Guided wave testing (GWT) is typically used as:",
+  "stem_vi": "Kiểm sóng dẫn (GWT) thường dùng làm:",
+  "options": [
+   "a crack-sizing method for welds",
+   "a screening tool covering roughly 30 m each side of the collar",
+   "a replacement for all CML readings",
+   "a precise wall-thickness measurement method at each CML"
+  ],
+  "options_vi": [
+   "phương pháp định cỡ nứt mối hàn",
+   "công cụ sàng lọc, ~30 m mỗi phía vòng đầu dò",
+   "thay thế mọi điểm đo CML",
+   "phương pháp đo chiều dày chính xác tại mỗi CML"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.1: GWT sàng lọc, cần xác nhận bằng phương pháp khác.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q123",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 2,
+  "stem": "EMAT for pipe-support contact points can be used:",
+  "stem_vi": "EMAT tại điểm tiếp xúc giá đỡ có thể dùng:",
+  "options": [
+   "only offline, for NPS 1/2 to NPS 2 small-bore lines",
+   "only after lifting the pipe",
+   "on-stream, for about NPS 4 to NPS 24",
+   "only on stainless steel"
+  ],
+  "options_vi": [
+   "chỉ khi dừng, cho ống nhánh nhỏ NPS 1/2 tới NPS 2",
+   "chỉ sau khi nâng ống",
+   "khi đang chạy, khoảng NPS 4 tới NPS 24",
+   "chỉ trên inox"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.1: EMAT dùng sóng Lamb chu vi, đang chạy.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q124",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 3,
+  "stem": "With the Creeping Head technique, wall loss is reported in bands of:",
+  "stem_vi": "Kỹ thuật Creeping Head báo hao hụt thành theo các dải:",
+  "options": [
+   "< 15 %, 15–30 %, > 30 %",
+   "< 5 %, 5–20 %, > 20 %",
+   "< 25 %, 25–50 %, > 50 %",
+   "< 10 %, 10–40 %, > 40 %"
+  ],
+  "options_vi": [
+   "< 15 %, 15–30 %, > 30 %",
+   "< 5 %, 5–20 %, > 20 %",
+   "< 25 %, 25–50 %, > 50 %",
+   "< 10 %, 10–40 %, > 40 %"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.1: Creeping Head ≤ 1 m, dải < 10 / 10–40 / > 40 %.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q125",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ext",
+  "diff": 2,
+  "stem": "A hot spot on refractory-lined piping found by glowing or paint discoloration should be:",
+  "stem_vi": "Điểm nóng trên ống lót chịu lửa (đỏ, đổi màu sơn) nên được:",
+  "options": [
+   "measured for OD temperature and monitored against creep limits",
+   "ignored if no leak exists",
+   "painted over with high-temperature paint and left in service",
+   "quenched with water immediately"
+  ],
+  "options_vi": [
+   "đo nhiệt độ mặt ngoài và theo dõi với giới hạn rão",
+   "bỏ qua nếu không rò",
+   "sơn phủ sơn chịu nhiệt rồi để chạy tiếp",
+   "tưới nước làm nguội ngay"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.1/10.3: đo OD (≥ 800 °F cần chú ý), phồng không vượt mức rão.",
+  "ref": "API RP 574-2024 10.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q126",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "int",
+  "diff": 1,
+  "stem": "Cracks in austenitic stainless steel piping examined by PT should use penetrant materials that are:",
+  "stem_vi": "PT trên ống inox austenit phải dùng vật liệu thẩm thấu:",
+  "options": [
+   "water-based only",
+   "low in chlorides (halogens)",
+   "fluorescent only",
+   "high in sulfur"
+  ],
+  "options_vi": [
+   "chỉ gốc nước",
+   "ít clorua (halogen)",
+   "chỉ huỳnh quang",
+   "nhiều lưu huỳnh"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.2: PT ít clorua để tránh SCC.",
+  "ref": "API RP 574-2024 10.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q127",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "int",
+  "diff": 1,
+  "stem": "Gasket seating faces of flanges can be checked for flatness/warping using:",
+  "stem_vi": "Mặt tựa gioăng của bích kiểm độ phẳng bằng:",
+  "options": [
+   "a borescope",
+   "an Ohm meter",
+   "a straightedge",
+   "a hardness tester"
+  ],
+  "options_vi": [
+   "a borescope",
+   "an Ohm meter",
+   "a straightedge",
+   "a hardness tester"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.2: dùng thước thẳng.",
+  "ref": "API RP 574-2024 10.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q128",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "int",
+  "diff": 1,
+  "stem": "Inspection and testing of valves is addressed by:",
+  "stem_vi": "Kiểm tra và thử van được nêu trong:",
+  "options": [
+   "API 2217A and API 2001",
+   "API 571 and API 584",
+   "API 579-1 and API 580",
+   "API 598 and API 621"
+  ],
+  "options_vi": [
+   "API 2217A and API 2001",
+   "API 571 and API 584",
+   "API 579-1 and API 580",
+   "API 598 and API 621"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.2: API 598 (thử), API 621 (sửa chữa van).",
+  "ref": "API RP 574-2024 10.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q129",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "int",
+  "diff": 2,
+  "stem": "On a gate valve, wall thickness affected by flow turbulence is best measured:",
+  "stem_vi": "Trên van cổng, chiều dày bị dòng xoáy ảnh hưởng nên đo:",
+  "options": [
+   "between the seats",
+   "on the bonnet bolts",
+   "at the handwheel",
+   "on the gland follower"
+  ],
+  "options_vi": [
+   "giữa hai đế van",
+   "trên bu lông nắp",
+   "tại tay quay",
+   "trên ống ép túp"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.2: van cổng đo giữa hai đế.",
+  "ref": "API RP 574-2024 10.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q130",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 2,
+  "stem": "Running a nut along the full stud length during flange inspection checks for:",
+  "stem_vi": "Vặn đai ốc dọc thân bu lông khi kiểm bích nhằm phát hiện:",
+  "options": [
+   "hydrogen blistering",
+   "stud stretch (yielding)",
+   "galvanic corrosion of the gasket",
+   "incorrect thread pitch from the factory"
+  ],
+  "options_vi": [
+   "phồng hydro",
+   "bu lông bị giãn (chảy)",
+   "ăn mòn điện hoá gioăng",
+   "sai bước ren nhà máy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.3: vặn đai ốc kiểm giãn bu lông.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q131",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 1,
+  "stem": "Gasket type and material identification follows the color code in:",
+  "stem_vi": "Nhận dạng gioăng theo mã màu trong:",
+  "options": [
+   "ASME B31.3",
+   "ASME B16.34",
+   "ASME B16.20",
+   "ASME B16.5"
+  ],
+  "options_vi": [
+   "ASME B31.3",
+   "ASME B16.34",
+   "ASME B16.20",
+   "ASME B16.5"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.3: B16.20 mã màu gioăng xoắn.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q132",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 1,
+  "stem": "A threaded connection found leaking while under pressure should:",
+  "stem_vi": "Mối ren đang rò khi có áp thì:",
+  "options": [
+   "be tightened immediately",
+   "be wrapped with tape and left",
+   "be seal-welded while in service without a procedure",
+   "not be tightened while under pressure"
+  ],
+  "options_vi": [
+   "xiết ngay",
+   "quấn băng rồi để đó",
+   "hàn kín khi đang chạy mà không có quy trình",
+   "không được xiết khi còn áp"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.3: không xiết ren khi có áp.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q133",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 3,
+  "stem": "Small-bore piping vibration is usually of concern in the frequency range of about:",
+  "stem_vi": "Rung ống nhánh nhỏ thường đáng lo trong dải tần khoảng:",
+  "options": [
+   "60–1000 rpm",
+   "5000–20 000 rpm",
+   "above 50 000 rpm",
+   "1–10 rpm"
+  ],
+  "options_vi": [
+   "60–1000 rpm",
+   "5000–20 000 rpm",
+   "above 50 000 rpm",
+   "1–10 rpm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.3: SBP 60–1000 rpm; biện pháp: backweld, gân hai mặt, đỡ van.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q134",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 2,
+  "stem": "Gussets used to stiffen a small-bore connection should be placed:",
+  "stem_vi": "Gân tăng cứng nhánh nhỏ nên đặt:",
+  "options": [
+   "in one plane only",
+   "in two planes",
+   "only on the pipe bottom",
+   "only on the valve handwheel"
+  ],
+  "options_vi": [
+   "chỉ một mặt phẳng",
+   "theo hai mặt phẳng",
+   "chỉ đáy ống",
+   "chỉ trên tay quay van"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.3: gân hai mặt.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q135",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 2,
+  "stem": "Hoses are periodically pressure tested to about:",
+  "stem_vi": "Ống mềm được thử áp định kỳ khoảng:",
+  "options": [
+   "3 × MAWP",
+   "the burst pressure",
+   "1.5 × MAWP",
+   "1.1 × MAWP"
+  ],
+  "options_vi": [
+   "3 × MAWP",
+   "the burst pressure",
+   "1.5 × MAWP",
+   "1.1 × MAWP"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.3: ống mềm thử 1,5 × MAWP, kiểm kink, thông mạch.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q136",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 2,
+  "stem": "Clamps used for temporary leak sealing are discussed in:",
+  "stem_vi": "Kẹp bịt rò tạm thời nêu trong:",
+  "options": [
+   "API 579-1 Part 9",
+   "ASME PCC-1 Appendix A",
+   "ASME PCC-2 Article 501",
+   "ASME PCC-2 Article 306"
+  ],
+  "options_vi": [
+   "API 579-1 Part 9",
+   "ASME PCC-1 Appendix A",
+   "ASME PCC-2 Article 501",
+   "ASME PCC-2 Article 306"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.3: PCC-2 Art. 306 (kẹp cơ khí).",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q137",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "comp",
+  "diff": 2,
+  "stem": "Graphitization of carbon steel welds should be considered at long-term temperatures of about:",
+  "stem_vi": "Graphit hoá mối hàn thép cacbon cần xét khi vận hành lâu ở khoảng:",
+  "options": [
+   "800 °F (427 °C) and above",
+   "1500 °F (816 °C) and above",
+   "below 32 °F (0 °C)",
+   "400 °F (204 °C) and above"
+  ],
+  "options_vi": [
+   "800 °F (427 °C) and above",
+   "1500 °F (816 °C) and above",
+   "below 32 °F (0 °C)",
+   "400 °F (204 °C) and above"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.3: ≥ 800 °F.",
+  "ref": "API RP 574-2024 10.3",
+  "verify": false
+ },
+ {
+  "id": "M10-Q138",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 3,
+  "stem": "Per RP 574 Table 4, the suggested extent of CUI follow-up NDE at damaged insulation for a Class 1 system is about:",
+  "stem_vi": "Theo Table 4, mức NDE theo dõi CUI ở chỗ bảo ôn hỏng cho Class 1 khoảng:",
+  "options": [
+   "33 %",
+   "75 %",
+   "25 %",
+   "50 %"
+  ],
+  "options_vi": [
+   "33 %",
+   "75 %",
+   "25 %",
+   "50 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Table 4: Class 1 75/50, Class 2 50/33, Class 3 25/10 %.",
+  "ref": "API RP 574-2024 Table 4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q139",
+  "lesson": "M10.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 3,
+  "stem": "Per RP 574 Table 4, for Class 3 the suggested NDE at suspect areas within the susceptible temperature range is about:",
+  "stem_vi": "Theo Table 4, Class 3 NDE tại vùng nghi ngờ trong dải nhiệt độ dễ CUI khoảng:",
+  "options": [
+   "50 %",
+   "33 %",
+   "10 %",
+   "25 %"
+  ],
+  "options_vi": [
+   "50 %",
+   "33 %",
+   "10 %",
+   "25 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Table 4: Class 3 25 % (bảo ôn hỏng) / 10 %.",
+  "ref": "API RP 574-2024 Table 4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q140",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "When measuring through paint with a UT gauge, which mode removes the coating thickness from the reading?",
+  "stem_vi": "Đo UT qua lớp sơn, chế độ nào loại bỏ chiều dày sơn?",
+  "options": [
+   "through-transmission mode",
+   "interface-pulse (IP) mode",
+   "pulse-echo with delay line off",
+   "echo-to-echo mode"
+  ],
+  "options_vi": [
+   "chế độ truyền qua",
+   "chế độ xung giao diện (IP)",
+   "xung–vọng tắt đường trễ",
+   "chế độ echo–echo"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.4: echo–echo bỏ lớp sơn; IP tốt cho ăn mòn mặt trong.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q141",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "A limitation of echo-to-echo mode on corroded surfaces is that:",
+  "stem_vi": "Hạn chế của echo–echo trên bề mặt ăn mòn:",
+  "options": [
+   "it may show 0.000 or no reading when only one back-wall echo returns",
+   "it requires a water-cooled probe",
+   "it always reads twice the true thickness on any surface",
+   "it cannot be used above 0.100 in."
+  ],
+  "options_vi": [
+   "có thể hiện 0.000 khi chỉ có một tiếng vọng đáy",
+   "cần đầu dò làm mát nước",
+   "luôn đọc gấp đôi chiều dày thật trên mọi bề mặt",
+   "không dùng được trên 0,100 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.4.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q142",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "Doubling in UT thickness measurement means the gauge displays a value that is:",
+  "stem_vi": "Doubling khi đo UT nghĩa là máy hiển thị giá trị:",
+  "options": [
+   "the coating thickness only",
+   "about twice the actual thickness",
+   "about half the actual thickness",
+   "zero"
+  ],
+  "options_vi": [
+   "chỉ chiều dày lớp sơn",
+   "khoảng gấp đôi chiều dày thật",
+   "khoảng một nửa chiều dày thật",
+   "bằng không"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§3.1.19: dựa vào tiếng vọng đáy thứ hai.",
+  "ref": "API RP 574-2024 §3.1.19",
+  "verify": false
+ },
+ {
+  "id": "M10-Q143",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Doubling is most likely when measuring wall thickness of about:",
+  "stem_vi": "Doubling dễ xảy ra nhất khi đo thành khoảng:",
+  "options": [
+   "exactly 0.500 in. (12.7 mm)",
+   "above 1.0 in. (25 mm)",
+   "below 0.100 in. (2.5 mm)",
+   "only on cast iron"
+  ],
+  "options_vi": [
+   "đúng 0,500 in.",
+   "trên 1,0 in. (25 mm)",
+   "dưới 0,100 in. (2,5 mm)",
+   "chỉ trên gang"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.4.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q144",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Per RP 574, the minimum thickness a probe can reliably measure is taken as:",
+  "stem_vi": "Theo RP 574, chiều dày nhỏ nhất đầu dò đo tin cậy được lấy bằng:",
+  "options": [
+   "2 × the probe diameter",
+   "the probe frequency in MHz divided by 10, in inches",
+   "0.5 × the doubling thickness",
+   "1.5 × the thickness at which doubling starts"
+  ],
+  "options_vi": [
+   "2 × đường kính đầu dò",
+   "tần số đầu dò (MHz) chia 10, tính bằng inch",
+   "0,5 × chiều dày doubling",
+   "1,5 × chiều dày bắt đầu doubling"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.4.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q145",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "A lamination in the pipe wall will typically cause a UT gauge reading that is:",
+  "stem_vi": "Tách lớp trong thành ống thường cho số đo UT:",
+  "options": [
+   "thinner than the actual wall",
+   "thicker than the actual wall",
+   "always zero",
+   "equal to the nominal thickness"
+  ],
+  "options_vi": [
+   "mỏng hơn thành thật",
+   "dày hơn thành thật",
+   "luôn bằng không",
+   "bằng chiều dày danh định"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.4: dùng A-scan phân biệt tách lớp và ăn mòn.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q146",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "When scanning for thinning with a dual-element probe, the scan speed should not exceed about:",
+  "stem_vi": "Khi quét tìm mỏng bằng đầu dò hai biến tử, tốc độ quét không quá khoảng:",
+  "options": [
+   "1 in./min with 50 % overlap",
+   "6 in./s with at least 10 % overlap",
+   "24 in./s with no overlap",
+   "12 in./s with 5 % overlap"
+  ],
+  "options_vi": [
+   "1 in./phút chồng 50 %",
+   "6 in./s với chồng lấn ≥ 10 %",
+   "24 in./s không chồng",
+   "12 in./s chồng 5 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.4.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q147",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "As metal temperature rises above ambient, the as-measured UT thickness:",
+  "stem_vi": "Khi nhiệt độ kim loại tăng trên môi trường, chiều dày UT đo được:",
+  "options": [
+   "increases by about 10 % per 100 °F",
+   "is unaffected",
+   "increases by about 1 % per 100 °F",
+   "decreases by about 1 % per 100 °F"
+  ],
+  "options_vi": [
+   "tăng khoảng 10 % mỗi 100 °F",
+   "không đổi",
+   "tăng khoảng 1 % mỗi 100 °F",
+   "giảm khoảng 1 % mỗi 100 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.4: vận tốc giảm nên số đo tăng 1 %/100 °F.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q148",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A UT gauge calibrated at 70 °F reads 0.520 in. on a pipe at 470 °F. Using the RP 574 rule of thumb, the corrected thickness is about:",
+  "stem_vi": "Máy UT hiệu chuẩn ở 70 °F đọc 0.520 in. trên ống 470 °F. Theo quy tắc RP 574, chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.510 in.",
+   "0.541 in.",
+   "0.520 in.",
+   "0.500 in."
+  ],
+  "options_vi": [
+   "0.510 in.",
+   "0.541 in.",
+   "0.520 in.",
+   "0.500 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.4: số đo tăng 4 % ⇒ t = 0.520/1.04 = 0.500 in.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q149",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A UT gauge calibrated at 70 °F reads 0.618 in. on a pipe at 370 °F. Using the RP 574 rule of thumb, the corrected thickness is about:",
+  "stem_vi": "Máy UT hiệu chuẩn ở 70 °F đọc 0.618 in. trên ống 370 °F. Theo quy tắc RP 574, chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.600 in.",
+   "0.618 in.",
+   "0.609 in.",
+   "0.637 in."
+  ],
+  "options_vi": [
+   "0.600 in.",
+   "0.618 in.",
+   "0.609 in.",
+   "0.637 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.4: số đo tăng 3 % ⇒ t = 0.618/1.03 = 0.600 in.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q150",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A UT gauge calibrated at 70 °F reads 0.315 in. on a pipe at 570 °F. Using the RP 574 rule of thumb, the corrected thickness is about:",
+  "stem_vi": "Máy UT hiệu chuẩn ở 70 °F đọc 0.315 in. trên ống 570 °F. Theo quy tắc RP 574, chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.315 in.",
+   "0.300 in.",
+   "0.331 in.",
+   "0.307 in."
+  ],
+  "options_vi": [
+   "0.315 in.",
+   "0.300 in.",
+   "0.331 in.",
+   "0.307 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.4: số đo tăng 5 % ⇒ t = 0.315/1.05 = 0.300 in.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q151",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "A dual-element probe used at high temperature should be allowed to cool between readings until:",
+  "stem_vi": "Đầu dò hai biến tử dùng ở nhiệt độ cao nên để nguội giữa các lần đo tới khi:",
+  "options": [
+   "the gauge shows 0.000",
+   "it reaches 0 °F",
+   "it can be comfortably held in the bare hand",
+   "the couplant boils off"
+  ],
+  "options_vi": [
+   "máy hiện 0.000",
+   "về 0 °F",
+   "cầm tay trần thoải mái được",
+   "chất tiếp âm bay hơi hết"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.4.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q152",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rt",
+  "diff": 3,
+  "stem": "Radiography for profile thickness can penetrate up to about how many times the wall thickness of the pipe?",
+  "stem_vi": "Chụp RT profile xuyên được khoảng bao nhiêu lần chiều dày thành?",
+  "options": [
+   "about 1 time",
+   "about 20 times",
+   "about 10 times",
+   "about 4 times"
+  ],
+  "options_vi": [
+   "about 1 time",
+   "about 20 times",
+   "about 10 times",
+   "about 4 times"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.4: RT xuyên ~4 lần chiều dày.",
+  "ref": "API RP 574-2024 10.4",
+  "verify": false
+ },
+ {
+  "id": "M10-Q153",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 1,
+  "stem": "The Barlow formula used in RP 574 is t = PD/2SE, where D is the pipe:",
+  "stem_vi": "Công thức Barlow trong RP 574 t = PD/2SE, D là:",
+  "options": [
+   "outside diameter",
+   "nominal pipe size number",
+   "inside diameter",
+   "mean diameter"
+  ],
+  "options_vi": [
+   "outside diameter",
+   "nominal pipe size number",
+   "inside diameter",
+   "mean diameter"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.5: Barlow dùng OD.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q154",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "Special design consideration is required by B31.3 when the pressure design thickness t is at least:",
+  "stem_vi": "B31.3 yêu cầu xem xét đặc biệt khi t thiết kế áp ≥:",
+  "options": [
+   "D/20, or P/SE above 0.25",
+   "D/6, or when P/SE exceeds 0.385",
+   "D/12, or P/SE above 0.5",
+   "D/3, or P/SE above 0.1"
+  ],
+  "options_vi": [
+   "D/20, hoặc P/SE trên 0,25",
+   "D/6, hoặc khi P/SE vượt 0,385",
+   "D/12, hoặc P/SE trên 0,5",
+   "D/3, hoặc P/SE trên 0,1"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.5.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q155",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 1,
+  "stem": "The required thickness (tmin) of a pipe for retirement purposes is:",
+  "stem_vi": "Chiều dày tối thiểu yêu cầu (tmin) để loại bỏ là:",
+  "options": [
+   "nominal thickness minus mill tolerance only",
+   "always 50 % of nominal",
+   "the greater of pressure design and structural minimum thickness",
+   "the smaller of the pressure design and the structural minimum thickness"
+  ],
+  "options_vi": [
+   "danh định trừ dung sai nhà máy",
+   "luôn 50 % danh định",
+   "lớn hơn giữa chiều dày chịu áp và kết cấu tối thiểu",
+   "nhỏ hơn giữa chiều dày chịu áp và chiều dày kết cấu tối thiểu"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.5.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q156",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "An alert thickness, when used, is:",
+  "stem_vi": "Chiều dày cảnh báo (alert), nếu dùng, là:",
+  "options": [
+   "the thickness at which pipe must be replaced immediately",
+   "equal to nominal minus CA",
+   "less than tmin and allows continued service",
+   "greater than tmin and triggers an engineering review"
+  ],
+  "options_vi": [
+   "chiều dày phải thay ngay",
+   "bằng danh định trừ CA",
+   "nhỏ hơn tmin, cho chạy tiếp",
+   "lớn hơn tmin, kích hoạt đánh giá kỹ thuật"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.5.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q157",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "Using the Barlow formula, find t for P = 600 psig, OD = 14.0 in., S = 20000 psi, E = 1.0.",
+  "stem_vi": "Dùng Barlow, tính t với P = 600 psig, OD = 14.0 in., S = 20000 psi, E = 1.0.",
+  "options": [
+   "0.210 in.",
+   "0.241 in.",
+   "0.105 in.",
+   "0.420 in."
+  ],
+  "options_vi": [
+   "0.210 in.",
+   "0.241 in.",
+   "0.105 in.",
+   "0.420 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.5: t = PD/2SE = 600×14.0/(2×20000×1.0) = 0.210 in.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q158",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "Using the Barlow formula, find t for P = 450 psig, OD = 8.625 in., S = 20000 psi, E = 0.85.",
+  "stem_vi": "Dùng Barlow, tính t với P = 450 psig, OD = 8.625 in., S = 20000 psi, E = 0.85.",
+  "options": [
+   "0.228 in.",
+   "0.114 in.",
+   "0.057 in.",
+   "0.082 in."
+  ],
+  "options_vi": [
+   "0.228 in.",
+   "0.114 in.",
+   "0.057 in.",
+   "0.082 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.5: t = PD/2SE = 450×8.625/(2×20000×0.85) = 0.114 in.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q159",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "Using the Barlow formula, find t for P = 1000 psig, OD = 6.625 in., S = 16700 psi, E = 1.0.",
+  "stem_vi": "Dùng Barlow, tính t với P = 1000 psig, OD = 6.625 in., S = 16700 psi, E = 1.0.",
+  "options": [
+   "0.099 in.",
+   "0.397 in.",
+   "0.198 in.",
+   "0.228 in."
+  ],
+  "options_vi": [
+   "0.099 in.",
+   "0.397 in.",
+   "0.198 in.",
+   "0.228 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.5: t = PD/2SE = 1000×6.625/(2×16700×1.0) = 0.198 in.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q160",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "For NPS 14 Class 300 carbon steel at 600 psig, the pressure design t is 0.208 in. and the Annex D structural minimum is 0.155 in. The tmin is:",
+  "stem_vi": "NPS 14 Class 300 thép cacbon 600 psig: t áp 0,208 in., kết cấu Annex D 0,155 in. Vậy tmin:",
+  "options": [
+   "0.363 in.",
+   "0.182 in.",
+   "0.155 in.",
+   "0.208 in."
+  ],
+  "options_vi": [
+   "0.363 in.",
+   "0.182 in.",
+   "0.155 in.",
+   "0.208 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Annex D: tmin = lớn hơn của hai giá trị.",
+  "ref": "API RP 574-2024 Annex D",
+  "verify": false
+ },
+ {
+  "id": "M10-Q161",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 2,
+  "stem": "For NPS 2 Class 150 carbon steel at 100 psig, the pressure t is 0.006 in. and the Annex D structural minimum is 0.050 in. The tmin is:",
+  "stem_vi": "NPS 2 Class 150, 100 psig: t áp 0,006 in., kết cấu 0,050 in. Vậy tmin:",
+  "options": [
+   "0.050 in.",
+   "0.028 in.",
+   "0.056 in.",
+   "0.006 in."
+  ],
+  "options_vi": [
+   "0.050 in.",
+   "0.028 in.",
+   "0.056 in.",
+   "0.006 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Annex D: kết cấu chi phối với ống nhỏ.",
+  "ref": "API RP 574-2024 Annex D",
+  "verify": false
+ },
+ {
+  "id": "M10-Q162",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "tmin",
+  "diff": 3,
+  "stem": "The Annex D structural minimum thickness tables do NOT apply to:",
+  "stem_vi": "Bảng chiều dày kết cấu tối thiểu Annex D KHÔNG áp dụng cho:",
+  "options": [
+   "carbon steel at 400 °F",
+   "piping on spring supports or above NPS 24",
+   "austenitic steel at 400 °F",
+   "NPS 2 Class 150 piping"
+  ],
+  "options_vi": [
+   "thép cacbon ở 400 °F",
+   "ống trên giá lò xo hoặc trên NPS 24",
+   "thép austenit ở 400 °F",
+   "ống NPS 2 Class 150"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex D: NPS ≤ 24, nhịp Table D.1, không cho giá lò xo.",
+  "ref": "API RP 574-2024 Annex D",
+  "verify": false
+ },
+ {
+  "id": "M10-Q163",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 3,
+  "stem": "For valve bodies, RP 574 uses t = 1.5PD/2SE because B16.34 wall thicknesses are based on:",
+  "stem_vi": "Thân van RP 574 dùng t = 1,5PD/2SE vì chiều dày B16.34 dựa trên:",
+  "options": [
+   "the flange bolt load only",
+   "the hydrotest pressure only",
+   "1.5 times a simple cylinder thickness at 7000 psi",
+   "twice the B31.3 straight-pipe pressure design formula"
+  ],
+  "options_vi": [
+   "chỉ tải bu lông bích",
+   "chỉ áp thử thuỷ lực",
+   "1,5 lần trụ đơn giản ở 7000 psi",
+   "gấp đôi công thức thiết kế áp ống thẳng B31.3"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.5: B16.34 1,5× (1,35 cho Class 4500) trụ ở 7000 psi.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q164",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Estimate the required valve body thickness using t = 1.5PD/2SE with P = 500 psig, D = 6.0 in., S = 20000 psi, E = 1.",
+  "stem_vi": "Ước tính chiều dày thân van t = 1,5PD/2SE với P = 500 psig, D = 6.0 in., S = 20000 psi, E = 1.",
+  "options": [
+   "0.101 in.",
+   "0.225 in.",
+   "0.075 in.",
+   "0.113 in."
+  ],
+  "options_vi": [
+   "0.101 in.",
+   "0.225 in.",
+   "0.075 in.",
+   "0.113 in."
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.5: t = 1,5×500×6.0/(2×20000) = 0.113 in.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q165",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "valve",
+  "diff": 2,
+  "stem": "Estimate the required valve body thickness using t = 1.5PD/2SE with P = 300 psig, D = 10.0 in., S = 17500 psi, E = 1.",
+  "stem_vi": "Ước tính chiều dày thân van t = 1,5PD/2SE với P = 300 psig, D = 10.0 in., S = 17500 psi, E = 1.",
+  "options": [
+   "0.129 in.",
+   "0.086 in.",
+   "0.116 in.",
+   "0.257 in."
+  ],
+  "options_vi": [
+   "0.129 in.",
+   "0.086 in.",
+   "0.116 in.",
+   "0.257 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.5: t = 1,5×300×10.0/(2×17500) = 0.129 in.",
+  "ref": "API RP 574-2024 10.5",
+  "verify": false
+ },
+ {
+  "id": "M10-Q166",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "other",
+  "diff": 1,
+  "stem": "Hammer testing in modern practice is considered largely obsolete but is still valid for:",
+  "stem_vi": "Thử búa nay gần như lỗi thời nhưng vẫn hợp lệ cho:",
+  "options": [
+   "alloy verification",
+   "checking bolts and loose parts",
+   "measuring wall thickness",
+   "sizing cracks"
+  ],
+  "options_vi": [
+   "xác minh hợp kim",
+   "kiểm bu lông và chi tiết lỏng",
+   "đo chiều dày thành",
+   "định cỡ nứt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.6.",
+  "ref": "API RP 574-2024 10.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q167",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "other",
+  "diff": 2,
+  "stem": "Tell-tale (sentinel) holes, a historical practice, are small pilot holes of about what diameter?",
+  "stem_vi": "Lỗ báo (sentinel), cách làm cũ, là lỗ mồi nhỏ đường kính khoảng:",
+  "options": [
+   "1/2 in. (12.7 mm)",
+   "1/32 in. (0.8 mm)",
+   "1/8 in. (3.2 mm)",
+   "1 in. (25 mm)"
+  ],
+  "options_vi": [
+   "1/2 in. (12.7 mm)",
+   "1/32 in. (0.8 mm)",
+   "1/8 in. (3.2 mm)",
+   "1 in. (25 mm)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.6.6: lỗ ~1/8 in. khoan theo mẫu và độ sâu quy định; đã bị bỏ, cần kế hoạch khi phát hiện rò.",
+  "ref": "API RP 574-2024 10.6.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q168",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "other",
+  "diff": 2,
+  "stem": "A key concern with piping designed with tell-tale holes is:",
+  "stem_vi": "Mối lo chính với ống có lỗ báo:",
+  "options": [
+   "they raise the MAWP",
+   "they make UT thickness readings impossible on the whole circuit for life",
+   "they always cause brittle fracture",
+   "holes can be plugged by paint or corrosion products, or leak unseen under insulation"
+  ],
+  "options_vi": [
+   "làm tăng MAWP",
+   "làm việc đo UT không thể thực hiện trên cả mạch suốt đời",
+   "luôn gây gãy giòn",
+   "lỗ có thể bị sơn/gỉ bịt, hoặc rò không thấy dưới bảo ôn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.6.6.",
+  "ref": "API RP 574-2024 10.6.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q169",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 1,
+  "stem": "New FRP piping should receive its first inspection within:",
+  "stem_vi": "Ống FRP mới nên được kiểm lần đầu trong:",
+  "options": [
+   "2 years",
+   "10 years",
+   "6 months",
+   "5 years"
+  ],
+  "options_vi": [
+   "2 years",
+   "10 years",
+   "6 months",
+   "5 years"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.7: kiểm lần đầu trong 2 năm.",
+  "ref": "API RP 574-2024 10.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q170",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 2,
+  "stem": "Why is a 1.5× pressure test alone not proof of FRP pipe integrity?",
+  "stem_vi": "Vì sao thử 1,5× áp không đủ chứng minh ống FRP còn tốt?",
+  "options": [
+   "the test always destroys the liner",
+   "pipe with about 85 % disbond has still passed",
+   "FRP cannot be pressure tested at all without damaging the resin",
+   "it is only valid above 300 °F"
+  ],
+  "options_vi": [
+   "thử luôn phá lớp lót",
+   "ống bong tới ~85 % vẫn đạt thử",
+   "FRP hoàn toàn không thử áp được mà không làm hỏng nhựa",
+   "chỉ hợp lệ trên 300 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "10.7: AE khi thử áp có ích hơn.",
+  "ref": "API RP 574-2024 10.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q171",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "frp",
+  "diff": 3,
+  "stem": "Barcol hardness of FRP laminates is measured per:",
+  "stem_vi": "Độ cứng Barcol của lớp FRP đo theo:",
+  "options": [
+   "ASTM A370",
+   "ASTM D2563",
+   "ASTM D2583",
+   "ASTM E10"
+  ],
+  "options_vi": [
+   "ASTM A370",
+   "ASTM D2563",
+   "ASTM D2583",
+   "ASTM E10"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "10.7: D2583 (Barcol); D2563 phân loại khuyết tật bằng mắt.",
+  "ref": "API RP 574-2024 10.7",
+  "verify": false
+ },
+ {
+  "id": "M10-Q172",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pmi",
+  "diff": 2,
+  "stem": "In HF alkylation service, PMI of carbon steel for residual elements is addressed by:",
+  "stem_vi": "Trong dịch vụ HF alkyl hoá, PMI nguyên tố dư của thép cacbon theo:",
+  "options": [
+   "API RP 2201",
+   "API RP 586",
+   "API RP 941",
+   "API RP 751"
+  ],
+  "options_vi": [
+   "API RP 2201",
+   "API RP 586",
+   "API RP 941",
+   "API RP 751"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "10.6: API 751 (HF, RE).",
+  "ref": "API RP 574-2024 10.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q173",
+  "lesson": "M10.6",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "htha",
+  "diff": 2,
+  "stem": "Advanced UT techniques for detecting HTHA (TOFD, PAUT, FMC) are discussed in:",
+  "stem_vi": "UT nâng cao tìm HTHA (TOFD, PAUT, FMC) nêu trong:",
+  "options": [
+   "API RP 941 and API RP 586",
+   "ASME PCC-1",
+   "API RP 2201 only",
+   "API RP 578 and API RP 751"
+  ],
+  "options_vi": [
+   "API RP 941 and API RP 586",
+   "ASME PCC-1",
+   "API RP 2201 only",
+   "API RP 578 and API RP 751"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "10.6.",
+  "ref": "API RP 574-2024 10.6",
+  "verify": false
+ },
+ {
+  "id": "M10-Q174",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 1,
+  "stem": "Rerating a piping system to a lower MAWP typically:",
+  "stem_vi": "Hạ định mức hệ ống xuống MAWP thấp hơn thường:",
+  "options": [
+   "increases tmin",
+   "reduces tmin and increases the remaining corrosion allowance",
+   "eliminates the need for any review of the relief valve set pressure",
+   "requires replacing all flanges"
+  ],
+  "options_vi": [
+   "tăng tmin",
+   "giảm tmin, tăng dư ăn mòn còn lại",
+   "không cần xem lại áp đặt van an toàn",
+   "phải thay mọi bích"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§12.1.",
+  "ref": "API RP 574-2024 §12.1",
+  "verify": false
+ },
+ {
+  "id": "M10-Q175",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 1,
+  "stem": "Assessment of corrosion damage beyond simple screening is performed per:",
+  "stem_vi": "Đánh giá ăn mòn vượt mức sàng lọc theo:",
+  "options": [
+   "ASME PCC-1",
+   "API RP 580",
+   "API 579-1/ASME FFS-1",
+   "API 2001"
+  ],
+  "options_vi": [
+   "ASME PCC-1",
+   "API RP 580",
+   "API 579-1/ASME FFS-1",
+   "API 2001"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§11: FFS theo API 579-1.",
+  "ref": "API RP 574-2024 §11",
+  "verify": false
+ },
+ {
+  "id": "M10-Q176",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "eval",
+  "diff": 1,
+  "stem": "If equipment found below tmin is currently shut down, the normal action is to:",
+  "stem_vi": "Nếu phát hiện dưới tmin khi thiết bị đang dừng, thông thường phải:",
+  "options": [
+   "increase the operating pressure",
+   "restart the unit and inspect again at the next planned turnaround",
+   "only update the drawing",
+   "repair or replace (or justify by FFS) before returning to service"
+  ],
+  "options_vi": [
+   "tăng áp vận hành",
+   "chạy lại và kiểm lại ở đợt dừng máy kế tiếp",
+   "chỉ cập nhật bản vẽ",
+   "sửa/thay (hoặc FFS chứng minh) trước khi chạy lại"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§11.",
+  "ref": "API RP 574-2024 §11",
+  "verify": false
+ },
+ {
+  "id": "M10-Q177",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "rep",
+  "diff": 1,
+  "stem": "Per RP 574, welding, cutting or grinding on a pipe that is not an alteration is considered:",
+  "stem_vi": "Theo RP 574, hàn, cắt, mài không phải cải tạo được coi là:",
+  "options": [
+   "a repair",
+   "routine maintenance with no records",
+   "an alteration",
+   "a rerating"
+  ],
+  "options_vi": [
+   "a repair",
+   "routine maintenance with no records",
+   "an alteration",
+   "a rerating"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§12.2.",
+  "ref": "API RP 574-2024 §12.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q178",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rep",
+  "diff": 1,
+  "stem": "Pits deeper than the corrosion allowance should be:",
+  "stem_vi": "Rỗ sâu hơn dư ăn mòn nên được:",
+  "options": [
+   "painted over",
+   "evaluated by API 579-1 or repaired",
+   "ignored if isolated",
+   "always cut out with the full spool"
+  ],
+  "options_vi": [
+   "sơn phủ lên",
+   "đánh giá theo API 579-1 hoặc sửa",
+   "bỏ qua nếu đơn lẻ",
+   "luôn cắt bỏ cả đoạn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§12.2.",
+  "ref": "API RP 574-2024 §12.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q179",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "rep",
+  "diff": 1,
+  "stem": "Before repair welding a crack, removal of the crack should be confirmed by:",
+  "stem_vi": "Trước khi hàn sửa vết nứt, phải xác nhận đã loại hết nứt bằng:",
+  "options": [
+   "visual only",
+   "hammer testing",
+   "MT or PT",
+   "hydrotest"
+  ],
+  "options_vi": [
+   "visual only",
+   "hammer testing",
+   "MT or PT",
+   "hydrotest"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§12.2: MT/PT xác nhận, kiểm sau lớp đầu.",
+  "ref": "API RP 574-2024 §12.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q180",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rep",
+  "diff": 2,
+  "stem": "An insert patch (flush patch) used as a repair should have a joint efficiency:",
+  "stem_vi": "Miếng vá chèn dùng sửa chữa phải có hiệu suất mối nối:",
+  "options": [
+   "no requirement",
+   "half that of the original",
+   "of at least 0.60 always",
+   "equal to or greater than the original joint"
+  ],
+  "options_vi": [
+   "không yêu cầu",
+   "bằng nửa mối gốc",
+   "luôn ≥ 0,60",
+   "bằng hoặc lớn hơn mối nối gốc"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§12.2.",
+  "ref": "API RP 574-2024 §12.2",
+  "verify": false
+ },
+ {
+  "id": "M10-Q181",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "A tightness (leak) test under PCC-2 Article 501 is limited to a pressure of not more than about:",
+  "stem_vi": "Thử kín theo PCC-2 Art. 501 giới hạn áp không quá khoảng:",
+  "options": [
+   "35 % of design pressure",
+   "150 % of MAWP",
+   "110 % of design pressure",
+   "the relief valve set pressure"
+  ],
+  "options_vi": [
+   "35 % áp thiết kế",
+   "150 % MAWP",
+   "110 % áp thiết kế",
+   "áp đặt van an toàn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§13.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q182",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "B31.3 Category D fluid service may be leak tested with the service fluid; Category D limits include design pressure not exceeding:",
+  "stem_vi": "Dịch vụ Category D có thể thử bằng chất vận hành; giới hạn áp thiết kế không quá:",
+  "options": [
+   "50 psi",
+   "150 psi (1035 kPa)",
+   "600 psi",
+   "300 psi"
+  ],
+  "options_vi": [
+   "50 psi",
+   "150 psi (1035 kPa)",
+   "600 psi",
+   "300 psi"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§13: Category D ≤ 150 psi, 366 °F.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q183",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Category D also limits design temperature to a maximum of:",
+  "stem_vi": "Category D cũng giới hạn nhiệt độ thiết kế tối đa:",
+  "options": [
+   "200 °F (93 °C)",
+   "650 °F (343 °C)",
+   "366 °F (186 °C)",
+   "500 °F (260 °C)"
+  ],
+  "options_vi": [
+   "200 °F (93 °C)",
+   "650 °F (343 °C)",
+   "366 °F (186 °C)",
+   "500 °F (260 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§13.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q184",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "Untreated water left in austenitic stainless steel piping after a hydrotest can cause MIC within about:",
+  "stem_vi": "Nước chưa xử lý để trong ống inox austenit sau thử thuỷ lực có thể gây MIC trong khoảng:",
+  "options": [
+   "24 hours",
+   "2 to 5 years",
+   "6 to 12 months",
+   "2 to 5 weeks"
+  ],
+  "options_vi": [
+   "24 hours",
+   "2 to 5 years",
+   "6 to 12 months",
+   "2 to 5 weeks"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§13: MIC 2–5 tuần.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q185",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 2,
+  "stem": "When steam is used as the test medium, the test pressure should not exceed:",
+  "stem_vi": "Khi thử bằng hơi, áp thử không vượt:",
+  "options": [
+   "the operating pressure",
+   "1.5 × design pressure",
+   "the hydrotest pressure",
+   "1.1 × design pressure"
+  ],
+  "options_vi": [
+   "the operating pressure",
+   "1.5 × design pressure",
+   "the hydrotest pressure",
+   "1.1 × design pressure"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§13: hơi ≤ áp vận hành.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q186",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "Compressed air should not be used as a pneumatic test medium where:",
+  "stem_vi": "Không dùng khí nén thử khí ở nơi:",
+  "options": [
+   "the test is short",
+   "flammable materials may be present",
+   "the pipe is carbon steel",
+   "the pipe is above grade"
+  ],
+  "options_vi": [
+   "thử ngắn",
+   "có thể có chất dễ cháy",
+   "ống là thép cacbon",
+   "ống nổi trên mặt đất"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§13: dùng khí trơ.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q187",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "pt",
+  "diff": 1,
+  "stem": "During hydrotesting, vents at high points are needed mainly to:",
+  "stem_vi": "Khi thử thuỷ lực, van xả khí ở điểm cao chủ yếu để:",
+  "options": [
+   "add corrosion inhibitor",
+   "reduce the test temperature",
+   "remove trapped air that stores energy",
+   "measure the water hardness during the test"
+  ],
+  "options_vi": [
+   "thêm chất ức chế",
+   "hạ nhiệt độ thử",
+   "xả khí kẹt chứa năng lượng",
+   "đo độ cứng nước trong khi thử"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§13.",
+  "ref": "API RP 574-2024 §13",
+  "verify": false
+ },
+ {
+  "id": "M10-Q188",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 2,
+  "stem": "Process safety management record requirements for piping in the US are set by:",
+  "stem_vi": "Yêu cầu hồ sơ quản lý an toàn quá trình ở Mỹ theo:",
+  "options": [
+   "DOT 49 CFR 192",
+   "OSHA 1926.501",
+   "EPA 40 CFR 60",
+   "OSHA 29 CFR 1910.119"
+  ],
+  "options_vi": [
+   "DOT 49 CFR 192",
+   "OSHA 1926.501",
+   "EPA 40 CFR 60",
+   "OSHA 29 CFR 1910.119"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§14.",
+  "ref": "API RP 574-2024 §14",
+  "verify": false
+ },
+ {
+  "id": "M10-Q189",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "rec",
+  "diff": 1,
+  "stem": "Inspection records should be reviewed:",
+  "stem_vi": "Hồ sơ kiểm tra nên được xem lại:",
+  "options": [
+   "promptly after the inspection and updated within weeks",
+   "only when a leak occurs",
+   "once every 10 years",
+   "only at the next turnaround, after all data are collected"
+  ],
+  "options_vi": [
+   "ngay sau kiểm và cập nhật trong vài tuần",
+   "chỉ khi có rò",
+   "mỗi 10 năm một lần",
+   "chỉ ở đợt dừng tới, sau khi gom đủ dữ liệu"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§14.",
+  "ref": "API RP 574-2024 §14",
+  "verify": false
+ },
+ {
+  "id": "M10-Q190",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 3,
+  "stem": "Per Annex C, localized corrosion data are usually best represented by a:",
+  "stem_vi": "Theo Annex C, dữ liệu ăn mòn cục bộ thường mô tả tốt nhất bằng phân bố:",
+  "options": [
+   "normal distribution",
+   "log-normal (wide) distribution",
+   "binomial distribution",
+   "uniform distribution"
+  ],
+  "options_vi": [
+   "chuẩn",
+   "log chuẩn (rộng)",
+   "nhị thức",
+   "đều"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Annex C: đều → chuẩn, cục bộ → log chuẩn.",
+  "ref": "API RP 574-2024 Annex C",
+  "verify": false
+ },
+ {
+  "id": "M10-Q191",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 3,
+  "stem": "Per Annex C, CMLs might be regrouped when the coefficient of variation exceeds about:",
+  "stem_vi": "Theo Annex C, có thể nhóm lại CML khi hệ số biến thiên vượt khoảng:",
+  "options": [
+   "50 %",
+   "90 %",
+   "10 %",
+   "1 %"
+  ],
+  "options_vi": [
+   "50 %",
+   "90 %",
+   "10 %",
+   "1 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Annex C.",
+  "ref": "API RP 574-2024 Annex C",
+  "verify": false
+ },
+ {
+  "id": "M10-Q192",
+  "lesson": "M10.7",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "stat",
+  "diff": 2,
+  "stem": "Regarding outlier thickness readings, Annex C advises:",
+  "stem_vi": "Về số đo ngoại lai, Annex C khuyên:",
+  "options": [
+   "replace them with the previous reading",
+   "average them with the nominal thickness of the component",
+   "always discard the lowest reading",
+   "do not discard them until the cause is understood"
+  ],
+  "options_vi": [
+   "thay bằng số đo lần trước",
+   "lấy trung bình với chiều dày danh định của chi tiết",
+   "luôn bỏ số thấp nhất",
+   "không loại bỏ khi chưa rõ nguyên nhân"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Annex C.",
+  "ref": "API RP 574-2024 Annex C",
+  "verify": false
+ }
+]
