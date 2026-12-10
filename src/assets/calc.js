@@ -368,6 +368,45 @@
     f.addEventListener('input', go); f.addEventListener('change', go); go();
   };
 
+  SIMS['rp571-calc'] = function (el) {
+    var env = [['ins', 'Có bảo ôn hoặc lớp chống cháy'], ['out', 'Ngoài trời, không bảo ôn'], ['soil', 'Chôn hoặc tiếp xúc đất'], ['amine', 'Dung dịch amin'], ['caus', 'Có xút (NaOH, KOH)'], ['cl', 'Nước có clorua'], ['hcl', 'Đỉnh tháp chưng cất, nước ngưng có HCl'], ['sw', 'Nước chua H2S, pH 4,5–7'], ['sul', 'Hydrocacbon chứa lưu huỳnh, không có H2'], ['stag', 'Nước đọng, dòng chậm'], ['blr', 'Nước nồi hơi, nước ngưng'], ['vel', 'Vận tốc cao, có hạt, đổi hướng dòng'], ['vib', 'Rung, búa nước, nhánh nhỏ gần máy quay'], ['dis', 'Nối hai kim loại khác nhau trong nước'], ['nopw', 'Mối hàn chưa PWHT']];
+    el.innerHTML = '<form class="calc"><label><span>Vật liệu</span><select name="mat"><option value="cs">Thép cacbon</option><option value="la">Thép hợp kim thấp</option><option value="s3">Inox 300</option><option value="s4">Inox 400</option><option value="dx">Duplex</option><option value="ni">Hợp kim niken</option><option value="cu">Hợp kim đồng</option><option value="ti">Titan</option></select></label>' +
+      field('T', 'Nhiệt độ kim loại (°F)', '220') +
+      env.map(function (e) { return '<label style="grid-column:span 2;flex-direction:row;align-items:center;gap:.5em"><input type="checkbox" name="' + e[0] + '"' + (e[0] === 'ins' ? ' checked' : '') + '> <span>' + e[1] + '</span></label>'; }).join('') +
+      '</form><div class="calc-out" aria-live="polite"></div>';
+    var f = el.querySelector('form'), out = el.querySelector('.calc-out');
+    function go() {
+      var m = f.mat.value, T = num(f, 'T'), c = function (n) { return f[n].checked; }, L = [];
+      var fe = m === 'cs' || m === 'la', st = m === 's3' || m === 's4' || m === 'dx';
+      if (c('ins')) {
+        if ((fe || m === 's4') && T >= 10 && T <= 350) L.push(['3.22 CUI', 'thép/inox 400 có bảo ôn trong 10–350 °F']);
+        if (m === 's3' && T >= 140 && T <= 350) L.push(['3.22 CUI + 3.17 Cl SCC mặt ngoài', 'inox 300 có bảo ôn 140–350 °F']);
+        if (m === 'dx' && T >= 280 && T <= 350) L.push(['3.22 CUI + 3.17 Cl SCC mặt ngoài', 'duplex có bảo ôn 280–350 °F']);
+      }
+      if (c('out') && fe && T < 250) L.push(['3.8 Khí quyển', 'không bảo ôn, dưới 250 °F; chú ý chỗ tựa giá đỡ']);
+      if (c('soil') && fe) L.push(['3.57 Đất', 'nặng nhất ở mặt phân cách đất–không khí']);
+      if (c('amine') && fe) L.push(['3.3 Amine SCC', (c('nopw') ? 'mối hàn chưa PWHT: nguy cơ cao' : 'nguy cơ thấp nếu đã PWHT 1175 ± 25 °F')]);
+      if (c('caus')) {
+        if (fe || m === 's3') L.push(['3.15 Caustic SCC', (c('nopw') ? 'mối hàn chưa PWHT; tăng theo nồng độ và nhiệt độ' : 'PWHT ≥ 1150 °F giảm nguy cơ') + (m === 's3' ? '; inox 300 không hơn thép cacbon' : '')]);
+        if (fe || m === 's4') L.push(['3.14 Ăn mòn do xút', 'nơi xút cô đặc (truyền nhiệt, bay hơi); xút đặc > 170 °F ăn mòn đều thép']);
+      }
+      if (c('cl') && (m === 's3' || m === 'dx' || m === 'ni')) L.push(['3.17 Cl SCC', T > 140 ? 'trên 140 °F: nguy cơ cao' : 'dưới 140 °F: ít gặp nhưng không loại trừ']);
+      if (c('cl') && fe) L.push(['(Thép cacbon không bị Cl SCC)', 'xem các cơ chế ăn mòn khác']);
+      if (c('hcl') && m !== 'ti') L.push(['3.37 HCl', (fe ? 'thép ăn mòn mạnh khi pH < 4,5' : (st ? 'inox 300/400 không chịu HCl; rỗ, Cl SCC' : 'hợp kim niken chịu HCl loãng nếu không có chất oxy hoá'))]);
+      if (c('sw') && m === 'cs') L.push(['3.58 Nước chua axit', 'mỏng đều; rỗ dưới cặn nếu có oxy']);
+      if (c('sw') && m === 's3' && T > 140) L.push(['3.17 Cl SCC (nước chua)', 'inox 300 chỉ nên dùng dưới 140 °F']);
+      if (c('sul') && T > 450 && m !== 'ti') L.push(['3.61 Lưu hoá', (T > 500 ? 'trên 500 °F: đáng lo' : '450–500 °F: bắt đầu') + (m === 'cs' ? '; chú ý ống thép Si < 0,10 %' : '') + '; nhạy: thép cacbon > hợp kim thấp > inox 400 > inox 300']);
+      if (c('stag') && m !== 'ti') L.push(['3.45 MIC', 'nước đọng, 0–235 °F; giữ vận tốc ≥ 3 ft/s, diệt khuẩn liên tục']);
+      if (c('blr') && fe) L.push(['3.9 Nước nồi hơi, nước ngưng', 'O2 gây rỗ, CO2 gây rãnh; FAC quanh 300 °F sau chỗ xáo trộn dòng']);
+      if (c('vel')) L.push(['3.27 Xói mòn / xói mòn–ăn mòn', (m === 'cs' || m === 'cu' ? 'vật liệu hay bị nhất' : 'mọi kim loại') + '; co, tê, côn, sau van giảm áp']);
+      if (c('vib')) L.push(['3.43 Mỏi cơ học', 'mối hàn lồng, nhánh nhỏ không đỡ; sửa bằng giá đỡ, gân, không phải đổi vật liệu']);
+      if (c('dis')) L.push(['3.31 Galvanic', 'kim loại hoạt động hơn bị ăn mòn; tệ nhất khi cực dương nhỏ, cực âm lớn']);
+      out.innerHTML = (L.length ? '<ol>' + L.map(function (x) { return '<li><b>' + x[0] + '</b>: ' + x[1] + '</li>'; }).join('') + '</ol>' : '<p>Không có cơ chế nào trong 15 cơ chế thi API 570 khớp rõ với điều kiện đã chọn.</p>') +
+        '<p class="small">Gợi ý theo API RP 571 3rd Ed. 2020, chỉ trong 15 cơ chế của BOK 570. Công cụ chỉ để học, không thay cho đánh giá cơ chế hư hỏng thực tế.</p>';
+    }
+    f.addEventListener('input', go); f.addEventListener('change', go); go();
+  };
+
   // ---- 4. Mạch ống 3D (tải Three.js khi người học bấm) ----
   SIMS['circuit-3d'] = function (el) {
     el.innerHTML = '<div class="sim3d"><button type="button" class="btn pri">Mở mô phỏng 3D (≈ 700 KB)</button></div>';

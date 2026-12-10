@@ -1,0 +1,3540 @@
+[
+ {
+  "id": "M9-Q001",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "Per RP 571, a low-alloy steel contains up to:",
+  "stem_vi": "Theo RP 571, thép hợp kim thấp chứa tới:",
+  "options": [
+   "9 % chromium",
+   "5 % chromium",
+   "2¼ % chromium",
+   "12 % chromium"
+  ],
+  "options_vi": [
+   "9 % chromium",
+   "5 % chromium",
+   "2¼ % chromium",
+   "12 % chromium"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§2: tới 9 % Cr.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q002",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "Per RP 571, a stainless steel contains at least:",
+  "stem_vi": "Theo RP 571, inox chứa ít nhất:",
+  "options": [
+   "9 % chromium",
+   "10.5 % chromium",
+   "18 % chromium and 8 % nickel",
+   "12 % chromium"
+  ],
+  "options_vi": [
+   "9 % chromium",
+   "10.5 % chromium",
+   "18 % chromium and 8 % nickel",
+   "12 % chromium"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§2.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q003",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 2,
+  "stem": "Nickel-based alloys in RP 571 contain:",
+  "stem_vi": "Hợp kim niken theo RP 571 chứa:",
+  "options": [
+   "more than 18 % nickel",
+   "more than 50 % nickel",
+   "more than 30 % nickel",
+   "more than 8 % nickel"
+  ],
+  "options_vi": [
+   "more than 18 % nickel",
+   "more than 50 % nickel",
+   "more than 30 % nickel",
+   "more than 8 % nickel"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§2.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q004",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "The austenitic structure (face-centered cubic) is normally found in:",
+  "stem_vi": "Cấu trúc austenit (lập phương tâm mặt) thường có ở:",
+  "options": [
+   "carbon steel and 400 series SS",
+   "low-alloy Cr-Mo steels after welding",
+   "martensitic and ferritic 400 series stainless steels",
+   "300 series SS and nickel-based alloys"
+  ],
+  "options_vi": [
+   "thép cacbon và inox 400",
+   "thép Cr-Mo sau khi hàn",
+   "inox 400 mactenxit và ferit",
+   "inox 300 và hợp kim niken"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "§2.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q005",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 2,
+  "stem": "HSLA steels achieve higher strength by adding Ti, V or Nb in amounts of:",
+  "stem_vi": "Thép HSLA tăng bền nhờ thêm Ti, V, Nb với lượng:",
+  "options": [
+   "less than 0.1 %",
+   "up to 9 %",
+   "more than 0.5 %",
+   "1 % to 2 %"
+  ],
+  "options_vi": [
+   "less than 0.1 %",
+   "up to 9 %",
+   "more than 0.5 %",
+   "1 % to 2 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "§2.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q006",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 2,
+  "stem": "Which is a martensitic stainless steel per RP 571?",
+  "stem_vi": "Mác nào là inox mactenxit theo RP 571?",
+  "options": [
+   "Alloy 2205",
+   "Type 410",
+   "Type 304L",
+   "Type 430"
+  ],
+  "options_vi": [
+   "Alloy 2205",
+   "Type 410",
+   "Type 304L",
+   "Type 430"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "§2: 410, 416, 420, 440.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q007",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "def",
+  "diff": 1,
+  "stem": "The \"L\" suffix on 300 series SS (e.g., 316L) indicates:",
+  "stem_vi": "Hậu tố \"L\" ở inox 300 (vd 316L) chỉ:",
+  "options": [
+   "a low nickel content",
+   "a controlled high carbon range",
+   "a controlled low carbon range",
+   "a lightweight wall pipe"
+  ],
+  "options_vi": [
+   "niken thấp",
+   "dải cacbon cao",
+   "dải cacbon thấp được kiểm soát",
+   "ống thành mỏng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "§2.",
+  "ref": "API RP 571-2020 §2",
+  "verify": false
+ },
+ {
+  "id": "M9-Q008",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "atm",
+  "diff": 1,
+  "stem": "Atmospheric corrosion rates increase with temperature up to about:",
+  "stem_vi": "Tốc độ ăn mòn khí quyển tăng theo nhiệt độ tới khoảng:",
+  "options": [
+   "500 °F (260 °C)",
+   "140 °F (60 °C)",
+   "350 °F (175 °C)",
+   "250 °F (120 °C)"
+  ],
+  "options_vi": [
+   "500 °F (260 °C)",
+   "140 °F (60 °C)",
+   "350 °F (175 °C)",
+   "250 °F (120 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.8.3.",
+  "ref": "API RP 571-2020 3.8",
+  "verify": false
+ },
+ {
+  "id": "M9-Q009",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "atm",
+  "diff": 2,
+  "stem": "Typical atmospheric corrosion rate of carbon steel in a marine environment:",
+  "stem_vi": "Tốc độ ăn mòn khí quyển điển hình của thép ở môi trường biển:",
+  "options": [
+   "about 20 mpy",
+   "about 1 mpy",
+   "about 5 mpy",
+   "about 50 mpy"
+  ],
+  "options_vi": [
+   "about 20 mpy",
+   "about 1 mpy",
+   "about 5 mpy",
+   "about 50 mpy"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.8.3.",
+  "ref": "API RP 571-2020 3.8",
+  "verify": false
+ },
+ {
+  "id": "M9-Q010",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "atm",
+  "diff": 2,
+  "stem": "Typical atmospheric corrosion rate in a dry rural environment:",
+  "stem_vi": "Tốc độ ăn mòn khí quyển ở nông thôn khô:",
+  "options": [
+   "about 20 mpy",
+   "less than 1 mpy",
+   "1 to 3 mpy",
+   "between 5 and 10 mpy"
+  ],
+  "options_vi": [
+   "about 20 mpy",
+   "less than 1 mpy",
+   "1 to 3 mpy",
+   "between 5 and 10 mpy"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.8.3.",
+  "ref": "API RP 571-2020 3.8",
+  "verify": false
+ },
+ {
+  "id": "M9-Q011",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "atm",
+  "diff": 1,
+  "stem": "A location very prone to atmospheric corrosion on piping is:",
+  "stem_vi": "Vị trí rất dễ bị ăn mòn khí quyển trên đường ống:",
+  "options": [
+   "insulated piping operating at 600 °F",
+   "underground pipe below the frost line",
+   "where the pipe rests on supports and traps water",
+   "the inside of a pipe in dry natural gas service, well above the dew point"
+  ],
+  "options_vi": [
+   "ống bảo ôn vận hành 600 °F",
+   "ống chôn dưới lớp đất đóng băng",
+   "chỗ ống tựa trên giá đỡ, đọng nước",
+   "mặt trong ống khí tự nhiên khô, cao hơn điểm sương nhiều"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.8.5.",
+  "ref": "API RP 571-2020 3.8",
+  "verify": false
+ },
+ {
+  "id": "M9-Q012",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "For insulated carbon steel, refiners focus CUI efforts on operating temperatures between:",
+  "stem_vi": "Với thép cacbon có bảo ôn, nhà máy tập trung CUI trong dải:",
+  "options": [
+   "140 °F and 350 °F (60 °C and 175 °C)",
+   "280 °F and 350 °F (140 °C and 175 °C)",
+   "32 °F and 212 °F (0 °C and 100 °C)",
+   "10 °F and 350 °F (−12 °C and 175 °C)"
+  ],
+  "options_vi": [
+   "140 °F and 350 °F (60 °C and 175 °C)",
+   "280 °F and 350 °F (140 °C and 175 °C)",
+   "32 °F and 212 °F (0 °C and 100 °C)",
+   "10 °F and 350 °F (−12 °C and 175 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.22.3.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q013",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "For insulated 300 series SS, where Cl SCC is the concern, the CUI focus range is:",
+  "stem_vi": "Với inox 300 có bảo ôn (lo Cl SCC), dải nhiệt độ cần quan tâm:",
+  "options": [
+   "140 °F to 350 °F (60 °C to 175 °C)",
+   "212 °F to 500 °F (100 °C to 260 °C)",
+   "280 °F to 350 °F (140 °C to 175 °C)",
+   "10 °F to 350 °F (−12 °C to 175 °C)"
+  ],
+  "options_vi": [
+   "140 °F to 350 °F (60 °C to 175 °C)",
+   "212 °F to 500 °F (100 °C to 260 °C)",
+   "280 °F to 350 °F (140 °C to 175 °C)",
+   "10 °F to 350 °F (−12 °C to 175 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.22.3.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q014",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 3,
+  "stem": "For duplex stainless steel under insulation, the focus range is:",
+  "stem_vi": "Với duplex dưới bảo ôn, dải cần quan tâm:",
+  "options": [
+   "350 °F to 500 °F (175 °C to 260 °C)",
+   "280 °F to 350 °F (140 °C to 175 °C)",
+   "10 °F to 350 °F (−12 °C to 175 °C)",
+   "140 °F to 350 °F (60 °C to 175 °C)"
+  ],
+  "options_vi": [
+   "350 °F to 500 °F (175 °C to 260 °C)",
+   "280 °F to 350 °F (140 °C to 175 °C)",
+   "10 °F to 350 °F (−12 °C to 175 °C)",
+   "140 °F to 350 °F (60 °C to 175 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.22.3.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q015",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "The extent of CUI attack depends mostly on:",
+  "stem_vi": "Mức độ CUI phụ thuộc nhiều nhất vào:",
+  "options": [
+   "the pipe schedule and diameter only",
+   "the thickness of the insulation jacket",
+   "the total time the equipment remains wet",
+   "the age of the plant regardless of wetting"
+  ],
+  "options_vi": [
+   "chỉ schedule và đường kính ống",
+   "chiều dày vỏ bọc bảo ôn",
+   "tổng thời gian thiết bị bị ướt",
+   "tuổi nhà máy, bất kể ướt hay không"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.22.3.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q016",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "The best mitigation of CUI per RP 571 is:",
+  "stem_vi": "Biện pháp tốt nhất chống CUI theo RP 571:",
+  "options": [
+   "removing all insulation jacketing",
+   "using thicker calcium silicate insulation",
+   "raising the operating temperature above 212 °F to keep the insulation dry",
+   "applying an appropriate coating before insulating"
+  ],
+  "options_vi": [
+   "bỏ toàn bộ vỏ bọc bảo ôn",
+   "dùng bảo ôn canxi silicat dày hơn",
+   "nâng nhiệt độ vận hành trên 212 °F để bảo ôn luôn khô",
+   "sơn phủ phù hợp trước khi bảo ôn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.22.6.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q017",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "Which is a CUI-susceptible location?",
+  "stem_vi": "Vị trí nào dễ bị CUI?",
+  "options": [
+   "insulation plug holes left open after UT readings",
+   "pipe inside a dry, heated building",
+   "insulated pipe operating continuously at 600 °F with no shutdowns",
+   "uninsulated pipe on a sunny rack"
+  ],
+  "options_vi": [
+   "lỗ nút đo dày bị bỏ ngỏ sau khi đo UT",
+   "ống trong nhà khô, có sưởi",
+   "ống bảo ôn vận hành liên tục 600 °F, không dừng máy",
+   "ống không bảo ôn trên giá nắng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.22.5.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q018",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Older calcium silicate insulation on 300 series SS can cause:",
+  "stem_vi": "Bảo ôn canxi silicat cũ trên inox 300 có thể gây:",
+  "options": [
+   "galvanic corrosion between the stainless steel and the aluminum jacket",
+   "pitting, crevice corrosion and Cl SCC from chlorides",
+   "caustic gouging under the jacket",
+   "sulfidation from sulfur in the binder"
+  ],
+  "options_vi": [
+   "ăn mòn galvanic giữa inox và vỏ bọc nhôm",
+   "rỗ, ăn mòn kẽ và Cl SCC do clorua",
+   "khoét rãnh do xút dưới vỏ",
+   "lưu hoá do lưu huỳnh trong chất kết dính"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.22.5.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q019",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Thin aluminum foil wrapped on stainless steel under insulation helps because:",
+  "stem_vi": "Lá nhôm quấn quanh inox dưới bảo ôn có ích vì:",
+  "options": [
+   "it absorbs and permanently binds all chlorides leached from the insulation",
+   "it allows UT readings through the insulation",
+   "it is a barrier and its galvanic effect helps prevent Cl SCC",
+   "it reflects heat and lowers the metal temperature"
+  ],
+  "options_vi": [
+   "hấp thụ và giữ vĩnh viễn mọi clorua rỉ ra từ bảo ôn",
+   "cho phép đo UT xuyên qua bảo ôn",
+   "là lớp chắn và hiệu ứng galvanic giúp chống Cl SCC",
+   "phản xạ nhiệt, hạ nhiệt độ kim loại"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.22.6.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q020",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 2,
+  "stem": "Non-invasive methods such as neutron backscatter and infrared thermography are used to:",
+  "stem_vi": "Neutron tán xạ ngược và ảnh nhiệt được dùng để:",
+  "options": [
+   "replace insulation removal in all cases",
+   "measure the remaining wall thickness exactly at every location on the line",
+   "detect Cl SCC cracks in stainless steel",
+   "identify wet insulation, without finding 100 % of damage"
+  ],
+  "options_vi": [
+   "thay việc bóc bảo ôn mọi trường hợp",
+   "đo chính xác chiều dày còn lại ở mọi vị trí trên tuyến",
+   "phát hiện nứt Cl SCC ở inox",
+   "tìm bảo ôn ướt, không tìm được 100 % hư hỏng"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.22.7.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q021",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cui",
+  "diff": 1,
+  "stem": "The most effective way to find all CUI damage is:",
+  "stem_vi": "Cách hiệu quả nhất để tìm mọi hư hỏng CUI:",
+  "options": [
+   "complete removal of insulation and inspection",
+   "hydrostatic testing of the line",
+   "infrared thermography of the jacket",
+   "random UT readings taken through the existing inspection plugs"
+  ],
+  "options_vi": [
+   "bóc toàn bộ bảo ôn và kiểm tra",
+   "thử thuỷ lực đường ống",
+   "ảnh nhiệt vỏ bọc",
+   "đo UT ngẫu nhiên qua các nút đo sẵn có"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.22.7.",
+  "ref": "API RP 571-2020 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q022",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "soil",
+  "diff": 1,
+  "stem": "The area of buried piping usually most susceptible to soil corrosion is:",
+  "stem_vi": "Vùng ống chôn thường dễ bị ăn mòn đất nhất:",
+  "options": [
+   "the section under concrete paving",
+   "the soil-to-air interface",
+   "the deepest buried section",
+   "the welds at road crossings"
+  ],
+  "options_vi": [
+   "đoạn dưới nền bê tông",
+   "the soil-to-air interface",
+   "đoạn chôn sâu nhất",
+   "mối hàn ở chỗ băng qua đường"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.57.3.",
+  "ref": "API RP 571-2020 3.57",
+  "verify": false
+ },
+ {
+  "id": "M9-Q023",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "soil",
+  "diff": 2,
+  "stem": "Regarding soil corrosivity, RP 571 states:",
+  "stem_vi": "Về tính ăn mòn của đất, RP 571 nói:",
+  "options": [
+   "soil resistivity alone fully determines it",
+   "only the moisture content matters",
+   "no single parameter can determine it",
+   "soil pH alone fully determines it"
+  ],
+  "options_vi": [
+   "chỉ điện trở suất là đủ",
+   "chỉ độ ẩm là quan trọng",
+   "không có một thông số duy nhất xác định được",
+   "chỉ pH đất là đủ"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.57.3.",
+  "ref": "API RP 571-2020 3.57",
+  "verify": false
+ },
+ {
+  "id": "M9-Q024",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "soil",
+  "diff": 1,
+  "stem": "The most effective protection against soil corrosion is:",
+  "stem_vi": "Bảo vệ chống ăn mòn đất hiệu quả nhất:",
+  "options": [
+   "increasing the pipe wall thickness",
+   "backfilling with crushed rock",
+   "painting only the soil-to-air interface with a high-build coating",
+   "a combination of coating and cathodic protection"
+  ],
+  "options_vi": [
+   "tăng chiều dày thành ống",
+   "lấp bằng đá dăm",
+   "chỉ sơn mặt phân cách đất–khí bằng sơn dày",
+   "kết hợp lớp phủ và bảo vệ catốt"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.57.6.",
+  "ref": "API RP 571-2020 3.57",
+  "verify": false
+ },
+ {
+  "id": "M9-Q025",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "soil",
+  "diff": 2,
+  "stem": "A pressure test of buried piping:",
+  "stem_vi": "Thử áp đường ống chôn:",
+  "options": [
+   "shows whether it leaks now, not the degree of corrosion",
+   "gives the remaining wall thickness",
+   "verifies cathodic protection levels along the entire buried line",
+   "locates coating holidays"
+  ],
+  "options_vi": [
+   "cho biết hiện có rò không, không cho biết mức ăn mòn",
+   "cho biết chiều dày còn lại",
+   "xác nhận mức bảo vệ catốt dọc toàn tuyến chôn",
+   "định vị lỗ thủng lớp phủ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.57.7.",
+  "ref": "API RP 571-2020 3.57",
+  "verify": false
+ },
+ {
+  "id": "M9-Q026",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "soil",
+  "diff": 2,
+  "stem": "A close-interval potential survey on buried piping is used to:",
+  "stem_vi": "Khảo sát điện thế cự ly gần trên ống chôn dùng để:",
+  "options": [
+   "measure the wall thickness at each girth weld along the line",
+   "verify protective cathodic potential along the line",
+   "find leaks by gas sniffing",
+   "detect stress corrosion cracks"
+  ],
+  "options_vi": [
+   "đo chiều dày ở từng mối hàn vòng dọc tuyến",
+   "xác nhận điện thế bảo vệ catốt dọc tuyến",
+   "tìm rò bằng dò khí",
+   "phát hiện nứt ăn mòn ứng suất"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.57.7.",
+  "ref": "API RP 571-2020 3.57",
+  "verify": false
+ },
+ {
+  "id": "M9-Q027",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "galv",
+  "diff": 1,
+  "stem": "Which is NOT required for galvanic corrosion?",
+  "stem_vi": "Điều nào KHÔNG cần cho ăn mòn galvanic?",
+  "options": [
+   "two metals with different potentials",
+   "an electrical connection between them",
+   "a temperature above 140 °F",
+   "a common continuous electrolyte"
+  ],
+  "options_vi": [
+   "hai kim loại khác điện thế",
+   "nối điện giữa chúng",
+   "nhiệt độ trên 140 °F",
+   "chung một chất điện ly liên tục"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.31.3.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q028",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "galv",
+  "diff": 1,
+  "stem": "In a galvanic couple, the metal that corrodes faster is:",
+  "stem_vi": "Trong cặp galvanic, kim loại bị ăn mòn nhanh hơn là:",
+  "options": [
+   "whichever has the larger area",
+   "whichever is thicker",
+   "the more noble metal (cathode)",
+   "the more active metal (anode)"
+  ],
+  "options_vi": [
+   "kim loại có diện tích lớn hơn",
+   "kim loại dày hơn",
+   "kim loại quý hơn (cực âm)",
+   "kim loại hoạt động hơn (cực dương)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.31.3.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q029",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "galv",
+  "diff": 1,
+  "stem": "The most severe galvanic attack occurs with:",
+  "stem_vi": "Ăn mòn galvanic nặng nhất khi:",
+  "options": [
+   "a small anode and a large cathode",
+   "a large anode and a small cathode",
+   "equal anode and cathode areas",
+   "metals close together in the series"
+  ],
+  "options_vi": [
+   "cực dương nhỏ, cực âm lớn",
+   "cực dương lớn, cực âm nhỏ",
+   "diện tích hai cực bằng nhau",
+   "hai kim loại gần nhau trong dãy"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.31.3.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q030",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "galv",
+  "diff": 2,
+  "stem": "Coating only the more active metal of a galvanic couple can be harmful because:",
+  "stem_vi": "Chỉ sơn kim loại hoạt động hơn có thể gây hại vì:",
+  "options": [
+   "coatings conduct current to the soil",
+   "coating defects create a very small anode area",
+   "the coating becomes the cathode",
+   "the noble metal then corrodes instead of the active metal"
+  ],
+  "options_vi": [
+   "lớp sơn dẫn dòng xuống đất",
+   "chỗ sơn hỏng tạo cực dương rất nhỏ",
+   "lớp sơn trở thành cực âm",
+   "kim loại quý lại bị ăn mòn thay cho kim loại hoạt động"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.31.6.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q031",
+  "lesson": "M9.1",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "galv",
+  "diff": 2,
+  "stem": "Galvanic corrosion between flanged piping of different metals can be prevented by:",
+  "stem_vi": "Ăn mòn galvanic giữa hai mặt bích khác kim loại được ngăn bằng:",
+  "options": [
+   "painting only the noble pipe",
+   "torquing the bolts to a higher value",
+   "insulating gaskets and bolt sleeves (isolation flanges)",
+   "using a thicker spiral wound gasket with a stainless steel inner ring"
+  ],
+  "options_vi": [
+   "chỉ sơn ống kim loại quý",
+   "xiết bu lông chặt hơn",
+   "gioăng và ống lót bu lông cách điện",
+   "dùng gioăng xoắn dày hơn có vòng trong inox"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.31.6.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q032",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 1,
+  "stem": "Amine SCC most often occurs:",
+  "stem_vi": "Amine SCC thường xảy ra:",
+  "options": [
+   "in 300 series SS base metal far from welds",
+   "on the external surface under insulation",
+   "only in rich amine above 400 °F",
+   "at or near non-PWHT carbon steel welds"
+  ],
+  "options_vi": [
+   "trong inox 300 xa mối hàn",
+   "mặt ngoài dưới bảo ôn",
+   "chỉ ở amin giàu trên 400 °F",
+   "tại hoặc cạnh mối hàn thép cacbon chưa PWHT"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.3.1.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q033",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 1,
+  "stem": "Which amine service is more likely to cause amine SCC?",
+  "stem_vi": "Dịch vụ amin nào dễ gây amine SCC hơn?",
+  "options": [
+   "lean amine",
+   "rich amine",
+   "amine vapor with no water",
+   "pure (anhydrous) alkanolamine"
+  ],
+  "options_vi": [
+   "amin nghèo",
+   "amin giàu",
+   "hơi amin không có nước",
+   "alkanolamin nguyên chất"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.3.3.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q034",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 2,
+  "stem": "Which amines are most often associated with amine SCC?",
+  "stem_vi": "Các amin nào hay gắn với amine SCC nhất?",
+  "options": [
+   "MDEA and DIPA",
+   "MEA and DEA",
+   "DGA only",
+   "DIPA only"
+  ],
+  "options_vi": [
+   "MDEA and DIPA",
+   "MEA and DEA",
+   "DGA only",
+   "DIPA only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.3.3.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q035",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 3,
+  "stem": "The effect of amine concentration on amine SCC is:",
+  "stem_vi": "Ảnh hưởng của nồng độ amin tới amine SCC:",
+  "options": [
+   "cracking only occurs below 10 % amine",
+   "cracking only occurs above 30 % amine",
+   "not significant",
+   "higher concentration always prevents cracking"
+  ],
+  "options_vi": [
+   "chỉ nứt khi amin dưới 10 %",
+   "chỉ nứt khi amin trên 30 %",
+   "không đáng kể",
+   "nồng độ cao luôn ngăn nứt"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.3.3.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q036",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 2,
+  "stem": "Recommended stress-relief temperature to prevent amine SCC of carbon steel welds:",
+  "stem_vi": "Nhiệt độ giảm ứng suất khuyến nghị để chống amine SCC:",
+  "options": [
+   "1000 ± 25 °F (540 ± 15 °C)",
+   "1150 °F (620 °C) minimum, 1 h",
+   "1300 ± 25 °F (705 ± 15 °C)",
+   "1175 ± 25 °F (635 ± 15 °C)"
+  ],
+  "options_vi": [
+   "1000 ± 25 °F (540 ± 15 °C)",
+   "1150 °F (620 °C) minimum, 1 h",
+   "1300 ± 25 °F (705 ± 15 °C)",
+   "1175 ± 25 °F (635 ± 15 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.3.6.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q037",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 2,
+  "stem": "Amine SCC cracks in carbon steel are typically:",
+  "stem_vi": "Vết nứt amine SCC ở thép cacbon thường:",
+  "options": [
+   "intergranular and oxide filled, with some branching",
+   "blisters parallel to the surface",
+   "transgranular and highly branched, with no oxide inside the crack",
+   "straight, single cracks with beach marks"
+  ],
+  "options_vi": [
+   "theo biên hạt, chứa oxit, có nhánh",
+   "phồng rộp song song bề mặt",
+   "xuyên hạt, nhiều nhánh, trong vết nứt không có oxit",
+   "thẳng, đơn, có vết bãi biển"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.3.5.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q038",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 3,
+  "stem": "Why is PWHT now recommended for amine service regardless of operating temperature?",
+  "stem_vi": "Vì sao PWHT được khuyến nghị cho amin bất kể nhiệt độ vận hành?",
+  "options": [
+   "ASME B31.3 requires PWHT for all welds in amine service",
+   "steam out and amine carryover can cause cracking",
+   "PWHT increases the corrosion allowance",
+   "amine is flammable at all temperatures"
+  ],
+  "options_vi": [
+   "B31.3 bắt buộc PWHT mọi mối hàn trong dịch vụ amin",
+   "steam out và amin cuốn theo cũng gây nứt",
+   "PWHT tăng lượng dư ăn mòn",
+   "amin dễ cháy ở mọi nhiệt độ"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.3.3.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q039",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "amine",
+  "diff": 2,
+  "stem": "Which method should NOT be the only means of detecting amine SCC?",
+  "stem_vi": "Phương pháp nào KHÔNG nên là cách duy nhất để tìm amine SCC?",
+  "options": [
+   "ACFM",
+   "angle beam UT",
+   "PT",
+   "WFMT"
+  ],
+  "options_vi": [
+   "ACFM",
+   "UT góc",
+   "PT",
+   "WFMT"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.3.7: vết nứt chứa oxit, khít.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q040",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 2,
+  "stem": "Caustic SCC can occur at low caustic levels (50–100 ppm) when:",
+  "stem_vi": "Caustic SCC xảy ra ở mức xút thấp (50–100 ppm) khi:",
+  "options": [
+   "the steel has been PWHT'd",
+   "the temperature is below ambient",
+   "the caustic is free of all contaminants",
+   "a concentrating mechanism is present"
+  ],
+  "options_vi": [
+   "thép đã được PWHT",
+   "nhiệt độ dưới nhiệt độ môi trường",
+   "xút không có tạp chất",
+   "có cơ chế cô đặc"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.15.3.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q041",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 2,
+  "stem": "An effective stress relief to prevent caustic SCC of carbon steel is:",
+  "stem_vi": "Giảm ứng suất hiệu quả chống caustic SCC thép cacbon:",
+  "options": [
+   "1150 °F (620 °C) minimum, held at least 1 h",
+   "1350 °F (730 °C) minimum, held 4 h",
+   "900 °F (480 °C) minimum, held 2 h",
+   "1175 ± 25 °F (635 ± 15 °C), held only 15 min"
+  ],
+  "options_vi": [
+   "1150 °F (620 °C) minimum, held at least 1 h",
+   "1350 °F (730 °C) minimum, held 4 h",
+   "900 °F (480 °C) minimum, held 2 h",
+   "1175 ± 25 °F (635 ± 15 °C), held only 15 min"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.15.6.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q042",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 2,
+  "stem": "Compared with carbon steel, 300 series SS resistance to caustic SCC is:",
+  "stem_vi": "So với thép cacbon, inox 300 chống caustic SCC:",
+  "options": [
+   "better only above 300 °F",
+   "little better",
+   "much better; it is immune",
+   "better only in KOH solutions"
+  ],
+  "options_vi": [
+   "tốt hơn chỉ trên 300 °F",
+   "không hơn bao nhiêu",
+   "tốt hơn nhiều, miễn nhiễm",
+   "tốt hơn chỉ trong dung dịch KOH"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.15.6.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q043",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 1,
+  "stem": "Alloys most resistant to caustic SCC are:",
+  "stem_vi": "Hợp kim chống caustic SCC tốt nhất:",
+  "options": [
+   "carbon steels",
+   "duplex stainless steels",
+   "nickel-based alloys",
+   "300 series SS"
+  ],
+  "options_vi": [
+   "carbon steels",
+   "duplex stainless steels",
+   "nickel-based alloys",
+   "300 series SS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.15.2.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q044",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 2,
+  "stem": "Steam out of non-PWHT carbon steel equipment after caustic service:",
+  "stem_vi": "Steam out thiết bị thép chưa PWHT sau khi chứa xút:",
+  "options": [
+   "is acceptable with high-pressure steam",
+   "has no effect on cracking",
+   "is recommended to remove caustic quickly",
+   "should be avoided; if needed, water wash first and use low-pressure steam briefly"
+  ],
+  "options_vi": [
+   "chấp nhận được với hơi áp cao",
+   "không ảnh hưởng tới nứt",
+   "được khuyến nghị để tẩy xút nhanh",
+   "nên tránh; nếu cần thì rửa nước trước, dùng hơi áp thấp, ngắn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.15.6.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q045",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 3,
+  "stem": "Contaminants in caustic that increase SCC likelihood even at \"safe\" low temperatures are:",
+  "stem_vi": "Tạp chất trong xút làm tăng nứt cả ở vùng nhiệt độ thấp \"an toàn\":",
+  "options": [
+   "sulfides",
+   "carbonates",
+   "nitrates",
+   "silicates"
+  ],
+  "options_vi": [
+   "sulfides",
+   "carbonates",
+   "nitrates",
+   "silicates"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.15.3.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q046",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "caus",
+  "diff": 1,
+  "stem": "Caustic SCC on the steel surface is often described as:",
+  "stem_vi": "Caustic SCC trên bề mặt thép thường mô tả là:",
+  "options": [
+   "hydrogen blisters",
+   "a spider web of small cracks",
+   "uniform thinning with red rust",
+   "directional grooves"
+  ],
+  "options_vi": [
+   "phồng rộp hydro",
+   "mạng nhện vết nứt nhỏ",
+   "mỏng đều có gỉ đỏ",
+   "rãnh có hướng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.15.5.",
+  "ref": "API RP 571-2020 3.15",
+  "verify": false
+ },
+ {
+  "id": "M9-Q047",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "causc",
+  "diff": 1,
+  "stem": "Caustic gouging is:",
+  "stem_vi": "Khoét rãnh do xút là:",
+  "options": [
+   "intergranular cracking of 300 series SS",
+   "erosion by caustic droplets carried in high-velocity steam",
+   "localized metal loss where caustic concentrates",
+   "pitting under insulation"
+  ],
+  "options_vi": [
+   "nứt theo biên hạt inox 300",
+   "xói mòn do giọt xút cuốn theo hơi tốc độ cao",
+   "mất kim loại cục bộ nơi xút cô đặc",
+   "rỗ dưới bảo ôn"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.14.1.",
+  "ref": "API RP 571-2020 3.14",
+  "verify": false
+ },
+ {
+  "id": "M9-Q048",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "causc",
+  "diff": 2,
+  "stem": "High-strength caustic causes general corrosion of carbon steel above about:",
+  "stem_vi": "Xút đậm đặc ăn mòn đều thép cacbon trên khoảng:",
+  "options": [
+   "450 °F (230 °C)",
+   "120 °F (50 °C)",
+   "300 °F (150 °C)",
+   "170 °F (75 °C)"
+  ],
+  "options_vi": [
+   "450 °F (230 °C)",
+   "120 °F (50 °C)",
+   "300 °F (150 °C)",
+   "170 °F (75 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.14.3.",
+  "ref": "API RP 571-2020 3.14",
+  "verify": false
+ },
+ {
+  "id": "M9-Q049",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "causc",
+  "diff": 2,
+  "stem": "Deposits in caustic gouging areas may mask damage, so inspection may require:",
+  "stem_vi": "Cặn ở chỗ khoét rãnh do xút che hư hỏng nên kiểm tra có thể cần:",
+  "options": [
+   "probing suspect areas with a sharp instrument",
+   "only acoustic emission testing",
+   "hardness testing of the deposits",
+   "magnetic particle testing performed directly over the deposits"
+  ],
+  "options_vi": [
+   "chọc thử chỗ nghi ngờ bằng dụng cụ nhọn",
+   "chỉ thử phát xạ âm",
+   "đo độ cứng lớp cặn",
+   "MT làm trực tiếp trên lớp cặn"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.14.5.",
+  "ref": "API RP 571-2020 3.14",
+  "verify": false
+ },
+ {
+  "id": "M9-Q050",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "causc",
+  "diff": 2,
+  "stem": "Which material has much lower corrosion rates in hot high-strength caustic?",
+  "stem_vi": "Vật liệu nào ăn mòn chậm hơn nhiều trong xút đặc nóng?",
+  "options": [
+   "carbon steel",
+   "Alloy 400",
+   "Type 304 SS",
+   "Type 410 SS"
+  ],
+  "options_vi": [
+   "carbon steel",
+   "Alloy 400",
+   "Type 304 SS",
+   "Type 410 SS"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.14.6.",
+  "ref": "API RP 571-2020 3.14",
+  "verify": false
+ },
+ {
+  "id": "M9-Q051",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 1,
+  "stem": "Which material is NOT susceptible to chloride SCC?",
+  "stem_vi": "Vật liệu nào KHÔNG bị Cl SCC?",
+  "options": [
+   "Type 321 SS",
+   "Type 316L SS",
+   "carbon steel",
+   "Type 304 SS"
+  ],
+  "options_vi": [
+   "Type 321 SS",
+   "Type 316L SS",
+   "carbon steel",
+   "Type 304 SS"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.17.6.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q052",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 1,
+  "stem": "Chloride SCC usually occurs at metal temperatures above about:",
+  "stem_vi": "Cl SCC thường xảy ra khi nhiệt độ kim loại trên khoảng:",
+  "options": [
+   "250 °F (120 °C)",
+   "400 °F (205 °C)",
+   "70 °F (21 °C)",
+   "140 °F (60 °C)"
+  ],
+  "options_vi": [
+   "250 °F (120 °C)",
+   "400 °F (205 °C)",
+   "70 °F (21 °C)",
+   "140 °F (60 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.17.3.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q053",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 2,
+  "stem": "Greatest susceptibility to chloride SCC is in stainless steels with nickel content of:",
+  "stem_vi": "Inox nhạy Cl SCC nhất khi niken:",
+  "options": [
+   "8 % to 12 %",
+   "35 % to 45 %",
+   "18 % to 25 %",
+   "2 % to 5 %"
+  ],
+  "options_vi": [
+   "8 % to 12 %",
+   "35 % to 45 %",
+   "18 % to 25 %",
+   "2 % to 5 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.17.3.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q054",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 3,
+  "stem": "Alloys with nickel content above which value are nearly immune to Cl SCC in refining?",
+  "stem_vi": "Hợp kim có Ni trên mức nào gần như miễn Cl SCC trong lọc dầu?",
+  "options": [
+   "25 %",
+   "45 %",
+   "12 %",
+   "30 %"
+  ],
+  "options_vi": [
+   "25 %",
+   "45 %",
+   "12 %",
+   "30 %"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.17.3.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q055",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 2,
+  "stem": "Regarding a lower limit of chloride below which Cl SCC cannot occur, RP 571 says:",
+  "stem_vi": "Về ngưỡng clorua dưới đó không thể có Cl SCC, RP 571 nói:",
+  "options": [
+   "the limit depends only on pH",
+   "the limit is 50 ppm chloride",
+   "no practical lower limit exists, because chlorides concentrate",
+   "the limit is 1 ppm chloride"
+  ],
+  "options_vi": [
+   "ngưỡng chỉ tuỳ pH",
+   "ngưỡng là 50 ppm",
+   "không có ngưỡng dưới thực tế vì clorua cô đặc được",
+   "ngưỡng là 1 ppm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.17.3.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q056",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 2,
+  "stem": "Cl SCC cracks in 300 series SS are typically:",
+  "stem_vi": "Vết nứt Cl SCC ở inox 300 thường:",
+  "options": [
+   "single and straight with beach marks",
+   "wide and filled with sulfide scale",
+   "intergranular and oxide filled",
+   "transgranular and highly branched"
+  ],
+  "options_vi": [
+   "đơn, thẳng, có vết bãi biển",
+   "rộng, chứa cặn sunfua",
+   "theo biên hạt, chứa oxit",
+   "xuyên hạt và nhiều nhánh"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.17.5.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q057",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 3,
+  "stem": "At pH values below about 2, chloride environments tend to cause:",
+  "stem_vi": "Ở pH dưới khoảng 2, môi trường clorua thường gây:",
+  "options": [
+   "uniform corrosion rather than SCC",
+   "no corrosion at all",
+   "caustic SCC",
+   "rapid transgranular SCC"
+  ],
+  "options_vi": [
+   "ăn mòn đều hơn là SCC",
+   "không ăn mòn",
+   "caustic SCC",
+   "SCC xuyên hạt nhanh"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.17.3.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q058",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 1,
+  "stem": "To reduce Cl SCC risk when hydrotesting 300 series SS:",
+  "stem_vi": "Để giảm Cl SCC khi thử thuỷ lực inox 300:",
+  "options": [
+   "use seawater and leave it in place",
+   "use low-chloride water and dry out promptly",
+   "add caustic to raise the pH to 12 before filling the system",
+   "heat the water above 200 °F"
+  ],
+  "options_vi": [
+   "dùng nước biển và để nguyên",
+   "dùng nước ít clorua và làm khô ngay",
+   "thêm xút nâng pH lên 12 trước khi bơm đầy",
+   "đun nước trên 200 °F"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.17.6.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q059",
+  "lesson": "M9.2",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "cl",
+  "diff": 2,
+  "stem": "External Cl SCC of insulated 300 series SS is of most concern between:",
+  "stem_vi": "Cl SCC mặt ngoài inox 300 có bảo ôn đáng lo nhất trong dải:",
+  "options": [
+   "400 °F and 800 °F (205 °C and 425 °C)",
+   "10 °F and 140 °F (−12 °C and 60 °C)",
+   "140 °F and 400 °F (60 °C and 205 °C)",
+   "32 °F and 100 °F (0 °C and 38 °C)"
+  ],
+  "options_vi": [
+   "400 °F and 800 °F (205 °C and 425 °C)",
+   "10 °F and 140 °F (−12 °C and 60 °C)",
+   "140 °F and 400 °F (60 °C and 205 °C)",
+   "32 °F and 100 °F (0 °C and 38 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.17.4.",
+  "ref": "API RP 571-2020 3.17",
+  "verify": false
+ },
+ {
+  "id": "M9-Q060",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 1,
+  "stem": "Oxygen corrosion in boiler water systems is normally:",
+  "stem_vi": "Ăn mòn do oxy trong hệ nồi hơi thường là:",
+  "options": [
+   "hydrogen blistering",
+   "intergranular cracking",
+   "smooth grooving",
+   "pitting type damage"
+  ],
+  "options_vi": [
+   "phồng rộp hydro",
+   "nứt theo biên hạt",
+   "rãnh nhẵn",
+   "dạng rỗ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.9.5.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q061",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 2,
+  "stem": "Carbon dioxide corrosion in condensate systems is normally:",
+  "stem_vi": "Ăn mòn do CO2 trong hệ nước ngưng thường:",
+  "options": [
+   "smooth, but can cause grooving",
+   "spider-web cracking",
+   "branched transgranular cracks",
+   "deep isolated pits with tubercles"
+  ],
+  "options_vi": [
+   "nhẵn, có thể thành rãnh",
+   "nứt mạng nhện",
+   "nứt xuyên hạt nhiều nhánh",
+   "rỗ sâu riêng lẻ có nốt gỉ"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.9.5.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q062",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 2,
+  "stem": "The most critical temperature for flow-accelerated corrosion (FAC) is about:",
+  "stem_vi": "Nhiệt độ nguy nhất cho FAC khoảng:",
+  "options": [
+   "140 °F (60 °C)",
+   "300 °F (150 °C)",
+   "212 °F (100 °C)",
+   "500 °F (260 °C)"
+  ],
+  "options_vi": [
+   "140 °F (60 °C)",
+   "300 °F (150 °C)",
+   "212 °F (100 °C)",
+   "500 °F (260 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.9.3.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q063",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 2,
+  "stem": "FAC wall thinning typically occurs:",
+  "stem_vi": "Mỏng do FAC thường xảy ra:",
+  "options": [
+   "upstream of control valves only",
+   "at the top of horizontal runs only",
+   "just downstream of flow disturbances such as orifices and elbows",
+   "in stagnant dead-legs"
+  ],
+  "options_vi": [
+   "chỉ trước van điều khiển",
+   "chỉ ở đỉnh ống nằm ngang",
+   "ngay sau chỗ xáo trộn dòng như lỗ tiết lưu, co",
+   "ở nhánh cụt nước đọng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.9.5.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q064",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 3,
+  "stem": "A BFW pH range often recommended to control FAC is:",
+  "stem_vi": "pH nước cấp nồi hơi thường khuyến nghị để chống FAC:",
+  "options": [
+   "10.5 to 11.0",
+   "7.0 to 7.5",
+   "8.0 to 8.5",
+   "9.2 to 9.6"
+  ],
+  "options_vi": [
+   "10.5 to 11.0",
+   "7.0 to 7.5",
+   "8.0 to 8.5",
+   "9.2 to 9.6"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.9.6.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q065",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 2,
+  "stem": "Which connections are especially susceptible in boiler water and condensate systems?",
+  "stem_vi": "Mối nối nào đặc biệt dễ bị trong hệ nồi hơi, nước ngưng?",
+  "options": [
+   "threaded connections",
+   "socket-welded connections",
+   "butt-welded connections",
+   "flanged connections"
+  ],
+  "options_vi": [
+   "threaded connections",
+   "socket-welded connections",
+   "butt-welded connections",
+   "flanged connections"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.9.4.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q066",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "blr",
+  "diff": 2,
+  "stem": "For boilers, RP 571 states that on-line inspection methods are:",
+  "stem_vi": "Với nồi hơi, RP 571 nói phương pháp kiểm trực tuyến:",
+  "options": [
+   "required monthly by RP 571",
+   "not practical; UT and RT are done offline",
+   "limited to acoustic emission",
+   "routinely performed using guided wave UT from outside"
+  ],
+  "options_vi": [
+   "RP 571 bắt buộc hằng tháng",
+   "không thực tế; UT, RT làm khi dừng",
+   "chỉ dùng phát xạ âm",
+   "làm thường xuyên bằng GWT từ bên ngoài"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.9.7.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q067",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 1,
+  "stem": "Carbon steel suffers excessive HCl corrosion when the pH is below about:",
+  "stem_vi": "Thép cacbon bị ăn mòn HCl mạnh khi pH dưới khoảng:",
+  "options": [
+   "6.0",
+   "2.0",
+   "4.5",
+   "7.0"
+  ],
+  "options_vi": [
+   "6.0",
+   "2.0",
+   "4.5",
+   "7.0"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.37.3.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q068",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 1,
+  "stem": "Resistance of 300 and 400 series SS to HCl is:",
+  "stem_vi": "Inox 300 và 400 chịu HCl:",
+  "options": [
+   "better than Alloy 400 and titanium",
+   "good when oxidizers are present",
+   "good in dilute HCl below 200 °F if no oxidizers are present",
+   "not useful at any concentration or temperature"
+  ],
+  "options_vi": [
+   "tốt hơn Alloy 400 và titan",
+   "tốt khi có chất oxy hoá",
+   "tốt trong HCl loãng dưới 200 °F nếu không có chất oxy hoá",
+   "không dùng được ở bất kỳ nồng độ, nhiệt độ nào"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.37.3.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q069",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 2,
+  "stem": "Materials with good resistance to dilute HCl in many refinery applications include:",
+  "stem_vi": "Vật liệu chịu HCl loãng tốt trong nhiều ứng dụng:",
+  "options": [
+   "Alloy 400 and titanium",
+   "carbon steel and 1¼Cr steel",
+   "admiralty brass and aluminum",
+   "Type 304 and Type 410"
+  ],
+  "options_vi": [
+   "Alloy 400 và titan",
+   "thép cacbon và thép 1¼Cr",
+   "đồng admiralty và nhôm",
+   "inox 304 và 410"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.37.3.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q070",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 2,
+  "stem": "In crude unit overheads, HCl corrosion is most severe where:",
+  "stem_vi": "Ở đỉnh tháp chưng cất, ăn mòn HCl nặng nhất ở:",
+  "options": [
+   "the vapor is superheated and dry",
+   "the first droplets of water condense",
+   "the reflux drum hydrocarbon outlet line",
+   "the tower bottom pump discharge"
+  ],
+  "options_vi": [
+   "hơi quá nhiệt, khô",
+   "chỗ giọt nước đầu tiên ngưng tụ",
+   "đường ra hydrocacbon của bình hồi lưu",
+   "đường đẩy bơm đáy tháp"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.37.4.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q071",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 3,
+  "stem": "A common target for chlorides in the crude tower overhead accumulator water is:",
+  "stem_vi": "Mục tiêu clorua thường dùng ở nước bình tách đỉnh tháp dầu thô:",
+  "options": [
+   "500 ppm or less",
+   "2 ppm or less",
+   "20 ppm or less",
+   "200 ppm or less"
+  ],
+  "options_vi": [
+   "500 ppm or less",
+   "2 ppm or less",
+   "20 ppm or less",
+   "200 ppm or less"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.37.6.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q072",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 2,
+  "stem": "Neutralizing and filming amines in the crude overhead are injected:",
+  "stem_vi": "Amin trung hoà và tạo màng ở đỉnh tháp dầu thô được phun:",
+  "options": [
+   "into the desalter wash water only",
+   "into the crude tower bottoms",
+   "after the overhead accumulator",
+   "before the water dew point"
+  ],
+  "options_vi": [
+   "chỉ vào nước rửa bộ khử muối",
+   "vào đáy tháp",
+   "sau bình tách đỉnh",
+   "trước điểm sương của nước"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.37.6.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q073",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 2,
+  "stem": "A visual sign that may indicate HCl corrosion of carbon steel is:",
+  "stem_vi": "Dấu hiệu bằng mắt có thể cho thấy ăn mòn HCl ở thép cacbon:",
+  "options": [
+   "orange-yellow discoloration",
+   "black magnetite film",
+   "green copper-colored staining",
+   "white chalky deposits"
+  ],
+  "options_vi": [
+   "orange-yellow discoloration",
+   "black magnetite film",
+   "green copper-colored staining",
+   "white chalky deposits"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.37.7.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q074",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "hcl",
+  "diff": 1,
+  "stem": "Which parameter should be checked regularly in the atmospheric tower overhead accumulator boot water?",
+  "stem_vi": "Thông số nào cần kiểm thường xuyên ở nước chân bình tách đỉnh?",
+  "options": [
+   "sulfur content of the oil",
+   "pH",
+   "viscosity",
+   "turbidity only"
+  ],
+  "options_vi": [
+   "sulfur content of the oil",
+   "pH",
+   "viscosity",
+   "turbidity only"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.37.7.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q075",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 1,
+  "stem": "Acidic sour water corrosion per 3.58 involves water containing H2S at a pH between:",
+  "stem_vi": "Ăn mòn nước chua axit theo 3.58 là nước chứa H2S với pH:",
+  "options": [
+   "2.0 and 4.5",
+   "7.0 and 9.5",
+   "4.5 and 7.0",
+   "1.0 and 3.0"
+  ],
+  "options_vi": [
+   "2.0 and 4.5",
+   "7.0 and 9.5",
+   "4.5 and 7.0",
+   "1.0 and 3.0"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.58.1.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q076",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 1,
+  "stem": "Acidic sour water corrosion primarily affects:",
+  "stem_vi": "Ăn mòn nước chua axit chủ yếu ảnh hưởng:",
+  "options": [
+   "copper alloys",
+   "300 series SS",
+   "nickel-based alloys",
+   "carbon steel"
+  ],
+  "options_vi": [
+   "copper alloys",
+   "300 series SS",
+   "nickel-based alloys",
+   "carbon steel"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.58.2.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q077",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 2,
+  "stem": "Above a pH of about 4.5 in sour water, corrosion is limited by:",
+  "stem_vi": "Trên pH khoảng 4,5 trong nước chua, ăn mòn bị hạn chế nhờ:",
+  "options": [
+   "a thin protective iron sulfide layer",
+   "a magnetite layer",
+   "a chromium oxide film",
+   "ammonium chloride salt deposits on the wall"
+  ],
+  "options_vi": [
+   "lớp sắt sunfua mỏng bảo vệ",
+   "lớp magnetit",
+   "màng oxit crôm",
+   "cặn muối amoni clorua trên thành"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.58.3.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q078",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 2,
+  "stem": "Acidic sour water corrosion is a concern in overhead systems of:",
+  "stem_vi": "Ăn mòn nước chua axit là mối lo ở hệ đỉnh của:",
+  "options": [
+   "amine regenerator bottoms and reboiler piping",
+   "FCC and coker gas fractionation plants",
+   "caustic storage tanks",
+   "boiler feedwater deaerators"
+  ],
+  "options_vi": [
+   "đáy tháp tái sinh amin và ống reboiler",
+   "phân đoạn khí FCC và coker",
+   "bồn chứa xút",
+   "bộ khử khí nước cấp nồi hơi"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.58.4.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q079",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 2,
+  "stem": "300 series SS may be used in acidic sour water at temperatures below about:",
+  "stem_vi": "Inox 300 dùng được trong nước chua axit dưới khoảng:",
+  "options": [
+   "250 °F (120 °C)",
+   "400 °F (205 °C)",
+   "140 °F (60 °C)",
+   "70 °F (21 °C)"
+  ],
+  "options_vi": [
+   "250 °F (120 °C)",
+   "400 °F (205 °C)",
+   "140 °F (60 °C)",
+   "70 °F (21 °C)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.58.6.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q080",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sw",
+  "diff": 3,
+  "stem": "Corrosion probes in sour water service may give misleading data because of:",
+  "stem_vi": "Đầu dò ăn mòn trong nước chua có thể sai lệch do:",
+  "options": [
+   "ammonia vapor",
+   "magnetic interference",
+   "high conductivity of the water",
+   "FeS scale forming on the probe"
+  ],
+  "options_vi": [
+   "hơi amoniac",
+   "nhiễu từ",
+   "độ dẫn cao của nước",
+   "cặn FeS bám trên đầu dò"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.58.7.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ },
+ {
+  "id": "M9-Q081",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 1,
+  "stem": "Which material appears to be highly resistant to MIC?",
+  "stem_vi": "Vật liệu nào có vẻ rất bền với MIC?",
+  "options": [
+   "titanium",
+   "300 series SS",
+   "aluminum alloys",
+   "copper alloys"
+  ],
+  "options_vi": [
+   "titanium",
+   "300 series SS",
+   "aluminum alloys",
+   "copper alloys"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.45.2.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q082",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 2,
+  "stem": "MIC organisms can survive temperatures from about:",
+  "stem_vi": "Vi sinh gây MIC sống được ở nhiệt độ khoảng:",
+  "options": [
+   "100 °F to 400 °F (38 °C to 205 °C)",
+   "0 °F to 235 °F (−17 °C to 113 °C)",
+   "32 °F to 140 °F (0 °C to 60 °C)",
+   "50 °F to 120 °F (10 °C to 49 °C)"
+  ],
+  "options_vi": [
+   "100 °F to 400 °F (38 °C to 205 °C)",
+   "0 °F to 235 °F (−17 °C to 113 °C)",
+   "32 °F to 140 °F (0 °C to 60 °C)",
+   "50 °F to 120 °F (10 °C to 49 °C)"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.45.3.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q083",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 2,
+  "stem": "A flow rate that inhibits colony formation and minimizes MIC is about:",
+  "stem_vi": "Vận tốc dòng hạn chế khuẩn lạc, giảm MIC khoảng:",
+  "options": [
+   "20 ft/s (6 m/s)",
+   "0.5 ft/s (0.15 m/s)",
+   "3 ft/s (1 m/s)",
+   "10 ft/s (3 m/s)"
+  ],
+  "options_vi": [
+   "20 ft/s (6 m/s)",
+   "0.5 ft/s (0.15 m/s)",
+   "3 ft/s (1 m/s)",
+   "10 ft/s (3 m/s)"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.45.6.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q084",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 2,
+  "stem": "MIC damage in carbon steel is often characterized by:",
+  "stem_vi": "Hư hỏng MIC ở thép cacbon thường có dạng:",
+  "options": [
+   "spider-web cracking at welds",
+   "uniform thinning with sulfide scale",
+   "directional grooves at elbows",
+   "cup-shaped pits within pits"
+  ],
+  "options_vi": [
+   "nứt mạng nhện ở mối hàn",
+   "mỏng đều có cặn sunfua",
+   "rãnh có hướng ở co",
+   "rỗ hình chén lồng nhau"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.45.5.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q085",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 2,
+  "stem": "Biocides in a system already contaminated with colonies under sludge are:",
+  "stem_vi": "Chất diệt khuẩn trong hệ đã có khuẩn lạc dưới lớp bùn:",
+  "options": [
+   "generally not effective until deposits are removed",
+   "effective only at temperatures above 235 °F",
+   "fully effective with a single dose",
+   "not needed because colonies die off naturally within weeks"
+  ],
+  "options_vi": [
+   "thường không hiệu quả cho tới khi làm sạch cặn",
+   "chỉ hiệu quả trên 235 °F",
+   "hiệu quả hoàn toàn với một liều",
+   "không cần vì khuẩn tự chết trong vài tuần"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.45.6.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q086",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 1,
+  "stem": "Which is a sign that may indicate biological activity?",
+  "stem_vi": "Dấu hiệu nào có thể cho thấy hoạt động vi sinh?",
+  "options": [
+   "increased pH of the water",
+   "foul smelling water",
+   "blue flame from a vent",
+   "sulfide scale on hot surfaces"
+  ],
+  "options_vi": [
+   "pH nước tăng",
+   "nước có mùi hôi",
+   "ngọn lửa xanh ở van xả",
+   "cặn sunfua trên bề mặt nóng"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.45.7.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q087",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 1,
+  "stem": "MIC is commonly found in equipment where:",
+  "stem_vi": "MIC thường gặp ở thiết bị nơi:",
+  "options": [
+   "dry hydrocarbon gas flows at high velocity",
+   "steam is superheated",
+   "hydrotest water has not been removed",
+   "temperatures exceed 500 °F"
+  ],
+  "options_vi": [
+   "khí hydrocacbon khô chảy nhanh",
+   "hơi quá nhiệt",
+   "nước thử áp chưa được xả",
+   "nhiệt độ vượt 500 °F"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.45.4.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q088",
+  "lesson": "M9.3",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "mic",
+  "diff": 2,
+  "stem": "The presence of tubercles on carbon steel:",
+  "stem_vi": "Sự có mặt của nốt gỉ trên thép cacbon:",
+  "options": [
+   "proves galvanic corrosion",
+   "proves sulfidation",
+   "always proves MIC regardless of other evidence",
+   "does not by itself prove MIC"
+  ],
+  "options_vi": [
+   "chứng minh ăn mòn galvanic",
+   "chứng minh lưu hoá",
+   "luôn chứng minh là MIC bất kể dấu hiệu khác",
+   "tự nó không chứng minh là MIC"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.45.5.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q089",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 2,
+  "stem": "In most refinery erosion-corrosion situations, the dominant consideration is:",
+  "stem_vi": "Trong đa số trường hợp xói mòn–ăn mòn ở lọc dầu, yếu tố chiếm ưu thế:",
+  "options": [
+   "corrosion",
+   "particle hardness",
+   "fluid viscosity",
+   "metal hardness"
+  ],
+  "options_vi": [
+   "corrosion",
+   "particle hardness",
+   "fluid viscosity",
+   "metal hardness"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.27.1.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q090",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 1,
+  "stem": "Materials most affected by erosion in refining are:",
+  "stem_vi": "Vật liệu bị xói mòn nhiều nhất trong lọc dầu:",
+  "options": [
+   "Stellite and tungsten carbide overlays",
+   "carbon steel and copper alloys",
+   "titanium and nickel alloys",
+   "300 series SS and duplex"
+  ],
+  "options_vi": [
+   "lớp đắp Stellite và cacbit vonfram",
+   "thép cacbon và hợp kim đồng",
+   "titan và hợp kim niken",
+   "inox 300 và duplex"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.27.2.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q091",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 3,
+  "stem": "Increasing the pipe schedule in an erosion-corrosion service may:",
+  "stem_vi": "Tăng schedule ống trong môi trường xói mòn–ăn mòn có thể:",
+  "options": [
+   "always eliminate erosion",
+   "reduce velocity by enlarging the ID",
+   "increase velocity and potentially the corrosion rate",
+   "have no effect on velocity"
+  ],
+  "options_vi": [
+   "luôn loại bỏ xói mòn",
+   "giảm vận tốc vì tăng ID",
+   "tăng vận tốc và có thể tăng tốc độ ăn mòn",
+   "không ảnh hưởng vận tốc"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.27.3 (NOTE).",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q092",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 2,
+  "stem": "In liquid lines with particulate at low velocity (< about 5 ft/s), erosion tends to occur at:",
+  "stem_vi": "Ống chất lỏng có hạt ở vận tốc thấp (< khoảng 5 ft/s), xói mòn thường ở:",
+  "options": [
+   "the 3 and 9 o'clock positions",
+   "the 12 o'clock position",
+   "random positions",
+   "the 6 o'clock position"
+  ],
+  "options_vi": [
+   "the 3 and 9 o'clock positions",
+   "the 12 o'clock position",
+   "random positions",
+   "the 6 o'clock position"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.27.5.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q093",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 1,
+  "stem": "Erosion damage typically appears as:",
+  "stem_vi": "Hư hỏng xói mòn thường có dạng:",
+  "options": [
+   "localized grooves, gullies or waves, often directional",
+   "branched cracks with no metal loss",
+   "uniform thinning over the whole surface with a sulfide scale",
+   "blisters on the surface"
+  ],
+  "options_vi": [
+   "rãnh, khe, sóng cục bộ, thường có hướng",
+   "nứt nhiều nhánh, không mất kim loại",
+   "mỏng đều toàn bề mặt có cặn sunfua",
+   "phồng rộp bề mặt"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.27.5.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q094",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 1,
+  "stem": "Improved resistance to mechanical erosion is usually achieved by:",
+  "stem_vi": "Tăng sức chịu xói mòn cơ học thường bằng:",
+  "options": [
+   "lowering the material hardness",
+   "increasing hardness (harder alloy, hardfacing)",
+   "adding chlorides to the stream",
+   "removing impingement plates to reduce turbulence"
+  ],
+  "options_vi": [
+   "giảm độ cứng vật liệu",
+   "tăng độ cứng (hợp kim cứng, đắp cứng)",
+   "thêm clorua vào dòng",
+   "tháo tấm chắn va đập để giảm rối"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.27.6.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q095",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "ero",
+  "diff": 2,
+  "stem": "Profile RT used for erosion:",
+  "stem_vi": "RT profile dùng cho xói mòn:",
+  "options": [
+   "is required by RP 571 at every elbow",
+   "cannot detect erosion at all",
+   "locates erosion but UT is normally used to quantify wall loss",
+   "gives exact remaining wall without follow-up"
+  ],
+  "options_vi": [
+   "RP 571 bắt buộc ở mọi co",
+   "không phát hiện được xói mòn",
+   "tìm chỗ xói mòn nhưng thường dùng UT để định lượng",
+   "cho chiều dày chính xác, không cần kiểm thêm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.27.7.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q096",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 1,
+  "stem": "The most important factor in determining a component's resistance to fatigue cracking is:",
+  "stem_vi": "Yếu tố quan trọng nhất quyết định sức chịu mỏi của chi tiết:",
+  "options": [
+   "corrosion allowance",
+   "material cost",
+   "operating pressure",
+   "design"
+  ],
+  "options_vi": [
+   "corrosion allowance",
+   "material cost",
+   "operating pressure",
+   "design"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.43.3.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q097",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Which materials have an endurance limit?",
+  "stem_vi": "Vật liệu nào có giới hạn bền mỏi?",
+  "options": [
+   "carbon steel, low-alloy steel and titanium",
+   "all non-ferrous alloys",
+   "400 series SS and copper alloys",
+   "300 series SS, aluminum and most copper alloys"
+  ],
+  "options_vi": [
+   "thép cacbon, thép hợp kim thấp và titan",
+   "mọi kim loại màu",
+   "inox 400 và hợp kim đồng",
+   "inox 300, nhôm và đa số hợp kim đồng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.43.3.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q098",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 1,
+  "stem": "Typical location for vibration-induced fatigue in piping:",
+  "stem_vi": "Vị trí điển hình mỏi do rung trên đường ống:",
+  "options": [
+   "insulated piping above 600 °F",
+   "socket welds on small-bore piping near pumps or compressors",
+   "buried piping below the frost line",
+   "large-diameter butt welds in tank farms"
+  ],
+  "options_vi": [
+   "ống bảo ôn trên 600 °F",
+   "mối hàn lồng ống nhánh nhỏ gần bơm, máy nén",
+   "ống chôn dưới lớp đóng băng",
+   "mối hàn đối đầu ống lớn ở khu bồn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.43.4.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q099",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 1,
+  "stem": "The signature mark of a fatigue failure is:",
+  "stem_vi": "Dấu hiệu đặc trưng của gãy mỏi:",
+  "options": [
+   "a thick sulfide scale",
+   "a spider web of fine branched cracks around the weld",
+   "clam-shell pattern with concentric beach marks",
+   "a cup-shaped pit within a pit"
+  ],
+  "options_vi": [
+   "lớp cặn sunfua dày",
+   "mạng nhện nứt mảnh nhiều nhánh quanh mối hàn",
+   "dạng vỏ sò với vết bãi biển đồng tâm",
+   "rỗ hình chén lồng nhau"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.43.5.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q100",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 1,
+  "stem": "Fatigue cracking in vibrating piping is usually best eliminated by:",
+  "stem_vi": "Mỏi ở ống rung thường được loại bỏ tốt nhất bằng:",
+  "options": [
+   "upgrading to a higher-alloy, higher-strength material",
+   "increasing the corrosion allowance",
+   "adding more insulation",
+   "proper design, supports and vibration dampening"
+  ],
+  "options_vi": [
+   "nâng lên vật liệu hợp kim cao, bền hơn",
+   "tăng lượng dư ăn mòn",
+   "thêm bảo ôn",
+   "thiết kế đúng, giá đỡ và giảm chấn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.43.6.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q101",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Gussets on small-bore connections are installed so that the branch:",
+  "stem_vi": "Gân tăng cứng ở nhánh nhỏ được lắp để nhánh:",
+  "options": [
+   "cannot move independently of the larger pipe",
+   "can be removed easily for inspection",
+   "can expand freely in all directions",
+   "is isolated electrically from the header by a gasket"
+  ],
+  "options_vi": [
+   "không dao động riêng so với ống lớn",
+   "tháo ra dễ để kiểm tra",
+   "giãn nở tự do mọi hướng",
+   "cách điện với ống góp bằng gioăng"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.43.6.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q102",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "For high-cycle fatigue, relying on routine global NDE is:",
+  "stem_vi": "Với mỏi chu kỳ cao, dựa vào NDE định kỳ toàn bộ là:",
+  "options": [
+   "the preferred method of fatigue control in all piping systems",
+   "normally impractical, since detectable cracks appear late",
+   "effective only with RT",
+   "required by RP 571 every 5 years"
+  ],
+  "options_vi": [
+   "cách kiểm soát mỏi được ưa chuộng ở mọi hệ ống",
+   "thường không thực tế, vì vết nứt thấy được xuất hiện muộn",
+   "chỉ hiệu quả với RT",
+   "RP 571 bắt buộc mỗi 5 năm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.43.7.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q103",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "fat",
+  "diff": 2,
+  "stem": "Which may indicate excessive piping vibration?",
+  "stem_vi": "Điều nào có thể cho thấy ống rung quá mức?",
+  "options": [
+   "orange-yellow staining",
+   "a light \"B\" on a radiograph",
+   "damaged insulation jacketing",
+   "foul smelling water"
+  ],
+  "options_vi": [
+   "vết ố cam vàng",
+   "chữ \"B\" sáng trên phim",
+   "vỏ bảo ôn bị hư",
+   "nước có mùi hôi"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.43.7.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q104",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 1,
+  "stem": "Sulfidation of iron-based alloys becomes a practical concern above about:",
+  "stem_vi": "Lưu hoá hợp kim nền sắt đáng lo thực tế trên khoảng:",
+  "options": [
+   "350 °F (175 °C)",
+   "250 °F (120 °C)",
+   "800 °F (425 °C)",
+   "500 °F (260 °C)"
+  ],
+  "options_vi": [
+   "350 °F (175 °C)",
+   "250 °F (120 °C)",
+   "800 °F (425 °C)",
+   "500 °F (260 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.61.3.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q105",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 2,
+  "stem": "Sulfidation (H2-free) of iron-based alloys begins at metal temperatures above:",
+  "stem_vi": "Lưu hoá (không H2) hợp kim nền sắt bắt đầu trên:",
+  "options": [
+   "450 °F (230 °C)",
+   "212 °F (100 °C)",
+   "600 °F (315 °C)",
+   "350 °F (175 °C)"
+  ],
+  "options_vi": [
+   "450 °F (230 °C)",
+   "212 °F (100 °C)",
+   "600 °F (315 °C)",
+   "350 °F (175 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.61.3.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q106",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "closed",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 1,
+  "stem": "The alloying element that primarily determines resistance to sulfidation is:",
+  "stem_vi": "Nguyên tố quyết định sức chịu lưu hoá:",
+  "options": [
+   "manganese",
+   "chromium",
+   "copper",
+   "molybdenum"
+  ],
+  "options_vi": [
+   "manganese",
+   "chromium",
+   "copper",
+   "molybdenum"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.61.3.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q107",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 2,
+  "stem": "Carbon steels with silicon content below which value may suffer higher, erratic sulfidation rates?",
+  "stem_vi": "Thép cacbon có Si dưới mức nào bị lưu hoá nhanh, thất thường?",
+  "options": [
+   "0.01 %",
+   "0.50 %",
+   "0.10 %",
+   "1.0 %"
+  ],
+  "options_vi": [
+   "0.01 %",
+   "0.50 %",
+   "0.10 %",
+   "1.0 %"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.61.3.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q108",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 2,
+  "stem": "Order of sulfidation susceptibility (most to least):",
+  "stem_vi": "Thứ tự nhạy lưu hoá (nhiều đến ít):",
+  "options": [
+   "low-alloy steel, carbon steel, 300 SS, 400 SS",
+   "400 SS, carbon steel, 300 SS, low-alloy steel",
+   "300 SS, 400 SS, low-alloy steel, carbon steel",
+   "carbon steel, low-alloy steel, 400 SS, 300 SS"
+  ],
+  "options_vi": [
+   "low-alloy steel, carbon steel, 300 SS, 400 SS",
+   "400 SS, carbon steel, 300 SS, low-alloy steel",
+   "300 SS, 400 SS, low-alloy steel, carbon steel",
+   "carbon steel, low-alloy steel, 400 SS, 300 SS"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.61.2.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q109",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 2,
+  "stem": "Sulfidation resistance is generally achieved by upgrading to:",
+  "stem_vi": "Tăng sức chịu lưu hoá thường bằng cách nâng lên:",
+  "options": [
+   "a higher-chromium steel such as 9Cr-1Mo",
+   "a lower-silicon carbon steel",
+   "a copper-based alloy",
+   "a high-nickel alloy, but only above 1193 °F (645 °C)"
+  ],
+  "options_vi": [
+   "a higher-chromium steel such as 9Cr-1Mo",
+   "a lower-silicon carbon steel",
+   "a copper-based alloy",
+   "a high-nickel alloy, but only above 1193 °F (645 °C)"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "3.61.6.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q110",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 3,
+  "stem": "Sulfidation in the presence of hydrogen is covered in RP 571 under:",
+  "stem_vi": "Lưu hoá khi có hydro thuộc mục nào trong RP 571?",
+  "options": [
+   "3.37 Hydrochloric acid corrosion",
+   "3.35 High-temperature H2/H2S corrosion",
+   "3.61 Sulfidation",
+   "3.58 Sour water corrosion"
+  ],
+  "options_vi": [
+   "3.37 Ăn mòn HCl",
+   "3.35 ăn mòn H2/H2S nhiệt độ cao",
+   "3.61 Lưu hoá",
+   "3.58 Nước chua"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "3.61.1.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q111",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 2,
+  "stem": "To find low-Si carbon steel components in sulfidation service, refiners typically:",
+  "stem_vi": "Để tìm chi tiết thép cacbon Si thấp trong môi trường lưu hoá, nhà máy thường:",
+  "options": [
+   "rely only on the original mill certificates",
+   "check one random spot per 100 ft",
+   "measure the thickness of every component in vulnerable systems",
+   "perform hydrotests at 1.5 times design"
+  ],
+  "options_vi": [
+   "chỉ dựa vào chứng chỉ nhà máy cán",
+   "đo một điểm ngẫu nhiên mỗi 100 ft",
+   "đo dày từng chi tiết trong hệ dễ bị",
+   "thử thuỷ lực 1,5 lần áp thiết kế"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "3.61.7.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q112",
+  "lesson": "M9.4",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "sul",
+  "diff": 1,
+  "stem": "Units where sulfidation commonly occurs include:",
+  "stem_vi": "Phân xưởng thường có lưu hoá:",
+  "options": [
+   "cooling water, fire water and potable water systems",
+   "boiler feedwater deaerators",
+   "amine absorbers below 150 °F",
+   "crude, vacuum, FCC, coker and visbreaker units"
+  ],
+  "options_vi": [
+   "nước làm mát, nước chữa cháy và nước sinh hoạt",
+   "bộ khử khí nước cấp",
+   "tháp hấp thụ amin dưới 150 °F",
+   "dầu thô, chân không, FCC, coker, visbreaker"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "3.61.4.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q113",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Cracking found on insulated Type 304 SS piping operating at 250 °F near a cooling tower. No visible corrosion.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Nứt trên ống inox 304 bảo ôn, 250 °F, gần tháp giải nhiệt. Không thấy gỉ.",
+  "options": [
+   "chloride SCC (external, CUI-related)",
+   "sulfidation",
+   "amine SCC (internal, at non-PWHT welds)",
+   "mechanical fatigue"
+  ],
+  "options_vi": [
+   "Cl SCC (mặt ngoài, liên quan CUI)",
+   "lưu hoá",
+   "amine SCC (mặt trong, ở mối hàn chưa PWHT)",
+   "mỏi cơ học"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Xem 3.17, 3.22.",
+  "ref": "API RP 571-2020 3.17, 3.22",
+  "verify": false
+ },
+ {
+  "id": "M9-Q114",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Carbon steel crude unit piping at 650 °F shows uniform thinning with sulfide scale; one spool is much thinner than adjacent ones.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Ống thép dầu thô 650 °F mỏng đều có cặn sunfua; một đoạn mỏng hơn hẳn đoạn bên cạnh.",
+  "options": [
+   "acidic sour water corrosion",
+   "sulfidation (low-Si spool)",
+   "caustic corrosion",
+   "atmospheric corrosion"
+  ],
+  "options_vi": [
+   "ăn mòn nước chua axit",
+   "lưu hoá (đoạn Si thấp)",
+   "ăn mòn do xút",
+   "ăn mòn khí quyển"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Xem 3.61.",
+  "ref": "API RP 571-2020 3.61",
+  "verify": false
+ },
+ {
+  "id": "M9-Q115",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: A 3/4 in. socket-welded drain on a reciprocating compressor discharge cracks at the weld toe.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Nhánh xả 3/4 in. hàn lồng trên đường đẩy máy nén piston nứt ở chân mối hàn.",
+  "options": [
+   "galvanic corrosion",
+   "MIC",
+   "mechanical (vibration) fatigue",
+   "chloride SCC of the socket weld"
+  ],
+  "options_vi": [
+   "ăn mòn galvanic",
+   "MIC",
+   "mỏi cơ học (do rung)",
+   "Cl SCC ở mối hàn lồng"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Xem 3.43.",
+  "ref": "API RP 571-2020 3.43",
+  "verify": false
+ },
+ {
+  "id": "M9-Q116",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Cracks parallel to a non-PWHT weld in a lean MEA regenerator, intergranular and oxide filled.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Nứt song song mối hàn chưa PWHT ở tháp tái sinh MEA nghèo, theo biên hạt, chứa oxit.",
+  "options": [
+   "sulfidation",
+   "erosion-corrosion",
+   "chloride SCC",
+   "amine SCC"
+  ],
+  "options_vi": [
+   "lưu hoá",
+   "xói mòn–ăn mòn",
+   "Cl SCC",
+   "amine SCC"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Xem 3.3.",
+  "ref": "API RP 571-2020 3.3",
+  "verify": false
+ },
+ {
+  "id": "M9-Q117",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Fire water line with stagnant water shows deep pits under tubercles and the water smells foul.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Đường nước chữa cháy nước đọng có rỗ sâu dưới nốt gỉ, nước có mùi hôi.",
+  "options": [
+   "microbiologically influenced corrosion",
+   "hydrochloric acid corrosion",
+   "oxygen corrosion from boiler feedwater leaks",
+   "soil corrosion"
+  ],
+  "options_vi": [
+   "ăn mòn do vi sinh (MIC)",
+   "ăn mòn HCl",
+   "ăn mòn oxy do rò nước cấp nồi hơi",
+   "ăn mòn đất"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Xem 3.45.",
+  "ref": "API RP 571-2020 3.45",
+  "verify": false
+ },
+ {
+  "id": "M9-Q118",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Wall loss in carbon steel crude tower overhead piping at the point where water first condenses; boot water pH 4.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Mỏng ống thép đỉnh tháp dầu thô ở chỗ nước bắt đầu ngưng; nước chân bình pH 4.",
+  "options": [
+   "acidic sour water corrosion",
+   "hydrochloric acid corrosion",
+   "CUI",
+   "caustic SCC"
+  ],
+  "options_vi": [
+   "ăn mòn nước chua axit",
+   "ăn mòn HCl",
+   "CUI",
+   "caustic SCC"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Xem 3.37.",
+  "ref": "API RP 571-2020 3.37",
+  "verify": false
+ },
+ {
+  "id": "M9-Q119",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Grooves on the outer radius of an elbow downstream of a letdown valve in a slurry line.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Rãnh ở lưng co sau van giảm áp trên đường bùn.",
+  "options": [
+   "caustic SCC",
+   "MIC",
+   "erosion/erosion-corrosion",
+   "sulfidation"
+  ],
+  "options_vi": [
+   "caustic SCC",
+   "MIC",
+   "xói mòn/xói mòn–ăn mòn",
+   "lưu hoá"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Xem 3.27.",
+  "ref": "API RP 571-2020 3.27",
+  "verify": false
+ },
+ {
+  "id": "M9-Q120",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Carbon steel pipe bolted to a copper alloy fitting in seawater shows heavy loss next to the joint.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Ống thép bắt bu lông với phụ kiện hợp kim đồng trong nước biển mất kim loại nặng cạnh chỗ nối.",
+  "options": [
+   "chloride SCC",
+   "galvanic corrosion of the copper alloy",
+   "mechanical fatigue",
+   "galvanic corrosion of the carbon steel"
+  ],
+  "options_vi": [
+   "Cl SCC",
+   "ăn mòn galvanic ở hợp kim đồng",
+   "mỏi cơ học",
+   "ăn mòn galvanic ở ống thép"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "Xem 3.31.",
+  "ref": "API RP 571-2020 3.31",
+  "verify": false
+ },
+ {
+  "id": "M9-Q121",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: Condensate return line in carbon steel shows smooth grooving along the bottom.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Đường nước ngưng hồi bằng thép có rãnh nhẵn dọc đáy ống.",
+  "options": [
+   "CO2 (carbonic acid) condensate corrosion",
+   "oxygen pitting under tubercles from air in-leakage",
+   "caustic SCC",
+   "sulfidation"
+  ],
+  "options_vi": [
+   "ăn mòn nước ngưng do CO2 (axit cacbonic)",
+   "rỗ do oxy dưới nốt gỉ vì lọt khí",
+   "caustic SCC",
+   "lưu hoá"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Xem 3.9.",
+  "ref": "API RP 571-2020 3.9",
+  "verify": false
+ },
+ {
+  "id": "M9-Q122",
+  "lesson": "M9.5",
+  "type": "single",
+  "book": "open",
+  "bok": "V",
+  "topic": "id",
+  "diff": 2,
+  "stem": "Identify the most likely damage mechanism: FCC gas plant overhead carbon steel piping with high H2S and low NH3; water pH 5.5; general thinning.",
+  "stem_vi": "Cơ chế hư hỏng có khả năng nhất: Ống thép đỉnh phân đoạn khí FCC, nhiều H2S, ít NH3; nước pH 5,5; mỏng đều.",
+  "options": [
+   "amine SCC",
+   "acidic sour water corrosion",
+   "caustic corrosion",
+   "hydrochloric acid corrosion"
+  ],
+  "options_vi": [
+   "amine SCC",
+   "ăn mòn nước chua axit",
+   "ăn mòn do xút",
+   "ăn mòn HCl"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Xem 3.58.",
+  "ref": "API RP 571-2020 3.58",
+  "verify": false
+ }
+]

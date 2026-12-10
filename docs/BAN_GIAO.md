@@ -63,7 +63,12 @@
 | M8.4 | Article 7 MT (gông, que) | III | Đã kiểm tra |
 | M8.5 | Article 9 VT và Article 10 thử kín (Phụ lục I) | III | Bản nháp: thiếu văn bản Article 10 |
 | M8.6 | SE-797 đo dày siêu âm | III | Bản nháp: thiếu văn bản SE-797 |
-| M9 | API RP 571 | V | Kế hoạch |
+| **M9** | **API RP 571: 15 cơ chế hư hỏng thuộc BOK** | **V** | **Đã kiểm tra 5/5 bài, 122 câu** |
+| M9.1 | Định nghĩa §2; khí quyển 3.8, CUI 3.22, đất 3.57, galvanic 3.31 | V | Đã kiểm tra |
+| M9.2 | Amine SCC 3.3, xút 3.14, caustic SCC 3.15, Cl SCC 3.17 | V | Đã kiểm tra |
+| M9.3 | Nước nồi hơi 3.9, HCl 3.37, nước chua 3.58, MIC 3.45 | V | Đã kiểm tra |
+| M9.4 | Xói mòn 3.27, mỏi cơ học 3.43, lưu hoá 3.61 | V | Đã kiểm tra |
+| M9.5 | Bảng tổng hợp, bài tập nhận diện, máy tính `rp571-calc` | V | Đã kiểm tra |
 | M10 | API RP 574 | V | Kế hoạch |
 | M11 | API RP 576, RP 578 | V | Kế hoạch |
 | M12 | ASME PCC-2 | V | Kế hoạch |
@@ -98,3 +103,6 @@ Theo quyết định của anh Dũng (09/12/2026): dùng các bản mới hơn �
 **Cập nhật 10/12 (M7):** xong M7 (API RP 577-2025: 6 bài, 127 câu, máy tính `rp577-calc` gồm CE, IQI, hot tap, độ cứng Table 11; xem `BAO_CAO_KIEM_TRA_M7.md`). Đề 2027 dùng RP 577 bản 2020. Tiếp theo: M8 (ASME V), M9–M12, M0.
 
 **Cập nhật 10/12 (M8):** xong M8 (ASME V-2025: 6 bài, 152 câu, máy tính `asmev-calc`; xem `BAO_CAO_KIEM_TRA_M8.md`). Bản ASME V trong thư mục thiếu thân Article 10 và SE-797 nên M8.5, M8.6 để bản nháp, cần anh bổ sung tài liệu. Tiếp theo: M9 (RP 571), M10–M12, M0.
+
+
+**Cập nhật 10/12 (M9):** xong M9 (API RP 571-2020: 5 bài, 122 câu, máy tính `rp571-calc` gợi ý cơ chế theo vật liệu, nhiệt độ, môi trường; xem `BAO_CAO_KIEM_TRA_M9.md`). Chỉ dạy Section 2 và 15 cơ chế BOK liệt kê. Tiếp theo: M10 (RP 574), M11 (RP 576, RP 578), M12 (PCC-2), M0.
