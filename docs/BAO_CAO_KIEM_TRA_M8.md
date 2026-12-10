@@ -21,3 +21,22 @@
 **Việc cần anh Dũng:** bổ sung bản ASME V đầy đủ (có Article 10 và Article 23 SE-797), tốt nhất là bản 2023 theo Effectivity Sheet, để soát M8.5 và M8.6.
 
 **Kết luận:** M8.1–M8.4 đạt (`reviewed`); M8.5, M8.6 chờ nguồn (`draft`).
+
+---
+
+## Lần soát 2 (10/12/2026): đối chiếu ASME V-2023 đầy đủ
+
+**Nguồn:** anh Dũng bổ sung "ASME Sec V Non destructive Examination 2023.pdf" (1007 trang) và "…2025.pdf" (1125 trang). Đã chuyển sang `_md/API 570 - Piping Inspector/ASME Sec V Non destructive Examination 2023.pdf.md` và `…2025.pdf.md` (có dấu `<!-- trang N -->`).
+
+| Hạng mục | Kết quả |
+|---|---|
+| Article 10 (T-1031 dải đồng hồ ~2×, 1½–4×; T-1041 sạch khô; T-1044 ≤ 25 % áp thiết kế; T-1051, T-1052 thử kín trước thử thuỷ lực; T-1061 hiệu chuẩn ≥ 1 lần/năm; T-1091) | Đã đọc bản 2023, viết lại M8.5 phần LT |
+| Phụ lục I (I-1071 giữ 15 phút; I-1072 40–125 °F, 5–50 °C; I-1032 cấm xà phòng gia dụng; I-1076/I-1081 bọt liên tục; I-1082 đánh dấu, xả áp, sửa, thử lại; Table I-1021 biến thiết yếu) | Khớp, câu hỏi mới |
+| Article 23 SE-797 (= ASTM E797/E797M-21): ≤ 93 °C, T = Vt/2, khối chuẩn vận tốc đã biết, 3 nhóm máy, đường trễ ≥ 10 MHz cho < 0,6 mm, đầu dò kép phi tuyến < 3 mm, Case I–IV (ví dụ 5 × 10 + 4 = 54 mm), §9.1 đầu dò kép cho mặt rỗ, §9.3 tốc độ quét ghi trong quy trình, §9.5 tới 540 °C, +1 %/55 °C, §9.6 nửa chu kỳ, §9.7 nên dùng A-scan, §6.2.1 nhân sự theo hợp đồng | Viết lại toàn bộ M8.6 |
+| Bỏ khỏi M8.6 các câu không có trong SE-797 (sơn làm số đọc lớn, tách lớp, số đọc gấp đôi) | Đã bỏ |
+| M8.1–M8.4 so 2023 với 2025: Table T-276, T-274.2, T-282, Table T-672, T-676.4 (1000 µW/cm², 2 fc, 5 phút, LED SE-2297/SE-3022), T-761, T-764.1, T-765 | Giống nhau về giá trị thi |
+| Khác biệt 2023/2025 cần biết | SNT-TC-1A và CP-189 bản 2020 (2023) so với 2024 (2025); T-940 (bề mặt VT) chỉ có trong 2025; T-922, T-1031(a), T-765 được viết lại ở 2025 nhưng con số không đổi |
+| Câu hỏi M8 | 166 câu (M8.5 25, M8.6 22), không còn câu gắn cờ kiểm chứng; A–D 42/42/41/41; đáp án dài nhất 19 % |
+| `npm run build && node scripts/check.mjs` | Đạt (67 bài, 1384 câu) |
+
+**Kết luận lần 2:** cả 6 bài M8 đạt (`reviewed`), tham chiếu chính chuyển sang ASME V-2023.

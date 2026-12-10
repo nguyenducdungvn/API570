@@ -5,7 +5,7 @@ title_en: Article 6 liquid penetrant examination
 bok: III (NDE)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section V-2025 (đề 2027 quy định bản 2023), Article 6 T-610 đến T-692, Tables T-621.1, T-621.3, T-672, Mandatory Appendix II (kiểm soát tạp chất), Mandatory Appendix III (nhiệt độ ngoài chuẩn)
+refs: ASME BPVC Section V-2023 (bản thi 2027; đã đối chiếu bản 2025), Article 6 T-610 đến T-692, Tables T-621.1, T-621.3, T-672, Mandatory Appendix II (kiểm soát tạp chất), Mandatory Appendix III (nhiệt độ ngoài chuẩn)
 objectives_vi: Nhớ trình tự PT và các thời gian, nhiệt độ, ánh sáng bắt buộc | Phân biệt biến thiết yếu và không thiết yếu của quy trình PT | Áp dụng giới hạn lưu huỳnh, clo, flo cho niken, inox, titan | Biết cách đánh giá chất lượng quy trình ở nhiệt độ ngoài 40–125 °F
 objectives_en: Recall the PT sequence and required times, temperatures and lighting | Distinguish essential and nonessential PT procedure variables | Apply sulfur, chlorine and fluorine limits | Know how nonstandard temperatures are qualified
 terms: chất thẩm thấu = penetrant | thời gian ngấm = dwell time | chất tẩy = remover | chất nhũ hoá = emulsifier | ưa nước = hydrophilic | ưa dầu = lipophilic | chất hiện = developer | hiện ướt gốc nước = aqueous developer | hiện ướt không gốc nước = nonaqueous developer | rửa nước = water washable | nhũ hoá sau = post-emulsifying | tẩy bằng dung môi = solvent removable | tương phản màu = color contrast (visible) | huỳnh quang = fluorescent | khối so sánh = comparator block
@@ -75,7 +75,7 @@ Chứng chỉ ghi **số lô** của nhà sản xuất.
 
 <div class="trap"><b>Bẫy:</b> (1) Đọc ngay sau khi phủ chất hiện: sai, phải từ 10 phút. (2) Hiện khô với chất màu tương phản: sai. (3) Inox austenit kiểm soát lưu huỳnh: sai, kiểm soát clo và flo; lưu huỳnh là cho niken.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> theo ASME V-2025 (cường độ UV, đèn LED theo SE-2297/SE-3022 là nội dung mới). Đối chiếu bản 2023 cho đề 2027.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME V-2023 (bản đề thi 2027 quy định) và bản 2025: Table T-672 (5/10 phút, nhân đôi ở 40–50 °F), sấy ≤ 125 °F, UV-A ≥ 1000 µW/cm², nền ≤ 2 fc, thích nghi 5 phút, đèn LED theo SE-2297/SE-3022 đều có trong bản 2023.</div>
 :::
 
 ::: cm
@@ -120,7 +120,6 @@ Khối nhôm ASTM B209 2024, dày 3/8 in., đánh dấu bút chỉ nhiệt 950 �
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu Table T-621.1, T-672 với ASME V-2023.</div>
 :::
 
 ::: en
@@ -137,5 +136,5 @@ Khối nhôm ASTM B209 2024, dày 3/8 in., đánh dấu bút chỉ nhiệt 950 �
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>To verify:</b> against the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME V-2023 (the 2027 exam edition) and 2025: Table T-672, UV-A 1000 µW/cm², 2 fc, 5 min and LED UV-A per SE-2297/SE-3022 are all in the 2023 edition.</div>
 :::

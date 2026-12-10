@@ -25,7 +25,7 @@
    0
   ],
   "explain_vi": "T-110: chỉ bắt buộc khi được viện dẫn.",
-  "ref": "ASME V-2025 T-110",
+  "ref": "ASME V-2023 T-110",
   "verify": false
  },
  {
@@ -54,7 +54,7 @@
    1
   ],
   "explain_vi": "T-110: bắt buộc sau 6 tháng.",
-  "ref": "ASME V-2025 T-110",
+  "ref": "ASME V-2023 T-110",
   "verify": false
  },
  {
@@ -83,7 +83,7 @@
    2
   ],
   "explain_vi": "T-120.",
-  "ref": "ASME V-2025 T-120",
+  "ref": "ASME V-2023 T-120",
   "verify": false
  },
  {
@@ -112,7 +112,7 @@
    3
   ],
   "explain_vi": "T-120.",
-  "ref": "ASME V-2025 T-120",
+  "ref": "ASME V-2023 T-120",
   "verify": false
  },
  {
@@ -141,7 +141,7 @@
    0
   ],
   "explain_vi": "T-120: viện dẫn gồm mọi đoạn con.",
-  "ref": "ASME V-2025 T-120",
+  "ref": "ASME V-2023 T-120",
   "verify": false
  },
  {
@@ -170,7 +170,7 @@
    1
   ],
   "explain_vi": "T-170: inspection là của Inspector; examination là của nhân viên tổ chức.",
-  "ref": "ASME V-2025 T-170",
+  "ref": "ASME V-2023 T-170",
   "verify": false
  },
  {
@@ -199,7 +199,7 @@
    2
   ],
   "explain_vi": "T-170.",
-  "ref": "ASME V-2025 T-170",
+  "ref": "ASME V-2023 T-170",
   "verify": false
  },
  {
@@ -228,7 +228,7 @@
    3
   ],
   "explain_vi": "T-150(a).",
-  "ref": "ASME V-2025 T-150",
+  "ref": "ASME V-2023 T-150",
   "verify": false
  },
  {
@@ -257,7 +257,7 @@
    0
   ],
   "explain_vi": "T-150(a).",
-  "ref": "ASME V-2025 T-150",
+  "ref": "ASME V-2023 T-150",
   "verify": false
  },
  {
@@ -286,7 +286,7 @@
    1
   ],
   "explain_vi": "T-150(b).",
-  "ref": "ASME V-2025 T-150",
+  "ref": "ASME V-2023 T-150",
   "verify": false
  },
  {
@@ -315,7 +315,7 @@
    2
   ],
   "explain_vi": "T-150(d).",
-  "ref": "ASME V-2025 T-150",
+  "ref": "ASME V-2023 T-150",
   "verify": false
  },
  {
@@ -344,7 +344,7 @@
    3
   ],
   "explain_vi": "T-120(e).",
-  "ref": "ASME V-2025 T-120",
+  "ref": "ASME V-2023 T-120",
   "verify": false
  },
  {
@@ -373,7 +373,7 @@
    0
   ],
   "explain_vi": "T-120(i).",
-  "ref": "ASME V-2025 T-120",
+  "ref": "ASME V-2023 T-120",
   "verify": false
  },
  {
@@ -402,7 +402,7 @@
    1
   ],
   "explain_vi": "T-190(a).",
-  "ref": "ASME V-2025 T-190",
+  "ref": "ASME V-2023 T-190",
   "verify": false
  },
  {
@@ -431,7 +431,7 @@
    2
   ],
   "explain_vi": "T-180.",
-  "ref": "ASME V-2025 T-180",
+  "ref": "ASME V-2023 T-180",
   "verify": false
  },
  {
@@ -460,7 +460,7 @@
    3
   ],
   "explain_vi": "T-190.",
-  "ref": "ASME V-2025 T-190",
+  "ref": "ASME V-2023 T-190",
   "verify": false
  },
  {
@@ -489,7 +489,7 @@
    0
   ],
   "explain_vi": "T-160.",
-  "ref": "ASME V-2025 T-160",
+  "ref": "ASME V-2023 T-160",
   "verify": false
  },
  {
@@ -518,7 +518,7 @@
    1
   ],
   "explain_vi": "T-221.1.",
-  "ref": "ASME V-2025 T-221.1",
+  "ref": "ASME V-2023 T-221.1",
   "verify": false
  },
  {
@@ -547,7 +547,7 @@
    2
   ],
   "explain_vi": "T-223.",
-  "ref": "ASME V-2025 T-223",
+  "ref": "ASME V-2023 T-223",
   "verify": false
  },
  {
@@ -576,7 +576,7 @@
    3
   ],
   "explain_vi": "T-223.",
-  "ref": "ASME V-2025 T-223",
+  "ref": "ASME V-2023 T-223",
   "verify": false
  },
  {
@@ -605,7 +605,7 @@
    0
   ],
   "explain_vi": "T-284.",
-  "ref": "ASME V-2025 T-284",
+  "ref": "ASME V-2023 T-284",
   "verify": false
  },
  {
@@ -634,7 +634,7 @@
    1
   ],
   "explain_vi": "T-284.",
-  "ref": "ASME V-2025 T-284",
+  "ref": "ASME V-2023 T-284",
   "verify": false
  },
  {
@@ -663,7 +663,7 @@
    2
   ],
   "explain_vi": "T-224.",
-  "ref": "ASME V-2025 T-224",
+  "ref": "ASME V-2023 T-224",
   "verify": false
  },
  {
@@ -692,7 +692,7 @@
    3
   ],
   "explain_vi": "T-262.1.",
-  "ref": "ASME V-2025 T-262.1",
+  "ref": "ASME V-2023 T-262.1",
   "verify": false
  },
  {
@@ -721,7 +721,7 @@
    0
   ],
   "explain_vi": "T-262.1(d).",
-  "ref": "ASME V-2025 T-262.1",
+  "ref": "ASME V-2023 T-262.1",
   "verify": false
  },
  {
@@ -750,7 +750,7 @@
    1
   ],
   "explain_vi": "T-262.2, T-262.3(b).",
-  "ref": "ASME V-2025 T-262.3",
+  "ref": "ASME V-2023 T-262.3",
   "verify": false
  },
  {
@@ -779,7 +779,7 @@
    2
   ],
   "explain_vi": "T-262.3(a).",
-  "ref": "ASME V-2025 T-262.3",
+  "ref": "ASME V-2023 T-262.3",
   "verify": false
  },
  {
@@ -808,7 +808,7 @@
    3
   ],
   "explain_vi": "T-271.2(b).",
-  "ref": "ASME V-2025 T-271.2",
+  "ref": "ASME V-2023 T-271.2",
   "verify": false
  },
  {
@@ -837,7 +837,7 @@
    0
   ],
   "explain_vi": "T-271.2(a).",
-  "ref": "ASME V-2025 T-271.2",
+  "ref": "ASME V-2023 T-271.2",
   "verify": false
  },
  {
@@ -866,7 +866,7 @@
    1
   ],
   "explain_vi": "T-271.2(b)(1).",
-  "ref": "ASME V-2025 T-271.2",
+  "ref": "ASME V-2023 T-271.2",
   "verify": false
  },
  {
@@ -895,7 +895,7 @@
    2
   ],
   "explain_vi": "T-271.2(b)(2).",
-  "ref": "ASME V-2025 T-271.2",
+  "ref": "ASME V-2023 T-271.2",
   "verify": false
  },
  {
@@ -924,7 +924,7 @@
    3
   ],
   "explain_vi": "T-271.2(b).",
-  "ref": "ASME V-2025 T-271.2",
+  "ref": "ASME V-2023 T-271.2",
   "verify": false
  },
  {
@@ -953,7 +953,7 @@
    0
   ],
   "explain_vi": "T-275.",
-  "ref": "ASME V-2025 T-275",
+  "ref": "ASME V-2023 T-275",
   "verify": false
  },
  {
@@ -982,7 +982,7 @@
    1
   ],
   "explain_vi": "T-275.1(a)(1).",
-  "ref": "ASME V-2025 T-275.1",
+  "ref": "ASME V-2023 T-275.1",
   "verify": false
  },
  {
@@ -1011,7 +1011,7 @@
    2
   ],
   "explain_vi": "T-275.1(b)(1).",
-  "ref": "ASME V-2025 T-275.1",
+  "ref": "ASME V-2023 T-275.1",
   "verify": false
  },
  {
@@ -1040,7 +1040,7 @@
    3
   ],
   "explain_vi": "T-275.1(c).",
-  "ref": "ASME V-2025 T-275.1",
+  "ref": "ASME V-2023 T-275.1",
   "verify": false
  },
  {
@@ -1069,7 +1069,7 @@
    0
   ],
   "explain_vi": "T-276.2(a).",
-  "ref": "ASME V-2025 T-276.2",
+  "ref": "ASME V-2023 T-276.2",
   "verify": false
  },
  {
@@ -1098,7 +1098,7 @@
    1
   ],
   "explain_vi": "T-276.1.",
-  "ref": "ASME V-2025 T-276.1",
+  "ref": "ASME V-2023 T-276.1",
   "verify": false
  },
  {
@@ -1127,7 +1127,7 @@
    2
   ],
   "explain_vi": "T-276.3.",
-  "ref": "ASME V-2025 T-276.3",
+  "ref": "ASME V-2023 T-276.3",
   "verify": false
  },
  {
@@ -1156,7 +1156,7 @@
    3
   ],
   "explain_vi": "T-277.1(b).",
-  "ref": "ASME V-2025 T-277.1",
+  "ref": "ASME V-2023 T-277.1",
   "verify": false
  },
  {
@@ -1185,7 +1185,7 @@
    0
   ],
   "explain_vi": "T-277.1(d).",
-  "ref": "ASME V-2025 T-277.1",
+  "ref": "ASME V-2023 T-277.1",
   "verify": false
  },
  {
@@ -1214,7 +1214,7 @@
    1
   ],
   "explain_vi": "T-277.2(b)(1).",
-  "ref": "ASME V-2025 T-277.2",
+  "ref": "ASME V-2023 T-277.2",
   "verify": false
  },
  {
@@ -1243,7 +1243,7 @@
    2
   ],
   "explain_vi": "T-277.3.",
-  "ref": "ASME V-2025 T-277.3",
+  "ref": "ASME V-2023 T-277.3",
   "verify": false
  },
  {
@@ -1272,7 +1272,7 @@
    3
   ],
   "explain_vi": "T-282.1.",
-  "ref": "ASME V-2025 T-282.1",
+  "ref": "ASME V-2023 T-282.1",
   "verify": false
  },
  {
@@ -1301,7 +1301,7 @@
    0
   ],
   "explain_vi": "T-282.1.",
-  "ref": "ASME V-2025 T-282.1",
+  "ref": "ASME V-2023 T-282.1",
   "verify": false
  },
  {
@@ -1330,7 +1330,7 @@
    1
   ],
   "explain_vi": "T-282.2.",
-  "ref": "ASME V-2025 T-282.2",
+  "ref": "ASME V-2023 T-282.2",
   "verify": false
  },
  {
@@ -1359,7 +1359,7 @@
    2
   ],
   "explain_vi": "T-285.",
-  "ref": "ASME V-2025 T-285",
+  "ref": "ASME V-2023 T-285",
   "verify": false
  },
  {
@@ -1388,7 +1388,7 @@
    3
   ],
   "explain_vi": "Table T-276.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1417,7 +1417,7 @@
    0
   ],
   "explain_vi": "Chiều dày = 0.375 + 0.125 = 0.500 in. (không cộng vòng lót) → IQI 17.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1446,7 +1446,7 @@
    1
   ],
   "explain_vi": "Chiều dày = 0.28 + 0.0 = 0.280 in. (không cộng vòng lót) → IQI 15.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1475,7 +1475,7 @@
    2
   ],
   "explain_vi": "Chiều dày = 0.5 + 0.125 = 0.625 in. (không cộng vòng lót) → IQI 17.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1504,7 +1504,7 @@
    3
   ],
   "explain_vi": "Chiều dày = 0.875 + 0.25 = 1.125 in. (không cộng vòng lót) → IQI 30.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1533,7 +1533,7 @@
    0
   ],
   "explain_vi": "Chiều dày = 1.5 + 0.25 = 1.750 in. (không cộng vòng lót) → IQI 30.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1562,7 +1562,7 @@
    1
   ],
   "explain_vi": "Chiều dày = 0.237 + 0.06 = 0.297 in. (không cộng vòng lót) → IQI 15.",
-  "ref": "ASME V-2025 Table T-276",
+  "ref": "ASME V-2023 Table T-276",
   "verify": false
  },
  {
@@ -1591,7 +1591,7 @@
    2
   ],
   "explain_vi": "Ug = Fd/D = 0.0075 in.; giới hạn 0.020 in.",
-  "ref": "ASME V-2025 T-274",
+  "ref": "ASME V-2023 T-274",
   "verify": false
  },
  {
@@ -1620,7 +1620,7 @@
    3
   ],
   "explain_vi": "Ug = Fd/D = 0.0333 in.; giới hạn 0.020 in.",
-  "ref": "ASME V-2025 T-274",
+  "ref": "ASME V-2023 T-274",
   "verify": false
  },
  {
@@ -1649,7 +1649,7 @@
    0
   ],
   "explain_vi": "Ug = Fd/D = 0.0093 in.; giới hạn 0.030 in.",
-  "ref": "ASME V-2025 T-274",
+  "ref": "ASME V-2023 T-274",
   "verify": false
  },
  {
@@ -1678,7 +1678,7 @@
    1
   ],
   "explain_vi": "Ug = Fd/D = 0.0075 in.; giới hạn 0.020 in.",
-  "ref": "ASME V-2025 T-274",
+  "ref": "ASME V-2023 T-274",
   "verify": false
  },
  {
@@ -1707,7 +1707,7 @@
    2
   ],
   "explain_vi": "Dải cho phép 2.2–3.4 (−15 %/+30 %, trong 1.8–4,0).",
-  "ref": "ASME V-2025 T-282",
+  "ref": "ASME V-2023 T-282",
   "verify": false
  },
  {
@@ -1736,7 +1736,7 @@
    3
   ],
   "explain_vi": "Dải cho phép 2.0–3.1 (−15 %/+30 %, trong 2.0–4,0).",
-  "ref": "ASME V-2025 T-282",
+  "ref": "ASME V-2023 T-282",
   "verify": false
  },
  {
@@ -1765,7 +1765,7 @@
    0
   ],
   "explain_vi": "Dải cho phép 2.7–4.0 (−15 %/+30 %, trong 1.8–4,0).",
-  "ref": "ASME V-2025 T-282",
+  "ref": "ASME V-2023 T-282",
   "verify": false
  },
  {
@@ -1794,7 +1794,7 @@
    1
   ],
   "explain_vi": "T-620.",
-  "ref": "ASME V-2025 T-620",
+  "ref": "ASME V-2023 T-620",
   "verify": false
  },
  {
@@ -1823,7 +1823,7 @@
    2
   ],
   "explain_vi": "T-651.",
-  "ref": "ASME V-2025 T-651",
+  "ref": "ASME V-2023 T-651",
   "verify": false
  },
  {
@@ -1852,7 +1852,7 @@
    3
   ],
   "explain_vi": "T-642(b).",
-  "ref": "ASME V-2025 T-642",
+  "ref": "ASME V-2023 T-642",
   "verify": false
  },
  {
@@ -1881,7 +1881,7 @@
    0
   ],
   "explain_vi": "T-652.",
-  "ref": "ASME V-2025 T-652",
+  "ref": "ASME V-2023 T-652",
   "verify": false
  },
  {
@@ -1910,7 +1910,7 @@
    1
   ],
   "explain_vi": "Table T-672.",
-  "ref": "ASME V-2025 Table T-672",
+  "ref": "ASME V-2023 Table T-672",
   "verify": false
  },
  {
@@ -1939,7 +1939,7 @@
    2
   ],
   "explain_vi": "Table T-672.",
-  "ref": "ASME V-2025 Table T-672",
+  "ref": "ASME V-2023 Table T-672",
   "verify": false
  },
  {
@@ -1968,7 +1968,7 @@
    3
   ],
   "explain_vi": "Table T-672 Note (1): 40–50 °F gấp đôi.",
-  "ref": "ASME V-2025 Table T-672",
+  "ref": "ASME V-2023 Table T-672",
   "verify": false
  },
  {
@@ -1997,7 +1997,7 @@
    0
   ],
   "explain_vi": "T-672.",
-  "ref": "ASME V-2025 T-672",
+  "ref": "ASME V-2023 T-672",
   "verify": false
  },
  {
@@ -2026,7 +2026,7 @@
    1
   ],
   "explain_vi": "T-672.",
-  "ref": "ASME V-2025 T-672",
+  "ref": "ASME V-2023 T-672",
   "verify": false
  },
  {
@@ -2055,7 +2055,7 @@
    2
   ],
   "explain_vi": "T-673.1.",
-  "ref": "ASME V-2025 T-673.1",
+  "ref": "ASME V-2023 T-673.1",
   "verify": false
  },
  {
@@ -2084,7 +2084,7 @@
    3
   ],
   "explain_vi": "T-673.3.",
-  "ref": "ASME V-2025 T-673.3",
+  "ref": "ASME V-2023 T-673.3",
   "verify": false
  },
  {
@@ -2113,7 +2113,7 @@
    0
   ],
   "explain_vi": "T-675.",
-  "ref": "ASME V-2025 T-675",
+  "ref": "ASME V-2023 T-675",
   "verify": false
  },
  {
@@ -2142,7 +2142,7 @@
    1
   ],
   "explain_vi": "T-676.1.",
-  "ref": "ASME V-2025 T-676.1",
+  "ref": "ASME V-2023 T-676.1",
   "verify": false
  },
  {
@@ -2171,7 +2171,7 @@
    2
   ],
   "explain_vi": "T-676.3.",
-  "ref": "ASME V-2025 T-676.3",
+  "ref": "ASME V-2023 T-676.3",
   "verify": false
  },
  {
@@ -2200,7 +2200,7 @@
    3
   ],
   "explain_vi": "T-676.3.",
-  "ref": "ASME V-2025 T-676.3",
+  "ref": "ASME V-2023 T-676.3",
   "verify": false
  },
  {
@@ -2229,7 +2229,7 @@
    0
   ],
   "explain_vi": "T-676.4(a).",
-  "ref": "ASME V-2025 T-676.4",
+  "ref": "ASME V-2023 T-676.4",
   "verify": false
  },
  {
@@ -2258,7 +2258,7 @@
    1
   ],
   "explain_vi": "T-676.4(b).",
-  "ref": "ASME V-2025 T-676.4",
+  "ref": "ASME V-2023 T-676.4",
   "verify": false
  },
  {
@@ -2287,7 +2287,7 @@
    2
   ],
   "explain_vi": "T-676.4(d).",
-  "ref": "ASME V-2025 T-676.4",
+  "ref": "ASME V-2023 T-676.4",
   "verify": false
  },
  {
@@ -2316,7 +2316,7 @@
    3
   ],
   "explain_vi": "Table T-621.1.",
-  "ref": "ASME V-2025 Table T-621.1",
+  "ref": "ASME V-2023 Table T-621.1",
   "verify": false
  },
  {
@@ -2345,7 +2345,7 @@
    0
   ],
   "explain_vi": "Table T-621.1.",
-  "ref": "ASME V-2025 Table T-621.1",
+  "ref": "ASME V-2023 Table T-621.1",
   "verify": false
  },
  {
@@ -2374,7 +2374,7 @@
    1
   ],
   "explain_vi": "T-653.",
-  "ref": "ASME V-2025 T-653",
+  "ref": "ASME V-2023 T-653",
   "verify": false
  },
  {
@@ -2403,7 +2403,7 @@
    2
   ],
   "explain_vi": "App. II-642.",
-  "ref": "ASME V-2025 App. II-642",
+  "ref": "ASME V-2023 App. II-642",
   "verify": false
  },
  {
@@ -2432,7 +2432,7 @@
    3
   ],
   "explain_vi": "App. II-641.",
-  "ref": "ASME V-2025 App. II-641",
+  "ref": "ASME V-2023 App. II-641",
   "verify": false
  },
  {
@@ -2461,7 +2461,7 @@
    0
   ],
   "explain_vi": "App. II-643.",
-  "ref": "ASME V-2025 App. II-643",
+  "ref": "ASME V-2023 App. II-643",
   "verify": false
  },
  {
@@ -2490,7 +2490,7 @@
    1
   ],
   "explain_vi": "T-641; App. II-690.",
-  "ref": "ASME V-2025 T-641",
+  "ref": "ASME V-2023 T-641",
   "verify": false
  },
  {
@@ -2519,7 +2519,7 @@
    2
   ],
   "explain_vi": "T-652, T-653; App. III.",
-  "ref": "ASME V-2025 App. III",
+  "ref": "ASME V-2023 App. III",
   "verify": false
  },
  {
@@ -2548,7 +2548,7 @@
    3
   ],
   "explain_vi": "III-630.",
-  "ref": "ASME V-2025 III-630",
+  "ref": "ASME V-2023 III-630",
   "verify": false
  },
  {
@@ -2577,7 +2577,7 @@
    0
   ],
   "explain_vi": "III-641.1.",
-  "ref": "ASME V-2025 III-641.1",
+  "ref": "ASME V-2023 III-641.1",
   "verify": false
  },
  {
@@ -2606,7 +2606,7 @@
    1
   ],
   "explain_vi": "T-691.2.",
-  "ref": "ASME V-2025 T-691.2",
+  "ref": "ASME V-2023 T-691.2",
   "verify": false
  },
  {
@@ -2635,7 +2635,7 @@
    2
   ],
   "explain_vi": "T-660.",
-  "ref": "ASME V-2025 T-660",
+  "ref": "ASME V-2023 T-660",
   "verify": false
  },
  {
@@ -2664,7 +2664,7 @@
    3
   ],
   "explain_vi": "T-720.",
-  "ref": "ASME V-2025 T-720",
+  "ref": "ASME V-2023 T-720",
   "verify": false
  },
  {
@@ -2693,7 +2693,7 @@
    0
   ],
   "explain_vi": "T-772.",
-  "ref": "ASME V-2025 T-772",
+  "ref": "ASME V-2023 T-772",
   "verify": false
  },
  {
@@ -2722,7 +2722,7 @@
    1
   ],
   "explain_vi": "T-773.",
-  "ref": "ASME V-2025 T-773",
+  "ref": "ASME V-2023 T-773",
   "verify": false
  },
  {
@@ -2751,7 +2751,7 @@
    2
   ],
   "explain_vi": "T-762(b).",
-  "ref": "ASME V-2025 T-762",
+  "ref": "ASME V-2023 T-762",
   "verify": false
  },
  {
@@ -2780,7 +2780,7 @@
    3
   ],
   "explain_vi": "T-762(c).",
-  "ref": "ASME V-2025 T-762",
+  "ref": "ASME V-2023 T-762",
   "verify": false
  },
  {
@@ -2809,7 +2809,7 @@
    0
   ],
   "explain_vi": "T-762(a).",
-  "ref": "ASME V-2025 T-762",
+  "ref": "ASME V-2023 T-762",
   "verify": false
  },
  {
@@ -2838,7 +2838,7 @@
    1
   ],
   "explain_vi": "T-752.2.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -2867,7 +2867,7 @@
    2
   ],
   "explain_vi": "T-752.2.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -2896,7 +2896,7 @@
    3
   ],
   "explain_vi": "T-752.3.",
-  "ref": "ASME V-2025 T-752.3",
+  "ref": "ASME V-2023 T-752.3",
   "verify": false
  },
  {
@@ -2925,7 +2925,7 @@
    0
   ],
   "explain_vi": "T-752.3.",
-  "ref": "ASME V-2025 T-752.3",
+  "ref": "ASME V-2023 T-752.3",
   "verify": false
  },
  {
@@ -2954,7 +2954,7 @@
    1
   ],
   "explain_vi": "T-752.1.",
-  "ref": "ASME V-2025 T-752.1",
+  "ref": "ASME V-2023 T-752.1",
   "verify": false
  },
  {
@@ -2983,7 +2983,7 @@
    2
   ],
   "explain_vi": "≥ 3/4 in. → 100–125 A/in. × 6 in.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -3012,7 +3012,7 @@
    3
   ],
   "explain_vi": "< 3/4 in. → 90–110 A/in. × 6 in.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -3041,7 +3041,7 @@
    0
   ],
   "explain_vi": "≥ 3/4 in. → 100–125 A/in. × 5 in.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -3070,7 +3070,7 @@
    1
   ],
   "explain_vi": "< 3/4 in. → 90–110 A/in. × 4 in.",
-  "ref": "ASME V-2025 T-752.2",
+  "ref": "ASME V-2023 T-752.2",
   "verify": false
  },
  {
@@ -3099,7 +3099,7 @@
    2
   ],
   "explain_vi": "T-761.1.",
-  "ref": "ASME V-2025 T-761.1",
+  "ref": "ASME V-2023 T-761.1",
   "verify": false
  },
  {
@@ -3128,7 +3128,7 @@
    3
   ],
   "explain_vi": "T-761.1(b).",
-  "ref": "ASME V-2025 T-761.1",
+  "ref": "ASME V-2023 T-761.1",
   "verify": false
  },
  {
@@ -3157,7 +3157,7 @@
    0
   ],
   "explain_vi": "T-765.2.",
-  "ref": "ASME V-2025 T-765.2",
+  "ref": "ASME V-2023 T-765.2",
   "verify": false
  },
  {
@@ -3186,7 +3186,7 @@
    1
   ],
   "explain_vi": "T-765.2.",
-  "ref": "ASME V-2025 T-765.2",
+  "ref": "ASME V-2023 T-765.2",
   "verify": false
  },
  {
@@ -3215,7 +3215,7 @@
    2
   ],
   "explain_vi": "T-765.1.",
-  "ref": "ASME V-2025 T-765.1",
+  "ref": "ASME V-2023 T-765.1",
   "verify": false
  },
  {
@@ -3244,7 +3244,7 @@
    3
   ],
   "explain_vi": "T-773(a).",
-  "ref": "ASME V-2025 T-773",
+  "ref": "ASME V-2023 T-773",
   "verify": false
  },
  {
@@ -3273,7 +3273,7 @@
    0
   ],
   "explain_vi": "T-775(d).",
-  "ref": "ASME V-2025 T-775",
+  "ref": "ASME V-2023 T-775",
   "verify": false
  },
  {
@@ -3302,7 +3302,7 @@
    1
   ],
   "explain_vi": "T-777.1.",
-  "ref": "ASME V-2025 T-777.1",
+  "ref": "ASME V-2023 T-777.1",
   "verify": false
  },
  {
@@ -3331,7 +3331,7 @@
    2
   ],
   "explain_vi": "T-777.",
-  "ref": "ASME V-2025 T-777",
+  "ref": "ASME V-2023 T-777",
   "verify": false
  },
  {
@@ -3360,7 +3360,7 @@
    3
   ],
   "explain_vi": "T-741.1(d).",
-  "ref": "ASME V-2025 T-741.1",
+  "ref": "ASME V-2023 T-741.1",
   "verify": false
  },
  {
@@ -3389,7 +3389,7 @@
    0
   ],
   "explain_vi": "T-778.",
-  "ref": "ASME V-2025 T-778",
+  "ref": "ASME V-2023 T-778",
   "verify": false
  },
  {
@@ -3418,7 +3418,7 @@
    1
   ],
   "explain_vi": "T-793.",
-  "ref": "ASME V-2025 T-793",
+  "ref": "ASME V-2023 T-793",
   "verify": false
  },
  {
@@ -3447,7 +3447,7 @@
    2
   ],
   "explain_vi": "T-764.2(a).",
-  "ref": "ASME V-2025 T-764.2",
+  "ref": "ASME V-2023 T-764.2",
   "verify": false
  },
  {
@@ -3476,7 +3476,7 @@
    3
   ],
   "explain_vi": "T-952.",
-  "ref": "ASME V-2025 T-952",
+  "ref": "ASME V-2023 T-952",
   "verify": false
  },
  {
@@ -3505,7 +3505,7 @@
    0
   ],
   "explain_vi": "T-952.",
-  "ref": "ASME V-2025 T-952",
+  "ref": "ASME V-2023 T-952",
   "verify": false
  },
  {
@@ -3534,7 +3534,7 @@
    1
   ],
   "explain_vi": "T-923.",
-  "ref": "ASME V-2025 T-923",
+  "ref": "ASME V-2023 T-923",
   "verify": false
  },
  {
@@ -3563,7 +3563,7 @@
    2
   ],
   "explain_vi": "T-953.",
-  "ref": "ASME V-2025 T-953",
+  "ref": "ASME V-2023 T-953",
   "verify": false
  },
  {
@@ -3592,7 +3592,7 @@
    3
   ],
   "explain_vi": "T-954.",
-  "ref": "ASME V-2025 T-954",
+  "ref": "ASME V-2023 T-954",
   "verify": false
  },
  {
@@ -3621,7 +3621,7 @@
    0
   ],
   "explain_vi": "T-921.3.",
-  "ref": "ASME V-2025 T-921.3",
+  "ref": "ASME V-2023 T-921.3",
   "verify": false
  },
  {
@@ -3650,7 +3650,7 @@
    1
   ],
   "explain_vi": "T-980(b).",
-  "ref": "ASME V-2025 T-980",
+  "ref": "ASME V-2023 T-980",
   "verify": false
  },
  {
@@ -3679,7 +3679,7 @@
    2
   ],
   "explain_vi": "T-955.",
-  "ref": "ASME V-2025 T-955",
+  "ref": "ASME V-2023 T-955",
   "verify": false
  },
  {
@@ -3708,7 +3708,7 @@
    3
   ],
   "explain_vi": "T-991.",
-  "ref": "ASME V-2025 T-991",
+  "ref": "ASME V-2023 T-991",
   "verify": false
  },
  {
@@ -3736,9 +3736,9 @@
   "answer": [
    0
   ],
-  "explain_vi": "T-1031(a).",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "explain_vi": "T-1031(a): khoảng gấp đôi áp tối đa dự định.",
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q130",
@@ -3748,7 +3748,7 @@
   "bok": "III",
   "topic": "lt",
   "diff": 1,
-  "stem": "The range of a leak-test pressure gage shall not be:",
+  "stem": "The range of a leak-test dial pressure gage shall not be:",
   "stem_vi": "Dải đồng hồ áp thử kín không được:",
   "options": [
    "less than 1 time nor more than 3 times the test pressure",
@@ -3765,9 +3765,9 @@
   "answer": [
    1
   ],
-  "explain_vi": "T-1031(a).",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "explain_vi": "T-1031(a): 1½–4 lần; không áp dụng cho đồng hồ chân không.",
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q131",
@@ -3786,17 +3786,17 @@
    "acceptable only for vacuum box tests"
   ],
   "options_vi": [
-   "chỉ đạt nếu hiệu chuẩn lại",
+   "chỉ đạt nếu hiệu chuẩn lại trước",
    "không đạt",
    "đạt",
-   "chỉ đạt cho hộp chân không"
+   "chỉ đạt cho thử hộp chân không"
   ],
   "answer": [
    2
   ],
   "explain_vi": "300/150 = 2.00 lần; cho phép 1,5–4 lần.",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q132",
@@ -3815,17 +3815,17 @@
    "not acceptable"
   ],
   "options_vi": [
-   "chỉ đạt nếu hiệu chuẩn lại",
+   "chỉ đạt nếu hiệu chuẩn lại trước",
    "đạt",
-   "chỉ đạt cho hộp chân không",
+   "chỉ đạt cho thử hộp chân không",
    "không đạt"
   ],
   "answer": [
    3
   ],
   "explain_vi": "450/100 = 4.50 lần; cho phép 1,5–4 lần.",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q133",
@@ -3845,16 +3845,16 @@
   ],
   "options_vi": [
    "không đạt",
-   "chỉ đạt nếu hiệu chuẩn lại",
-   "chỉ đạt cho hộp chân không",
+   "chỉ đạt nếu hiệu chuẩn lại trước",
+   "chỉ đạt cho thử hộp chân không",
    "đạt"
   ],
   "answer": [
    0
   ],
   "explain_vi": "100/80 = 1.25 lần; cho phép 1,5–4 lần.",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q134",
@@ -3875,15 +3875,15 @@
   "options_vi": [
    "không đạt",
    "đạt",
-   "chỉ đạt cho hộp chân không",
-   "chỉ đạt nếu hiệu chuẩn lại"
+   "chỉ đạt cho thử hộp chân không",
+   "chỉ đạt nếu hiệu chuẩn lại trước"
   ],
   "answer": [
    1
   ],
   "explain_vi": "600/200 = 3.00 lần; cho phép 1,5–4 lần.",
-  "ref": "ASME V-2025 T-1031",
-  "verify": true
+  "ref": "ASME V-2023 T-1031",
+  "verify": false
  },
  {
   "id": "M8-Q135",
@@ -3898,50 +3898,50 @@
   "options": [
    "before each test",
    "every 5 years",
-   "at least once a year",
-   "every 3 months"
+   "at least once a year, unless otherwise specified",
+   "every 3 months, whatever the use"
   ],
   "options_vi": [
    "before each test",
    "every 5 years",
-   "at least once a year",
-   "every 3 months"
+   "ít nhất mỗi năm một lần, trừ khi có quy định khác",
+   "every 3 months, whatever the use"
   ],
   "answer": [
    2
   ],
   "explain_vi": "T-1061(a).",
-  "ref": "ASME V-2025 T-1061",
-  "verify": true
+  "ref": "ASME V-2023 T-1061",
+  "verify": false
  },
  {
   "id": "M8-Q136",
   "lesson": "M8.5",
   "type": "single",
-  "book": "open",
+  "book": "closed",
   "bok": "III",
   "topic": "lt",
   "diff": 2,
-  "stem": "In a direct-pressure bubble test, leakage is indicated by:",
-  "stem_vi": "Trong thử bọt áp trực tiếp, rò được nhận biết bởi:",
+  "stem": "Unless otherwise specified, a component shall not be leak tested at a pressure exceeding:",
+  "stem_vi": "Trừ khi có quy định khác, không thử kín ở áp vượt quá:",
   "options": [
-   "discoloration of the bubble solution",
-   "a pressure drop of 10 % on the gage",
-   "foam that appears and disappears once",
-   "continuous bubble formation"
+   "1.5 times the design pressure",
+   "50 % of the design pressure",
+   "the design pressure",
+   "25 % of the design pressure"
   ],
   "options_vi": [
-   "dung dịch bọt đổi màu",
-   "áp trên đồng hồ giảm 10 %",
-   "bọt xuất hiện một lần rồi mất",
-   "bọt hình thành liên tục"
+   "1.5 times the design pressure",
+   "50 % of the design pressure",
+   "the design pressure",
+   "25 % of the design pressure"
   ],
   "answer": [
    3
   ],
-  "explain_vi": "App. I.",
-  "ref": "ASME V-2025 App. I",
-  "verify": true
+  "explain_vi": "T-1044.",
+  "ref": "ASME V-2023 T-1044",
+  "verify": false
  },
  {
   "id": "M8-Q137",
@@ -3951,26 +3951,26 @@
   "bok": "III",
   "topic": "lt",
   "diff": 2,
-  "stem": "Which is NOT acceptable as a bubble-forming solution?",
-  "stem_vi": "Dung dịch nào KHÔNG được dùng để tạo bọt?",
+  "stem": "Per T-1052, when a leak test and a hydrostatic test are both required, it is recommended that the leak test be performed:",
+  "stem_vi": "Theo T-1052, khi cần cả thử kín và thử thuỷ lực, nên thử kín:",
   "options": [
-   "household soap or detergent substituted for the solution",
-   "a solution producing a film that does not break away",
-   "a commercial solution meeting the procedure",
-   "a solution compatible with the surface temperature"
+   "before the hydrostatic test",
+   "after the hydrostatic test only",
+   "after any post-weld heat treatment and hydrotest",
+   "at the same time as the hydrostatic test"
   ],
   "options_vi": [
-   "xà phòng, nước rửa gia dụng thay dung dịch",
-   "dung dịch tạo màng không tự vỡ",
-   "dung dịch thương mại đúng quy trình",
-   "dung dịch phù hợp nhiệt độ bề mặt"
+   "trước thử thuỷ lực",
+   "chỉ sau thử thuỷ lực",
+   "sau nhiệt luyện và thử thuỷ lực",
+   "cùng lúc với thử thuỷ lực"
   ],
   "answer": [
    0
   ],
-  "explain_vi": "App. I.",
-  "ref": "ASME V-2025 App. I",
-  "verify": true
+  "explain_vi": "T-1052: khuyến nghị thử kín trước thử thuỷ lực.",
+  "ref": "ASME V-2023 T-1052",
+  "verify": false
  },
  {
   "id": "M8-Q138",
@@ -3979,30 +3979,204 @@
   "book": "open",
   "bok": "III",
   "topic": "lt",
-  "diff": 2,
-  "stem": "Before applying bubble solution in a direct-pressure test, the test pressure is:",
-  "stem_vi": "Trước khi phủ dung dịch bọt trong thử áp trực tiếp, áp thử được:",
+  "diff": 1,
+  "stem": "Before a leak test, the surfaces to be examined shall be:",
+  "stem_vi": "Trước thử kín, bề mặt cần kiểm phải:",
   "options": [
-   "raised to 1.5 times design pressure",
-   "held for a minimum soak time",
-   "pulsed three times",
-   "released to zero and reapplied"
+   "wetted with water to improve bubble formation",
+   "clean and dry, free of oil, grease, paint or other contaminants that could mask a leak",
+   "grit blasted to a near-white finish in all cases",
+   "coated with a primer to prevent corrosion"
   ],
   "options_vi": [
-   "tăng tới 1,5 lần áp thiết kế",
-   "giữ trong thời gian tối thiểu (soak)",
-   "tăng giảm ba lần",
-   "xả về 0 rồi tăng lại"
+   "làm ướt bằng nước để dễ tạo bọt",
+   "sạch và khô, không dầu mỡ, sơn hay chất bẩn có thể che vết rò",
+   "phun hạt tới gần trắng trong mọi trường hợp",
+   "sơn lót chống gỉ"
   ],
   "answer": [
    1
   ],
-  "explain_vi": "App. I.",
-  "ref": "ASME V-2025 App. I",
-  "verify": true
+  "explain_vi": "T-1041.",
+  "ref": "ASME V-2023 T-1041",
+  "verify": false
  },
  {
   "id": "M8-Q139",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "closed",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "For a direct-pressure bubble test, before examination the test pressure shall be held for a minimum of:",
+  "stem_vi": "Thử bọt áp trực tiếp: trước khi kiểm phải giữ áp tối thiểu:",
+  "options": [
+   "5 min",
+   "60 min",
+   "15 min",
+   "30 min"
+  ],
+  "options_vi": [
+   "5 min",
+   "60 min",
+   "15 min",
+   "30 min"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "I-1071.",
+  "ref": "ASME V-2023 App. I, I-1071",
+  "verify": false
+ },
+ {
+  "id": "M8-Q140",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "As a standard technique, the surface temperature during a direct-pressure bubble test shall be within:",
+  "stem_vi": "Theo kỹ thuật chuẩn, nhiệt độ bề mặt khi thử bọt áp trực tiếp phải trong khoảng:",
+  "options": [
+   "60 °F to 100 °F (16 °C to 38 °C)",
+   "40 °F to 200 °F (5 °C to 93 °C)",
+   "50 °F to 125 °F (10 °C to 50 °C)",
+   "40 °F to 125 °F (5 °C to 50 °C)"
+  ],
+  "options_vi": [
+   "60 °F to 100 °F (16 °C to 38 °C)",
+   "40 °F to 200 °F (5 °C to 93 °C)",
+   "50 °F to 125 °F (10 °C to 50 °C)",
+   "40 °F to 125 °F (5 °C to 50 °C)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "I-1072; ngoài khoảng này phải chứng minh quy trình.",
+  "ref": "ASME V-2023 App. I, I-1072",
+  "verify": false
+ },
+ {
+  "id": "M8-Q141",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 1,
+  "stem": "In a direct-pressure bubble test, leakage is indicated by:",
+  "stem_vi": "Trong thử bọt áp trực tiếp, rò được nhận biết bởi:",
+  "options": [
+   "continuous bubble growth on the surface",
+   "discoloration of the bubble solution",
+   "foam that appears once during application of the solution",
+   "a pressure drop of 10 % on the gage"
+  ],
+  "options_vi": [
+   "bọt lớn dần liên tục trên bề mặt",
+   "dung dịch bọt đổi màu",
+   "bọt xuất hiện một lần khi phủ dung dịch",
+   "áp trên đồng hồ giảm 10 %"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "I-1076, I-1081.",
+  "ref": "ASME V-2023 App. I, I-1076",
+  "verify": false
+ },
+ {
+  "id": "M8-Q142",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "Which is NOT acceptable as a bubble-forming solution?",
+  "stem_vi": "Dung dịch nào KHÔNG được dùng để tạo bọt?",
+  "options": [
+   "a solution producing a film that does not break away",
+   "household soap or detergent substituted for the solution",
+   "a commercial solution meeting the procedure",
+   "a solution compatible with the surface temperature"
+  ],
+  "options_vi": [
+   "dung dịch tạo màng không tự vỡ",
+   "xà phòng, nước rửa gia dụng thay dung dịch",
+   "dung dịch thương mại đúng quy trình",
+   "dung dịch phù hợp nhiệt độ bề mặt"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "I-1032.",
+  "ref": "ASME V-2023 App. I, I-1032",
+  "verify": false
+ },
+ {
+  "id": "M8-Q143",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 3,
+  "stem": "Which is an ESSENTIAL variable of a direct-pressure bubble test procedure (Table I-1021)?",
+  "stem_vi": "Biến số THIẾT YẾU của quy trình thử bọt áp trực tiếp (Bảng I-1021)?",
+  "options": [
+   "the pressurizing gas, air or inert gas",
+   "the post-test cleaning technique",
+   "the bubble-forming solution brand name or type",
+   "the solution applicator"
+  ],
+  "options_vi": [
+   "khí tạo áp, không khí hay khí trơ",
+   "cách làm sạch sau thử",
+   "nhãn hoặc loại dung dịch tạo bọt",
+   "dụng cụ phủ dung dịch"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Bảng I-1021: dung dịch, nhiệt độ bề mặt, chuẩn bị bề mặt, giảm ánh sáng là thiết yếu; khí, dụng cụ phủ, làm sạch sau thử là không thiết yếu.",
+  "ref": "ASME V-2023 App. I, Table I-1021",
+  "verify": false
+ },
+ {
+  "id": "M8-Q144",
+  "lesson": "M8.5",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "lt",
+  "diff": 2,
+  "stem": "When leakage is observed in a bubble test, the correct sequence is:",
+  "stem_vi": "Khi thấy rò trong thử bọt, trình tự đúng:",
+  "options": [
+   "repair under pressure and continue the test",
+   "raise the pressure to confirm, then repair",
+   "record the leak and accept if under 1 bubble per second",
+   "mark the leak, depressurize, repair per the referencing Code, then retest"
+  ],
+  "options_vi": [
+   "sửa khi còn áp rồi thử tiếp",
+   "tăng áp để xác nhận rồi sửa",
+   "ghi lại và chấp nhận nếu dưới 1 bọt/giây",
+   "đánh dấu, xả áp, sửa theo bộ luật viện dẫn, rồi thử lại"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "I-1082.",
+  "ref": "ASME V-2023 App. I, I-1082",
+  "verify": false
+ },
+ {
+  "id": "M8-Q145",
   "lesson": "M8.6",
   "type": "single",
   "book": "closed",
@@ -4012,197 +4186,23 @@
   "stem": "In pulse-echo contact thickness measurement, thickness equals:",
   "stem_vi": "Trong đo dày xung phản hồi tiếp xúc, chiều dày bằng:",
   "options": [
-   "velocity × round-trip time",
-   "2 × velocity × round-trip time",
    "velocity × round-trip time ÷ 2",
-   "velocity ÷ round-trip time"
+   "2 × velocity × round-trip time",
+   "velocity ÷ round-trip time",
+   "velocity × round-trip time"
   ],
   "options_vi": [
-   "vận tốc × thời gian đi về",
-   "2 × vận tốc × thời gian đi về",
    "vận tốc × thời gian đi về ÷ 2",
-   "vận tốc ÷ thời gian đi về"
-  ],
-  "answer": [
-   2
-  ],
-  "explain_vi": "SE-797 nguyên lý.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q140",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 1,
-  "stem": "SE-797 calibration should use reference blocks with thickness:",
-  "stem_vi": "Hiệu chuẩn theo SE-797 nên dùng khối chuẩn có chiều dày:",
-  "options": [
-   "of any value, provided that the velocity of the material is known",
-   "twice the maximum of the range",
-   "equal to the nominal wall only",
-   "one near the maximum and one near the minimum of the range"
-  ],
-  "options_vi": [
-   "bất kỳ, miễn là đã biết vận tốc của vật liệu",
-   "gấp đôi lớn nhất của dải",
-   "chỉ bằng chiều dày danh định",
-   "một gần lớn nhất và một gần nhỏ nhất của dải"
-  ],
-  "answer": [
-   3
-  ],
-  "explain_vi": "SE-797.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q141",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 1,
-  "stem": "Reference blocks for SE-797 shall have:",
-  "stem_vi": "Khối chuẩn theo SE-797 phải có:",
-  "options": [
-   "known velocity or be of the same material as examined",
-   "side-drilled holes for DAC",
-   "a calibration certificate from the instrument maker issued each year",
-   "a polished surface finish of 63 µin."
-  ],
-  "options_vi": [
-   "vận tốc đã biết hoặc cùng vật liệu với vật đo",
-   "lỗ khoan ngang để dựng DAC",
-   "giấy hiệu chuẩn hằng năm của hãng máy",
-   "bề mặt bóng 63 µin."
+   "2 × vận tốc × thời gian đi về",
+   "vận tốc ÷ thời gian đi về",
+   "vận tốc × thời gian đi về"
   ],
   "answer": [
    0
   ],
-  "explain_vi": "SE-797.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q142",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 2,
-  "stem": "Apparent thickness readings on hot steel walls are:",
-  "stem_vi": "Số đọc chiều dày trên thành thép nóng:",
-  "options": [
-   "low by about 1 % per 100 °F",
-   "high by about 1 % per 100 °F",
-   "unaffected below 1000 °F",
-   "high by about 10 % per 100 °F"
-  ],
-  "options_vi": [
-   "thấp hơn thật khoảng 1 % mỗi 100 °F",
-   "cao hơn thật khoảng 1 % mỗi 100 °F",
-   "không ảnh hưởng dưới 1000 °F",
-   "cao hơn thật khoảng 10 % mỗi 100 °F"
-  ],
-  "answer": [
-   1
-  ],
-  "explain_vi": "SE-797 (nhiệt độ cao).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q143",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 2,
-  "stem": "With specially designed instruments and search units, thickness may be measured on materials up to about:",
-  "stem_vi": "Với máy và đầu dò chuyên dụng, đo được vật nóng tới khoảng:",
-  "options": [
-   "200 °F",
-   "1500 °F",
-   "1000 °F",
-   "500 °F"
-  ],
-  "options_vi": [
-   "200 °F",
-   "1500 °F",
-   "1000 °F",
-   "500 °F"
-  ],
-  "answer": [
-   2
-  ],
-  "explain_vi": "SE-797 (nhiệt độ cao).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q144",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 3,
-  "stem": "Calibrated at 70 °F, a reading of 0.412 in. is taken on steel at 470 °F. Corrected thickness is approximately:",
-  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 470 °F được 0.412 in. Chiều dày hiệu chỉnh khoảng:",
-  "options": [
-   "0.428 in.",
-   "0.412 in.",
-   "0.247 in.",
-   "0.396 in."
-  ],
-  "options_vi": [
-   "0.428 in.",
-   "0.412 in.",
-   "0.247 in.",
-   "0.396 in."
-  ],
-  "answer": [
-   3
-  ],
-  "explain_vi": "Cao hơn khoảng 4 % → 0.412 × (1 − 0.04) = 0.396 in.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q145",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 3,
-  "stem": "Calibrated at 70 °F, a reading of 0.5 in. is taken on steel at 370 °F. Corrected thickness is approximately:",
-  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 370 °F được 0.5 in. Chiều dày hiệu chỉnh khoảng:",
-  "options": [
-   "0.485 in.",
-   "0.350 in.",
-   "0.500 in.",
-   "0.515 in."
-  ],
-  "options_vi": [
-   "0.485 in.",
-   "0.350 in.",
-   "0.500 in.",
-   "0.515 in."
-  ],
-  "answer": [
-   0
-  ],
-  "explain_vi": "Cao hơn khoảng 3 % → 0.5 × (1 − 0.03) = 0.485 in.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §4.1: T = Vt/2.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §4.1",
+  "verify": false
  },
  {
   "id": "M8-Q146",
@@ -4211,27 +4211,27 @@
   "book": "open",
   "bok": "III",
   "topic": "ut",
-  "diff": 3,
-  "stem": "Calibrated at 70 °F, a reading of 0.28 in. is taken on steel at 570 °F. Corrected thickness is approximately:",
-  "stem_vi": "Hiệu chuẩn ở 70 °F, đo thép ở 570 °F được 0.28 in. Chiều dày hiệu chỉnh khoảng:",
+  "diff": 2,
+  "stem": "SE-797 applies, as written, to materials at temperatures not exceeding about:",
+  "stem_vi": "SE-797 áp dụng cho vật liệu ở nhiệt độ không quá khoảng:",
   "options": [
-   "0.294 in.",
-   "0.266 in.",
-   "0.280 in.",
-   "0.140 in."
+   "52 °C (125 °F)",
+   "93 °C (200 °F)",
+   "260 °C (500 °F)",
+   "540 °C (1000 °F)"
   ],
   "options_vi": [
-   "0.294 in.",
-   "0.266 in.",
-   "0.280 in.",
-   "0.140 in."
+   "52 °C (125 °F)",
+   "93 °C (200 °F)",
+   "260 °C (500 °F)",
+   "540 °C (1000 °F)"
   ],
   "answer": [
    1
   ],
-  "explain_vi": "Cao hơn khoảng 5 % → 0.28 × (1 − 0.05) = 0.266 in.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §1.1; trên mức này xem §9.5.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §1",
+  "verify": false
  },
  {
   "id": "M8-Q147",
@@ -4240,27 +4240,27 @@
   "book": "open",
   "bok": "III",
   "topic": "ut",
-  "diff": 2,
-  "stem": "A direct-reading digital thickness meter on very thin material may display:",
-  "stem_vi": "Máy đọc số trực tiếp trên vật rất mỏng có thể hiển thị:",
+  "diff": 1,
+  "stem": "One or more reference blocks used with SE-797 shall have:",
+  "stem_vi": "Khối chuẩn dùng theo SE-797 phải có:",
   "options": [
-   "the thickness of the coating only",
-   "a value one-half of the true thickness",
-   "a doubled value from the second back-wall echo",
-   "the nominal thickness stored in memory"
+   "a calibration certificate from the instrument maker issued each year",
+   "a polished surface finish of 63 µin.",
+   "known velocity, or be of the same material to be examined",
+   "side-drilled holes for DAC"
   ],
   "options_vi": [
-   "chỉ chiều dày lớp phủ",
-   "giá trị bằng một nửa thật",
-   "giá trị gấp đôi do phản hồi mặt sau thứ hai",
-   "chiều dày danh định trong bộ nhớ"
+   "giấy hiệu chuẩn hằng năm của hãng máy",
+   "bề mặt bóng 63 µin.",
+   "vận tốc đã biết hoặc cùng vật liệu với vật đo",
+   "lỗ khoan ngang để dựng DAC"
   ],
   "answer": [
    2
   ],
-  "explain_vi": "SE-797 (yếu tố ảnh hưởng).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §4.4.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §4.4",
+  "verify": false
  },
  {
   "id": "M8-Q148",
@@ -4270,87 +4270,29 @@
   "bok": "III",
   "topic": "ut",
   "diff": 2,
-  "stem": "Paint on the surface during a contact UT thickness reading generally causes the reading to be:",
-  "stem_vi": "Lớp sơn trên bề mặt khi đo dày tiếp xúc thường làm số đọc:",
+  "stem": "SE-797 divides thickness instruments into three groups. Which is NOT one of them?",
+  "stem_vi": "SE-797 chia máy đo dày thành ba nhóm. Nhóm nào KHÔNG thuộc?",
   "options": [
-   "impossible to obtain with any instrument",
-   "exactly equal to the metal thickness",
-   "smaller than the metal thickness in all cases, whatever the technique",
-   "greater than the metal thickness unless echo-to-echo is used"
+   "direct thickness readout instruments",
+   "flaw detectors with an A-scan display and direct thickness readout",
+   "flaw detectors with an A-scan display readout",
+   "phased-array instruments with sectorial scan"
   ],
   "options_vi": [
-   "không đo được bằng máy nào",
-   "đúng bằng chiều dày kim loại",
-   "nhỏ hơn chiều dày kim loại mọi trường hợp, dù dùng kỹ thuật nào",
-   "lớn hơn chiều dày kim loại, trừ khi đo phản hồi tới phản hồi"
+   "máy đọc số chiều dày trực tiếp",
+   "máy dò có A-scan và số đọc chiều dày",
+   "máy dò khuyết tật hiển thị A-scan",
+   "máy mảng pha quét quạt"
   ],
   "answer": [
    3
   ],
-  "explain_vi": "SE-797 (yếu tố ảnh hưởng).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §7.1.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §7.1",
+  "verify": false
  },
  {
   "id": "M8-Q149",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 2,
-  "stem": "A mid-wall lamination in a pipe will most likely cause a UT thickness reading that is:",
-  "stem_vi": "Tách lớp giữa thành ống thường làm số đo dày UT:",
-  "options": [
-   "less than the actual wall, mimicking metal loss",
-   "equal to the actual wall thickness",
-   "doubled by the second back-wall echo",
-   "greater than the actual wall thickness by the lamination width"
-  ],
-  "options_vi": [
-   "nhỏ hơn thật, giống như bị ăn mòn",
-   "bằng chiều dày thật",
-   "gấp đôi do phản hồi thứ hai",
-   "lớn hơn chiều dày thật một lượng bằng bề rộng tách lớp"
-  ],
-  "answer": [
-   0
-  ],
-  "explain_vi": "SE-797; RP 574.",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q150",
-  "lesson": "M8.6",
-  "type": "single",
-  "book": "open",
-  "bok": "III",
-  "topic": "ut",
-  "diff": 2,
-  "stem": "Which search unit is generally preferred for corroded, pitted back surfaces?",
-  "stem_vi": "Đầu dò nào thường hợp với mặt sau ăn mòn, rỗ?",
-  "options": [
-   "angle-beam shear wave search unit",
-   "dual-element search unit",
-   "single-element contact search unit",
-   "immersion focused search unit"
-  ],
-  "options_vi": [
-   "angle-beam shear wave search unit",
-   "dual-element search unit",
-   "single-element contact search unit",
-   "immersion focused search unit"
-  ],
-  "answer": [
-   1
-  ],
-  "explain_vi": "SE-797 (thiết bị).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
- },
- {
-  "id": "M8-Q151",
   "lesson": "M8.6",
   "type": "single",
   "book": "open",
@@ -4360,23 +4302,81 @@
   "stem": "Which instrument type does NOT allow the operator to see the echo pattern?",
   "stem_vi": "Loại máy nào KHÔNG cho người đo thấy dạng tín hiệu?",
   "options": [
-   "phased-array unit with A-scan view",
-   "flaw detector with A-scan and readout",
    "direct thickness readout meter",
+   "flaw detector with A-scan and readout",
+   "flaw detector with A-scan used as readout",
    "flaw detector with A-scan display"
   ],
   "options_vi": [
-   "máy mảng pha có hiển thị A-scan",
-   "máy dò khuyết tật có A-scan và số",
    "direct thickness readout meter",
+   "máy dò khuyết tật có A-scan và số",
+   "máy dò dùng A-scan làm số đọc",
    "flaw detector with A-scan display"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797 §7.1.3, §9.7.1.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §7.1.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q150",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "For measuring very thin sections (below about 0.6 mm / 0.025 in.), SE-797 notes that generally used are:",
+  "stem_vi": "Đo vật rất mỏng (dưới khoảng 0,6 mm) SE-797 nêu thường dùng:",
+  "options": [
+   "angle-beam shear wave search units",
+   "high-frequency (10 MHz or higher) delay line search units",
+   "low-frequency (1 MHz) single-element search units",
+   "large-diameter immersion search units at 2.25 MHz"
+  ],
+  "options_vi": [
+   "đầu dò góc sóng ngang",
+   "đầu dò đường trễ tần số cao (10 MHz trở lên)",
+   "đầu dò đơn biến tử tần số thấp (1 MHz)",
+   "đầu dò nhúng đường kính lớn 2,25 MHz"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "SE-797 §7.2.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §7.2",
+  "verify": false
+ },
+ {
+  "id": "M8-Q151",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Dual search units have an inherent nonlinearity error that increases as thickness decreases below about:",
+  "stem_vi": "Đầu dò kép có sai số phi tuyến tăng khi chiều dày giảm dưới khoảng:",
+  "options": [
+   "0.25 mm (0.010 in.)",
+   "25 mm (1.0 in.)",
+   "3 mm (0.125 in.)",
+   "10 mm (0.4 in.)"
+  ],
+  "options_vi": [
+   "0.25 mm (0.010 in.)",
+   "25 mm (1.0 in.)",
+   "3 mm (0.125 in.)",
+   "10 mm (0.4 in.)"
   ],
   "answer": [
    2
   ],
-  "explain_vi": "SE-797 (thiết bị).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §8.3.1 (Case III).",
+  "ref": "ASME V-2023 Art. 23 SE-797 §8.3",
+  "verify": false
  },
  {
   "id": "M8-Q152",
@@ -4386,25 +4386,431 @@
   "bok": "III",
   "topic": "ut",
   "diff": 2,
-  "stem": "The maximum scanning speed for UT thickness measurement should be:",
-  "stem_vi": "Tốc độ quét tối đa khi đo dày UT nên:",
+  "stem": "Which SE-797 case uses a delayed sweep so that only the increment above a multiple of the block thickness is displayed?",
+  "stem_vi": "Trường hợp nào của SE-797 trễ quét để chỉ hiển thị phần tăng thêm?",
   "options": [
-   "set by the referencing Code only",
-   "6 in. per second in all cases",
-   "chosen freely by the examiner",
-   "stated in the procedure"
+   "Case III, dual search units",
+   "Case I, direct contact single element",
+   "Case II, delay line single element",
+   "Case IV, thick sections"
   ],
   "options_vi": [
-   "chỉ do bộ luật viện dẫn đặt",
-   "6 in./giây mọi trường hợp",
-   "người đo tự chọn",
-   "ghi trong quy trình"
+   "Case III, đầu dò kép",
+   "Case I, tiếp xúc đơn biến tử",
+   "Case II, đường trễ đơn biến tử",
+   "Case IV, tiết diện dày"
   ],
   "answer": [
    3
   ],
-  "explain_vi": "SE-797 (quét).",
-  "ref": "ASME V-2025 Art. 23 SE-797",
-  "verify": true
+  "explain_vi": "SE-797 §8.4.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §8.4",
+  "verify": false
+ },
+ {
+  "id": "M8-Q153",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Case IV: the 5th back-wall echo of a 10 mm block is set at the 0 reference and the reading on the part is 4 mm. Total thickness:",
+  "stem_vi": "Case IV: phản hồi đáy thứ 5 của khối 10 mm đặt ở mốc 0, số đọc trên vật 4 mm. Chiều dày tổng:",
+  "options": [
+   "54 mm",
+   "4 mm",
+   "64 mm",
+   "44 mm"
+  ],
+  "options_vi": [
+   "54 mm",
+   "4 mm",
+   "64 mm",
+   "44 mm"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "5 × 10 + 4 = 54 mm (SE-797 §8.4.6).",
+  "ref": "ASME V-2023 Art. 23 SE-797 §8.4.6",
+  "verify": false
+ },
+ {
+  "id": "M8-Q154",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Case IV: the 5th back-wall echo of a 10 mm block is set at the 0 reference and the reading on the part is 7 mm. Total thickness:",
+  "stem_vi": "Case IV: phản hồi đáy thứ 5 của khối 10 mm đặt ở mốc 0, số đọc trên vật 7 mm. Chiều dày tổng:",
+  "options": [
+   "7 mm",
+   "57 mm",
+   "67 mm",
+   "47 mm"
+  ],
+  "options_vi": [
+   "7 mm",
+   "57 mm",
+   "67 mm",
+   "47 mm"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "5 × 10 + 7 = 57 mm (SE-797 §8.4.6).",
+  "ref": "ASME V-2023 Art. 23 SE-797 §8.4.6",
+  "verify": false
+ },
+ {
+  "id": "M8-Q155",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Case IV: the 2th back-wall echo of a 25 mm block is set at the 0 reference and the reading on the part is 6 mm. Total thickness:",
+  "stem_vi": "Case IV: phản hồi đáy thứ 2 của khối 25 mm đặt ở mốc 0, số đọc trên vật 6 mm. Chiều dày tổng:",
+  "options": [
+   "31 mm",
+   "81 mm",
+   "56 mm",
+   "6 mm"
+  ],
+  "options_vi": [
+   "31 mm",
+   "81 mm",
+   "56 mm",
+   "6 mm"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "2 × 25 + 6 = 56 mm (SE-797 §8.4.6).",
+  "ref": "ASME V-2023 Art. 23 SE-797 §8.4.6",
+  "verify": false
+ },
+ {
+  "id": "M8-Q156",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "On rough or pitted back surfaces, dual search units are effective because:",
+  "stem_vi": "Trên mặt sau sần hoặc rỗ, đầu dò kép hiệu quả vì:",
+  "options": [
+   "they need no standardization",
+   "they ignore echoes from pits",
+   "they average all echoes from the back wall",
+   "only the first returned echo, e.g. from the bottom of a pit, is used"
+  ],
+  "options_vi": [
+   "không cần chuẩn hoá",
+   "bỏ qua phản hồi từ vết rỗ",
+   "lấy trung bình mọi phản hồi mặt sau",
+   "chỉ dùng phản hồi về đầu tiên, ví dụ từ đáy vết rỗ"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797 §9.1; cần quét dò cục bộ tìm chiều dày còn lại nhỏ nhất.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.1",
+  "verify": false
+ },
+ {
+  "id": "M8-Q157",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 1,
+  "stem": "Per SE-797, A-scan displays are recommended where:",
+  "stem_vi": "Theo SE-797, nên dùng hiển thị A-scan khi:",
+  "options": [
+   "reflecting surfaces are rough, pitted or corroded",
+   "measurements are made below 93 °C only",
+   "the operator is certified Level III",
+   "the part is new plate with parallel surfaces"
+  ],
+  "options_vi": [
+   "mặt phản xạ sần, rỗ hoặc ăn mòn",
+   "chỉ đo dưới 93 °C",
+   "người đo có chứng chỉ Level III",
+   "vật là tấm mới, hai mặt song song"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797 §9.7.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.7",
+  "verify": false
+ },
+ {
+  "id": "M8-Q158",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "The maximum scanning speed for UT thickness measurement should be:",
+  "stem_vi": "Tốc độ quét tối đa khi đo dày UT nên:",
+  "options": [
+   "fixed by the instrument maker",
+   "stated in the procedure",
+   "6 in. per second in all cases",
+   "chosen freely by the examiner"
+  ],
+  "options_vi": [
+   "do hãng máy cố định",
+   "ghi trong quy trình",
+   "6 in./giây mọi trường hợp",
+   "người đo tự chọn"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "SE-797 §9.3.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.3",
+  "verify": false
+ },
+ {
+  "id": "M8-Q159",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Apparent thickness readings on hot steel walls are:",
+  "stem_vi": "Số đọc chiều dày trên thành thép nóng:",
+  "options": [
+   "low by about 1 % per 55 °C (100 °F)",
+   "unaffected below 540 °C (1000 °F)",
+   "high (too thick) by about 1 % per 55 °C (100 °F)",
+   "high by about 10 % per 55 °C (100 °F)"
+  ],
+  "options_vi": [
+   "thấp hơn thật khoảng 1 % mỗi 55 °C",
+   "không ảnh hưởng dưới 540 °C",
+   "cao hơn thật khoảng 1 % mỗi 55 °C (100 °F)",
+   "cao hơn thật khoảng 10 % mỗi 55 °C"
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "SE-797 §9.5 (quy tắc kinh nghiệm cho thép).",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M8-Q160",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "With specially designed instruments, search units and couplants, thickness may be measured on materials up to about:",
+  "stem_vi": "Với máy, đầu dò và chất tiếp âm chuyên dụng, đo được vật nóng tới khoảng:",
+  "options": [
+   "815 °C (1500 °F)",
+   "93 °C (200 °F)",
+   "260 °C (500 °F)",
+   "540 °C (1000 °F)"
+  ],
+  "options_vi": [
+   "815 °C (1500 °F)",
+   "93 °C (200 °F)",
+   "260 °C (500 °F)",
+   "540 °C (1000 °F)"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797 §9.5.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M8-Q161",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Standardized at 70 °F, a reading of 0.412 in. is taken on steel at 470 °F. Corrected thickness is approximately:",
+  "stem_vi": "Chuẩn hoá ở 70 °F, đo thép ở 470 °F được 0.412 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.396 in.",
+   "0.247 in.",
+   "0.412 in.",
+   "0.428 in."
+  ],
+  "options_vi": [
+   "0.396 in.",
+   "0.247 in.",
+   "0.412 in.",
+   "0.428 in."
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "Cao hơn khoảng 4 % → 0.412 × (1 − 0.04) = 0.396 in.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M8-Q162",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Standardized at 70 °F, a reading of 0.5 in. is taken on steel at 370 °F. Corrected thickness is approximately:",
+  "stem_vi": "Chuẩn hoá ở 70 °F, đo thép ở 370 °F được 0.5 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.500 in.",
+   "0.485 in.",
+   "0.350 in.",
+   "0.515 in."
+  ],
+  "options_vi": [
+   "0.500 in.",
+   "0.485 in.",
+   "0.350 in.",
+   "0.515 in."
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "Cao hơn khoảng 3 % → 0.5 × (1 − 0.03) = 0.485 in.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M8-Q163",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "Standardized at 70 °F, a reading of 0.28 in. is taken on steel at 570 °F. Corrected thickness is approximately:",
+  "stem_vi": "Chuẩn hoá ở 70 °F, đo thép ở 570 °F được 0.28 in. Chiều dày hiệu chỉnh khoảng:",
+  "options": [
+   "0.280 in.",
+   "0.140 in.",
+   "0.266 in.",
+   "0.294 in."
+  ],
+  "options_vi": [
+   "0.280 in.",
+   "0.140 in.",
+   "0.266 in.",
+   "0.294 in."
+  ],
+  "answer": [
+   2
+  ],
+  "explain_vi": "Cao hơn khoảng 5 % → 0.28 × (1 − 0.05) = 0.266 in.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.5",
+  "verify": false
+ },
+ {
+  "id": "M8-Q164",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 3,
+  "stem": "A direct-thickness readout may read a different half cycle of the back-wall wavetrain when:",
+  "stem_vi": "Máy đọc số trực tiếp có thể đọc lệch nửa chu kỳ của chuỗi sóng đáy khi:",
+  "options": [
+   "the probe cable is longer than 2 m",
+   "the block and part are both at room temperature",
+   "the couplant is water instead of gel",
+   "back-wall amplitude on the part differs from that on the standardization blocks"
+  ],
+  "options_vi": [
+   "cáp đầu dò dài hơn 2 m",
+   "khối và vật cùng ở nhiệt độ phòng",
+   "chất tiếp âm là nước thay vì gel",
+   "biên độ phản hồi đáy trên vật khác trên khối chuẩn"
+  ],
+  "answer": [
+   3
+  ],
+  "explain_vi": "SE-797 §9.6; giảm bằng khối có suy giảm tương đương hoặc máy có AGC.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.6",
+  "verify": false
+ },
+ {
+  "id": "M8-Q165",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "On nonparallel surfaces, the reading obtained is generally:",
+  "stem_vi": "Trên bề mặt không song song, số đọc thường là:",
+  "options": [
+   "that of the thinnest portion of the section in the sound beam",
+   "that of the thickest portion in the beam",
+   "always unusable",
+   "the average thickness under the probe"
+  ],
+  "options_vi": [
+   "chiều dày phần mỏng nhất trong chùm âm",
+   "chiều dày phần dày nhất trong chùm âm",
+   "luôn không dùng được",
+   "chiều dày trung bình dưới đầu dò"
+  ],
+  "answer": [
+   0
+  ],
+  "explain_vi": "SE-797 §9.4.1.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §9.4",
+  "verify": false
+ },
+ {
+  "id": "M8-Q166",
+  "lesson": "M8.6",
+  "type": "single",
+  "book": "open",
+  "bok": "III",
+  "topic": "ut",
+  "diff": 2,
+  "stem": "Under SE-797, personnel qualification to a standard such as SNT-TC-1A or ISO 9712 is required:",
+  "stem_vi": "Theo SE-797, đòi hỏi chứng nhận nhân sự theo SNT-TC-1A, ISO 9712…:",
+  "options": [
+   "always, at Level II minimum",
+   "only if specified in the contractual agreement",
+   "only for temperatures above 93 °C",
+   "never; any trained person may measure"
+  ],
+  "options_vi": [
+   "luôn luôn, tối thiểu Level II",
+   "chỉ khi hợp đồng quy định",
+   "chỉ khi đo trên 93 °C",
+   "không bao giờ; ai được huấn luyện cũng đo được"
+  ],
+  "answer": [
+   1
+  ],
+  "explain_vi": "SE-797 §6.2.1.",
+  "ref": "ASME V-2023 Art. 23 SE-797 §6.2",
+  "verify": false
  }
 ]

@@ -5,7 +5,7 @@ title_en: ASME Section V overview and Article 1
 bok: III (NDE)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section V-2025 (đề 2027 quy định bản 2023), Article 1 T-110 đến T-190, Mandatory Appendix I, Nonmandatory Appendix A | API 570 BOK 2027 mục Nondestructive Examination
+refs: ASME BPVC Section V-2023 (bản thi 2027; đã đối chiếu bản 2025), Article 1 T-110 đến T-190, Mandatory Appendix I, Nonmandatory Appendix A | API 570 BOK 2027 mục Nondestructive Examination
 objectives_vi: Biết Section V được dùng khi nào và ai bắt buộc nó | Phân biệt inspection và examination, Inspector và nhân viên NDE | Nhớ yêu cầu quy trình, hiệu chuẩn, chứng nhận nhân viên và hồ sơ của Article 1 | Biết đề 570 chỉ thi phần nào của Section V
 objectives_en: Know when Section V applies and who makes it mandatory | Distinguish inspection from examination | Recall Article 1 rules on procedures, calibration, personnel and records | Know which parts of Section V are examinable for API 570
 terms: kiểm tra (do Inspector) = inspection | kiểm tra NDE (do nhân viên của tổ chức) = examination | bộ luật viện dẫn = referencing Code Section | quy trình viết = written procedure | quy trình riêng = special procedure | trình diễn = demonstration | thông lệ viết của chủ lao động = employer's written practice | bất liên tục = discontinuity | khuyết tật (bị loại) = defect | chỉ thị = indication
@@ -54,7 +54,7 @@ Section V **không tự bắt buộc**. Nó chỉ thành bắt buộc khi một 
 
 ## Nhân viên NDE (T-120)
 
-- Theo **thông lệ viết của chủ lao động**, dựa trên **SNT-TC-1A (2024)** (lúc này chữ "should" đọc thành "shall"), hoặc **ANSI/ASNT CP-189 (2024)**, hoặc chương trình chứng nhận trung tâm như **ISO 9712**.
+- Theo **thông lệ viết của chủ lao động**, dựa trên **SNT-TC-1A (2020)** (bản 2025 viện dẫn bản 2024; lúc này chữ "should" đọc thành "shall"), hoặc **ANSI/ASNT CP-189 (2020)**, hoặc chương trình chứng nhận trung tâm như **ISO 9712**.
 - Kỹ thuật **CR, DR, PAUT, TOFD, FMC**: thêm yêu cầu ở Phụ lục bắt buộc II của Article 1.
 - Nếu bộ luật viện dẫn **không** nói gì về trình độ: chỉ cần **trình diễn** người đó làm được theo quy trình của tổ chức.
 - Chứng nhận theo bản cũ của Section V còn hiệu lực **đến lần chứng nhận lại**.
@@ -69,7 +69,7 @@ Section V **không tự bắt buộc**. Nó chỉ thành bắt buộc khi một 
 
 <div class="trap"><b>Bẫy:</b> "Section V nêu tiêu chí chấp nhận cho mối hàn ống" là sai. Tiêu chí ở B31.3 (Table 341.3.2) hoặc API 570, không phải ở Section V.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> bài viết theo ASME V-2025. Đề 2027 dùng bản 2023; bản 2023 viện dẫn SNT-TC-1A và CP-189 bản cũ hơn (2020). Đối chiếu khi có bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME V-2023 (bản đề thi 2027 quy định) và bản 2025: bản 2023 viện dẫn SNT-TC-1A và CP-189 bản 2020, bản 2025 viện dẫn bản 2024. Các quy tắc T-110, T-120 còn lại giống nhau về nội dung thi.</div>
 :::
 
 ::: cm
@@ -98,7 +98,7 @@ Inspector liên quan tới việc chế tạo có nhiệm vụ **xác minh** r�
 
 ## Nhân viên (T-120)
 
-Trình độ theo thông lệ viết của chủ lao động, phù hợp **SNT-TC-1A (2024)** với các ngoại lệ (tính bắt buộc; Level III phải lập quy trình viết trước chứng nhận lần đầu…), **CP-189 (2024)**, hoặc chương trình trung tâm (ISO 9712), hoặc ASME ANDE-1. Kỹ thuật CR, DR, PAUT, TOFD, FMC có thêm yêu cầu ở Phụ lục bắt buộc II. Khi bộ luật viện dẫn không quy định trình độ, chỉ cần trình diễn năng lực. Chứng nhận giới hạn được phép nếu ghi rõ trong thông lệ viết và trên chứng nhận.
+Trình độ theo thông lệ viết của chủ lao động, phù hợp **SNT-TC-1A (2020)** với các ngoại lệ (tính bắt buộc; Level III phải lập quy trình viết trước chứng nhận lần đầu…), **CP-189 (2020)**, hoặc chương trình trung tâm (ISO 9712), hoặc ASME ANDE-1. Kỹ thuật CR, DR, PAUT, TOFD, FMC có thêm yêu cầu ở Phụ lục bắt buộc II. Khi bộ luật viện dẫn không quy định trình độ, chỉ cần trình diễn năng lực. Chứng nhận giới hạn được phép nếu ghi rõ trong thông lệ viết và trên chứng nhận.
 
 ## Hiệu chuẩn, đánh giá, hồ sơ (T-160, T-180, T-190)
 
@@ -107,7 +107,7 @@ Trình độ theo thông lệ viết của chủ lao động, phù hợp **SNT-T
 - Hồ sơ tối thiểu: ngày; tên/nhận dạng và bậc chứng nhận người thực hiện; nhận dạng mối hàn, chi tiết; phương pháp, kỹ thuật, số hiệu và phiên bản quy trình; kết quả. Thời gian lưu theo bộ luật viện dẫn; ảnh số phải lưu trong hệ thống truy xuất an toàn.
 - Đơn vị: dùng nhất quán **một hệ** (US hoặc SI), không trộn.
 
-<div class="verify"><b>Cần kiểm chứng:</b> theo ASME V-2025; đề 2027 quy định bản 2023 (khác ở năm của SNT-TC-1A/CP-189 và một số đoạn T-120).</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME V-2023 (bản đề thi 2027 quy định) và bản 2025: khác nhau chủ yếu ở năm của SNT-TC-1A/CP-189 (2020 so với 2024).</div>
 :::
 
 ::: en
@@ -128,5 +128,5 @@ Articles 1, 2, 6 (with Mandatory Appendices II and III), 7 (yoke and prod only),
 - Acceptance criteria come from the **referencing Code**, which takes precedence (T-180).
 - Records (T-190): date; examiner identity and level; item identification; method, technique, procedure and revision; results.
 
-<div class="verify"><b>To verify:</b> written from Section V-2025; the 2027 exams specify the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME V-2023 (the 2027 exam edition) and 2025: the 2023 edition references SNT-TC-1A and CP-189 (2020); 2025 references the 2024 editions.</div>
 :::

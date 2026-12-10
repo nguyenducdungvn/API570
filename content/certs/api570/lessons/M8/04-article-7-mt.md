@@ -5,7 +5,7 @@ title_en: Article 7 magnetic particle examination (yoke and prod)
 bok: III (NDE)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section V-2025 (đề 2027 quy định bản 2023), Article 7 T-710 đến T-793 (BOK: chỉ kỹ thuật gông và que), Mandatory Appendix I (kiểm qua lớp phủ bằng gông AC)
+refs: ASME BPVC Section V-2023 (bản thi 2027; đã đối chiếu bản 2025), Article 7 T-710 đến T-793 (BOK: chỉ kỹ thuật gông và que), Mandatory Appendix I (kiểm qua lớp phủ bằng gông AC)
 objectives_vi: Nhớ nguyên lý và giới hạn của MT | Tính dòng từ hoá cho kỹ thuật que | Nhớ yêu cầu lực nâng của gông và các hiệu chuẩn | Nhớ yêu cầu bột từ, ánh sáng, khử từ, hồ sơ
 objectives_en: Recall MT principles and limits | Calculate prod magnetizing current | Recall yoke lifting power and calibration rules | Recall particle, lighting, demagnetization and record rules
 terms: gông từ = yoke | que dẫn dòng = prod | khoảng cách que = prod spacing | lực nâng = lifting power | phương pháp liên tục = continuous method | bột khô = dry particles | bột ướt = wet particles | thể tích lắng = settling volume | ống ly tâm hình quả lê = pear-shaped centrifuge tube | dưỡng hình bánh = pie-shaped magnetic field indicator | miếng thử khuyết tật nhân tạo = artificial flaw shim | khử từ = demagnetization | dòng chỉnh lưu nửa sóng = half-wave rectified current
@@ -57,7 +57,7 @@ Ví dụ: tấm 1 in., que cách 6 in. → 600 đến 750 A. Tấm 1/2 in., que 
 ## Kiểm cường độ và hướng từ trường (T-764)
 
 - Dưỡng **hình bánh** (mặt mạ đồng quay **ra ngoài**), **miếng thử nhân tạo** (shim), hoặc **đầu dò Hall** (30–60 G).
-- Bản 2025 ghi các cách này chỉ được dùng khi kỹ thuật **dọc, vòng, đa hướng** viện dẫn tới chúng. Gông và que không cần.
+- Bản 2023 và 2025 đều ghi các cách này chỉ được dùng khi kỹ thuật **dọc, vòng, đa hướng** viện dẫn tới chúng. Gông và que không cần.
 
 ## Hiệu chuẩn (T-761, T-763)
 
@@ -83,7 +83,7 @@ Chỉ thị bị loại: loại (thẳng, tròn), vị trí, kích thước. H�
 
 <div class="trap"><b>Bẫy:</b> (1) Lực nâng 10 lb là cho gông AC; DC và nam châm vĩnh cửu là 40 lb. (2) Que dùng AC: sai, que dùng DC hoặc chỉnh lưu. (3) Khoảng cách que tối đa 8 in., không phải 6 in.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> theo ASME V-2025. Điều kiện dùng dưỡng hình bánh cho gông (T-764.1) và yêu cầu đèn LED UV-A khác nhau giữa các bản; đối chiếu với bản 2023.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME V-2023 (bản đề thi 2027 quy định) và bản 2025: T-764.1 (dưỡng, shim, đầu dò Hall chỉ dùng khi kỹ thuật dọc, vòng, đa hướng viện dẫn), T-765 (thể tích lắng 0,1–0,4 và 1,2–2,4 mL), T-761 (±10 %), UV-A và đèn LED giống nhau.</div>
 :::
 
 ::: cm
@@ -126,7 +126,6 @@ Quy trình viết chứa tối thiểu các yêu cầu của Table T-721, mỗi 
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> T-764.1 bản 2025 giới hạn dùng dưỡng/shim/đầu dò Hall cho kỹ thuật dọc, vòng, đa hướng; đối chiếu bản 2023.</div>
 :::
 
 ::: en
@@ -145,5 +144,5 @@ Quy trình viết chứa tối thiểu các yêu cầu của Table T-721, mỗi 
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>To verify:</b> against the 2023 edition, especially T-764.1.</div>
+<div class="tip"><b>Edition:</b> checked against ASME V-2023 (the 2027 exam edition) and 2025: T-764.1, T-765, T-761 and the UV-A/LED rules are the same in both editions.</div>
 :::

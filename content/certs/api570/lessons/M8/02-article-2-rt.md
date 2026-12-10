@@ -5,7 +5,7 @@ title_en: Article 2 radiographic examination
 bok: III (NDE)
 status: reviewed
 updated: 2026-12-10
-refs: ASME BPVC Section V-2025 (đề 2027 quy định bản 2023), Article 2 T-210 đến T-292, Table T-233.1, T-274.2, Table T-276, Figure T-275
+refs: ASME BPVC Section V-2023 (bản thi 2027; đã đối chiếu bản 2025), Article 2 T-210 đến T-292, Table T-233.1, T-274.2, Table T-276, Figure T-275
 objectives_vi: Nhớ nội dung quy trình RT và các dấu bắt buộc trên phim | Chọn IQI theo Table T-276 và đặt IQI đúng chỗ | Tính độ không nét hình học và kiểm độ đen | Biết khi nào phim bị loại vì tán xạ ngược
 objectives_en: Recall RT procedure content and required markings | Select and place IQIs per Table T-276 | Calculate geometric unsharpness and check density | Recognize unacceptable backscatter
 terms: vật chỉ thị chất lượng ảnh = image quality indicator (IQI) | IQI lỗ = hole-type IQI | IQI dây = wire-type IQI | lỗ cốt yếu = essential hole | dây cốt yếu = essential wire | độ đen = density | máy đo độ đen = densitometer | phim bậc so sánh = step wedge comparison film | tán xạ ngược = backscatter | độ không nét hình học = geometric unsharpness (Ug) | dấu vị trí = location marker | miếng đệm = shim | chụp một thành = single-wall exposure | chụp hai thành = double-wall exposure
@@ -101,7 +101,7 @@ Lỗ cốt yếu luôn là **2T**. Số hiệu IQI lỗ = chiều dày IQI tính
 
 <div class="trap"><b>Bẫy hay gặp:</b> (1) cộng chiều dày tấm lót vào chiều dày chọn IQI: sai. (2) DWV cho ống NPS 4: sai, chỉ tới OD 3½ in. (3) "B" không xuất hiện thì loại phim: sai.</div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> Table T-276 và T-274.2 lấy từ ASME V-2025 (T-274.2 có dấu sửa đổi 2025). Đề 2027 dùng bản 2023: đối chiếu bảng giá trị Ug và cách ghi khoảng chiều dày.</div>
+<div class="tip"><b>Phiên bản:</b> đã đối chiếu với ASME V-2023 (bản đề thi 2027 quy định) và bản 2025: Table T-276, T-274.2 (Ug), T-282 (độ đen 1,8/2,0/4,0; −15 %/+30 %) giống hệt nhau.</div>
 :::
 
 ::: cm
@@ -140,7 +140,6 @@ Lỗ cốt yếu luôn là **2T**. Số hiệu IQI lỗ = chiều dày IQI tính
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>Cần kiểm chứng:</b> đối chiếu Table T-276, T-274.2 và T-277.2 với ASME V-2023.</div>
 :::
 
 ::: en
@@ -159,5 +158,5 @@ Lỗ cốt yếu luôn là **2T**. Số hiệu IQI lỗ = chiều dày IQI tính
 
 <div class="sim" data-sim="asmev-calc"></div>
 
-<div class="verify"><b>To verify:</b> tables from Section V-2025; check against the 2023 edition.</div>
+<div class="tip"><b>Edition:</b> checked against ASME V-2023 (the 2027 exam edition) and 2025: Table T-276, T-274.2 and T-282 values are identical.</div>
 :::

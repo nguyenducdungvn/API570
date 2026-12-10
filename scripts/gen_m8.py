@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh ngân hàng câu hỏi chương M8 (ASME BPVC Section V-2025) -> content/certs/api570/questions/M8.json
+"""Sinh ngân hàng câu hỏi chương M8 (ASME BPVC Section V-2023, đã đối chiếu 2025) -> content/certs/api570/questions/M8.json
 Câu PHATECO tự soạn; câu tính toán tính bằng Python. Đáp án đúng xoay vòng A–D.
 Chạy: python3 scripts/gen_m8.py
 """
@@ -8,7 +8,7 @@ import json, os, random
 random.seed(5708)
 OUT = os.path.join(os.path.dirname(__file__), '..', 'content', 'certs', 'api570', 'questions', 'M8.json')
 Q = []
-R = "ASME V-2025"
+R = "ASME V-2023"
 
 
 def add(lesson, topic, stem, stem_vi, correct, distract, explain, ref, book='open', diff=1, bok='III', verify=False):
@@ -305,54 +305,87 @@ q('M8.5', 'vt', 'Light meters for VT shall be calibrated:', 'Máy đo ánh sáng
   ('at least once a year or whenever repaired', 'ít nhất mỗi năm hoặc khi sửa chữa'), [('every 6 months', 'mỗi 6 tháng'), ('before each shift', 'trước mỗi ca'), ('only when first purchased', 'chỉ khi mới mua')], 'T-955.', 'T-955')
 q('M8.5', 'vt', 'Must every viewing and every dimensional check made during VT be documented?', 'Có phải ghi hồ sơ mọi lần nhìn và mọi lần đo khi VT không?',
   ('No; only observations and checks required by the referencing Code', 'Không; chỉ những gì bộ luật viện dẫn yêu cầu'), [('Yes, every viewing and check must be recorded', 'Có, phải ghi mọi lần'), ('Yes, but only dimensional checks over 1 in.', 'Có, nhưng chỉ phép đo trên 1 in.'), ('No; VT never requires any documentation', 'Không, VT không cần hồ sơ')], 'T-991.', 'T-991', diff=2)
-q('M8.5', 'lt', 'Dial pressure gages for leak testing should preferably have a range of about:', 'Đồng hồ áp dùng thử kín nên có dải khoảng:',
-  ('double the intended maximum pressure', 'gấp đôi áp tối đa dự định'), [('equal to the intended maximum pressure', 'bằng áp tối đa dự định'), ('ten times the intended maximum pressure', 'gấp 10 lần áp tối đa dự định'), ('half the intended maximum pressure', 'một nửa áp tối đa dự định')], 'T-1031(a).', 'T-1031', book='closed', v=True)
-q('M8.5', 'lt', 'The range of a leak-test pressure gage shall not be:', 'Dải đồng hồ áp thử kín không được:',
-  same('less than 1½ times nor more than 4 times the test pressure'), [same('less than 2 times nor more than 5 times the test pressure'), same('less than 1 time nor more than 3 times the test pressure'), same('less than 1¼ times nor more than 2 times the test pressure')], 'T-1031(a).', 'T-1031', v=True)
+R23 = "ASME V-2023"
+
+
+def q3(lesson, topic, stem, stem_vi, c, d, ex, ref, book='open', diff=1):
+    add(lesson, topic, stem, stem_vi, c, d, ex, f'{R23} {ref}', book=book, diff=diff)
+
+
+q3('M8.5', 'lt', 'Dial pressure gages for leak testing should preferably have a range of about:', 'Đồng hồ áp dùng thử kín nên có dải khoảng:',
+  ('double the intended maximum pressure', 'gấp đôi áp tối đa dự định'), [('equal to the intended maximum pressure', 'bằng áp tối đa dự định'), ('ten times the intended maximum pressure', 'gấp 10 lần áp tối đa dự định'), ('half the intended maximum pressure', 'một nửa áp tối đa dự định')], 'T-1031(a): khoảng gấp đôi áp tối đa dự định.', 'T-1031', book='closed')
+q3('M8.5', 'lt', 'The range of a leak-test dial pressure gage shall not be:', 'Dải đồng hồ áp thử kín không được:',
+  same('less than 1½ times nor more than 4 times the test pressure'), [same('less than 2 times nor more than 5 times the test pressure'), same('less than 1 time nor more than 3 times the test pressure'), same('less than 1¼ times nor more than 2 times the test pressure')], 'T-1031(a): 1½–4 lần; không áp dụng cho đồng hồ chân không.', 'T-1031')
 for p, g in [(150, 300), (100, 450), (80, 100), (200, 600)]:
     k = g / p
     ok = 1.5 <= k <= 4
-    q('M8.5', 'lt', f'Leak test at {p} psi using a gage with a {g} psi range. The gage is:', f'Thử kín ở {p} psi, đồng hồ dải {g} psi. Đồng hồ:',
+    q3('M8.5', 'lt', f'Leak test at {p} psi using a gage with a {g} psi range. The gage is:', f'Thử kín ở {p} psi, đồng hồ dải {g} psi. Đồng hồ:',
       (('acceptable', 'đạt') if ok else ('not acceptable', 'không đạt')),
-      [(('not acceptable', 'không đạt') if ok else ('acceptable', 'đạt')), ('acceptable only if recalibrated first', 'chỉ đạt nếu hiệu chuẩn lại'), ('acceptable only for vacuum box tests', 'chỉ đạt cho hộp chân không')],
-      f'{g}/{p} = {k:.2f} lần; cho phép 1,5–4 lần.', 'T-1031', diff=2, v=True)
-q('M8.5', 'lt', 'Leak-test pressure gages shall be calibrated against a deadweight tester, a calibrated master gage or a mercury column:', 'Đồng hồ thử kín hiệu chuẩn với cân áp chuẩn, đồng hồ mẫu hoặc cột thuỷ ngân:',
-  same('at least once a year'), [same('every 3 months'), same('before each test'), same('every 5 years')], 'T-1061(a).', 'T-1061', v=True)
-q('M8.5', 'lt', 'In a direct-pressure bubble test, leakage is indicated by:', 'Trong thử bọt áp trực tiếp, rò được nhận biết bởi:',
-  ('continuous bubble formation', 'bọt hình thành liên tục'), [('a pressure drop of 10 % on the gage', 'áp trên đồng hồ giảm 10 %'), ('foam that appears and disappears once', 'bọt xuất hiện một lần rồi mất'), ('discoloration of the bubble solution', 'dung dịch bọt đổi màu')], 'App. I.', 'App. I', diff=2, v=True)
-q('M8.5', 'lt', 'Which is NOT acceptable as a bubble-forming solution?', 'Dung dịch nào KHÔNG được dùng để tạo bọt?',
-  ('household soap or detergent substituted for the solution', 'xà phòng, nước rửa gia dụng thay dung dịch'), [('a solution producing a film that does not break away', 'dung dịch tạo màng không tự vỡ'), ('a solution compatible with the surface temperature', 'dung dịch phù hợp nhiệt độ bề mặt'), ('a commercial solution meeting the procedure', 'dung dịch thương mại đúng quy trình')], 'App. I.', 'App. I', diff=2, v=True)
-q('M8.5', 'lt', 'Before applying bubble solution in a direct-pressure test, the test pressure is:', 'Trước khi phủ dung dịch bọt trong thử áp trực tiếp, áp thử được:',
-  ('held for a minimum soak time', 'giữ trong thời gian tối thiểu (soak)'), [('released to zero and reapplied', 'xả về 0 rồi tăng lại'), ('raised to 1.5 times design pressure', 'tăng tới 1,5 lần áp thiết kế'), ('pulsed three times', 'tăng giảm ba lần')], 'App. I.', 'App. I', diff=2, v=True)
+      [(('not acceptable', 'không đạt') if ok else ('acceptable', 'đạt')), ('acceptable only if recalibrated first', 'chỉ đạt nếu hiệu chuẩn lại trước'), ('acceptable only for vacuum box tests', 'chỉ đạt cho thử hộp chân không')],
+      f'{g}/{p} = {k:.2f} lần; cho phép 1,5–4 lần.', 'T-1031', diff=2)
+q3('M8.5', 'lt', 'Leak-test pressure gages shall be calibrated against a deadweight tester, a calibrated master gage or a mercury column:', 'Đồng hồ thử kín hiệu chuẩn với cân áp chuẩn, đồng hồ mẫu hoặc cột thuỷ ngân:',
+  ('at least once a year, unless otherwise specified', 'ít nhất mỗi năm một lần, trừ khi có quy định khác'), [same('every 3 months, whatever the use'), same('before each test'), same('every 5 years')], 'T-1061(a).', 'T-1061')
+q3('M8.5', 'lt', 'Unless otherwise specified, a component shall not be leak tested at a pressure exceeding:', 'Trừ khi có quy định khác, không thử kín ở áp vượt quá:',
+  same('25 % of the design pressure'), [same('50 % of the design pressure'), same('the design pressure'), same('1.5 times the design pressure')], 'T-1044.', 'T-1044', book='closed', diff=2)
+q3('M8.5', 'lt', 'Per T-1052, when a leak test and a hydrostatic test are both required, it is recommended that the leak test be performed:', 'Theo T-1052, khi cần cả thử kín và thử thuỷ lực, nên thử kín:',
+  ('before the hydrostatic test', 'trước thử thuỷ lực'), [('after the hydrostatic test only', 'chỉ sau thử thuỷ lực'), ('at the same time as the hydrostatic test', 'cùng lúc với thử thuỷ lực'), ('after any post-weld heat treatment and hydrotest', 'sau nhiệt luyện và thử thuỷ lực')], 'T-1052: khuyến nghị thử kín trước thử thuỷ lực.', 'T-1052', diff=2)
+q3('M8.5', 'lt', 'Before a leak test, the surfaces to be examined shall be:', 'Trước thử kín, bề mặt cần kiểm phải:',
+  ('clean and dry, free of oil, grease, paint or other contaminants that could mask a leak', 'sạch và khô, không dầu mỡ, sơn hay chất bẩn có thể che vết rò'), [('coated with a primer to prevent corrosion', 'sơn lót chống gỉ'), ('wetted with water to improve bubble formation', 'làm ướt bằng nước để dễ tạo bọt'), ('grit blasted to a near-white finish in all cases', 'phun hạt tới gần trắng trong mọi trường hợp')], 'T-1041.', 'T-1041')
+q3('M8.5', 'lt', 'For a direct-pressure bubble test, before examination the test pressure shall be held for a minimum of:', 'Thử bọt áp trực tiếp: trước khi kiểm phải giữ áp tối thiểu:',
+  same('15 min'), [same('5 min'), same('30 min'), same('60 min')], 'I-1071.', 'App. I, I-1071', book='closed')
+q3('M8.5', 'lt', 'As a standard technique, the surface temperature during a direct-pressure bubble test shall be within:', 'Theo kỹ thuật chuẩn, nhiệt độ bề mặt khi thử bọt áp trực tiếp phải trong khoảng:',
+  same('40 °F to 125 °F (5 °C to 50 °C)'), [same('50 °F to 125 °F (10 °C to 50 °C)'), same('40 °F to 200 °F (5 °C to 93 °C)'), same('60 °F to 100 °F (16 °C to 38 °C)')], 'I-1072; ngoài khoảng này phải chứng minh quy trình.', 'App. I, I-1072', diff=2)
+q3('M8.5', 'lt', 'In a direct-pressure bubble test, leakage is indicated by:', 'Trong thử bọt áp trực tiếp, rò được nhận biết bởi:',
+  ('continuous bubble growth on the surface', 'bọt lớn dần liên tục trên bề mặt'), [('a pressure drop of 10 % on the gage', 'áp trên đồng hồ giảm 10 %'), ('foam that appears once during application of the solution', 'bọt xuất hiện một lần khi phủ dung dịch'), ('discoloration of the bubble solution', 'dung dịch bọt đổi màu')], 'I-1076, I-1081.', 'App. I, I-1076')
+q3('M8.5', 'lt', 'Which is NOT acceptable as a bubble-forming solution?', 'Dung dịch nào KHÔNG được dùng để tạo bọt?',
+  ('household soap or detergent substituted for the solution', 'xà phòng, nước rửa gia dụng thay dung dịch'), [('a solution producing a film that does not break away', 'dung dịch tạo màng không tự vỡ'), ('a solution compatible with the surface temperature', 'dung dịch phù hợp nhiệt độ bề mặt'), ('a commercial solution meeting the procedure', 'dung dịch thương mại đúng quy trình')], 'I-1032.', 'App. I, I-1032', diff=2)
+q3('M8.5', 'lt', 'Which is an ESSENTIAL variable of a direct-pressure bubble test procedure (Table I-1021)?', 'Biến số THIẾT YẾU của quy trình thử bọt áp trực tiếp (Bảng I-1021)?',
+  ('the bubble-forming solution brand name or type', 'nhãn hoặc loại dung dịch tạo bọt'), [('the pressurizing gas, air or inert gas', 'khí tạo áp, không khí hay khí trơ'), ('the solution applicator', 'dụng cụ phủ dung dịch'), ('the post-test cleaning technique', 'cách làm sạch sau thử')], 'Bảng I-1021: dung dịch, nhiệt độ bề mặt, chuẩn bị bề mặt, giảm ánh sáng là thiết yếu; khí, dụng cụ phủ, làm sạch sau thử là không thiết yếu.', 'App. I, Table I-1021', diff=3)
+q3('M8.5', 'lt', 'When leakage is observed in a bubble test, the correct sequence is:', 'Khi thấy rò trong thử bọt, trình tự đúng:',
+  ('mark the leak, depressurize, repair per the referencing Code, then retest', 'đánh dấu, xả áp, sửa theo bộ luật viện dẫn, rồi thử lại'), [('repair under pressure and continue the test', 'sửa khi còn áp rồi thử tiếp'), ('raise the pressure to confirm, then repair', 'tăng áp để xác nhận rồi sửa'), ('record the leak and accept if under 1 bubble per second', 'ghi lại và chấp nhận nếu dưới 1 bọt/giây')], 'I-1082.', 'App. I, I-1082', diff=2)
 
-# ---------- M8.6 SE-797 ----------
-q('M8.6', 'ut', 'In pulse-echo contact thickness measurement, thickness equals:', 'Trong đo dày xung phản hồi tiếp xúc, chiều dày bằng:',
-  ('velocity × round-trip time ÷ 2', 'vận tốc × thời gian đi về ÷ 2'), [('velocity × round-trip time', 'vận tốc × thời gian đi về'), ('velocity ÷ round-trip time', 'vận tốc ÷ thời gian đi về'), ('2 × velocity × round-trip time', '2 × vận tốc × thời gian đi về')], 'SE-797 nguyên lý.', 'Art. 23 SE-797', book='closed', v=True)
-q('M8.6', 'ut', 'SE-797 calibration should use reference blocks with thickness:', 'Hiệu chuẩn theo SE-797 nên dùng khối chuẩn có chiều dày:',
-  ('one near the maximum and one near the minimum of the range', 'một gần lớn nhất và một gần nhỏ nhất của dải'), [('equal to the nominal wall only', 'chỉ bằng chiều dày danh định'), ('twice the maximum of the range', 'gấp đôi lớn nhất của dải'), ('of any value, provided that the velocity of the material is known', 'bất kỳ, miễn là đã biết vận tốc của vật liệu')], 'SE-797.', 'Art. 23 SE-797', v=True)
-q('M8.6', 'ut', 'Reference blocks for SE-797 shall have:', 'Khối chuẩn theo SE-797 phải có:',
-  ('known velocity or be of the same material as examined', 'vận tốc đã biết hoặc cùng vật liệu với vật đo'), [('a polished surface finish of 63 µin.', 'bề mặt bóng 63 µin.'), ('a calibration certificate from the instrument maker issued each year', 'giấy hiệu chuẩn hằng năm của hãng máy'), ('side-drilled holes for DAC', 'lỗ khoan ngang để dựng DAC')], 'SE-797.', 'Art. 23 SE-797', v=True)
-q('M8.6', 'ut', 'Apparent thickness readings on hot steel walls are:', 'Số đọc chiều dày trên thành thép nóng:',
-  ('high by about 1 % per 100 °F', 'cao hơn thật khoảng 1 % mỗi 100 °F'), [('low by about 1 % per 100 °F', 'thấp hơn thật khoảng 1 % mỗi 100 °F'), ('high by about 10 % per 100 °F', 'cao hơn thật khoảng 10 % mỗi 100 °F'), ('unaffected below 1000 °F', 'không ảnh hưởng dưới 1000 °F')], 'SE-797 (nhiệt độ cao).', 'Art. 23 SE-797', diff=2, v=True)
-q('M8.6', 'ut', 'With specially designed instruments and search units, thickness may be measured on materials up to about:', 'Với máy và đầu dò chuyên dụng, đo được vật nóng tới khoảng:',
-  same('1000 °F'), [same('200 °F'), same('500 °F'), same('1500 °F')], 'SE-797 (nhiệt độ cao).', 'Art. 23 SE-797', diff=2, v=True)
+# ---------- M8.6 SE-797 (ASME V-2023, identical with ASTM E797/E797M-21) ----------
+q3('M8.6', 'ut', 'In pulse-echo contact thickness measurement, thickness equals:', 'Trong đo dày xung phản hồi tiếp xúc, chiều dày bằng:',
+  ('velocity × round-trip time ÷ 2', 'vận tốc × thời gian đi về ÷ 2'), [('velocity × round-trip time', 'vận tốc × thời gian đi về'), ('velocity ÷ round-trip time', 'vận tốc ÷ thời gian đi về'), ('2 × velocity × round-trip time', '2 × vận tốc × thời gian đi về')], 'SE-797 §4.1: T = Vt/2.', 'Art. 23 SE-797 §4.1', book='closed')
+q3('M8.6', 'ut', 'SE-797 applies, as written, to materials at temperatures not exceeding about:', 'SE-797 áp dụng cho vật liệu ở nhiệt độ không quá khoảng:',
+  same('93 °C (200 °F)'), [same('52 °C (125 °F)'), same('260 °C (500 °F)'), same('540 °C (1000 °F)')], 'SE-797 §1.1; trên mức này xem §9.5.', 'Art. 23 SE-797 §1', diff=2)
+q3('M8.6', 'ut', 'One or more reference blocks used with SE-797 shall have:', 'Khối chuẩn dùng theo SE-797 phải có:',
+  ('known velocity, or be of the same material to be examined', 'vận tốc đã biết hoặc cùng vật liệu với vật đo'), [('a polished surface finish of 63 µin.', 'bề mặt bóng 63 µin.'), ('a calibration certificate from the instrument maker issued each year', 'giấy hiệu chuẩn hằng năm của hãng máy'), ('side-drilled holes for DAC', 'lỗ khoan ngang để dựng DAC')], 'SE-797 §4.4.', 'Art. 23 SE-797 §4.4')
+q3('M8.6', 'ut', 'SE-797 divides thickness instruments into three groups. Which is NOT one of them?', 'SE-797 chia máy đo dày thành ba nhóm. Nhóm nào KHÔNG thuộc?',
+  ('phased-array instruments with sectorial scan', 'máy mảng pha quét quạt'), [('flaw detectors with an A-scan display readout', 'máy dò khuyết tật hiển thị A-scan'), ('flaw detectors with an A-scan display and direct thickness readout', 'máy dò có A-scan và số đọc chiều dày'), ('direct thickness readout instruments', 'máy đọc số chiều dày trực tiếp')], 'SE-797 §7.1.', 'Art. 23 SE-797 §7.1', diff=2)
+q3('M8.6', 'ut', 'Which instrument type does NOT allow the operator to see the echo pattern?', 'Loại máy nào KHÔNG cho người đo thấy dạng tín hiệu?',
+  same('direct thickness readout meter'), [same('flaw detector with A-scan display'), ('flaw detector with A-scan and readout', 'máy dò khuyết tật có A-scan và số'), ('flaw detector with A-scan used as readout', 'máy dò dùng A-scan làm số đọc')], 'SE-797 §7.1.3, §9.7.1.', 'Art. 23 SE-797 §7.1.3')
+q3('M8.6', 'ut', 'For measuring very thin sections (below about 0.6 mm / 0.025 in.), SE-797 notes that generally used are:', 'Đo vật rất mỏng (dưới khoảng 0,6 mm) SE-797 nêu thường dùng:',
+  ('high-frequency (10 MHz or higher) delay line search units', 'đầu dò đường trễ tần số cao (10 MHz trở lên)'), [('low-frequency (1 MHz) single-element search units', 'đầu dò đơn biến tử tần số thấp (1 MHz)'), ('angle-beam shear wave search units', 'đầu dò góc sóng ngang'), ('large-diameter immersion search units at 2.25 MHz', 'đầu dò nhúng đường kính lớn 2,25 MHz')], 'SE-797 §7.2.', 'Art. 23 SE-797 §7.2', diff=2)
+q3('M8.6', 'ut', 'Dual search units have an inherent nonlinearity error that increases as thickness decreases below about:', 'Đầu dò kép có sai số phi tuyến tăng khi chiều dày giảm dưới khoảng:',
+  same('3 mm (0.125 in.)'), [same('10 mm (0.4 in.)'), same('25 mm (1.0 in.)'), same('0.25 mm (0.010 in.)')], 'SE-797 §8.3.1 (Case III).', 'Art. 23 SE-797 §8.3', diff=2)
+q3('M8.6', 'ut', 'Which SE-797 case uses a delayed sweep so that only the increment above a multiple of the block thickness is displayed?', 'Trường hợp nào của SE-797 trễ quét để chỉ hiển thị phần tăng thêm?',
+  ('Case IV, thick sections', 'Case IV, tiết diện dày'), [('Case I, direct contact single element', 'Case I, tiếp xúc đơn biến tử'), ('Case II, delay line single element', 'Case II, đường trễ đơn biến tử'), ('Case III, dual search units', 'Case III, đầu dò kép')], 'SE-797 §8.4.', 'Art. 23 SE-797 §8.4', diff=2)
+for blk, echo, rd in [(10, 5, 4), (10, 5, 7), (25, 2, 6)]:
+    tot = blk * echo + rd
+    q3('M8.6', 'ut', f'Case IV: the {echo}th back-wall echo of a {blk} mm block is set at the 0 reference and the reading on the part is {rd} mm. Total thickness:', f'Case IV: phản hồi đáy thứ {echo} của khối {blk} mm đặt ở mốc 0, số đọc trên vật {rd} mm. Chiều dày tổng:',
+       same(f'{tot} mm'), [same(f'{rd} mm'), same(f'{blk * (echo - 1) + rd} mm'), same(f'{blk * (echo + 1) + rd} mm')], f'{echo} × {blk} + {rd} = {tot} mm (SE-797 §8.4.6).', 'Art. 23 SE-797 §8.4.6', diff=3)
+q3('M8.6', 'ut', 'On rough or pitted back surfaces, dual search units are effective because:', 'Trên mặt sau sần hoặc rỗ, đầu dò kép hiệu quả vì:',
+  ('only the first returned echo, e.g. from the bottom of a pit, is used', 'chỉ dùng phản hồi về đầu tiên, ví dụ từ đáy vết rỗ'), [('they average all echoes from the back wall', 'lấy trung bình mọi phản hồi mặt sau'), ('they ignore echoes from pits', 'bỏ qua phản hồi từ vết rỗ'), ('they need no standardization', 'không cần chuẩn hoá')], 'SE-797 §9.1; cần quét dò cục bộ tìm chiều dày còn lại nhỏ nhất.', 'Art. 23 SE-797 §9.1', diff=2)
+q3('M8.6', 'ut', 'Per SE-797, A-scan displays are recommended where:', 'Theo SE-797, nên dùng hiển thị A-scan khi:',
+  ('reflecting surfaces are rough, pitted or corroded', 'mặt phản xạ sần, rỗ hoặc ăn mòn'), [('the part is new plate with parallel surfaces', 'vật là tấm mới, hai mặt song song'), ('measurements are made below 93 °C only', 'chỉ đo dưới 93 °C'), ('the operator is certified Level III', 'người đo có chứng chỉ Level III')], 'SE-797 §9.7.', 'Art. 23 SE-797 §9.7')
+q3('M8.6', 'ut', 'The maximum scanning speed for UT thickness measurement should be:', 'Tốc độ quét tối đa khi đo dày UT nên:',
+  ('stated in the procedure', 'ghi trong quy trình'), [('6 in. per second in all cases', '6 in./giây mọi trường hợp'), ('chosen freely by the examiner', 'người đo tự chọn'), ('fixed by the instrument maker', 'do hãng máy cố định')], 'SE-797 §9.3.', 'Art. 23 SE-797 §9.3', diff=2)
+q3('M8.6', 'ut', 'Apparent thickness readings on hot steel walls are:', 'Số đọc chiều dày trên thành thép nóng:',
+  ('high (too thick) by about 1 % per 55 °C (100 °F)', 'cao hơn thật khoảng 1 % mỗi 55 °C (100 °F)'), [('low by about 1 % per 55 °C (100 °F)', 'thấp hơn thật khoảng 1 % mỗi 55 °C'), ('high by about 10 % per 55 °C (100 °F)', 'cao hơn thật khoảng 10 % mỗi 55 °C'), ('unaffected below 540 °C (1000 °F)', 'không ảnh hưởng dưới 540 °C')], 'SE-797 §9.5 (quy tắc kinh nghiệm cho thép).', 'Art. 23 SE-797 §9.5', diff=2)
+q3('M8.6', 'ut', 'With specially designed instruments, search units and couplants, thickness may be measured on materials up to about:', 'Với máy, đầu dò và chất tiếp âm chuyên dụng, đo được vật nóng tới khoảng:',
+  same('540 °C (1000 °F)'), [same('93 °C (200 °F)'), same('260 °C (500 °F)'), same('815 °C (1500 °F)')], 'SE-797 §9.5.', 'Art. 23 SE-797 §9.5', diff=2)
 for rd, tc, tm in [(0.412, 70, 470), (0.500, 70, 370), (0.280, 70, 570)]:
     c = 0.01 * (tm - tc) / 100
     ans = rd * (1 - c)
-    q('M8.6', 'ut', f'Calibrated at {tc} °F, a reading of {rd} in. is taken on steel at {tm} °F. Corrected thickness is approximately:', f'Hiệu chuẩn ở {tc} °F, đo thép ở {tm} °F được {rd} in. Chiều dày hiệu chỉnh khoảng:',
-      same(f'{ans:.3f} in.'), [same(f'{rd * (1 + c):.3f} in.'), same(f'{rd:.3f} in.'), same(f'{rd * (1 - 10 * c):.3f} in.')], f'Cao hơn khoảng {100 * c:.0f} % → {rd} × (1 − {c:.2f}) = {ans:.3f} in.', 'Art. 23 SE-797', diff=3, v=True)
-q('M8.6', 'ut', 'A direct-reading digital thickness meter on very thin material may display:', 'Máy đọc số trực tiếp trên vật rất mỏng có thể hiển thị:',
-  ('a doubled value from the second back-wall echo', 'giá trị gấp đôi do phản hồi mặt sau thứ hai'), [('a value one-half of the true thickness', 'giá trị bằng một nửa thật'), ('the thickness of the coating only', 'chỉ chiều dày lớp phủ'), ('the nominal thickness stored in memory', 'chiều dày danh định trong bộ nhớ')], 'SE-797 (yếu tố ảnh hưởng).', 'Art. 23 SE-797', diff=2, v=True)
-q('M8.6', 'ut', 'Paint on the surface during a contact UT thickness reading generally causes the reading to be:', 'Lớp sơn trên bề mặt khi đo dày tiếp xúc thường làm số đọc:',
-  ('greater than the metal thickness unless echo-to-echo is used', 'lớn hơn chiều dày kim loại, trừ khi đo phản hồi tới phản hồi'), [('smaller than the metal thickness in all cases, whatever the technique', 'nhỏ hơn chiều dày kim loại mọi trường hợp, dù dùng kỹ thuật nào'), ('exactly equal to the metal thickness', 'đúng bằng chiều dày kim loại'), ('impossible to obtain with any instrument', 'không đo được bằng máy nào')], 'SE-797 (yếu tố ảnh hưởng).', 'Art. 23 SE-797', diff=2, v=True)
-q('M8.6', 'ut', 'A mid-wall lamination in a pipe will most likely cause a UT thickness reading that is:', 'Tách lớp giữa thành ống thường làm số đo dày UT:',
-  ('less than the actual wall, mimicking metal loss', 'nhỏ hơn thật, giống như bị ăn mòn'), [('greater than the actual wall thickness by the lamination width', 'lớn hơn chiều dày thật một lượng bằng bề rộng tách lớp'), ('equal to the actual wall thickness', 'bằng chiều dày thật'), ('doubled by the second back-wall echo', 'gấp đôi do phản hồi thứ hai')], 'SE-797; RP 574.', 'Art. 23 SE-797', diff=2, v=True)
-q('M8.6', 'ut', 'Which search unit is generally preferred for corroded, pitted back surfaces?', 'Đầu dò nào thường hợp với mặt sau ăn mòn, rỗ?',
-  same('dual-element search unit'), [same('single-element contact search unit'), same('angle-beam shear wave search unit'), same('immersion focused search unit')], 'SE-797 (thiết bị).', 'Art. 23 SE-797', diff=2, v=True)
-q('M8.6', 'ut', 'Which instrument type does NOT allow the operator to see the echo pattern?', 'Loại máy nào KHÔNG cho người đo thấy dạng tín hiệu?',
-  same('direct thickness readout meter'), [same('flaw detector with A-scan display'), ('flaw detector with A-scan and readout', 'máy dò khuyết tật có A-scan và số'), ('phased-array unit with A-scan view', 'máy mảng pha có hiển thị A-scan')], 'SE-797 (thiết bị).', 'Art. 23 SE-797', v=True)
-q('M8.6', 'ut', 'The maximum scanning speed for UT thickness measurement should be:', 'Tốc độ quét tối đa khi đo dày UT nên:',
-  ('stated in the procedure', 'ghi trong quy trình'), [('6 in. per second in all cases', '6 in./giây mọi trường hợp'), ('chosen freely by the examiner', 'người đo tự chọn'), ('set by the referencing Code only', 'chỉ do bộ luật viện dẫn đặt')], 'SE-797 (quét).', 'Art. 23 SE-797', diff=2, v=True)
+    q3('M8.6', 'ut', f'Standardized at {tc} °F, a reading of {rd} in. is taken on steel at {tm} °F. Corrected thickness is approximately:', f'Chuẩn hoá ở {tc} °F, đo thép ở {tm} °F được {rd} in. Chiều dày hiệu chỉnh khoảng:',
+       same(f'{ans:.3f} in.'), [same(f'{rd * (1 + c):.3f} in.'), same(f'{rd:.3f} in.'), same(f'{rd * (1 - 10 * c):.3f} in.')], f'Cao hơn khoảng {100 * c:.0f} % → {rd} × (1 − {c:.2f}) = {ans:.3f} in.', 'Art. 23 SE-797 §9.5', diff=3)
+q3('M8.6', 'ut', 'A direct-thickness readout may read a different half cycle of the back-wall wavetrain when:', 'Máy đọc số trực tiếp có thể đọc lệch nửa chu kỳ của chuỗi sóng đáy khi:',
+  ('back-wall amplitude on the part differs from that on the standardization blocks', 'biên độ phản hồi đáy trên vật khác trên khối chuẩn'), [('the couplant is water instead of gel', 'chất tiếp âm là nước thay vì gel'), ('the block and part are both at room temperature', 'khối và vật cùng ở nhiệt độ phòng'), ('the probe cable is longer than 2 m', 'cáp đầu dò dài hơn 2 m')], 'SE-797 §9.6; giảm bằng khối có suy giảm tương đương hoặc máy có AGC.', 'Art. 23 SE-797 §9.6', diff=3)
+q3('M8.6', 'ut', 'On nonparallel surfaces, the reading obtained is generally:', 'Trên bề mặt không song song, số đọc thường là:',
+  ('that of the thinnest portion of the section in the sound beam', 'chiều dày phần mỏng nhất trong chùm âm'), [('the average thickness under the probe', 'chiều dày trung bình dưới đầu dò'), ('that of the thickest portion in the beam', 'chiều dày phần dày nhất trong chùm âm'), ('always unusable', 'luôn không dùng được')], 'SE-797 §9.4.1.', 'Art. 23 SE-797 §9.4', diff=2)
+q3('M8.6', 'ut', 'Under SE-797, personnel qualification to a standard such as SNT-TC-1A or ISO 9712 is required:', 'Theo SE-797, đòi hỏi chứng nhận nhân sự theo SNT-TC-1A, ISO 9712…:',
+  ('only if specified in the contractual agreement', 'chỉ khi hợp đồng quy định'), [('always, at Level II minimum', 'luôn luôn, tối thiểu Level II'), ('never; any trained person may measure', 'không bao giờ; ai được huấn luyện cũng đo được'), ('only for temperatures above 93 °C', 'chỉ khi đo trên 93 °C')], 'SE-797 §6.2.1.', 'Art. 23 SE-797 §6.2', diff=2)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as fo:
