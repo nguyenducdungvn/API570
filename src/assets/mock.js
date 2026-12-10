@@ -220,8 +220,8 @@
 
   // ---------- Chấm điểm quy đổi ----------
   var SC = BP.scale || { min: 200, pass: 400, max: 500, cut_pct: 70 };
-  function toScaled(p) {
-    var x = p[1] ? 100 * p[0] / p[1] : 0, c = SC.cut_pct;
+  function toScaled(p, cut) {
+    var x = p[1] ? 100 * p[0] / p[1] : 0, c = cut || SC.cut_pct;
     var v = x <= c ? SC.min + (SC.pass - SC.min) * x / c : SC.pass + (SC.max - SC.pass) * (x - c) / (100 - c);
     return Math.round(v);
   }
@@ -236,7 +236,7 @@
   function finish() {
     stopClock();
     var byId = {}; BANK.forEach(function (q) { byId[q.id] = q; });
-    var st = A.get('qstats', {}), byCh = {}, byDom = {}, res = {}, R = S;
+    var st = A.get('qstats', {}), byCh = {}, byDom = {}, byLes = {}, res = {}, R = S;
     R.parts.forEach(function (P) {
       var ok = 0;
       P.ids.forEach(function (id, i) {
@@ -245,6 +245,7 @@
         if (good) ok++;
         var c = byCh[q.chapter] = byCh[q.chapter] || { n: 0, ok: 0 }; c.n++; if (good) c.ok++;
         var dm = domainOf(q); if (dm >= 0) { var d = byDom[dm] = byDom[dm] || { n: 0, ok: 0 }; d.n++; if (good) d.ok++; }
+        var L = byLes[q.lesson] = byLes[q.lesson] || { n: 0, ok: 0, dm: dm }; L.n++; if (good) L.ok++;
         var s = st[q.id] || { n: 0, ok: 0, topic: q.topic, ch: q.chapter, lesson: q.lesson };
         s.n++; if (good) s.ok++; s.last = good; s.at = Date.now(); st[q.id] = s;
       });
@@ -267,6 +268,24 @@
         '<div class="sr-track" title="' + d.ok + '/' + d.n + ' câu đúng (' + p + '%)"><i style="left:' + Math.max(2, Math.min(98, p)) + '%"></i></div>' +
         '<div class="sr-pct">' + d.ok + '/' + d.n + '</div></div>';
     }).join('');
+    function advice() {
+      var lo = toScaled(tot, 75), hi = toScaled(tot, 65), p0 = pc(tot);
+      var weak = (BP.domains || []).map(function (D, k) { var d = byDom[k]; return d ? { k: k, D: D, n: d.n, ok: d.ok, p: Math.round(100 * d.ok / d.n) } : null; })
+        .filter(function (x) { return x && x.p < 70; }).sort(function (a, b) { return a.p - b.p || b.n - a.n; });
+      var LS = BP.lessons || {};
+      var items = weak.map(function (w) {
+        var les = Object.keys(byLes).filter(function (id) { var L = byLes[id]; return L.dm === w.k && L.ok < L.n; })
+          .sort(function (a, b) { return (byLes[b].n - byLes[b].ok) - (byLes[a].n - byLes[a].ok); }).slice(0, 4)
+          .map(function (id) { var L = byLes[id], info = LS[id]; return info ? '<a href="' + info[0] + '">' + esc(id) + ' · ' + esc(info[1]) + '</a> (sai ' + (L.n - L.ok) + '/' + L.n + ')' : esc(id) + ' (sai ' + (L.n - L.ok) + '/' + L.n + ')'; });
+        return '<li><b>' + esc(w.D.vi) + '</b>: ' + w.ok + '/' + w.n + ' câu đúng (' + w.p + ' %)' + (les.length ? '. Xem lại: ' + les.join('; ') : '') + '.</li>';
+      }).join('');
+      var gap = scaled >= SC.pass ? '' : ' Để chạm mức ' + SC.pass + ' bạn cần đúng thêm khoảng <b>' + Math.max(1, Math.ceil(SC.cut_pct * tot[1] / 100 - tot[0])) + ' câu</b> trên đề ' + tot[1] + ' câu.';
+      return '<div class="sr-advice"><h4>Nhận xét và hướng ôn tập</h4>' +
+        '<p><b>Ước tính khi thi thật:</b> với kết quả ' + p0 + ' % câu đúng như lần này, nếu thi thật bạn có khả năng đạt khoảng <b>' + scaled + ' điểm</b> (dao động ' + lo + '–' + hi + ' tuỳ độ khó của đề), tức là <b>' + (scaled >= SC.pass ? 'có khả năng đỗ' : 'chưa đủ điểm đỗ') + '</b>.' + gap +
+        (scaled >= SC.pass && toScaled(tot, 75) < SC.pass ? ' Điểm còn sát ngưỡng, nên ôn thêm để có dư.' : '') + '</p>' +
+        (items ? '<p><b>Phần kiến thức còn yếu</b> (dưới 70 %, yếu nhất trước) và bài nên xem lại:</p><ol>' + items + '</ol>' : '<p>Không có mảng nào dưới 70 %. Giữ phong độ bằng cách làm đề số khác sau một tuần.</p>') +
+        '<p class="small muted">Ước tính dựa trên quy tắc quy đổi của PHATECO (70 % đúng ≈ ' + SC.pass + ' điểm), không phải dự báo chính thức của API. Mảng có ít câu (1–3 câu) chỉ mang tính tham khảo; đề đầy đủ 170 câu cho nhận xét chính xác hơn.</p></div>';
+    }
     var nm = A.get('mockname', '');
     run.innerHTML = '<div class="card pad stack score-report' + (passed ? ' pass' : ' fail') + '">' +
       '<div class="sr-head"><div><label class="sr-cand">Thí sinh: <input type="text" data-cand placeholder="Nhập họ tên để in" value="' + esc(nm) + '"></label>' +
@@ -279,6 +298,7 @@
       '<tr><td>Phần 1 · Đóng sách</td><td>' + res.closed[0] + '/' + res.closed[1] + '</td><td>' + pc(res.closed) + '%</td><td>' + (R.parts[0].used ? fmtT(R.parts[0].used) : '—') + '</td></tr>' +
       '<tr><td>Phần 2 · Mở sách</td><td>' + res.open[0] + '/' + res.open[1] + '</td><td>' + pc(res.open) + '%</td><td>' + (R.parts[1].used ? fmtT(R.parts[1].used) : '—') + '</td></tr>' +
       '<tr><th>Toàn đề</th><th>' + tot[0] + '/' + tot[1] + '</th><th>' + pc(tot) + '%</th><th>Điểm quy đổi ' + scaled + '</th></tr></tbody></table></div>' +
+      advice() +
       '<details class="muted small"><summary>Cách tính điểm quy đổi</summary><p>Tỷ lệ câu đúng trên toàn đề được đổi sang thang ' + SC.min + '–' + SC.max + ': 0 % → ' + SC.min + ', ' + SC.cut_pct + ' % → ' + SC.pass + ' (mức đỗ), 100 % → ' + SC.max + ', ở giữa nội suy thẳng. Ví dụ ' + BP.target + ' % đúng ≈ ' + toScaled([BP.target, 100]) + ' điểm. API ICP cũng báo điểm theo thang 200–500, đỗ 400, nhưng số câu đúng ứng với 400 thay đổi theo từng đề và không công bố, nên ngưỡng ' + SC.cut_pct + ' % ở đây là giả định để luyện tập. Mục tiêu an toàn của PHATECO: ≥ ' + BP.target + ' % ở mỗi phần.</p></details>' +
       '<p class="cta noprint"><button type="button" class="btn" data-print>In / lưu PDF kết quả</button></p></div>' +
       '<div class="card pad stack">' +

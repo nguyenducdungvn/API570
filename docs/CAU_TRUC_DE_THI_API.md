@@ -25,3 +25,4 @@ Cập nhật 10/12/2026.
 - Lý do: API ICP báo điểm quy đổi 200–500, đỗ 400 cho mọi kỳ thi, số câu đúng ứng với 400 thay đổi theo từng đề và không công bố. 70 % là giả định luyện tập; đổi `cut_pct` nếu muốn khắt khe hơn.
 - Phiếu kết quả: ô tròn ĐẠT/CHƯA ĐẠT + điểm, thông tin thí sinh (họ tên tự nhập), ngày, đề, chế độ, mã kết quả; 11 mảng kiến thức (`mock.domains`, gán theo bài học hoặc chương) dạng thanh cam → xanh; bảng điểm từng phần (đúng/tổng, %, thời gian); nút in/lưu PDF. Không dùng logo hay nhãn hiệu của API hoặc Prometric.
 - Khi làm web 510/653: khai báo `mock.domains` theo các mảng trong BOK của từng chứng chỉ.
+- Phiếu có mục **Nhận xét và hướng ôn tập**: điểm ước tính nếu thi thật (dao động = quy đổi với ngưỡng 65 % và 75 %), số câu cần đúng thêm để chạm 400, các mảng dưới 70 % (yếu nhất trước) kèm tối đa 4 bài có câu sai nhiều nhất, có liên kết tới bài.

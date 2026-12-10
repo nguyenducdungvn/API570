@@ -133,3 +133,5 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 12px
 .sr-pct{font-size:13px;color:#6b7785;text-align:right;font-variant-numeric:tabular-nums}
 @media (max-width:640px){.sr-dom,.sr-scale{grid-template-columns:1fr 54px}.sr-scale{display:none}.sr-track{grid-column:1/-1;order:3}.sr-badge{width:120px;height:120px}.sr-badge b{font-size:32px}}
 @media print{body.print-score *{visibility:hidden}body.print-score .score-report,body.print-score .score-report *{visibility:visible}body.print-score .score-report{position:absolute;left:0;top:0;width:100%;box-shadow:none}body.print-score .noprint,body.print-score .mock-clock{display:none}.sr-track,.sr-badge{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.sr-advice{background:#fff8ec;border:1px solid #f3d9a4;border-radius:12px;padding:12px 16px}.sr-advice h4{margin:0 0 6px}.sr-advice ol{margin:6px 0 6px 1.2em;padding:0}.sr-advice li{margin:4px 0}
+@media print{.sr-advice{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
