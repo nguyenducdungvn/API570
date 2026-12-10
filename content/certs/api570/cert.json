@@ -134,7 +134,7 @@
     }
   ],
   "mock": {
-    "note": "Khung đề thi thử PHATECO: 170 câu, phần đóng sách 110 câu/165 phút, phần mở sách 60 câu/225 phút (theo khung chương trình PHATECO; cần đối chiếu Candidate Handbook). Hạn ngạch theo chương bám trọng tâm BOK.",
+    "note": "Cấu trúc đề do anh Dũng xác nhận 10/12/2026 (áp dụng chung API 570, 510, 653): ngày thi 7,5 giờ = hướng dẫn ngắn + đóng sách 110 câu 2,75 giờ + nghỉ trưa tối đa 45 phút (tính từ lúc nộp phần đóng sách) + mở sách 60 câu 3,75 giờ. Hạn ngạch theo chương do PHATECO đặt theo trọng tâm BOK.",
     "closed_n": 110,
     "open_n": 60,
     "closed_min": 165,
@@ -167,6 +167,7 @@
       "M10": 5,
       "M11": 3,
       "M12": 4
-    }
+    },
+    "break_min": 45
   }
 }

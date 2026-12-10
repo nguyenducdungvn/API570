@@ -6,7 +6,7 @@ bok: Chung
 status: reviewed
 updated: 2026-12-10
 refs: API 570 Body of Knowledge, February 2027 and June 2027 | API 570 Publications Effectivity Sheet, February 2027 and June 2027 | Khung chương trình PHATECO API 570 (v0.1, 10/2026) | API ICP (api.org/ICP): điều kiện dự thi, cấu trúc đề, tái chứng nhận (cần kiểm chứng với bản mới nhất)
-objectives_vi: Biết chứng chỉ API 570 xác nhận gì và ai được dự thi | Nắm cấu trúc đề (closed-book, open-book, câu pretest) | Đọc đúng BOK: chỉ dùng tài liệu và phiên bản trong Effectivity Sheet, phần bị loại trừ | Biết 11 tài liệu tham chiếu, phạm vi từng tài liệu và chương tương ứng trên website | Biết tám nhóm tính toán bắt buộc | Biết điều kiện duy trì, tái chứng nhận
+objectives_vi: Biết chứng chỉ API 570 xác nhận gì và ai được dự thi | Nắm cấu trúc đề (110 câu đóng sách 2,75 giờ, nghỉ 45 phút, 60 câu mở sách 3,75 giờ, câu pretest) | Đọc đúng BOK: chỉ dùng tài liệu và phiên bản trong Effectivity Sheet, phần bị loại trừ | Biết 11 tài liệu tham chiếu, phạm vi từng tài liệu và chương tương ứng trên website | Biết tám nhóm tính toán bắt buộc | Biết điều kiện duy trì, tái chứng nhận
 objectives_en: Know what API 570 certifies and who may sit the exam | Understand the exam format | Read the BOK correctly (effective editions, exclusions) | Know the 11 reference publications, their scope and matching chapters | Know the calculation categories | Know maintenance and recertification
 terms: chương trình chứng nhận cá nhân = Individual Certification Program (ICP) | khối kiến thức = Body of Knowledge (BOK) | bảng hiệu lực tài liệu = Publications Effectivity Sheet | phần thi đóng sách = closed-book portion | phần thi mở sách = open-book portion | câu thử nghiệm không tính điểm = pretest question | thanh tra viên đường ống được uỷ quyền = API Authorized Piping Inspector | tổ chức kiểm tra được uỷ quyền = Authorized Inspection Agency | tái chứng nhận = recertification | phát triển chuyên môn liên tục = continuing professional development (CPD)
 ---
@@ -27,11 +27,13 @@ terms: chương trình chứng nhận cá nhân = Individual Certification Progr
 
 - Kinh nghiệm phải trong **10 năm gần nhất**. Học viên của khoá này đã có nền NDT và giám sát nên thường đủ điều kiện; giữ sẵn giấy xác nhận công việc.
 
-## Cấu trúc đề (theo khung chương trình PHATECO, cần kiểm chứng với Candidate Handbook mới nhất)
+## Cấu trúc đề (anh Dũng xác nhận 10/12/2026; giống cho API 510 và 653)
 
-- **170 câu** trắc nghiệm một đáp án đúng nhất: **140 câu tính điểm + 30 câu pretest** (không tính điểm, không biết câu nào).
-- **Closed-book ≈ 110 câu**, không có tài liệu. **Open-book ≈ 60 câu**, tài liệu **PDF có sẵn trên máy thi** (đúng các bản trong Effectivity Sheet).
-- Thi **trên máy (CBT) tại trung tâm Prometric**, cả ngày (khoảng 7,5 giờ gồm hướng dẫn và nghỉ trưa).
+- **170 câu** trắc nghiệm một đáp án đúng nhất: **110 câu đóng sách** và **60 câu mở sách**. Trong 170 câu có câu **pretest** không tính điểm (không biết câu nào).
+- Ngày thi dài **7,5 giờ**, theo thứ tự: **phần hướng dẫn ngắn** → **đóng sách 2,75 giờ** (2 giờ 45 phút) → **nghỉ trưa 45 phút** → **mở sách 3,75 giờ** (3 giờ 45 phút).
+- Làm xong phần đóng sách mới sang phần mở sách; phần mở sách có **PDF tiêu chuẩn trên máy thi** (đúng các bản trong Effectivity Sheet).
+- Thi **trên máy (CBT) tại trung tâm Prometric**.
+- Tính trung bình: đóng sách **1,5 phút/câu**, mở sách **3,75 phút/câu**. Phần mở sách có nhiều thời gian hơn nhưng câu tính và tra cứu ngốn giờ.
 - Tính toán dùng **cả đơn vị Mỹ (in., psi, °F) và SI**; BOK yêu cầu thí sinh dùng được **cả hai hệ**.
 
 ## Đọc BOK đúng cách

@@ -1,5 +1,6 @@
-// Thi thử đầy đủ: phần đóng sách rồi phần mở sách, bấm giờ riêng, không hiện đáp án khi làm,
-// chấm điểm theo phần và theo chương, xem lại lời giải, lưu lịch sử trên trình duyệt.
+// Thi thử kiểu máy thi (CBT): phần đóng sách → nghỉ (tối đa 45 phút ở chế độ thi thật) → phần mở sách.
+// Mỗi màn hình một câu; được bỏ qua, cắm cờ, xem danh sách câu chưa làm / cắm cờ; phải làm hết mới nộp được
+// (trừ khi hết giờ: tự nộp). Trạng thái lưu trên trình duyệt để tải lại trang vẫn làm tiếp.
 (function () {
   'use strict';
   var form = document.querySelector('[data-mock]');
@@ -7,25 +8,23 @@
   if (!form || !run) return;
   var A = { get: function (k, d) { return window.APIT ? window.APIT.get(k, d) : d; }, set: function (k, v) { if (window.APIT) window.APIT.set(k, v); } };
   var BP = JSON.parse(form.dataset.blueprint);
-  var CERT = form.dataset.cert;
-  var ROOT = window.APIT_ROOT || '/';
+  var CERT = form.dataset.cert, ROOT = window.APIT_ROOT || '/', KEY = 'mockrun_' + CERT;
+  var BANK = null, S = null, tick = null, clock = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function rng(seed) { var a = seed >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
   function shuffle(arr, r) { var a = arr.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function fmtT(s) { var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0'); }
+  function fmtT(s) { s = Math.max(0, Math.round(s)); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0'); }
+  function load() { return BANK ? Promise.resolve(BANK) : fetch(ROOT + 'data/' + CERT + '/questions.json').then(function (r) { return r.json(); }).then(function (b) { BANK = b; return b; }); }
+  function save() { A.set(KEY, S || null); }
 
-  // Chia hạn ngạch theo tỷ lệ (phương pháp phần dư lớn nhất)
   function scale(quota, total) {
-    var keys = Object.keys(quota), sum = keys.reduce(function (s, k) { return s + quota[k]; }, 0);
-    var out = {}, rem = [], used = 0;
+    var keys = Object.keys(quota), sum = keys.reduce(function (s, k) { return s + quota[k]; }, 0), out = {}, rem = [], used = 0;
     keys.forEach(function (k) { var v = quota[k] * total / sum; out[k] = Math.floor(v); used += out[k]; rem.push([k, v - out[k]]); });
     rem.sort(function (a, b) { return b[1] - a[1]; });
     for (var i = 0; used < total; i++, used++) out[rem[i % rem.length][0]]++;
     return out;
   }
-
-  // Lấy câu cho một phần: đề cố định k lấy đoạn thứ k của danh sách đã xáo bằng hạt giống cố định (các đề ít trùng nhau)
   function pick(all, book, quota, formNo, r) {
     var chosen = [], ids = {};
     Object.keys(quota).forEach(function (ch) {
@@ -37,9 +36,10 @@
     });
     var need = Object.keys(quota).reduce(function (s, k) { return s + quota[k]; }, 0) - chosen.length;
     if (need > 0) chosen = chosen.concat(shuffle(all.filter(function (q) { return q.book === book && !ids[q.id] && BP.chapters.indexOf(q.chapter) >= 0; }), r).slice(0, need));
-    return shuffle(chosen, r);
+    return shuffle(chosen, r).map(function (q) { return q.id; });
   }
 
+  // ---------- Lịch sử ----------
   function hist() {
     var h = A.get('mocks', []), box = document.querySelector('[data-mock-hist]');
     if (!box) return;
@@ -47,106 +47,194 @@
     box.innerHTML = '<div class="tbl"><table><thead><tr><th>Ngày</th><th>Đề</th><th>Đóng sách</th><th>Mở sách</th><th>Tổng</th></tr></thead><tbody>' +
       h.slice().reverse().map(function (x) {
         function c(p) { var pc = p[1] ? Math.round(100 * p[0] / p[1]) : 0; return p[0] + '/' + p[1] + ' (' + pc + '%)'; }
-        var tot = [x.closed[0] + x.open[0], x.closed[1] + x.open[1]];
-        return '<tr><td>' + new Date(x.at).toLocaleDateString('vi-VN') + '</td><td>' + esc(x.label) + '</td><td>' + c(x.closed) + '</td><td>' + c(x.open) + '</td><td><b>' + c(tot) + '</b></td></tr>';
+        return '<tr><td>' + new Date(x.at).toLocaleDateString('vi-VN') + '</td><td>' + esc(x.label) + '</td><td>' + c(x.closed) + '</td><td>' + c(x.open) + '</td><td><b>' + c([x.closed[0] + x.open[0], x.closed[1] + x.open[1]]) + '</b></td></tr>';
       }).join('') + '</tbody></table></div>';
   }
-  if (window.APIT) hist(); else window.addEventListener('DOMContentLoaded', hist);
 
+  // ---------- Đồng hồ đếm ngược nổi ----------
+  function ensureClock() {
+    if (!clock) { clock = document.createElement('div'); clock.className = 'mock-clock'; document.body.appendChild(clock); }
+    return clock;
+  }
+  function stopClock() { if (tick) clearInterval(tick); tick = null; if (clock) { clock.remove(); clock = null; } }
+  function startTick() {
+    if (tick) clearInterval(tick);
+    var f = function () {
+      if (!S) return stopClock();
+      var c = ensureClock();
+      var phaseName = { p0: 'Phần 1 · Đóng sách', brk: 'Nghỉ trưa', p1: 'Phần 2 · Mở sách' }[S.phase] || '';
+      if (!S.endAt) { c.innerHTML = '<span>' + phaseName + '</span><b>Không bấm giờ</b>'; c.classList.remove('low'); return; }
+      var left = (S.endAt - Date.now()) / 1000;
+      c.innerHTML = '<span>' + phaseName + ' · còn lại</span><b>' + fmtT(left) + '</b>';
+      c.classList.toggle('low', left <= 300);
+      if (left <= 0) {
+        if (S.phase === 'brk') startPart(1);
+        else if (S.phase === 'p0' || S.phase === 'p1') { clearInterval(tick); tick = null; alert('Hết giờ ' + phaseName + '. Bài được nộp tự động; câu chưa làm tính là sai.'); submitPart(); }
+      }
+    };
+    f(); tick = setInterval(f, 1000);
+  }
+
+  // ---------- Bắt đầu ----------
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (run.dataset.busy && !confirm('Đang có bài thi thử dở. Bỏ bài đó và bắt đầu đề mới?')) return;
-    fetch(ROOT + 'data/' + CERT + '/questions.json').then(function (r) { return r.json(); }).then(function (all) {
-      var size = form.size.value, formNo = +form.no.value, lang = form.lang.value, timed = form.timed.checked;
-      var total = size === 'short' ? BP.short : BP.closed_n + BP.open_n;
-      var nC = size === 'short' ? Math.round(BP.short * BP.closed_n / (BP.closed_n + BP.open_n)) : BP.closed_n, nO = total - nC;
+    if (S && !confirm('Đang có bài thi thử dở. Bỏ bài đó và bắt đầu đề mới?')) return;
+    load().then(function (all) {
+      var size = form.size.value, formNo = +form.no.value, mode = form.mode.value;
+      var full = BP.closed_n + BP.open_n, total = size === 'short' ? BP.short : full;
+      var nC = size === 'short' ? Math.round(BP.short * BP.closed_n / full) : BP.closed_n, nO = total - nC;
       var r = rng(formNo ? formNo * 7919 : Date.now() % 2147483647);
-      var parts = [
-        { key: 'closed', name: 'Phần 1 · Đóng sách', qs: pick(all, 'closed', scale(BP.closed, nC), formNo, r), sec: Math.round(BP.closed_min * 60 * nC / BP.closed_n) },
-        { key: 'open', name: 'Phần 2 · Mở sách', qs: pick(all, 'open', scale(BP.open, nO), formNo, r), sec: Math.round(BP.open_min * 60 * nO / BP.open_n) }
-      ];
-      var label = (size === 'short' ? 'Rút gọn ' + total : 'Đầy đủ ' + total) + ' câu · ' + (formNo ? 'Đề số ' + formNo : 'Ngẫu nhiên');
-      run.dataset.busy = '1';
-      doPart(parts, 0, lang, timed, label);
+      S = {
+        v: 2, mode: mode, lang: form.lang.value, timed: mode === 'strict' || form.timed.checked,
+        label: (size === 'short' ? 'Rút gọn ' : 'Đầy đủ ') + total + ' câu · ' + (formNo ? 'Đề số ' + formNo : 'Ngẫu nhiên') + ' · ' + (mode === 'strict' ? 'Thi thật' : 'Luyện tập'),
+        breakSec: size === 'short' ? Math.max(10 * 60, Math.round(BP.break_min * 60 * total / full)) : BP.break_min * 60,
+        parts: [
+          { key: 'closed', name: 'Phần 1 · Đóng sách', ids: pick(all, 'closed', scale(BP.closed, nC), formNo, r), sec: Math.round(BP.closed_min * 60 * nC / BP.closed_n) },
+          { key: 'open', name: 'Phần 2 · Mở sách', ids: pick(all, 'open', scale(BP.open, nO), formNo, r), sec: Math.round(BP.open_min * 60 * nO / BP.open_n) }
+        ],
+        phase: 'intro', cur: 0, endAt: null
+      };
+      S.parts.forEach(function (p) { p.ans = p.ids.map(function () { return -1; }); p.flag = p.ids.map(function () { return 0; }); });
+      save(); render();
       run.scrollIntoView({ behavior: 'smooth' });
     }).catch(function () { run.innerHTML = '<p class="muted">Không tải được ngân hàng câu hỏi.</p>'; });
   });
 
-  function doPart(parts, idx, lang, timed, label) {
-    var P = parts[idx], ans = P.ans = new Array(P.qs.length).fill(-1), flag = new Array(P.qs.length).fill(false);
-    var t0 = Date.now(), timer = null;
-    run.innerHTML = '<div class="mock-bar"><b>' + esc(P.name) + '</b> · <span data-done>0</span>/' + P.qs.length + ' câu đã chọn' +
-      (timed ? ' · <span class="timer" data-t></span>' : '') + ' <button type="button" class="btn pri" data-submit>Nộp phần này</button></div>' +
-      '<div class="mock-nav" data-nav></div><div data-list></div>' +
-      '<p class="cta"><button type="button" class="btn pri" data-submit>Nộp ' + (idx === 0 ? 'phần 1, sang phần 2' : 'bài') + '</button></p>';
-    var list = run.querySelector('[data-list]'), nav = run.querySelector('[data-nav]');
-    P.qs.forEach(function (q, i) {
-      var el = document.createElement('div');
-      el.className = 'q lang-' + lang; el.id = 'mq' + i;
-      var vi = q.options_vi || [];
-      el.innerHTML = '<div class="meta">Câu ' + (i + 1) + ' · ' + (q.book === 'open' ? 'Open-book' : 'Closed-book') +
-        ' <label class="flag"><input type="checkbox"> Đánh dấu xem lại</label></div>' +
-        '<div class="stem-en" lang="en">' + q.stem + '</div>' + (q.stem_vi ? '<div class="stem-vi">' + q.stem_vi + '</div>' : '') +
-        '<ol>' + q.options.map(function (o, k) {
-          return '<li><button type="button" data-k="' + k + '"><b>' + 'ABCDE'[k] + '.</b> <span class="oen" lang="en">' + o + '</span>' + (vi[k] ? '<span class="ovi">' + vi[k] + '</span>' : '') + '</button></li>';
-        }).join('') + '</ol>';
-      el.querySelectorAll('button[data-k]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          ans[i] = +b.dataset.k;
-          el.querySelectorAll('button[data-k]').forEach(function (x) { x.classList.toggle('sel', x === b); });
-          paint();
-        });
-      });
-      el.querySelector('.flag input').addEventListener('change', function (ev) { flag[i] = ev.target.checked; paint(); });
-      list.appendChild(el);
-      var nb = document.createElement('button');
-      nb.type = 'button'; nb.textContent = i + 1;
-      nb.addEventListener('click', function () { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-      nav.appendChild(nb);
-    });
-    function paint() {
-      run.querySelector('[data-done]').textContent = ans.filter(function (a) { return a >= 0; }).length;
-      nav.querySelectorAll('button').forEach(function (b, i) { b.className = (ans[i] >= 0 ? 'ans' : '') + (flag[i] ? ' flg' : ''); });
-    }
-    paint();
-    function submit(force) {
-      var left = ans.filter(function (a) { return a < 0; }).length;
-      if (!force && left && !confirm('Còn ' + left + ' câu chưa chọn (không trừ điểm câu sai, nên chọn hết). Vẫn nộp?')) return;
-      if (timer) clearInterval(timer);
-      P.used = Math.round((Date.now() - t0) / 1000);
-      if (idx + 1 < parts.length) { doPart(parts, idx + 1, lang, timed, label); window.scrollTo({ top: run.offsetTop - 80, behavior: 'smooth' }); }
-      else finish(parts, lang, label);
-    }
-    run.querySelectorAll('[data-submit]').forEach(function (b) { b.addEventListener('click', function () { submit(false); }); });
-    if (timed) {
-      var tEl = run.querySelector('[data-t]');
-      var tick = function () {
-        var left = Math.max(0, P.sec - Math.floor((Date.now() - t0) / 1000));
-        tEl.textContent = 'Còn ' + fmtT(left);
-        if (!left) { alert('Hết giờ ' + P.name + '. Bài được nộp tự động.'); submit(true); }
-      };
-      tick(); timer = setInterval(tick, 1000);
-    }
+  function render() {
+    if (!S) { run.innerHTML = ''; stopClock(); return; }
+    if (S.phase === 'intro') return intro();
+    if (S.phase === 'brk') return breakScreen();
+    return exam();
   }
 
-  function finish(parts, lang, label) {
-    delete run.dataset.busy;
-    var st = A.get('qstats', {}), byCh = {}, res = {};
-    parts.forEach(function (P) {
+  function intro() {
+    stopClock();
+    var P0 = S.parts[0], P1 = S.parts[1], strict = S.mode === 'strict';
+    run.innerHTML = '<div class="card pad stack mock-intro"><h3>Hướng dẫn trước khi thi · ' + esc(S.label) + '</h3><ol>' +
+      '<li><b>' + esc(P0.name) + '</b>: ' + P0.ids.length + ' câu' + (S.timed ? ' trong ' + fmtT(P0.sec) : '') + '. Không dùng tài liệu.</li>' +
+      '<li><b>Nghỉ trưa</b>: ' + (strict ? 'tối đa ' + Math.round(S.breakSec / 60) + ' phút, tính từ lúc bấm nộp phần đóng sách. Hết giờ nghỉ, phần mở sách tự bắt đầu; có thể vào sớm hơn.' : 'thoải mái, bấm "Vào phần 2" khi sẵn sàng.') + '</li>' +
+      '<li><b>' + esc(P1.name) + '</b>: ' + P1.ids.length + ' câu' + (S.timed ? ' trong ' + fmtT(P1.sec) : '') + '. Mở PDF tiêu chuẩn để tra.</li></ol>' +
+      '<p>Mỗi màn hình một câu. Câu khó có thể <b>bỏ qua</b> sang câu sau; câu đã chọn mà còn lăn tăn thì <b>cắm cờ</b> để xem lại. Nút <b>Danh sách câu</b> cho xem riêng câu chưa làm và câu cắm cờ. Muốn nộp phải <b>làm hết tất cả các câu</b>; khi nộp sẽ báo còn bao nhiêu câu cắm cờ để xác nhận. Hết giờ thì bài tự nộp, câu chưa làm tính là sai.</p>' +
+      (strict ? '<p class="muted">Chế độ thi thật: đồng hồ đếm ngược chạy liên tục, kể cả khi đóng trang; mở lại trang này vẫn làm tiếp được.</p>' : '') +
+      '<p class="cta"><button type="button" class="btn pri" data-go>Bắt đầu phần 1</button> <button type="button" class="btn" data-cancel>Huỷ</button></p></div>';
+    run.querySelector('[data-go]').addEventListener('click', function () { startPart(0); });
+    run.querySelector('[data-cancel]').addEventListener('click', function () { S = null; save(); render(); });
+  }
+
+  function startPart(i) {
+    S.phase = i ? 'p1' : 'p0'; S.cur = 0;
+    S.parts[i].t0 = Date.now();
+    S.endAt = S.timed ? Date.now() + S.parts[i].sec * 1000 : null;
+    save(); render();
+    window.scrollTo({ top: run.offsetTop - 70, behavior: 'smooth' });
+  }
+
+  function breakScreen() {
+    var strict = S.mode === 'strict';
+    if (strict) startTick(); else stopClock();
+    run.innerHTML = '<div class="card pad stack"><h3>Đã nộp phần 1 · Đóng sách</h3>' +
+      (strict ? '<p>Nghỉ trưa tối đa <b>' + Math.round(S.breakSec / 60) + ' phút</b>. Hết giờ nghỉ, phần mở sách tự bắt đầu. Xem đồng hồ ở góc màn hình.</p>' : '<p>Nghỉ thoải mái. Khi sẵn sàng thì vào phần 2' + (S.timed ? ' (đồng hồ phần 2 chỉ chạy khi bấm vào)' : '') + '.</p>') +
+      '<p class="muted">Kết quả phần 1 chỉ hiện khi nộp xong cả bài.</p>' +
+      '<p class="cta"><button type="button" class="btn pri" data-go>Vào phần 2 · Mở sách</button></p></div>';
+    run.querySelector('[data-go]').addEventListener('click', function () { if (!strict || confirm('Vào phần mở sách ngay, bỏ thời gian nghỉ còn lại?')) startPart(1); });
+  }
+
+  // ---------- Màn hình thi ----------
+  function part() { return S.parts[S.phase === 'p1' ? 1 : 0]; }
+  function exam() {
+    startTick();
+    var P = part(), byId = {};
+    BANK.forEach(function (q) { byId[q.id] = q; });
+    run.innerHTML = '<div class="mock-bar"><b>' + esc(P.name) + '</b><span data-stat></span>' +
+      '<button type="button" class="btn" data-list>Danh sách câu</button><button type="button" class="btn pri" data-submit>Nộp ' + (S.phase === 'p0' ? 'phần 1' : 'bài') + '</button></div>' +
+      '<div data-panel hidden></div><div data-q></div>' +
+      '<div class="mock-step"><button type="button" class="btn" data-prev>← Câu trước</button><label class="flag"><input type="checkbox" data-flag> Cắm cờ xem lại</label><button type="button" class="btn pri" data-next>Câu sau →</button></div>';
+    var qbox = run.querySelector('[data-q]'), panel = run.querySelector('[data-panel]');
+    function counts() { return { un: P.ans.filter(function (a) { return a < 0; }).length, fl: P.flag.filter(Boolean).length }; }
+    function stat() {
+      var c = counts();
+      run.querySelector('[data-stat]').innerHTML = 'Câu ' + (S.cur + 1) + '/' + P.ids.length + ' · đã làm ' + (P.ids.length - c.un) + ' · chưa làm <b>' + c.un + '</b> · cắm cờ <b>' + c.fl + '</b>';
+    }
+    function show(i) {
+      S.cur = Math.max(0, Math.min(P.ids.length - 1, i)); save();
+      var q = byId[P.ids[S.cur]], vi = q.options_vi || [], a = P.ans[S.cur];
+      qbox.innerHTML = '<div class="q lang-' + S.lang + '"><div class="meta">Câu ' + (S.cur + 1) + ' / ' + P.ids.length + (P.flag[S.cur] ? ' · <span class="st st-draft">đã cắm cờ</span>' : '') + '</div>' +
+        '<div class="stem-en" lang="en">' + q.stem + '</div>' + (q.stem_vi ? '<div class="stem-vi">' + q.stem_vi + '</div>' : '') +
+        '<ol>' + q.options.map(function (o, k) {
+          return '<li><button type="button" data-k="' + k + '"' + (k === a ? ' class="sel"' : '') + '><b>' + 'ABCDE'[k] + '.</b> <span class="oen" lang="en">' + o + '</span>' + (vi[k] ? '<span class="ovi">' + vi[k] + '</span>' : '') + '</button></li>';
+        }).join('') + '</ol></div>';
+      qbox.querySelectorAll('button[data-k]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          P.ans[S.cur] = +b.dataset.k; save();
+          qbox.querySelectorAll('button[data-k]').forEach(function (x) { x.classList.toggle('sel', x === b); });
+          stat(); if (!panel.hidden) listPanel();
+        });
+      });
+      run.querySelector('[data-flag]').checked = !!P.flag[S.cur];
+      run.querySelector('[data-prev]').disabled = S.cur === 0;
+      run.querySelector('[data-next]').textContent = S.cur === P.ids.length - 1 ? 'Về câu 1 →' : 'Câu sau →';
+      stat();
+    }
+    function listPanel(filter) {
+      filter = filter || panel.dataset.f || 'all'; panel.dataset.f = filter;
+      var c = counts();
+      var idx = P.ids.map(function (_, i) { return i; }).filter(function (i) { return filter === 'un' ? P.ans[i] < 0 : filter === 'fl' ? P.flag[i] : true; });
+      function fb(k, t) { return '<button type="button" data-f="' + k + '"' + (filter === k ? ' class="on"' : '') + '>' + t + '</button>'; }
+      panel.innerHTML = '<div class="card pad"><div class="mock-filter">' + fb('all', 'Tất cả (' + P.ids.length + ')') + fb('un', 'Chưa làm (' + c.un + ')') + fb('fl', 'Cắm cờ (' + c.fl + ')') + '</div>' +
+        '<div class="mock-nav">' + (idx.length ? idx.map(function (i) { return '<button type="button" data-i="' + i + '" class="' + (P.ans[i] >= 0 ? 'ans' : '') + (P.flag[i] ? ' flg' : '') + (i === S.cur ? ' cur' : '') + '">' + (i + 1) + '</button>'; }).join('') : '<span class="muted">Không có câu nào.</span>') + '</div>' +
+        '<p class="small muted">Nền xanh: đã làm · viền cam: cắm cờ · trắng: chưa làm. Bấm số để tới câu đó.</p></div>';
+      panel.querySelectorAll('[data-f]').forEach(function (b) { b.addEventListener('click', function () { listPanel(b.dataset.f); }); });
+      panel.querySelectorAll('[data-i]').forEach(function (b) { b.addEventListener('click', function () { show(+b.dataset.i); listPanel(); qbox.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
+    }
+    run.querySelector('[data-prev]').addEventListener('click', function () { show(S.cur - 1); });
+    run.querySelector('[data-next]').addEventListener('click', function () { show(S.cur === P.ids.length - 1 ? 0 : S.cur + 1); });
+    run.querySelector('[data-flag]').addEventListener('change', function (ev) { P.flag[S.cur] = ev.target.checked ? 1 : 0; save(); show(S.cur); if (!panel.hidden) listPanel(); });
+    run.querySelector('[data-list]').addEventListener('click', function () { panel.hidden = !panel.hidden; if (!panel.hidden) listPanel(); });
+    run.querySelector('[data-submit]').addEventListener('click', function () {
+      var c = counts();
+      if (c.un) {
+        alert('Còn ' + c.un + ' câu chưa làm' + (c.fl ? ' và ' + c.fl + ' câu cắm cờ' : '') + '. Phải làm hết tất cả các câu mới nộp được.');
+        panel.hidden = false; listPanel('un'); show(P.ans.indexOf(-1));
+        return;
+      }
+      var msg = 'Đã làm đủ ' + P.ids.length + '/' + P.ids.length + ' câu. Còn 0 câu chưa làm và ' + c.fl + ' câu cắm cờ.' +
+        (c.fl ? '\nNộp rồi thì không xem lại được các câu cắm cờ nữa.' : '') + '\n\nXác nhận nộp ' + (S.phase === 'p0' ? 'phần 1 (đóng sách)?' : 'bài (phần mở sách)?');
+      if (confirm(msg)) submitPart();
+    });
+    show(S.cur || 0);
+  }
+
+  function submitPart() {
+    var P = part();
+    P.used = Math.round((Math.min(Date.now(), S.endAt || Date.now()) - (P.t0 || Date.now())) / 1000);
+    if (S.phase === 'p0') {
+      S.phase = 'brk';
+      S.endAt = S.mode === 'strict' ? Date.now() + S.breakSec * 1000 : null;
+      save(); render();
+      window.scrollTo({ top: run.offsetTop - 70, behavior: 'smooth' });
+    } else finish();
+  }
+
+  // ---------- Kết quả ----------
+  function finish() {
+    stopClock();
+    var byId = {}; BANK.forEach(function (q) { byId[q.id] = q; });
+    var st = A.get('qstats', {}), byCh = {}, res = {}, R = S;
+    R.parts.forEach(function (P) {
       var ok = 0;
-      P.qs.forEach(function (q, i) {
+      P.ids.forEach(function (id, i) {
+        var q = byId[id]; if (!q) return;
         var good = q.answer.indexOf(P.ans[i]) >= 0;
         if (good) ok++;
-        var c = byCh[q.chapter] = byCh[q.chapter] || { n: 0, ok: 0 };
-        c.n++; if (good) c.ok++;
+        var c = byCh[q.chapter] = byCh[q.chapter] || { n: 0, ok: 0 }; c.n++; if (good) c.ok++;
         var s = st[q.id] || { n: 0, ok: 0, topic: q.topic, ch: q.chapter, lesson: q.lesson };
         s.n++; if (good) s.ok++; s.last = good; s.at = Date.now(); st[q.id] = s;
       });
-      res[P.key] = [ok, P.qs.length];
+      res[P.key] = [ok, P.ids.length];
     });
     A.set('qstats', st);
-    var h = A.get('mocks', []); h.push({ at: Date.now(), label: label, closed: res.closed, open: res.open }); A.set('mocks', h.slice(-30));
-    hist();
+    var h = A.get('mocks', []); h.push({ at: Date.now(), label: R.label, closed: res.closed, open: res.open }); A.set('mocks', h.slice(-30));
+    S = null; save(); hist();
     function pc(p) { return p[1] ? Math.round(100 * p[0] / p[1]) : 0; }
     function verdict(p) { return pc(p) >= BP.target ? '<span class="st st-approved">đạt mục tiêu</span>' : '<span class="st st-draft">chưa đạt mục tiêu</span>'; }
     var tot = [res.closed[0] + res.open[0], res.closed[1] + res.open[1]];
@@ -154,24 +242,25 @@
       var c = byCh[ch], p = Math.round(100 * c.ok / c.n);
       return '<tr><td><a href="' + ROOT + CERT + '/' + ch.toLowerCase() + '/">' + esc(ch) + '</a> ' + esc(BP.titles[ch] || '') + '</td><td>' + c.ok + '/' + c.n + '</td><td><div class="bar" title="' + p + '%"><i style="width:' + p + '%"></i></div> ' + p + '%' + (p < 70 ? ' · <b>ôn lại</b>' : '') + '</td></tr>';
     }).join('');
-    run.innerHTML = '<div class="card pad stack"><h3>Kết quả: ' + esc(label) + '</h3>' +
+    run.innerHTML = '<div class="card pad stack"><h3>Kết quả: ' + esc(R.label) + '</h3>' +
       '<p class="score">Tổng ' + tot[0] + '/' + tot[1] + ' (' + pc(tot) + '%)</p>' +
-      '<p>Phần 1 đóng sách: <b>' + res.closed[0] + '/' + res.closed[1] + ' (' + pc(res.closed) + '%)</b> ' + verdict(res.closed) + (parts[0].used ? ' · ' + fmtT(parts[0].used) : '') + '<br>' +
-      'Phần 2 mở sách: <b>' + res.open[0] + '/' + res.open[1] + ' (' + pc(res.open) + '%)</b> ' + verdict(res.open) + (parts[1].used ? ' · ' + fmtT(parts[1].used) : '') + '</p>' +
-      '<p class="muted small">Mục tiêu luyện tập PHATECO: ≥ ' + BP.target + ' % mỗi phần. Đây không phải điểm đỗ chính thức (API dùng điểm quy đổi).</p>' +
+      '<p>Phần 1 đóng sách: <b>' + res.closed[0] + '/' + res.closed[1] + ' (' + pc(res.closed) + '%)</b> ' + verdict(res.closed) + (R.parts[0].used ? ' · làm trong ' + fmtT(R.parts[0].used) : '') + '<br>' +
+      'Phần 2 mở sách: <b>' + res.open[0] + '/' + res.open[1] + ' (' + pc(res.open) + '%)</b> ' + verdict(res.open) + (R.parts[1].used ? ' · làm trong ' + fmtT(R.parts[1].used) : '') + '</p>' +
+      '<p class="muted small">Mục tiêu luyện tập PHATECO: ≥ ' + BP.target + ' % mỗi phần. Không phải điểm đỗ chính thức (API dùng điểm quy đổi, có câu pretest không tính điểm).</p>' +
       '<h3>Theo chương (thấp nhất trước)</h3><div class="tbl"><table><thead><tr><th>Chương</th><th>Đúng</th><th>Tỷ lệ</th></tr></thead><tbody>' + chRows + '</tbody></table></div>' +
-      '<p>Câu sai đã được ghi vào thống kê: dùng <b>"Ưu tiên câu tôi hay sai"</b> ở phần luyện theo chương phía trên để làm lại.</p>' +
+      '<p>Câu sai đã ghi vào thống kê: dùng <b>"Ưu tiên câu tôi hay sai"</b> ở phần luyện theo chương để làm lại.</p>' +
       '<p class="cta"><label class="chk"><input type="checkbox" data-only-wrong checked> Chỉ xem câu sai hoặc bỏ trống</label></p></div><div data-review></div>';
     var rv = run.querySelector('[data-review]');
     function review() {
       var onlyWrong = run.querySelector('[data-only-wrong]').checked, html = '';
-      parts.forEach(function (P) {
+      R.parts.forEach(function (P) {
         html += '<h3>' + esc(P.name) + '</h3>';
-        P.qs.forEach(function (q, i) {
+        P.ids.forEach(function (id, i) {
+          var q = byId[id]; if (!q) return;
           var a = P.ans[i], good = q.answer.indexOf(a) >= 0;
           if (onlyWrong && good) return;
           var vi = q.options_vi || [];
-          html += '<div class="q lang-' + lang + '"><div class="meta">Câu ' + (i + 1) + ' · ' + esc(q.chapter) + ' · ' + esc(q.ref) + '</div>' +
+          html += '<div class="q lang-' + R.lang + '"><div class="meta">Câu ' + (i + 1) + ' · ' + esc(q.chapter) + ' · ' + esc(q.ref) + (P.flag[i] ? ' · đã cắm cờ' : '') + '</div>' +
             '<div class="stem-en" lang="en">' + q.stem + '</div>' + (q.stem_vi ? '<div class="stem-vi">' + q.stem_vi + '</div>' : '') +
             '<ol>' + q.options.map(function (o, k) {
               var cls = q.answer.indexOf(k) >= 0 ? 'right' : (k === a ? 'wrong' : '');
@@ -186,4 +275,20 @@
     review();
     run.scrollIntoView({ behavior: 'smooth' });
   }
+
+  // ---------- Làm tiếp bài dở khi mở lại trang ----------
+  function boot() {
+    hist();
+    var saved = A.get(KEY, null);
+    if (!saved || saved.v !== 2) return;
+    load().then(function () {
+      S = saved;
+      if (S.endAt && Date.now() > S.endAt) {
+        if (S.phase === 'brk') { startPart(1); return; }
+        if (S.phase === 'p0' || S.phase === 'p1') { submitPart(); return; }
+      }
+      render();
+    });
+  }
+  if (window.APIT) boot(); else window.addEventListener('DOMContentLoaded', boot);
 })();

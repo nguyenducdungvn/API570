@@ -223,13 +223,15 @@ export function practicePage(site, cert) {
  </form>
  <div data-quiz-run data-cert="${cert.id}"></div>
  <section id="thi-thu" class="card pad stack"><h2>Thi thử đầy đủ</h2>
-  ${cert.mock ? `<p class="muted">Đề ${cert.mock.closed_n + cert.mock.open_n} câu: phần 1 đóng sách ${cert.mock.closed_n} câu (${cert.mock.closed_min} phút), phần 2 mở sách ${cert.mock.open_n} câu (${cert.mock.open_min} phút), tỷ lệ câu theo chương bám trọng tâm BOK. Khi làm bài không hiện đáp án; nộp xong mới có điểm theo phần, theo chương và lời giải. Mục tiêu luyện tập: ≥ ${cert.mock.target} % mỗi phần (không phải điểm đỗ chính thức). Cấu trúc đề theo khung chương trình PHATECO, nên đối chiếu Candidate Handbook mới nhất của API.</p>
+  ${cert.mock ? `<p>Đề ${cert.mock.closed_n + cert.mock.open_n} câu như ngày thi thật: <b>phần 1 đóng sách ${cert.mock.closed_n} câu (${String(cert.mock.closed_min / 60).replace(".", ",")} giờ)</b> → <b>nghỉ trưa tối đa ${cert.mock.break_min} phút</b> sau khi nộp phần 1 → <b>phần 2 mở sách ${cert.mock.open_n} câu (${String(cert.mock.open_min / 60).replace(".", ",")} giờ)</b>. Mỗi màn hình một câu; được bỏ qua, cắm cờ, xem danh sách câu chưa làm và câu cắm cờ; phải làm hết mới nộp được.</p>
+  <ul class="muted small"><li><b>Luyện tập</b>: nghỉ giữa hai phần thoải mái, bấm giờ tuỳ chọn.</li><li><b>Thi thật</b>: giữ đúng thời gian từng phần và giờ nghỉ, có đồng hồ đếm ngược; đóng trang rồi mở lại vẫn làm tiếp.</li><li>Mục tiêu luyện tập: ≥ ${cert.mock.target} % mỗi phần (không phải điểm đỗ chính thức).</li></ul>
   <form class="practice-form" data-mock data-cert="${cert.id}" data-blueprint='${esc(JSON.stringify({ ...cert.mock, chapters: Object.keys({ ...cert.mock.closed, ...cert.mock.open }), titles: Object.fromEntries(cert.chapters.map((c) => [c.id, c.title_vi])) }))}'>
    <div class="fields">
+    <label>Chế độ<select name="mode"><option value="practice">Luyện tập (nghỉ thoải mái)</option><option value="strict">Thi thật (đúng giờ, đếm ngược)</option></select></label>
     <label>Loại đề<select name="size"><option value="full">Đầy đủ ${cert.mock.closed_n + cert.mock.open_n} câu</option><option value="short">Rút gọn ${cert.mock.short} câu</option></select></label>
     <label>Đề<select name="no"><option value="1">Đề số 1</option><option value="2">Đề số 2</option><option value="3">Đề số 3</option><option value="0">Ngẫu nhiên</option></select></label>
     <label>Ngôn ngữ đề<select name="lang"><option value="en">EN (như đề thật)</option><option value="both" selected>EN + VI</option><option value="vi">VI</option></select></label>
-    <label class="chk"><input type="checkbox" name="timed" checked> Bấm giờ từng phần</label>
+    <label class="chk"><input type="checkbox" name="timed" checked> Bấm giờ từng phần (chế độ luyện tập)</label>
    </div>
    <button class="btn pri" type="submit">Bắt đầu thi thử</button>
   </form>
